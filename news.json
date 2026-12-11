@@ -1,0 +1,41 @@
+{
+  "updatedAt": "2026-12-11T21:45:00+02:00",
+  "edition": "Вечерняя сводка",
+  "urgent": null,
+  "sections": {
+    "estonia": [
+      {"title": "В PERH не хватает почти всех групп крови", "text": "Региональная больница сообщила о дефиците донорской крови почти по всем группам. Донорам предлагают прийти в ближайшие дни.", "source": "ERR", "url": "https://rus.err.ee/1610221216/v-perh-soobwili-o-deficite-pochti-vseh-grupp-krovi", "hot": true},
+      {"title": "Таллинн утвердил бюджет на 2027 год", "text": "Горсобрание приняло городской бюджет на следующий год.", "source": "ERR", "url": "https://rus.err.ee/1610221231/tallinnskoe-gorsobranie-prinjalo-bjudzhet-na-2027-god"},
+      {"title": "Нарва получит 300 000 евро из-за закрытой границы", "text": "Деньги пойдут на социальные услуги: с 1 декабря сухопутные погранпункты с Россией закрыты минимум на полгода.", "source": "ERR", "url": "https://rus.err.ee/1610220700/narva-poluchit-300-000-evro-na-socialnye-uslugi-iz-za-zakrytija-pogranpunktov"},
+      {"title": "Экзамен по эстонскому в переходных школах смягчат", "text": "Министерство образования ослабит требования к выпускному экзамену по эстонскому языку в школах, которые переходят на эстонское обучение.", "source": "ERR", "url": "https://rus.err.ee/1610221321/minobr-smjagchit-trebovanija-k-vypusknomu-jekzamenu-po-jestonskomu-jazyku-v-perehodnyh-shkolah"},
+      {"title": "Чешская CSG вложит 51 млн евро в завод взрывчатки", "text": "Завод по выпуску взрывчатых веществ для оборонной промышленности построят в Эстонии.", "source": "ERR", "url": "https://rus.err.ee/1610220689/cheshskij-csg-vlozhit-51-mln-evro-v-zavod-po-proizvodstvu-vzryvchatyh-vewestv-v-jestonii"},
+      {"title": "В Ласнамяэ машина сбила ребёнка на переходе", "text": "Происшествие случилось утром на пешеходном переходе.", "source": "ERR", "url": "https://rus.err.ee/1610221825/v-lasnamjaje-avtomobil-sbil-rebenka-na-peshehodnom-perehode"}
+    ],
+    "world": [
+      {"title": "Фон дер Ляйен не пойдёт на третий срок", "text": "Глава Еврокомиссии отказалась бороться за ещё один срок на посту.", "source": "ERR", "url": "https://rus.err.ee/1610221840/ursula-fon-der-ljajen-otkazalas-ot-borby-za-tretij-srok-na-postu-glavy-evrokomissii"},
+      {"title": "Правительство Израиля возглавил Гади Айзенкот", "text": "В Израиле сменился премьер-министр.", "source": "ERR", "url": "https://rus.err.ee/1610221814/gadi-ajzenkot-vozglavil-pravitelstvo-izrailja"},
+      {"title": "Рубио: война России и Украины скоро не закончится", "text": "Госсекретарь США не ждёт окончания войны в ближайшее время. Путин на пресс-конференции не назвал сроков.", "source": "ERR", "url": "https://rus.err.ee/1610220562/rubio-vojna-mezhdu-rf-i-ukrainoj-ne-zavershitsja-v-blizhajshee-vremja"},
+      {"title": "США снова грозит шатдаун", "text": "Сенат заблокировал проект бюджета, и работа правительства может остановиться.", "source": "ERR", "url": "https://rus.err.ee/1610220589/senat-ssha-zablokiroval-proekt-bjudzheta-strane-vnov-grozit-shatdaun"},
+      {"title": "Германия увеличит армию до 230 000 человек", "text": "Берлин собирается заметно нарастить численность вооружённых сил.", "source": "ERR", "url": "https://rus.err.ee/1610220496/smi-germanija-uvelichit-chislennost-svoih-vooruzhennyh-sil-do-230-000-chelovek"}
+    ],
+    "tech": [
+      {"title": "Взломаны две сети Киберкомандования США", "text": "По данным источников NBC, иностранный противник получил доступ к внутренним сетям, и Минобороны отключило часть систем разработки.", "source": "NBC News", "url": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881", "hot": true},
+      {"title": "Человек года по версии Time: Дарио Амодеи", "text": "Журнал выбрал главу Anthropic из-за роли компании в развитии ИИ.", "source": "Time", "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"},
+      {"title": "Nvidia оставит за собой серверы для региональных облаков", "text": "Компания хочет владеть системами, которые ставит у партнёров, и так видеть, кто ими пользуется.", "source": "Financial Times", "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252"},
+      {"title": "ВВС США закрыли платформу после находки китайского кода", "text": "Доступ к Platform One ограничили после того, как ИИ-компания нашла в ней код китайского происхождения.", "source": "Reuters", "url": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/"},
+      {"title": "DeepSeek готовит IPO примерно на 250 млрд долларов", "text": "Китайская ИИ-компания собирается выйти на биржу в Шанхае и подать заявку до 6 февраля 2027 года.", "source": "Reuters", "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"}
+    ],
+    "tartu": [
+      {"title": "Два гранта ERC для учёных Тарту", "text": "Европейский исследовательский совет профинансировал два проекта: как гены связаны с болезнями и как устроены приграничные регионы.", "source": "Тартуский университет", "url": "https://ut.ee/en/news/two-erc-grants-support-university-tartu-research-gene-disease-associations-and-functional"},
+      {"title": "ИИ поможет понять, как гены влияют на риск болезней", "text": "Один из грантов ERC пойдёт на работу, где искусственный интеллект ищет связи между генами и риском заболеваний.", "source": "Институт информатики", "url": "https://cs.ut.ee/en/news/european-research-council-grant-helps-university-tartu-researchers-use-ai-study-how-genes"},
+      {"title": "Олле Ярв исследует приграничные регионы мира", "text": "Учёный получил грант ERC на глобальное исследование того, как живут регионы по обе стороны границ.", "source": "Тартуский университет", "url": "https://ut.ee/en/news/olle-jarv-received-prestigious-erc-grant-global-research-cross-border-regions"},
+      {"title": "Химик Иво Лейто избран в Академию наук", "text": "Профессор Тартуского университета стал членом Эстонской академии наук.", "source": "Тартуский университет", "url": "https://ut.ee/en/news/professor-ivo-leito-was-elected-member-estonian-academy-sciences"}
+    ],
+    "brawl": [
+      {"title": "Рэй или Руби бесплатно в календаре Brawlidays", "text": "Новые мифические бойцы Рэй (снайпер) и Руби (урон) уже рядом. Одного из них можно выбрать бесплатно в праздничном календаре, неделя наград с 10 декабря.", "source": "igitems", "url": "https://igitems.com/brawl_stars/brawl-talk", "hot": true},
+      {"title": "Идёт сезон Brawlidays", "text": "В декабре праздничные скины, ежедневные испытания календаря и временные режимы после ноябрьского обновления: Mega Showdown на 20 игроков, Super Hockey и другие.", "source": "igitems", "url": "https://igitems.com/brawl_stars/brawl-talk"},
+      {"title": "Следующий Brawl Talk ждут около 2 января", "text": "Supercell дату пока не объявила, это оценка по обычному интервалу между выпусками. Прошлый Brawl Talk был 31 октября.", "source": "igitems", "url": "https://igitems.com/brawl_stars/brawl-talk"},
+      {"title": "Ранговый режим стал строже", "text": "С ноябрьского обновления для рангового режима нужен максимальный уровень бойца, а открывается режим позже.", "source": "Supercell", "url": "https://supercell.com/en/games/brawlstars/blog/game-updates/release-notes-november-2026/"}
+    ]
+  }
+}

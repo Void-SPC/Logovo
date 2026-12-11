@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#151a26">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Логово</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Rubik:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#151a26;--glow:#232c40;--ink:#06070a;--lab:#eef0f4;--red:#ff4b3a;--sheet:#0c0f16;--paper:#e8e7e4;--dim:#9aa0ab}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--bg);overflow:hidden;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+body{font:16px/1.5 Rubik,system-ui,sans-serif;color:var(--paper);background:radial-gradient(circle at 50% 50%,var(--glow) 0,var(--bg) 70%)}
+#stage{position:fixed;inset:0;display:grid;place-items:center}
+#clock{width:min(96vw,96vh);height:min(96vw,96vh);overflow:visible;display:block}
+#clock .lab{font:500 15px Rubik,sans-serif;fill:var(--lab);text-anchor:middle;dominant-baseline:middle;pointer-events:none;paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round;letter-spacing:.02em;transition:fill .2s}
+#clock .lab.hot{fill:var(--red)}
+#clock .hit{fill:transparent;cursor:pointer;outline:none}
+#clock .hit:focus-visible{stroke:var(--red);stroke-width:2}
+#clock .hit:active+.lab{fill:var(--red)}
+#hub{cursor:default}
+#hub.alarm{cursor:pointer}
+#hubRing{fill:none;stroke:var(--red);stroke-width:3;opacity:0}
+#hub.alarm #hubRing{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.15}50%{opacity:.9}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="stage">
+<svg id="clock" viewBox="-300 -300 600 600" role="img" aria-label="Часы">
+ <g id="spokes"></g>
+ <circle r="248" fill="none" stroke="var(--ink)" stroke-width="15"/>
+ <g id="hands">
+  <path id="hH" d="M-13 30 L-11 -118 L0 -150 L11 -118 L13 30 Z" fill="var(--ink)"/>
+  <path id="hM" d="M-9 34 L-7 -200 L0 -228 L7 -200 L9 34 Z" fill="var(--ink)"/>
+  <g id="hS"><rect x="-2.2" y="-236" width="4.4" height="290" rx="2" fill="var(--ink)"/><circle cy="-212" r="5" fill="#2a3246"/></g>
+ </g>
+ <g id="labels"></g>
+ <g id="hub">
+  <circle r="54" fill="var(--ink)"/>
+  <circle id="hubRing" r="62"/>
+ </g>
+</svg>
+</div>
+
+<style>
+#sheet{position:fixed;inset:0;background:var(--sheet);color:var(--paper);transform:translateY(102%);transition:transform .3s ease;overflow-y:auto;z-index:5;visibility:hidden;user-select:text;-webkit-user-select:text;overscroll-behavior:contain}
+#sheet.on{transform:none;visibility:visible}
+#sheet .in{max-width:680px;margin:0 auto;padding:calc(14px + env(safe-area-inset-top)) 18px calc(48px + env(safe-area-inset-bottom))}
+#sheet .top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;background:var(--sheet);padding:8px 0 10px;z-index:1}
+#sheet h2{font:700 25px/1.1 Unbounded,sans-serif;margin:0}
+#close{font:inherit;color:inherit;cursor:pointer;border:1.5px solid #3a3f4b;background:transparent;border-radius:999px;min-width:44px;min-height:44px;padding:0 16px}
+#sub{color:var(--dim);font-size:14px;margin:0 0 10px}
+#items article{border-top:1px solid #262a33;padding:14px 0}
+#items h3{font:500 18px/1.3 Rubik,sans-serif;margin:0 0 6px}
+#items p{margin:0 0 6px}
+#items a{color:var(--dim);font-size:14px}
+#items .tag{color:var(--red);font-size:13px;font-weight:500;margin:0 0 4px}
+.empty{color:var(--dim)}
+.wx{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin:8px 0 18px}
+.wx div{background:#161a23;border-radius:12px;padding:12px}
+.wx b{display:block;font-weight:500}
+.wx .t{font:700 30px/1.1 Unbounded,sans-serif;margin:6px 0 4px}
+.wx small{color:var(--dim);font-size:14px}
+.days{display:grid;gap:8px}
+.days div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #262a33;padding:10px 0}
+.days span:last-child{color:var(--dim);text-align:end}
+</style>
+<section id="sheet" role="dialog" aria-modal="true" aria-labelledby="sTitle">
+ <div class="in">
+  <div class="top"><h2 id="sTitle"></h2><button id="close" type="button">Закрыть</button></div>
+  <p id="sub"></p>
+  <div id="items"></div>
+ </div>
+</section>
+
+<script>
+{
+const SECS=[
+ {k:'estonia',n:'Эстония',h:0},
+ {k:'world',n:'Мир',h:2},
+ {k:'tech',n:'Технологии',h:4},
+ {k:'tartu',n:'Тарту',full:'Тартуский университет',h:6},
+ {k:'brawl',n:'Brawl Stars',h:8},
+ {k:'weather',n:'Погода',h:10}
+];
+const PLACES=[
+ {n:'Таллинн',lat:59.437,lon:24.745},
+ {n:'Маарду',lat:59.476,lon:25.025},
+ {n:'Виймси',lat:59.503,lon:24.84},
+ {n:'Сауэ',lat:59.322,lon:24.551},
+ {n:'Кейла',lat:59.304,lon:24.413}
+];
+const WMO={0:'ясно',1:'почти ясно',2:'переменная облачность',3:'пасмурно',45:'туман',48:'изморозь, туман',51:'слабая морось',53:'морось',55:'сильная морось',56:'ледяная морось',57:'ледяная морось',61:'слабый дождь',63:'дождь',65:'сильный дождь',66:'ледяной дождь',67:'ледяной дождь',71:'слабый снег',73:'снег',75:'сильный снег',77:'снежная крупа',80:'ливень',81:'ливень',82:'сильный ливень',85:'снегопад',86:'сильный снегопад',95:'гроза',96:'гроза с градом',99:'гроза с градом'};
+const $=id=>document.getElementById(id);
+const NS='http://www.w3.org/2000/svg';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+let news=null,wx=null,wxTime=0;
+
+// spokes: long lines from inside the face out past the rim, like a tower clock
+for(let i=0;i<60;i++){
+ const hour=i%5===0,a=i*6*Math.PI/180,s=Math.sin(a),c=-Math.cos(a);
+ const r1=hour?150:226,r2=hour?(i%15===0?1200:300):240;
+ $('spokes').appendChild(el('line',{x1:r1*s,y1:r1*c,x2:r2*s,y2:r2*c,stroke:'var(--ink)','stroke-width':hour?(i%15===0?13:10):4,'stroke-linecap':'butt',opacity:hour?1:.85}));
+}
+
+function drawLabels(){
+ const g=$('labels');g.innerHTML='';
+ SECS.forEach(s=>{
+  const a=s.h*30*Math.PI/180,r=108,x=r*Math.sin(a),y=-r*Math.cos(a);
+  const hit=el('circle',{cx:x,cy:y,r:42,class:'hit',tabindex:0,role:'button','aria-label':s.full||s.n});
+  hit.addEventListener('click',()=>open(s.k));
+  hit.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(s.k)}});
+  const hot=s.k!=='weather'&&(news?.sections?.[s.k]||[]).some(n=>n.hot);
+  const t=el('text',{x,y,class:'lab'+(hot?' hot':'')});t.textContent=s.n;
+  g.appendChild(hit);g.appendChild(t);
+ });
+}
+
+function tick(){
+ const d=new Date(),s=d.getSeconds()+d.getMilliseconds()/1000,m=d.getMinutes()+s/60,h=d.getHours()%12+m/60;
+ $('hS').setAttribute('transform',`rotate(${s*6})`);
+ $('hM').setAttribute('transform',`rotate(${m*6})`);
+ $('hH').setAttribute('transform',`rotate(${h*30})`);
+ requestAnimationFrame(tick);
+}
+
+const when=iso=>{const d=new Date(iso);return isNaN(d)?'':d.toLocaleString('ru-RU',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})};
+const link=n=>{const u=String(n.url||'');return u.startsWith('https://')?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n.source||'Источник')}</a>`:(n.source?`<a>${esc(n.source)}</a>`:'')};
+const deg=v=>(v>0?'+':'')+Math.round(v)+'°';
+
+async function loadNews(){
+ try{
+  const r=await fetch('news.json?t='+Date.now(),{cache:'no-store'});
+  if(!r.ok)throw 0;
+  news=await r.json();
+ }catch(e){}
+ drawLabels();
+ $('hub').classList.toggle('alarm',!!news?.urgent?.title);
+}
+
+async function loadWx(force){
+ if(!force&&wx&&Date.now()-wxTime<6e5)return wx;
+ const u='https://api.open-meteo.com/v1/forecast?latitude='+PLACES.map(p=>p.lat).join(',')+'&longitude='+PLACES.map(p=>p.lon).join(',')+'&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_sum&wind_speed_unit=ms&timezone=Europe%2FTallinn&forecast_days=4';
+ const r=await fetch(u);if(!r.ok)throw 0;
+ const j=await r.json();wx=Array.isArray(j)?j:[j];wxTime=Date.now();return wx;
+}
+
+function show(title,sub,html){
+ $('sTitle').textContent=title;$('sub').textContent=sub||'';$('items').innerHTML=html;
+ $('sheet').classList.add('on');$('sheet').scrollTop=0;$('close').focus({preventScroll:true});
+ try{history.pushState({sheet:1},'')}catch(e){}
+}
+
+async function open(k){
+ const sub=news?(news.edition||'Сводка')+', '+when(news.updatedAt):'';
+ if(k==='urgent'){
+  const u=news?.urgent;
+  show('Срочно',sub,u?`<article><h3>${esc(u.title)}</h3><p>${esc(u.text)}</p>${link(u)}</article>`:'<p class="empty">Срочного нет.</p>');
+  return;
+ }
+ if(k==='weather'){
+  show('Погода','Загружаю прогноз…','');
+  try{
+   const w=await loadWx();
+   const now=w.map((p,i)=>`<div><b>${esc(PLACES[i].n)}</b><div class="t">${deg(p.current.temperature_2m)}</div><small>${esc(WMO[p.current.weather_code]||'')}, ощущается ${deg(p.current.apparent_temperature)}, ветер ${Math.round(p.current.wind_speed_10m)} м/с</small></div>`).join('');
+   const t=w[0].daily;
+   const days=t.time.map((d,i)=>{const dt=new Date(d+'T12:00');const name=i===0?'Сегодня':i===1?'Завтра':dt.toLocaleDateString('ru-RU',{weekday:'long',day:'numeric'});return `<div><span>${esc(name)}</span><span>${deg(t.temperature_2m_min[i])} … ${deg(t.temperature_2m_max[i])}, ${esc(WMO[t.weather_code[i]]||'')}${t.precipitation_sum[i]>0.2?', '+t.precipitation_sum[i].toFixed(1)+' мм':''}</span></div>`}).join('');
+   $('sub').textContent='Сейчас, обновлено '+new Date(wxTime).toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'});
+   $('items').innerHTML='<div class="wx">'+now+'</div><h3 style="font:500 18px Rubik;margin:0 0 4px">Таллинн на 4 дня</h3><div class="days">'+days+'</div>';
+  }catch(e){$('sub').textContent='';$('items').innerHTML='<p class="empty">Не получилось загрузить погоду. Проверь интернет и открой ещё раз.</p>'}
+  return;
+ }
+ const s=SECS.find(x=>x.k===k);
+ const list=news?.sections?.[k]||[];
+ show(s.full||s.n,sub,list.length?list.map(n=>`<article>${n.hot?'<p class="tag">Важно</p>':''}<h3>${esc(n.title)}</h3><p>${esc(n.text)}</p>${link(n)}</article>`).join(''):(news?'<p class="empty">В этой сводке по разделу ничего важного.</p>':'<p class="empty">Сводка ещё не пришла.</p>'));
+}
+
+function close(fromPop){$('sheet').classList.remove('on');if(!fromPop&&history.state?.sheet){try{history.back()}catch(e){}}}
+$('close').addEventListener('click',()=>close(false));
+addEventListener('popstate',()=>{if($('sheet').classList.contains('on'))close(true)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(false)});
+$('hub').addEventListener('click',()=>{if(news?.urgent?.title)open('urgent')});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadNews()});
+
+drawLabels();requestAnimationFrame(tick);loadNews();setInterval(loadNews,15*60e3);
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
