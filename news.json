@@ -1,41 +1,221 @@
 {
-  "updatedAt": "2026-12-11T21:45:00+02:00",
-  "edition": "Вечерняя сводка",
-  "urgent": null,
-  "sections": {
-    "estonia": [
-      {"title": "В PERH не хватает почти всех групп крови", "text": "Региональная больница сообщила о дефиците донорской крови почти по всем группам. Донорам предлагают прийти в ближайшие дни.", "source": "ERR", "url": "https://rus.err.ee/1610221216/v-perh-soobwili-o-deficite-pochti-vseh-grupp-krovi", "hot": true},
-      {"title": "Таллинн утвердил бюджет на 2027 год", "text": "Горсобрание приняло городской бюджет на следующий год.", "source": "ERR", "url": "https://rus.err.ee/1610221231/tallinnskoe-gorsobranie-prinjalo-bjudzhet-na-2027-god"},
-      {"title": "Нарва получит 300 000 евро из-за закрытой границы", "text": "Деньги пойдут на социальные услуги: с 1 декабря сухопутные погранпункты с Россией закрыты минимум на полгода.", "source": "ERR", "url": "https://rus.err.ee/1610220700/narva-poluchit-300-000-evro-na-socialnye-uslugi-iz-za-zakrytija-pogranpunktov"},
-      {"title": "Экзамен по эстонскому в переходных школах смягчат", "text": "Министерство образования ослабит требования к выпускному экзамену по эстонскому языку в школах, которые переходят на эстонское обучение.", "source": "ERR", "url": "https://rus.err.ee/1610221321/minobr-smjagchit-trebovanija-k-vypusknomu-jekzamenu-po-jestonskomu-jazyku-v-perehodnyh-shkolah"},
-      {"title": "Чешская CSG вложит 51 млн евро в завод взрывчатки", "text": "Завод по выпуску взрывчатых веществ для оборонной промышленности построят в Эстонии.", "source": "ERR", "url": "https://rus.err.ee/1610220689/cheshskij-csg-vlozhit-51-mln-evro-v-zavod-po-proizvodstvu-vzryvchatyh-vewestv-v-jestonii"},
-      {"title": "В Ласнамяэ машина сбила ребёнка на переходе", "text": "Происшествие случилось утром на пешеходном переходе.", "source": "ERR", "url": "https://rus.err.ee/1610221825/v-lasnamjaje-avtomobil-sbil-rebenka-na-peshehodnom-perehode"}
-    ],
-    "world": [
-      {"title": "Фон дер Ляйен не пойдёт на третий срок", "text": "Глава Еврокомиссии отказалась бороться за ещё один срок на посту.", "source": "ERR", "url": "https://rus.err.ee/1610221840/ursula-fon-der-ljajen-otkazalas-ot-borby-za-tretij-srok-na-postu-glavy-evrokomissii"},
-      {"title": "Правительство Израиля возглавил Гади Айзенкот", "text": "В Израиле сменился премьер-министр.", "source": "ERR", "url": "https://rus.err.ee/1610221814/gadi-ajzenkot-vozglavil-pravitelstvo-izrailja"},
-      {"title": "Рубио: война России и Украины скоро не закончится", "text": "Госсекретарь США не ждёт окончания войны в ближайшее время. Путин на пресс-конференции не назвал сроков.", "source": "ERR", "url": "https://rus.err.ee/1610220562/rubio-vojna-mezhdu-rf-i-ukrainoj-ne-zavershitsja-v-blizhajshee-vremja"},
-      {"title": "США снова грозит шатдаун", "text": "Сенат заблокировал проект бюджета, и работа правительства может остановиться.", "source": "ERR", "url": "https://rus.err.ee/1610220589/senat-ssha-zablokiroval-proekt-bjudzheta-strane-vnov-grozit-shatdaun"},
-      {"title": "Германия увеличит армию до 230 000 человек", "text": "Берлин собирается заметно нарастить численность вооружённых сил.", "source": "ERR", "url": "https://rus.err.ee/1610220496/smi-germanija-uvelichit-chislennost-svoih-vooruzhennyh-sil-do-230-000-chelovek"}
-    ],
-    "tech": [
-      {"title": "Взломаны две сети Киберкомандования США", "text": "По данным источников NBC, иностранный противник получил доступ к внутренним сетям, и Минобороны отключило часть систем разработки.", "source": "NBC News", "url": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881", "hot": true},
-      {"title": "Человек года по версии Time: Дарио Амодеи", "text": "Журнал выбрал главу Anthropic из-за роли компании в развитии ИИ.", "source": "Time", "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"},
-      {"title": "Nvidia оставит за собой серверы для региональных облаков", "text": "Компания хочет владеть системами, которые ставит у партнёров, и так видеть, кто ими пользуется.", "source": "Financial Times", "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252"},
-      {"title": "ВВС США закрыли платформу после находки китайского кода", "text": "Доступ к Platform One ограничили после того, как ИИ-компания нашла в ней код китайского происхождения.", "source": "Reuters", "url": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/"},
-      {"title": "DeepSeek готовит IPO примерно на 250 млрд долларов", "text": "Китайская ИИ-компания собирается выйти на биржу в Шанхае и подать заявку до 6 февраля 2027 года.", "source": "Reuters", "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"}
-    ],
-    "tartu": [
-      {"title": "Два гранта ERC для учёных Тарту", "text": "Европейский исследовательский совет профинансировал два проекта: как гены связаны с болезнями и как устроены приграничные регионы.", "source": "Тартуский университет", "url": "https://ut.ee/en/news/two-erc-grants-support-university-tartu-research-gene-disease-associations-and-functional"},
-      {"title": "ИИ поможет понять, как гены влияют на риск болезней", "text": "Один из грантов ERC пойдёт на работу, где искусственный интеллект ищет связи между генами и риском заболеваний.", "source": "Институт информатики", "url": "https://cs.ut.ee/en/news/european-research-council-grant-helps-university-tartu-researchers-use-ai-study-how-genes"},
-      {"title": "Олле Ярв исследует приграничные регионы мира", "text": "Учёный получил грант ERC на глобальное исследование того, как живут регионы по обе стороны границ.", "source": "Тартуский университет", "url": "https://ut.ee/en/news/olle-jarv-received-prestigious-erc-grant-global-research-cross-border-regions"},
-      {"title": "Химик Иво Лейто избран в Академию наук", "text": "Профессор Тартуского университета стал членом Эстонской академии наук.", "source": "Тартуский университет", "url": "https://ut.ee/en/news/professor-ivo-leito-was-elected-member-estonian-academy-sciences"}
-    ],
-    "brawl": [
-      {"title": "Рэй или Руби бесплатно в календаре Brawlidays", "text": "Новые мифические бойцы Рэй (снайпер) и Руби (урон) уже рядом. Одного из них можно выбрать бесплатно в праздничном календаре, неделя наград с 10 декабря.", "source": "igitems", "url": "https://igitems.com/brawl_stars/brawl-talk", "hot": true},
-      {"title": "Идёт сезон Brawlidays", "text": "В декабре праздничные скины, ежедневные испытания календаря и временные режимы после ноябрьского обновления: Mega Showdown на 20 игроков, Super Hockey и другие.", "source": "igitems", "url": "https://igitems.com/brawl_stars/brawl-talk"},
-      {"title": "Следующий Brawl Talk ждут около 2 января", "text": "Supercell дату пока не объявила, это оценка по обычному интервалу между выпусками. Прошлый Brawl Talk был 31 октября.", "source": "igitems", "url": "https://igitems.com/brawl_stars/brawl-talk"},
-      {"title": "Ранговый режим стал строже", "text": "С ноябрьского обновления для рангового режима нужен максимальный уровень бойца, а открывается режим позже.", "source": "Supercell", "url": "https://supercell.com/en/games/brawlstars/blog/game-updates/release-notes-november-2026/"}
-    ]
-  }
+ "updatedAt": "2026-12-11T23:08:20+02:00",
+ "edition": "Лента обновлена",
+ "urgent": null,
+ "sections": {
+  "estonia": [
+   {
+    "title": "В субботу продолжится снегопад, местами с метелью, -1.. -4",
+    "text": "Синоптики прогнозируют на 12 декабря продолжение снегопада при минусовой температуре.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610222584/v-subbotu-prodolzhitsja-snegopad-mestami-s-metelju-1-4"
+   },
+   {
+    "title": "За последний год удвоилось число наркопреступлений, совершенных подростками",
+    "text": "В Эстонии растет число преступлений, связанных с наркотиками. Особенно тревожит полицию ситуация среди несовершеннолетних - среди них число наркопреступлений за год почти удвоилось. Между тем исследования сточных вод указывают на…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610222566/za-poslednij-god-udvoilos-chislo-narkoprestuplenij-sovershennyh-podrostkami"
+   },
+   {
+    "title": "Первым номером Isamaa в Ляэне-Вирумаа снова станет актер и режиссер Юллар Сааремяэ",
+    "text": "Партия \"Отечество\" (Isamaa) сообщила, что первым номером в Ляэне-Вирумаа на выборах в Рийгикогу 2027 года станет актер и режиссер Юллар Сааремяэ. Второй в списке отечественников будет мэр Раквере Трийн Варек, которая четыре года…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610222611/pervym-nomerom-isamaa-v-ljajene-virumaa-snova-stanet-akter-i-rezhisser-jullar-saaremjaje"
+   },
+   {
+    "title": "Премьер-министры стран Балтии провели последнюю в этом году встречу",
+    "text": "Премьер-министры стран Балтии встретились в Таллинне, где обсудили основные вызовы, стоящие перед Эстонией, Латвией и Литвой.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610222545/premer-ministry-stran-baltii-proveli-poslednjuju-v-jetom-godu-vstrechu"
+   },
+   {
+    "title": "\"Актуальная камера\" 11.12.2026 (20:00)",
+    "text": "",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610222474/aktualnaja-kamera-11-12-2026-20-00"
+   },
+   {
+    "title": "К уборке улиц после первого снегопада в Таллинне было подготовлено более 200 единиц техники",
+    "text": "Первый снегопад стал проверкой для столичных служб и водителей. По данным мэрии, в Таллинне к уборке улиц и тротуаров заранее подготовили более 200 единиц техники. При этом на дорогах участились аварии.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610222572/k-uborke-ulic-posle-pervogo-snegopada-v-tallinne-bylo-podgotovleno-bolee-200-edinic-tehniki"
+   },
+   {
+    "title": "Доцент ТУ: соцсети надо регулировать как никотин и алкоголь",
+    "text": "В Эстонии предлагают усилить защиту детей и подростков в социальных сетях. Среди идей - ограничить алгоритмы, вызывающие зависимость, и обязать платформы строже следить за безопасностью юных пользователей. Эти меры предложил…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610222548/docent-tu-socseti-nado-regulirovat-kak-nikotin-i-alkogol"
+   },
+   {
+    "title": "ФОТО: Индрек Трейфельдт представил выпущенную к 100-летию эстонского радиовещания книгу",
+    "text": "В пятницу, 11 декабря, журналист и историк радиовещания Индрек Трёйфельдт представил в Таллинне книгу \"Здесь и сейчас. История нашего радиовещания\" (Siin ja praegu. Meie ringhäälingu lugu), выпущенную к 100-летию эстонского…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610222554/foto-indrek-trejfeldt-predstavil-vypuwennuju-k-100-letiju-jestonskogo-radiovewanija-knigu"
+   }
+  ],
+  "world": [
+   {
+    "title": "Война в Украине: удар по Запорожью, 25 погибших; Путин созвонился с Трампом и обсудил перемирие",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Хроника «прямой линии» Владимира Путина. Президента спросили, когда закончится война, четкого ответа он не дал",
+    "text": "Русская служба Би-би-си вела текстовую трансляцию «прямой линии» с Владимиром Путиным, обращая внимание на главные вопросы, заданные президенту России. Это 23-я «прямая линия» с 2001 года — и четвертая с начала большой войны…",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/cw4gnyzrdxr7t?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Сторонник смертной казни, первая женщина во главе финансов, борец за права палестинцев. Что нужно знать о новом кабинете министров Израиля?",
+    "text": "В Израиле сформировано новое правительство во главе с бывшим начальником Генштаба Гади Айзенкотом. Русская служба Би-би-си рассказывает о политиках, получивших ключевые министерские портфели, от которых во многом будет зависеть…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cqx2e42795nko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Трамп и Кремль объявили о согласовании перемирия в Украине на Новый год",
+    "text": "Владимир Путин и Дональд Трамп провели телефонный разговор, по итогам которого объявили о согласовании перемирия в Украине на Новый год, большом обмене пленными между Москвой и Киевом, а также об освобождении корреспондента…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/ckpqr8jpwl0zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Трамп и Путин договорились о новогоднем и рождественском перемирии в Украине",
+    "text": "Президент США Дональд Трамп заявил, что договорился с российским лидером Владимиром Путиным о прекращении огня в Украине на Новый год и на Рождество по старому стилю.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610222575/tramp-i-putin-dogovorilis-o-novogodnem-i-rozhdestvenskom-peremirii-v-ukraine"
+   },
+   {
+    "title": "Страны ЕС согласовали 22-й пакет санкций против России",
+    "text": "Представители стран Европейского союза согласовали 22-й пакет санкций против России. Действие уже существующих санкций продлено еще на три года.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610222542/strany-es-soglasovali-22-j-paket-sankcij-protiv-rossii"
+   },
+   {
+    "title": "Кто такой Зигмунд — первый премьер АдГ в Германии? | Видеоподкаст «Что это было?»",
+    "text": "Кто такой Зигмунд — первый премьер АдГ в Германии? | Видеоподкаст «Что это было?»",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/watch/cqj3k65m271ro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Власти Запорожья сообщили об ударах по автобусу и маршрутке. Погибли 25 человек",
+    "text": "В Запорожье в результате российских ударов в пятницу погибли 25 человек, сообщили власти региона. По их данным, по меньшей мере 20 человек стали жертвами удара по муниципальному автобусу, еще пять погибли при атаке на маршрутку.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cw5y1zyl5ddzo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "tech": [
+   {
+    "title": "Вышел Unreal Engine 5.9: движок напичкали ИИ и добавили запуск игр в браузере",
+    "text": "Epic Games выпустила Unreal Engine 5.9, добавив в игровой движок новые инструменты на основе генеративного ИИ, автоматизацию работы с анимацией и экспериментальную поддержку запуска игр непосредственно в браузере. Обновление…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152532"
+   },
+   {
+    "title": "Три минуты вместо суток: учёные придумали, как быстро проверять настоящую ёмкость б/у аккумуляторов",
+    "text": "Исследователи из Технологического университета Чалмерса (Chalmers University of Technology, Швеция) разработали метод экспресс-диагностики бывших в употреблении литиевых аккумуляторов, позволяющий оценить их остаточную ёмкость…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152529"
+   },
+   {
+    "title": "Белый хакер через простую уязвимость заполучил сканы миллионов паспортов — в том числе Альтмана, Гейтса и принца Гарри",
+    "text": "Американский исследователь в области кибербезопасности Итон Звир (Eaton Zveare) рассказал о том, как получил доступ к миллионам персональных данных людей, взломав внутренние системы иммиграционного контроля Нигерии, Эфиопии…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152527"
+   },
+   {
+    "title": "«Я не думаю, что они разбираются в ИИ» — глава Anthropic усомнился в адекватности Хуанга и Цукерберга",
+    "text": "Компания Anthropic повысила оценку риска, связанного с автоматизированными исследованиями в области ИИ, присвоив ему статус «неопределённого», тогда как ранее он оценивался как «низкий». Это решение объясняется прогрессом в…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152505"
+   },
+   {
+    "title": "«Ничего не понятно, но очень интересно»: первый геймплей Atomic Heart: The Cube заинтриговал фанатов",
+    "text": "Вслед за чередой тизеров амбициозный мультиплеерный ролевой шутер Atomic Heart: The Cube (в прошлом просто The Cube) от разработчиков из кипрской студии с российскими корнями Mundfish получил полноценный трейлер. Источник…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152530"
+   },
+   {
+    "title": "ИИ-брелок M**a Muse Charm похвалили за удобство и раскритиковали за ограниченность и ошибки",
+    "text": "Профильные сайты опубликовали первые обзоры ИИ-брелока M**a Muse Charm стоимостью $299 — новинка не впечатлила журналистов. После нескольких дней использования обозреватели Wired и The Verge признали, что устройство способно…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152528"
+   },
+   {
+    "title": "«Контрразведывательная катастрофа»: Хуанг не убедил Конгресс, а меры против контрабанды ИИ-чипов сочли запоздалыми",
+    "text": "Вчера глава Nvidia Дженсен Хуанг (Jensen Huang) представил новые меры, призванные предотвратить попадание в Китай чипов компании для систем ИИ. Этот шаг, направленный на то, чтобы успокоить законодателей и пресечь контрабанду…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152525"
+   },
+   {
+    "title": "Море скорби захлестнуло Hollow Knight: Silksong — для игры вышло огромное бесплатное дополнение Sea of Sorrow",
+    "text": "Как и было обещано, 11 декабря состоялся релиз Sea of Sorrow — масштабного дополнения к хардкорной метроидвании Hollow Knight: Silksong от разработчиков из австралийской студии Team Cherry. Источник изображений: Team Cherry",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152526"
+   }
+  ],
+  "tartu": [
+   {
+    "title": "Uus tööriist valib isejuhtiva auto tarkvarale sobivad simulaatorikatsed",
+    "text": "Isejuhtiva auto juhtimistarkvara saab simulaatoris korduvalt proovile panna, kuid kõiki võimalikke liiklusolukordi ei jõua läbi mängida ka arvutis. Tartu Ülikooli doktorant Fauzia Khan lõi meetodi, mis aitab valida konkreetsele…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610220694/uus-tooriist-valib-isejuhtiva-auto-tarkvarale-sobivad-simulaatorikatsed"
+   },
+   {
+    "title": "Eesti teadlased tõid Tartu Ülikooli ligi viie miljoni euro eest ERC grante",
+    "text": "Tartu Ülikooli bioinformaatika kaasprofessor Kaur Alasoo ja Helsingi Ülikooli teadlane Olle Järv said Euroopa Teadusnõukogu (ERC) väljakujunenud teadlase grandid, mille väärtus ulatub kokku 4,78 miljoni euroni.",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610220502/eesti-teadlased-toid-tartu-ulikooli-ligi-viie-miljoni-euro-eest-erc-grante"
+   },
+   {
+    "title": "Euroopa Teadusnõukogu grandid aitavad Tartu Ülikoolis uurida geenide ja haigusriskide seoseid ning riikide piiriüleseid toimepiirkondi …",
+    "text": "",
+    "source": "Tartu Ülikool",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNEc2NngzckRBVUxOS3lGQjFGN2t0MkkxQ3k4Z2wzZzNqSWlnaWNvVC1PMUdEMHVIOEJpUldYVFNoMGM1ekI0VHlJUG1UOV9yRndpSE9kSHd0VVpBTTFmYnJ6ckk5bmF2UGMtRnY1Sl9kMEMyTXdPT0hub1JtN1NKR1BkeE52MDlxRlJUbVQ1TjdXc2FGSzFzbW1pZWNyWHlhUGhWUHR4X0tMZGdLLThxS2dEUUNVeEU?oc=5"
+   },
+   {
+    "title": "Õpetajate ebakindlus ja ajapuudus takistavad kaasava hariduse rakendamist",
+    "text": "Kuigi teadusuuringud näitavad selgelt kaasava hariduse kasulikkust, on paljude õpetajate jaoks neid põhimõtteid siiski keeruline igapäevaselt klassis rakendada. Põhjusteks on nii ajapuudus kui tugispetsialistide vähesus, aga…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610218828/opetajate-ebakindlus-ja-ajapuudus-takistavad-kaasava-hariduse-rakendamist"
+   },
+   {
+    "title": "Elektrokatalüüsi professori Nadežda Kongi inauguratsiooniloeng",
+    "text": "",
+    "source": "Tartu Ülikooli molekulaar- ja rakubioloogia instituut",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNEhzZmpWbTZhWG1CN29MQ2RzbG9GUjNoNjU3bkNObFE4MGZ3WXNrXzFjRmNBcEtpNHNGbml0NGg3V2ZHRnVJS0hJNURfUWJoMDBWTnlYZWN4ajJkNXJFZm9tN29xYU84eVJWV2E0MHdldlk1czFCNVBDOFEzZDFTbFdYRHVQR1B4SG44NUpXYmxoQzUxODNV?oc=5"
+   }
+  ],
+  "brawl": [
+   {
+    "title": "Во втором сезоне «Secret Level» появятся игры «Brawl Stars» и «Slay the Spire»",
+    "text": "",
+    "source": "EGW.News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQkUyd3p4a3pkZm9peXpnQmVnUEh5V1VjYUR1dzFpakZhSV96ci13cWdrWTcxdE16azYyRm83U3FXNEN4Y1NscTVEUjRMOFFDV2V5WFU1UnBTbGIwMzk4YW9scTgzVW1kYzZ6c3hfeGRjbEkwYl8zZFZPTXpHZTZzTnZLamd0ZDBIbTNGOFFMN29pUW9oSjBpVDBwbVNqMmJt?oc=5"
+   },
+   {
+    "title": "Brawl Stars и баскетбол 3×3: почему командная игра сжалась до трех человек",
+    "text": "",
+    "source": "Городские вести» - Волгоград",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOW9kMlhCTXZzVHJLQUgzS3ppc2FpaDJaNHFfR3VzR3VEdUFPZ20wdXJLY3pHb3UyWjhZYlI2MWlpQzF4eS1CTDlrNV9DQ05fUERMRkxON0dVZVFLbUg0NktiZmVxeWpiVno4Tk1XaDFGNExNS09PNXE1U3JkNnlmM1psVkx0WjhpQkhj?oc=5"
+   },
+   {
+    "title": "Warhammer, Brawl Stars и Warcraft: второй сезон сериала «Секретный уровень» выйдет летом",
+    "text": "",
+    "source": "https://www.championat.ru/",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUTFjR1RneHlLeXV5bjRYNzNUY1F4OUdNLXI0RVJmWXQ3YmNmOEhlZl9ycHZIVjh6V3RTSUVnamJyT3VzVU0tV1hTTjVEWDZ2bTg0WjhMYUFEQjNQTmdJVDYwSm5kemM5S2ktU3dpV2t6QllybW4tUm5tTDYxUVRhSW1NRFZJeFcxcUdlb0QxQTdXZHNKNGdabFFCOXRfSTNXM3Y2SnQ0RlpmOHF4dWV0S3FqRVhhQ2xiX2l1UURhNUlaMHNjdld0V0JHZ0hqTGpjdkhJNw?oc=5"
+   },
+   {
+    "title": "Шейд в Brawl Stars: гаджеты, звездные силы и лучший билд",
+    "text": "",
+    "source": "games.gg",
+    "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNcjJvaDJOUUs5TzFSOXZoNGJibVVpZG9DNlE3b0VlM21PVjlLU1VSOGFQS2xtQXZBVUZCMmRYVWlYU1A1Uk1Kd0paUVdiQVQwZXVhWDJKYzYyYjdWdENFZWw5T3puUmh1R1FGcTZJTWk5SzV5ZXptMVQ4RWJrWHQtdVg2dkdXQ3dfOTlfQXpTZl9ZbW1lV01LS3FqX1hqTXBsODRpQVJuVTF0dlJGbXJuTXctb1k5NHBTVVFLZmNYcWJXOHVrMXBJekNTS2E1R1VTTWVQUWlzcHJZQTM1N3pyTFhPUVdQdE9hd0QyamRKQUVXSEMxeGFGOTVaUWhLWHVZMFh5TGZUdG4zdDc2LWh2d05lQW53Q1p3R0ZvZXhialVkMWNHMjNkWnNET01qcTdpVHFpX2gwbWI0dDFGUnlaOG41Z3dlX3VvWnJzZzlCZmY2b0dqeG9mRlkxTjNacUo5SWdQZkcxbTJidmVjX05wLW5aYWxKVkUzZkM1bmhYdUZ5cE0?oc=5"
+   },
+   {
+    "title": "Sirius в Brawl Stars: гаджеты, звездные силы и лучший билд",
+    "text": "",
+    "source": "games.gg",
+    "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPQ3M5RWRneGdBajYzaHFKYmc3a0MtQXR3Q0tmNUFpYklhNE4zMllMT2J1d2s1MVhIYVlyTDdEbHZ0aWhsdHJfdi1IRUZnOUgyWFB6bXJ0SS11YzQ2b1JPLWRtNDRFSE0zUmZDYTQ4SDB2bzBpMHlzUnR6RzR3WHo2d1ZtMWFaTFJYTHU3NU9jNDB1RUd5SW1ETVMzOC14VHhGVmhUcWJLbHBrMXo4VG9Ta29wQmQ2WlFGanJPSkFBYjJERUszVzlCRE1zWWgzUU1ldGxNVkFveUJTZXJRVV9yVXBCQ1RHRkVuNHpjWmt4N2M0a29lWUQwcE9LU2NYUFVMTWFJNlRZeklpNGR1TGM3UkJORGFRVS1nUW9vd0FibUZGckdRM19ic1lSTTRoSHdWUUtkdmswc29pRGR3Z1d4YmhEczFQRnFUS1VfQl9EZXdLMVpVdkQtYUZNVHZDcU5Xdkx3WUxoajBCckE?oc=5"
+   }
+  ]
+ }
 }

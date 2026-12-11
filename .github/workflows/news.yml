@@ -1,0 +1,36 @@
+name: Робот новостей
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"   # каждые 30 минут
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Собрать новости
+        env:
+          NTFY_TOPIC: logovo-c7f75d87acdb
+        run: python robot/update_news.py
+      - name: Сохранить
+        run: |
+          git config user.name "logovo-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.json robot/state.json
+          if git diff --cached --quiet; then echo "без изменений"; exit 0; fi
+          git commit -m "Лента: $(TZ=Europe/Tallinn date '+%d.%m %H:%M')"
+          git pull --rebase --quiet || true
+          git push

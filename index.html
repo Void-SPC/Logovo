@@ -139,7 +139,9 @@ const deg=v=>(v>0?'+':'')+Math.round(v)+'°';
 
 async function loadNews(){
  try{
-  const r=await fetch('news.json?t='+Date.now(),{cache:'no-store'});
+  let r;
+  try{r=await fetch('https://raw.githubusercontent.com/Void-SPC/Logovo/main/news.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0}
+  catch(e){r=await fetch('news.json?t='+Date.now(),{cache:'no-store'})}
   if(!r.ok)throw 0;
   news=await r.json();
  }catch(e){}
@@ -191,7 +193,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')close(false)});
 $('hub').addEventListener('click',()=>{if(news?.urgent?.title)open('urgent')});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadNews()});
 
-drawLabels();requestAnimationFrame(tick);loadNews();setInterval(loadNews,15*60e3);
+drawLabels();requestAnimationFrame(tick);loadNews();setInterval(loadNews,5*60e3);
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 </script>
