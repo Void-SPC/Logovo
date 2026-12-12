@@ -1,220 +1,151 @@
 {
- "updatedAt": "2026-12-12T13:29:26+02:00",
- "edition": "Лента обновлена",
+ "updatedAt": "2026-12-12T20:02:30+02:00",
+ "edition": "Вечерняя сводка",
  "urgent": null,
  "sections": {
   "estonia": [
    {
-    "title": "Морской кластер Эстонии обеспокоен ограничениями на прием судовых отходов вблизи Таллинна",
-    "text": "Морской кластер Эстонии обеспокоен участившимися запретами со стороны Сил обороны на прием нефтесодержащих отходов с судов, стоящих на якорных стоянках вблизи Таллинна. Ограничения могут привести к переносу соответствующего…",
+    "title": "Снегопад продолжается, местами метель; Таллинн вывел технику",
+    "text": "В субботу снег не прекращается, местами метёт, температура от -1 до -4. Для уборки улиц после первого снегопада в Таллинне подготовили более 200 единиц техники.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610222881/morskoj-klaster-jestonii-obespokoen-ogranichenijami-na-priem-sudovyh-othodov-vblizi-tallinna"
+    "url": "https://rus.err.ee/1610222584/v-subbotu-prodolzhitsja-snegopad-mestami-s-metelju-1-4",
+    "hot": true
    },
    {
-    "title": "Янек Розов: предприниматель не должен тратить время на повторный ввод данных для государства",
-    "text": "Отчетность на основе данных является частью масштабного развития в Эстонии экономики реального времени, в которому привлечены около 20 госучреждений страны, пишет Янек Розов.",
+    "title": "Eesti 200 не будет участвовать в выборах в Рийгикогу 2027 года",
+    "text": "Совет уполномоченных правящей партии решил пропустить мартовские выборы из-за нехватки сил; поддержка партии упала примерно до 2%. Партия не распускается и нацелена на выборы 2028–2031 годов.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610219507/janek-rozov-predprinimatel-ne-dolzhen-tratit-vremja-na-povtornyj-vvod-dannyh-dlja-gosudarstva"
+    "url": "https://rus.err.ee/1610222947/eesti-200-ne-budet-uchastvovat-v-vyborah-v-rijgikogu"
    },
    {
-    "title": "В объективе \"АК+\": НСО на продукты, конфликты в зоопарке, сказочные дворы Старого города",
-    "text": "В воскресенье, 13 декабря, в эфир ETV+ выйдет очередной выпуск аналитической передачи \"Актуальная камера+\".",
+    "title": "Продовольственная помощь вырастет до 50 евро в квартал",
+    "text": "С нового года помощь малообеспеченным увеличится на 10 евро. Деньги начисляются на карту для покупок в Rimi, сейчас её получают около 18 000 человек.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610222863/v-obektive-ak-nso-na-produkty-konflikty-v-zooparke-skazochnye-dvory-starogo-goroda"
+    "url": "https://rus.err.ee/1610222522/gosudarstvo-uvelichit-razmer-gosudarstvennoj-prodovolstvennoj-pomowi-na-10-evro-v-kvartal"
    },
    {
-    "title": "Вице-мэр Таллинна Андрей Канте заявил о скором вступлении в Центристскую партию",
-    "text": "Вице-мэр Таллинна по вопросам образования Андрей Канте заявил, что намерен в ближайшее время вступить в Центристскую партию. Он также подтвердил, что собирается участвовать в предстоящих выборах в Рийгикогу, однако пока не…",
+    "title": "Средняя пенсия в Эстонии в III квартале: 855,5 евро",
+    "text": "Такой была средняя пенсия в июле–сентябре.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610222857/vice-mjer-tallinna-andrej-kante-zajavil-o-skorom-vstuplenii-v-centristskuju-partiju"
+    "url": "https://rus.err.ee/1610222404/srednjaja-pensija-v-jestonii-v-tretem-kvartale-sostavila-855-5-evro"
    },
    {
-    "title": "Трудовая инспекция: работающий по графику человек не может отказаться от работы в праздники",
-    "text": "В студии дискуссионной передачи \"Своя правда\", темой обсуждения в которой в этот раз стали предстоящие новогодние праздники и ночные дежурства, юрист-консультант Трудовой инспекции Олена Смольська объяснила, какие правила…",
+    "title": "В Эстонии самый резкий в ЕС рост недоиспользованной рабочей силы",
+    "text": "Доля людей, которые хотят работать, но не могут найти работу или работают меньше, чем хотели бы, выросла у нас сильнее, чем в других странах ЕС.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610222779/trudovaja-inspekcija-rabotajuwij-po-grafiku-chelovek-ne-mozhet-otkazatsja-ot-raboty-v-prazdniki"
+    "url": "https://rus.err.ee/1610222761/jestonija-pokazala-samyj-rezkij-rost-nedoispolzovannoj-rabochej-sily-v-es"
    },
    {
-    "title": "Березовский о политических амбициях: Ласнамяэ однозначно намного интереснее Рийгикогу",
-    "text": "Старейшина таллиннского района Ласнамяэ Мирослав Березовский (Центристская партия) пока не определился, перейдет ли на работу в Рийгикогу, если получит депутатский мандат на предстоящих в марте парламентских выборах. По его…",
+    "title": "Нарвские предприниматели не получат прямых пособий из-за закрытия границы",
+    "text": "Государство не планирует прямых выплат бизнесу, пострадавшему от закрытия границы с Россией в Нарве.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610222854/berezovskij-o-politicheskih-ambicijah-lasnamjaje-odnoznachno-namnogo-interesnee-rijgikogu"
-   },
-   {
-    "title": "В парке Тондираба в Ласнамяэ сломали дверь общественного туалета",
-    "text": "В парке Тондираба в таллиннском районе Ласнамяэ повредили дверь одного из общественных туалетов. Старейшина района Мирослав Березовский заявил, что вандализм остается системной проблемой, а на восстановление поврежденной…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610222839/v-parke-tondiraba-v-lasnamjaje-slomali-dver-obwestvennogo-tualeta"
-   },
-   {
-    "title": "Яна Тоом: я не считаю себя гастролером в Ида-Вирумаа",
-    "text": "Первым номером списка Центристской партии в избирательном округе Ида-Вирумаа на выборах в Рийгикогу вновь станет депутат Европарламента Яна Тоом. В интервью Rus.ERR она объяснила, почему опять решила баллотироваться в этом…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610222827/jana-toom-ja-ne-schitaju-sebja-gastrolerom-v-ida-virumaa"
+    "url": "https://rus.err.ee/1610221886/postradavshie-ot-zakrytija-granicy-narvskie-predprinimateli-prjamyh-posobij-ne-poluchat"
    }
   ],
   "world": [
    {
-    "title": "Война в Украине: 27 погибших в Запорожской области; удар по заводу в Великом Новгороде",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Хроника «прямой линии» Владимира Путина. Президента спросили, когда закончится война, четкого ответа он не дал",
-    "text": "Русская служба Би-би-си вела текстовую трансляцию «прямой линии» с Владимиром Путиным, обращая внимание на главные вопросы, заданные президенту России. Это 23-я «прямая линия» с 2001 года — и четвертая с начала большой войны…",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/cw4gnyzrdxr7t?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Взрывы на оборонном заводе под Белградом: около 700 пострадавших",
-    "text": "В результате мощного взрыва на оборонном предприятии в поселке Барич под Белградом пострадали около 700 человек. Погиб как минимум один пожарный. Взрыв также повредил жилые дома и другие здания.",
+    "title": "Взрывы на оборонном заводе под Белградом: 11 погибших, 1600+ раненых",
+    "text": "Серия взрывов на заводе взрывчатки в посёлке Барич разрушила почти все дома поблизости, жителей эвакуировали. Власти Сербии не исключают диверсию.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610222887/vzryvy-na-oboronnom-zavode-pod-belgradom-okolo-700-postradavshih"
+    "url": "https://rus.err.ee/1610222887/vzryvy-na-oboronnom-zavode-pod-belgradom-11-chelovek-pogibli-bolee-1600-raneny",
+    "hot": true
    },
    {
-    "title": "Тайна 20 скелетов. В лондонском Тауэре в течение 600 лет хоронили людей, ученые пытаются узнать, почему",
-    "text": "Группа исследователей из Университета Кардиффа рассказала Би-би-си о своей работе с останками более 20 человек, которые были в прошлом году обнаружены при раскопках в лондонском Тауэре.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c8y5xvdgrldzo?at_medium=RSS&at_campaign=rss"
+    "title": "Удары по автобусам в Запорожье: не меньше 25 погибших",
+    "text": "Россия ударила по двум автобусам в городе. В тот же день в центре Киева взорвали автомобиль: погибли четверо, среди них бригадный генерал.",
+    "source": "AFP",
+    "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
    },
    {
-    "title": "ИИ рассказал Би-би-си, как сделать и взорвать бомбу. Что показала проверка его инструкций?",
-    "text": "Би-би-си проверила, как работают механизмы защиты в популярных чат-ботах. И получила работающие инструкции по созданию бомбы.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c63rg2qr2d9yo?at_medium=RSS&at_campaign=rss"
+    "title": "Путин предложил перемирия на Новый год и Рождество",
+    "text": "Кремль предлагает прекратить огонь с 31 декабря по 2 января и с 6 по 8 января, Трамп план поддержал. Обмен 3404 пленными предварительно назначен на 15–16 декабря.",
+    "source": "AFP",
+    "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
    },
    {
-    "title": "Мощный взрыв на заводе по производству взрывчатых веществ в Сербии. Сообщается о 700 пострадавших",
-    "text": "На заводе по производству взрывчатых веществ около Белграда произошел мощный взрыв, в результате которого была разрушена часть населенного пункта Барич, где находится предприятие. Сообщается, что около 700 человек получили…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cq1md1zr1v2no?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Михал и Цахкна приветствовали согласование нового пакета санкций против России",
-    "text": "Послы стран Евросоюза 11 декабря достигли соглашения по 22-му пакету санкций против России. Премьер-министр Эстонии Кристен Михал и министр иностранных дел Маргус Цахкна отметили среди ключевых мер визовые ограничения для…",
+    "title": "ЕС согласовал новый пакет санкций против России",
+    "text": "Министры Эстонии Михал и Цахкна приветствовали договорённость о новых ограничениях.",
     "source": "ERR",
     "url": "https://rus.err.ee/1610222764/mihal-i-cahkna-privetstvovali-soglasovanie-novogo-paketa-sankcij-protiv-rossii"
    },
    {
-    "title": "«Выборы» без неизвестных. Приднестровье получит нового президента и останется форпостом русского мира в регионе",
-    "text": "В результате выборов 13 декабря непризнанное Приднестровье точно получит нового руководителя. В регионе уже несколько дней идет досрочное голосование. Окажет ли смена на посту главы Приднестровья сколько-либо существенное влияние…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cq8e026r0n98o?at_medium=RSS&at_campaign=rss"
+    "title": "Пучдемон вернулся в Барселону после девяти лет эмиграции",
+    "text": "Каталонский сепаратист приехал в Испанию свободным человеком, пока движение за независимость теряет силу.",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum"
    }
   ],
   "tech": [
    {
-    "title": "Поставки ИИ-ускорителей Huawei Ascend превысили 1 млн единиц",
-    "text": "В 2026 году объём поставок вычислительных продуктов Huawei Technologies серии Ascend, предназначенных для задач искусственного интеллекта, превысил 1 млн единиц, что превзошло ожидания. В самой компании прогнозируют дальнейший…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152552"
+    "title": "GTA VI стала игрой года на The Game Awards 2026",
+    "text": "Игра Rockstar собрала больше всех наград, включая режиссуру и сценарий. На шоу анонсировали новую BioShock и показали трейлер The Witcher 4.",
+    "source": "VGC",
+    "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
    },
    {
-    "title": "«Позвольте нам вас удивить», — сказал Альтман и отложил анонс загадочного ИИ-гаджета OpenAI",
-    "text": "OpenAI не представит в этом году своё первое потребительское устройство, над которым работает совместно с бывшим главным дизайнером Apple Джони Айвом (Jony Ive). Компания подтвердила изданию Fortune, что отложила анонс до 2027…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152550"
+    "title": "ИИ-бум вызвал дефицит чипов и подорожание электроники",
+    "text": "Спрос дата-центров на память и чипы поднимает цены на потребительскую технику.",
+    "source": "ERR News",
+    "url": "https://news.err.ee/1610222041/ai-boom-fueled-chip-shortage-driving-up-consumer-electronics-prices"
    },
    {
-    "title": "«Наше время на исходе» — президент Microsoft предупредил о риске катастрофы из-за ИИ в ближайшие 60 дней",
-    "text": "Искусственный интеллект развивается быстрее, чем средства контроля над ним, предупредил президент Microsoft Брэд Смит (Brad Smith). «Наше время на исходе, или, если хотите, мы медленно движемся навстречу аварии, а то и…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152549"
+    "title": "Midjourney выпустила V9 с живым предпросмотром и 4K",
+    "text": "Новая версия показывает превью прямо при вводе запроса, умеет увеличивать до 4K и получила режим «размышления». V9 теперь модель по умолчанию.",
+    "source": "The Defiant",
+    "url": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling"
    },
    {
-    "title": "Санкции не помешали — Huawei за год удвоила долю на рынке процессоров для смартфонов",
-    "text": "Подразделение Huawei Technologies по разработке чипов HiSilicon за год удвоило свою долю мирового рынка процессоров для смартфонов — с 3 до 6 %, свидетельствуют данные исследовательской компании Counterpoint Research за третий…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152548"
+    "title": "Google представила модели Gemini для расшифровки речи",
+    "text": "Gemini Transcribe Live 1 работает в реальном времени, а Gemini Transcribe 1 расшифровывает записи длиной до восьми часов.",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
    },
    {
-    "title": "Более 150 криптографов потребовали от OpenAI и Anthropic разрешить им ломать шифрование с помощью ИИ",
-    "text": "Более 150 специалистов в области криптографии призвали OpenAI и Anthropic пересмотреть ограничения на использование передовых ИИ-моделей для поиска способов взлома современных криптографических алгоритмов. По мнению…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152547"
-   },
-   {
-    "title": "M**a с помощью МРТ заглянула в человеческий мозг и достала оттуда видео со звуком и диалогами",
-    "text": "Компания M**a представила экспериментальную ИИ-систему Brain Perception Decoder, которая позволяет по данным функциональной магнитно-резонансной томографии (МРТ) воссоздать фрагмент фильма, который человек смотрел во время…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152546"
-   },
-   {
-    "title": "Успех Anthropic не даёт покоя OpenAI — создатель ChatGPT торопится на IPO уже в первой половине 2027 года",
-    "text": "Успешный выход Anthropic на биржу в ноябре, похоже, придал уверенности её главному конкуренту — OpenAI. Разработчик ChatGPT рассчитывает провести первичное публичное размещение акций (IPO) уже в первой половине 2027 года…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152545"
-   },
-   {
-    "title": "США взялись за квантовые компьютеры и перспективные чипы — новые экспортные ограничения касаются всего мира",
-    "text": "Администрация президента США Дональда Трампа (Donald Trump) ужесточит экспортный контроль над оборудованием и программным обеспечением для квантовых вычислений. Ограничения затронут также технологии проектирования и производства…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152544"
+    "title": "Xiaomi выпустила умные очки AI Glasses Pro",
+    "text": "Очки снимают видео в 4K, отслеживают взгляд и работают до 16 часов. Цена в Китае 2799 юаней, о продажах за рубежом не объявлено.",
+    "source": "Gizmochina",
+    "url": "https://www.gizmochina.com/2026/12/10/xiaomi-ai-glasses-pro-launches-with-4k-recording-and-eye-tracking/"
    }
   ],
   "tartu": [
    {
-    "title": "TÄNA DELFI TV-s | Tartu Ülikool Maks & Moorits kohtub ülikoolide duellis Läti Ülikooliga",
-    "text": "",
-    "source": "Delfi Sport",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQUF4Ul9ZMzdGbHBkaUpiZXQxby1Qb1pIdnJ2RWxPRjlTR2kwM2NIQ3U0VUpRS0tSVkZMNS1xR0t6XzdsUlh1Rkhmc1I0ZXRPSDhqNFMweWZYMk1UVFIyVWdZUE43MDlJVmRkZ2o3T1ptQWVyeGhwM0VIUXNrekM5QlFIM2o5X3hsMHVOdl9Cdi1zT1pua0N1eXdfUkZIOU5pMjlxNzRKWktEWGNycERfdVNJRmlQQW15RHRwUUUxMWg?oc=5"
+    "title": "Учёные ТУ среди авторов «Отчёта о человеческом развитии 2026»",
+    "text": "Новый отчёт посвящён образованию и неравенству в нём. Главный редактор Энели Киндсико из ТУ, среди авторов более 30 учёных университета.",
+    "source": "ut.ee",
+    "url": "https://ut.ee/et/uudis/2026-aasta-inimarengu-aruande-autorite-seas-tartu-ulikooli-teadlased"
    },
    {
-    "title": "Uus tööriist valib isejuhtiva auto tarkvarale sobivad simulaatorikatsed",
-    "text": "Isejuhtiva auto juhtimistarkvara saab simulaatoris korduvalt proovile panna, kuid kõiki võimalikke liiklusolukordi ei jõua läbi mängida ka arvutis. Tartu Ülikooli doktorant Fauzia Khan lõi meetodi, mis aitab valida konkreetsele…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610220694/uus-tooriist-valib-isejuhtiva-auto-tarkvarale-sobivad-simulaatorikatsed"
-   },
-   {
-    "title": "Eesti teadlased tõid Tartu Ülikooli ligi viie miljoni euro eest ERC grante",
-    "text": "Tartu Ülikooli bioinformaatika kaasprofessor Kaur Alasoo ja Helsingi Ülikooli teadlane Olle Järv said Euroopa Teadusnõukogu (ERC) väljakujunenud teadlase grandid, mille väärtus ulatub kokku 4,78 miljoni euroni.",
+    "title": "Учёные Тартуского университета получили гранты ERC почти на 5 млн евро",
+    "text": "Европейский исследовательский совет поддержал проекты, в том числе о связи генов с рисками болезней.",
     "source": "Novaator",
     "url": "https://novaator.err.ee/1610220502/eesti-teadlased-toid-tartu-ulikooli-ligi-viie-miljoni-euro-eest-erc-grante"
    },
    {
-    "title": "Euroopa Teadusnõukogu grandid aitavad Tartu Ülikoolis uurida geenide ja haigusriskide seoseid ning riikide piiriüleseid toimepiirkondi …",
-    "text": "",
-    "source": "Tartu Ülikool",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNEc2NngzckRBVUxOS3lGQjFGN2t0MkkxQ3k4Z2wzZzNqSWlnaWNvVC1PMUdEMHVIOEJpUldYVFNoMGM1ekI0VHlJUG1UOV9yRndpSE9kSHd0VVpBTTFmYnJ6ckk5bmF2UGMtRnY1Sl9kMEMyTXdPT0hub1JtN1NKR1BkeE52MDlxRlJUbVQ1TjdXc2FGSzFzbW1pZWNyWHlhUGhWUHR4X0tMZGdLLThxS2dEUUNVeEU?oc=5"
-   },
-   {
-    "title": "Õpetajate ebakindlus ja ajapuudus takistavad kaasava hariduse rakendamist",
-    "text": "Kuigi teadusuuringud näitavad selgelt kaasava hariduse kasulikkust, on paljude õpetajate jaoks neid põhimõtteid siiski keeruline igapäevaselt klassis rakendada. Põhjusteks on nii ajapuudus kui tugispetsialistide vähesus, aga…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610218828/opetajate-ebakindlus-ja-ajapuudus-takistavad-kaasava-hariduse-rakendamist"
+    "title": "Доцент ТУ: соцсети нужно регулировать как никотин и алкоголь",
+    "text": "Исследователь считает, что влияние соцсетей на молодёжь требует ограничений на уровне государства.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610222548/docent-tu-socseti-nado-regulirovat-kak-nikotin-i-alkogol"
    }
   ],
   "brawl": [
    {
-    "title": "Во втором сезоне «Secret Level» появятся игры «Brawl Stars» и «Slay the Spire»",
-    "text": "",
-    "source": "EGW.News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQkUyd3p4a3pkZm9peXpnQmVnUEh5V1VjYUR1dzFpakZhSV96ci13cWdrWTcxdE16azYyRm83U3FXNEN4Y1NscTVEUjRMOFFDV2V5WFU1UnBTbGIwMzk4YW9scTgzVW1kYzZ6c3hfeGRjbEkwYl8zZFZPTXpHZTZzTnZLamd0ZDBIbTNGOFFMN29pUW9oSjBpVDBwbVNqMmJt?oc=5"
+    "title": "Адвент-календарь: до 16 декабря можно забрать Рея или Руби",
+    "text": "В ячейках с 10 по 16 декабря выбираешь одну из двух наград, среди них новый мифический боец бесплатно. 24 декабря даёт мифический скин Brawlidays Pam.",
+    "source": "EGW",
+    "url": "https://egw.news/gaming/news/38930/brawl-stars-kicks-off-brawlidays-2026-with-new-bra-aYmJ3HDHy",
+    "hot": true
    },
    {
-    "title": "Brawl Stars и баскетбол 3×3: почему командная игра сжалась до трех человек",
-    "text": "",
-    "source": "Городские вести» - Волгоград",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOW9kMlhCTXZzVHJLQUgzS3ppc2FpaDJaNHFfR3VzR3VEdUFPZ20wdXJLY3pHb3UyWjhZYlI2MWlpQzF4eS1CTDlrNV9DQ05fUERMRkxON0dVZVFLbUg0NktiZmVxeWpiVno4Tk1XaDFGNExNS09PNXE1U3JkNnlmM1psVkx0WjhpQkhj?oc=5"
+    "title": "Творческий конкурс Brawlidays с призом в 1 млн гемов",
+    "text": "Работы публикуют с тегами #BrawlStars и #Brawlidays, Supercell выберет 10 победителей 21 декабря.",
+    "source": "EGW",
+    "url": "https://egw.news/gaming/news/38930/brawl-stars-kicks-off-brawlidays-2026-with-new-bra-aYmJ3HDHy"
    },
    {
-    "title": "Warhammer, Brawl Stars и Warcraft: второй сезон сериала «Секретный уровень» выйдет летом",
-    "text": "",
-    "source": "https://www.championat.ru/",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUTFjR1RneHlLeXV5bjRYNzNUY1F4OUdNLXI0RVJmWXQ3YmNmOEhlZl9ycHZIVjh6V3RTSUVnamJyT3VzVU0tV1hTTjVEWDZ2bTg0WjhMYUFEQjNQTmdJVDYwSm5kemM5S2ktU3dpV2t6QllybW4tUm5tTDYxUVRhSW1NRFZJeFcxcUdlb0QxQTdXZHNKNGdabFFCOXRfSTNXM3Y2SnQ0RlpmOHF4dWV0S3FqRVhhQ2xiX2l1UURhNUlaMHNjdld0V0JHZ0hqTGpjdkhJNw?oc=5"
-   },
-   {
-    "title": "Шейд в Brawl Stars: гаджеты, звездные силы и лучший билд",
-    "text": "",
-    "source": "games.gg",
-    "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNcjJvaDJOUUs5TzFSOXZoNGJibVVpZG9DNlE3b0VlM21PVjlLU1VSOGFQS2xtQXZBVUZCMmRYVWlYU1A1Uk1Kd0paUVdiQVQwZXVhWDJKYzYyYjdWdENFZWw5T3puUmh1R1FGcTZJTWk5SzV5ZXptMVQ4RWJrWHQtdVg2dkdXQ3dfOTlfQXpTZl9ZbW1lV01LS3FqX1hqTXBsODRpQVJuVTF0dlJGbXJuTXctb1k5NHBTVVFLZmNYcWJXOHVrMXBJekNTS2E1R1VTTWVQUWlzcHJZQTM1N3pyTFhPUVdQdE9hd0QyamRKQUVXSEMxeGFGOTVaUWhLWHVZMFh5TGZUdG4zdDc2LWh2d05lQW53Q1p3R0ZvZXhialVkMWNHMjNkWnNET01qcTdpVHFpX2gwbWI0dDFGUnlaOG41Z3dlX3VvWnJzZzlCZmY2b0dqeG9mRlkxTjNacUo5SWdQZkcxbTJidmVjX05wLW5aYWxKVkUzZkM1bmhYdUZ5cE0?oc=5"
-   },
-   {
-    "title": "Sirius в Brawl Stars: гаджеты, звездные силы и лучший билд",
-    "text": "",
-    "source": "games.gg",
-    "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPQ3M5RWRneGdBajYzaHFKYmc3a0MtQXR3Q0tmNUFpYklhNE4zMllMT2J1d2s1MVhIYVlyTDdEbHZ0aWhsdHJfdi1IRUZnOUgyWFB6bXJ0SS11YzQ2b1JPLWRtNDRFSE0zUmZDYTQ4SDB2bzBpMHlzUnR6RzR3WHo2d1ZtMWFaTFJYTHU3NU9jNDB1RUd5SW1ETVMzOC14VHhGVmhUcWJLbHBrMXo4VG9Ta29wQmQ2WlFGanJPSkFBYjJERUszVzlCRE1zWWgzUU1ldGxNVkFveUJTZXJRVV9yVXBCQ1RHRkVuNHpjWmt4N2M0a29lWUQwcE9LU2NYUFVMTWFJNlRZeklpNGR1TGM3UkJORGFRVS1nUW9vd0FibUZGckdRM19ic1lSTTRoSHdWUUtkdmswc29pRGR3Z1d4YmhEczFQRnFUS1VfQl9EZXdLMVpVdkQtYUZNVHZDcU5Xdkx3WUxoajBCckE?oc=5"
+    "title": "Brawl Stars получит серию во втором сезоне «Secret Level»",
+    "text": "Игра войдёт в антологию анимационного сериала Amazon о видеоиграх.",
+    "source": "Pocket Gamer",
+    "url": "https://www.pocketgamer.com/brawl-stars/secret-level-season-two/"
    }
   ]
  }
