@@ -1,151 +1,171 @@
 {
- "updatedAt": "2026-12-12T20:02:30+02:00",
- "edition": "Вечерняя сводка",
+ "updatedAt": "2026-12-13T05:17:34+02:00",
+ "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
-  "estonia": [
-   {
-    "title": "Снегопад продолжается, местами метель; Таллинн вывел технику",
-    "text": "В субботу снег не прекращается, местами метёт, температура от -1 до -4. Для уборки улиц после первого снегопада в Таллинне подготовили более 200 единиц техники.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610222584/v-subbotu-prodolzhitsja-snegopad-mestami-s-metelju-1-4",
-    "hot": true
-   },
-   {
-    "title": "Eesti 200 не будет участвовать в выборах в Рийгикогу 2027 года",
-    "text": "Совет уполномоченных правящей партии решил пропустить мартовские выборы из-за нехватки сил; поддержка партии упала примерно до 2%. Партия не распускается и нацелена на выборы 2028–2031 годов.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610222947/eesti-200-ne-budet-uchastvovat-v-vyborah-v-rijgikogu"
-   },
-   {
-    "title": "Продовольственная помощь вырастет до 50 евро в квартал",
-    "text": "С нового года помощь малообеспеченным увеличится на 10 евро. Деньги начисляются на карту для покупок в Rimi, сейчас её получают около 18 000 человек.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610222522/gosudarstvo-uvelichit-razmer-gosudarstvennoj-prodovolstvennoj-pomowi-na-10-evro-v-kvartal"
-   },
-   {
-    "title": "Средняя пенсия в Эстонии в III квартале: 855,5 евро",
-    "text": "Такой была средняя пенсия в июле–сентябре.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610222404/srednjaja-pensija-v-jestonii-v-tretem-kvartale-sostavila-855-5-evro"
-   },
-   {
-    "title": "В Эстонии самый резкий в ЕС рост недоиспользованной рабочей силы",
-    "text": "Доля людей, которые хотят работать, но не могут найти работу или работают меньше, чем хотели бы, выросла у нас сильнее, чем в других странах ЕС.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610222761/jestonija-pokazala-samyj-rezkij-rost-nedoispolzovannoj-rabochej-sily-v-es"
-   },
-   {
-    "title": "Нарвские предприниматели не получат прямых пособий из-за закрытия границы",
-    "text": "Государство не планирует прямых выплат бизнесу, пострадавшему от закрытия границы с Россией в Нарве.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610221886/postradavshie-ot-zakrytija-granicy-narvskie-predprinimateli-prjamyh-posobij-ne-poluchat"
-   }
-  ],
+  "estonia": [],
   "world": [
    {
-    "title": "Взрывы на оборонном заводе под Белградом: 11 погибших, 1600+ раненых",
-    "text": "Серия взрывов на заводе взрывчатки в посёлке Барич разрушила почти все дома поблизости, жителей эвакуировали. Власти Сербии не исключают диверсию.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610222887/vzryvy-na-oboronnom-zavode-pod-belgradom-11-chelovek-pogibli-bolee-1600-raneny",
-    "hot": true
+    "title": "Война в Украине: 27 погибших в Запорожской области; ВСУ заявили об ударе по оборонному заводу в Великом Новгороде",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "Удары по автобусам в Запорожье: не меньше 25 погибших",
-    "text": "Россия ударила по двум автобусам в городе. В тот же день в центре Киева взорвали автомобиль: погибли четверо, среди них бригадный генерал.",
-    "source": "AFP",
-    "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
+    "title": "Хроника «прямой линии» Владимира Путина. Президента спросили, когда закончится война, четкого ответа он не дал",
+    "text": "Русская служба Би-би-си вела текстовую трансляцию «прямой линии» с Владимиром Путиным, обращая внимание на главные вопросы, заданные президенту России. Это 23-я «прямая линия» с 2001 года — и четвертая с начала большой войны…",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/cw4gnyzrdxr7t?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "Путин предложил перемирия на Новый год и Рождество",
-    "text": "Кремль предлагает прекратить огонь с 31 декабря по 2 января и с 6 по 8 января, Трамп план поддержал. Обмен 3404 пленными предварительно назначен на 15–16 декабря.",
-    "source": "AFP",
-    "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
+    "title": "Мощный взрыв на заводе по производству взрывчатых веществ в Сербии. 11 человек погибли, почти 1,8 тыс. ранены",
+    "text": "На заводе по производству взрывчатых веществ около Белграда произошел мощный взрыв, в результате которого была разрушена часть населенного пункта Барич, где находится предприятие. По последним данным властей Сербии, пострадали…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cq1md1zr1v2no?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "ЕС согласовал новый пакет санкций против России",
-    "text": "Министры Эстонии Михал и Цахкна приветствовали договорённость о новых ограничениях.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610222764/mihal-i-cahkna-privetstvovali-soglasovanie-novogo-paketa-sankcij-protiv-rossii"
+    "title": "«Двери, окна, крыша — ничего нет». Очевидцы — о взрыве завода взрывчатки в сербском Бариче",
+    "text": "В ночь на субботу в городке Барич под Белградом взорвался завод взрывчатки. Взрывы разрушили не только завод, но и большую часть города. Корреспонденты Сербской службы Би-би-си поговорили с местными жителями, пережившими эту…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c6894n37ypx9o?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "Пучдемон вернулся в Барселону после девяти лет эмиграции",
-    "text": "Каталонский сепаратист приехал в Испанию свободным человеком, пока движение за независимость теряет силу.",
-    "source": "Euronews",
-    "url": "https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum"
+    "title": "Утечка данных из платежной системы затронула сотни тысяч пасажиров нескольких авиакомпаний",
+    "text": "Несколько европейских авиакомпаний, в том числе Ryanair, Wizz и LOT, стали в последние три дня жертвами утечки данных сотен тысяч пассажиров. Компании Ryanair и Jet2 заявили, что утечка произошла из платежной системы Apexx, что…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c6kgd4nkqdq1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Экс-президент Каталонии Пучдемон вернулся на родину после амнистии. Он обещает начать новую кампанию за независимость",
+    "text": "Бывший глава правительства Каталонии Карлес Пучдемон, который в 2017 году возглавил неудавшуюся попытку добиться независимости региона от Испании, в субботу вернулся на родину после девяти лет в изгнании. Он обещает начать новую…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cq62p9z26853o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Умерла старейшая жительница Земли — британка Этель Кейтерем. Ей было 117 лет",
+    "text": "Британская долгожительница Этель Кейтерем умерла в возрасте 117 лет. С 2025 года она считалась старейшим человеком на Земле.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cr1ew1d82dl1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Тайна 20 скелетов. В лондонском Тауэре в течение 600 лет хоронили людей, ученые пытаются узнать, почему",
+    "text": "Группа исследователей из Университета Кардиффа рассказала Би-би-си о своей работе с останками более 20 человек, которые были в прошлом году обнаружены при раскопках в лондонском Тауэре.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c8y5xvdgrldzo?at_medium=RSS&at_campaign=rss"
    }
   ],
   "tech": [
    {
-    "title": "GTA VI стала игрой года на The Game Awards 2026",
-    "text": "Игра Rockstar собрала больше всех наград, включая режиссуру и сценарий. На шоу анонсировали новую BioShock и показали трейлер The Witcher 4.",
-    "source": "VGC",
-    "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
+    "title": "Новая статья: Warhammer 40000: Dawn of War IV — серия достойна большего. Рецензия",
+    "text": "Первая Dawn of War была одной из лучших стратегий своего времени, до уровня которой серия с тех пор всё пытается дотянуться. У Relic этого не получилось сделать. Удалось ли это новым разработчикам? Скажем так, к ним есть немало…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152520"
    },
    {
-    "title": "ИИ-бум вызвал дефицит чипов и подорожание электроники",
-    "text": "Спрос дата-центров на память и чипы поднимает цены на потребительскую технику.",
-    "source": "ERR News",
-    "url": "https://news.err.ee/1610222041/ai-boom-fueled-chip-shortage-driving-up-consumer-electronics-prices"
+    "title": "Seagate призналась, что поднимает цены на HDD ради эксперимента — покупатели пока терпят",
+    "text": "Американский производитель накопителей Seagate полностью распродал запланированный объём жёстких дисков (HDD) на 2027 год, заранее зафиксировав объёмы отгрузок, графики поставок и цены. По словам представителей компании, спрос на…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152566"
    },
    {
-    "title": "Midjourney выпустила V9 с живым предпросмотром и 4K",
-    "text": "Новая версия показывает превью прямо при вводе запроса, умеет увеличивать до 4K и получила режим «размышления». V9 теперь модель по умолчанию.",
-    "source": "The Defiant",
-    "url": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling"
+    "title": "В SK Group считают, что дефицит памяти дополнительно подстегнут ИИ-агенты и человекоподобные роботы",
+    "text": "Председатель SK Group Чхве Тхэ Вон (Chey Tae-won) не разделяет опасений по поводу того, что вызванный развитием искусственного интеллекта бум на рынке памяти может вскоре закончиться. Бизнесмен считает, что распространение…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152564"
    },
    {
-    "title": "Google представила модели Gemini для расшифровки речи",
-    "text": "Gemini Transcribe Live 1 работает в реальном времени, а Gemini Transcribe 1 расшифровывает записи длиной до восьми часов.",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+    "title": "Path of Exile 2 вырвалась из раннего доступа, побив свой рекорд по онлайну в Steam двухгодичной давности",
+    "text": "Разработчики из новозеландской студии Grinding Gear Games (GGG) выпустили из раннего доступа свой амбициозный фэнтезийный ролевой экшен Path of Exile 2. С выходом версии 1.0 проект стал условно-бесплатным на всех заявленных…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152565"
    },
    {
-    "title": "Xiaomi выпустила умные очки AI Glasses Pro",
-    "text": "Очки снимают видео в 4K, отслеживают взгляд и работают до 16 часов. Цена в Китае 2799 юаней, о продажах за рубежом не объявлено.",
-    "source": "Gizmochina",
-    "url": "https://www.gizmochina.com/2026/12/10/xiaomi-ai-glasses-pro-launches-with-4k-recording-and-eye-tracking/"
+    "title": "«Пусть лошадь думает, у ней башка большая» — пока весь мир советуется с ИИ, глава Anthropic советуется с лошадью",
+    "text": "Генеральный директор Anthropic Дарио Амодеи (Dario Amodei) признался, что обсуждает важные решения со своей лошадью по кличке Калипсо. Руководитель компании, создавшей семейство ИИ-моделей Claude, спрашивает у животного совета и…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152561"
+   },
+   {
+    "title": "Техасские кадровые войны — Tesla и TSMC растаскивают инженеров Samsung накануне запуска 2-нм фабрики",
+    "text": "Samsung столкнулась с оттоком квалифицированных специалистов на своих предприятиях в Техасе, где в 2027 году рассчитывает наладить массовое производство 2-нм чипов. Компания вынуждена конкурировать за сотрудников с TSMC и Tesla…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152560"
+   },
+   {
+    "title": "Исследователь попросил ИИ проверить, не шпионят ли мониторы за людьми, и случайно взломал защиту HDMI от копирования",
+    "text": "Исследователь в области информационной безопасности Сюйшэн Ли (Xusheng Li) с помощью ChatGPT случайно обнаружил в общедоступных прошивках мониторов закрытые ключи системы защиты цифрового контента HDCP 2.x. Проанализировав 814…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152559"
+   },
+   {
+    "title": "В образцах с астероида Бенну нашли детали для ДНК и топливо для клеток — но не саму жизнь",
+    "text": "Две группы исследователей, возглавляемые учёными из Японии, обнаружили ключевые молекулярные «строительные блоки» жизни в образцах астероида Бенну, доставленных на Землю 24 сентября 2023 года космическим аппаратом NASA…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152557"
    }
   ],
   "tartu": [
    {
-    "title": "Учёные ТУ среди авторов «Отчёта о человеческом развитии 2026»",
-    "text": "Новый отчёт посвящён образованию и неравенству в нём. Главный редактор Энели Киндсико из ТУ, среди авторов более 30 учёных университета.",
-    "source": "ut.ee",
-    "url": "https://ut.ee/et/uudis/2026-aasta-inimarengu-aruande-autorite-seas-tartu-ulikooli-teadlased"
+    "title": "Tartu päästis Eesti klubide au, pealinnas võidutsesid lätlased",
+    "text": "",
+    "source": "Postimees Sport",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ0xLRVJuOHA1aVNKMXc4bmJaRDB6SDI3Uk53bHNpMTdITE1OeHp0X2JtbTZGaDlyVTVpU0k4R0tBMkRGcGQzM0U5alp2TlAybjF6NVcxX2JjWVNtemtpNUdoYTFhS3JDWkNhVHpFclE4VzZyUkZBR0tEZkJwMVEyZ2RpSnU1b1dJRUswSmdhWVJBYnJOWXkzS3AyYjg?oc=5"
    },
    {
-    "title": "Учёные Тартуского университета получили гранты ERC почти на 5 млн евро",
-    "text": "Европейский исследовательский совет поддержал проекты, в том числе о связи генов с рисками болезней.",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610220502/eesti-teadlased-toid-tartu-ulikooli-ligi-viie-miljoni-euro-eest-erc-grante"
+    "title": "TÄISPIKKUSES | Vaata uuesti Tartu Ülikool Maks & Moorits - Läti Ülikool kohtumist!",
+    "text": "",
+    "source": "Delfi Sport",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb2hMM2pjbE1TdzBIclc3Uk1ldEZpNS1ycWNiSFVwcXM1NFNFUVJTOWRycWducmx4cHZ1MTVhQjZTT1ZKajZkbG1CeV9XakNHOGl0SU80TVVpa2pnSGlXeUNjUHQwWmZuc3VrM2t5NmlKdkVlT3BsUHNQM3pybGZfV0xjOU5hWlBURWVFWGtQZ01lRmFYc2gxNWQ2aW9TZGlNbHpXZk42MmVjbHFReHgwdXJGOWE?oc=5"
    },
    {
-    "title": "Доцент ТУ: соцсети нужно регулировать как никотин и алкоголь",
-    "text": "Исследователь считает, что влияние соцсетей на молодёжь требует ограничений на уровне государства.",
+    "title": "TIPPHETKED | Tartu Ülikool Maks & Moorits alistas ülikoolide duellis koduväljakul Läti Ülikooli",
+    "text": "",
+    "source": "Delfi Sport",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ29WS3NpYVNJeGJkbHQ1bXQ0X1E3ZUJESlFVNUpZejlXN0JNRWp0NFpYSmRKSkY2MlJHZFV3R05jN2w1TXB2SXR2SWZZYXhyTks1TFhHQkZwVEZvMTBRYmdDMXBfT0lMYS1rcnBQbmsyeHNhWjFnX0xrNlNEc1VRMVE1RmhrWTJPcUpaRUxtQnppNW51eFFYVlFXbURscXhaQjVtcDgyYTkxSVI2YTFjUm56eW5nU1ZRdXV5bFVVWlI0Y1d6blRObWF3?oc=5"
+   },
+   {
+    "title": "ВИДЕООБЗОР | „Тартуский университет“ выиграл в противостоянии двух университетов Эстонско-латвийской баскетбольной лиги",
+    "text": "",
+    "source": "Delfi RUS",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE96WkFlSlZrRElvOU55U1pJT1U1ZHI0WGFkMHlhdnFQZXBSN3J5TjI4aENNbE1vbnNhZXpLR3E0b2NYUXRvM0Fr?oc=5"
+   },
+   {
+    "title": "Eesti teadlased tõid Tartu Ülikooli ligi viie miljoni euro eest ERC grante",
+    "text": "",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610222548/docent-tu-socseti-nado-regulirovat-kak-nikotin-i-alkogol"
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTGlNUFlJRzRsS0IzUmsyNFZtaVA0cTl2NEdsUTA4U3BqV2duT2xiQVZrekM0M2tuN2htRGFMVHFRYS1WZHpra2JUcm1GWG9ERG5WZWhWN19ZZFg4NEdjUW1jQkpndnQtbWxQaVNKVTRFZFhzT3ZaZXlRcDR1bEFKV1NsNzhMV0JVcThvS19MTm43NmF5bDF5b05FQWJnc1VwYkN0RDBTT1lINUFsTkE?oc=5"
    }
   ],
   "brawl": [
    {
-    "title": "Адвент-календарь: до 16 декабря можно забрать Рея или Руби",
-    "text": "В ячейках с 10 по 16 декабря выбираешь одну из двух наград, среди них новый мифический боец бесплатно. 24 декабря даёт мифический скин Brawlidays Pam.",
-    "source": "EGW",
-    "url": "https://egw.news/gaming/news/38930/brawl-stars-kicks-off-brawlidays-2026-with-new-bra-aYmJ3HDHy",
-    "hot": true
+    "title": "Глобальный выпуск Brawl Stars состоялся восемь лет назад. Brawl Stars празднует своё восьмилетие в глобальном доступе – выпуск игры…",
+    "text": "",
+    "source": "VK",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MSC00SkNIWU9fdnA3bEFvOVRWVGdwTWx2WmZocjhBdHFrVGdnTDZKRFdEU2x1QTJvWV90MUhaVU9lLXB4Qlo2dVZ5cw?oc=5"
    },
    {
-    "title": "Творческий конкурс Brawlidays с призом в 1 млн гемов",
-    "text": "Работы публикуют с тегами #BrawlStars и #Brawlidays, Supercell выберет 10 победителей 21 декабря.",
-    "source": "EGW",
-    "url": "https://egw.news/gaming/news/38930/brawl-stars-kicks-off-brawlidays-2026-with-new-bra-aYmJ3HDHy"
+    "title": "В честь 8-й годовщины Brawl Stars игроки могут бесплатно получить Руби или Рей",
+    "text": "",
+    "source": "EGW.News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXd0ZHRNVC1rRmhuVHR2TnNBd0dIWXRtZGVlWjZ4SWRDLXlNWVh6a3d2WHMzMjFnY0o0cFpFVXBITlVPR3hqM2w1NnlkUkpMNklLY1NpZVF3djVDU1dYWlBjVmkyX2N5cm1IUjRvX1RDaUN1QWwtTktTUDU3MjV0OV93Rk1IVER6UDR1RHJIQjVRYU94RzR4MFh0TGhYV1dG?oc=5"
    },
    {
-    "title": "Brawl Stars получит серию во втором сезоне «Secret Level»",
-    "text": "Игра войдёт в антологию анимационного сериала Amazon о видеоиграх.",
-    "source": "Pocket Gamer",
-    "url": "https://www.pocketgamer.com/brawl-stars/secret-level-season-two/"
+    "title": "Во втором сезоне «Secret Level» появятся игры «Brawl Stars» и «Slay the Spire»",
+    "text": "",
+    "source": "EGW.News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQkUyd3p4a3pkZm9peXpnQmVnUEh5V1VjYUR1dzFpakZhSV96ci13cWdrWTcxdE16azYyRm83U3FXNEN4Y1NscTVEUjRMOFFDV2V5WFU1UnBTbGIwMzk4YW9scTgzVW1kYzZ6c3hfeGRjbEkwYl8zZFZPTXpHZTZzTnZLamd0ZDBIbTNGOFFMN29pUW9oSjBpVDBwbVNqMmJt?oc=5"
+   },
+   {
+    "title": "Warhammer, Brawl Stars и Warcraft: второй сезон сериала «Секретный уровень» выйдет летом",
+    "text": "",
+    "source": "https://www.championat.ru/",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUTFjR1RneHlLeXV5bjRYNzNUY1F4OUdNLXI0RVJmWXQ3YmNmOEhlZl9ycHZIVjh6V3RTSUVnamJyT3VzVU0tV1hTTjVEWDZ2bTg0WjhMYUFEQjNQTmdJVDYwSm5kemM5S2ktU3dpV2t6QllybW4tUm5tTDYxUVRhSW1NRFZJeFcxcUdlb0QxQTdXZHNKNGdabFFCOXRfSTNXM3Y2SnQ0RlpmOHF4dWV0S3FqRVhhQ2xiX2l1UURhNUlaMHNjdld0V0JHZ0hqTGpjdkhJNw?oc=5"
+   },
+   {
+    "title": "Шейд в Brawl Stars: гаджеты, звездные силы и лучший билд",
+    "text": "",
+    "source": "games.gg",
+    "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNcjJvaDJOUUs5TzFSOXZoNGJibVVpZG9DNlE3b0VlM21PVjlLU1VSOGFQS2xtQXZBVUZCMmRYVWlYU1A1Uk1Kd0paUVdiQVQwZXVhWDJKYzYyYjdWdENFZWw5T3puUmh1R1FGcTZJTWk5SzV5ZXptMVQ4RWJrWHQtdVg2dkdXQ3dfOTlfQXpTZl9ZbW1lV01LS3FqX1hqTXBsODRpQVJuVTF0dlJGbXJuTXctb1k5NHBTVVFLZmNYcWJXOHVrMXBJekNTS2E1R1VTTWVQUWlzcHJZQTM1N3pyTFhPUVdQdE9hd0QyamRKQUVXSEMxeGFGOTVaUWhLWHVZMFh5TGZUdG4zdDc2LWh2d05lQW53Q1p3R0ZvZXhialVkMWNHMjNkWnNET01qcTdpVHFpX2gwbWI0dDFGUnlaOG41Z3dlX3VvWnJzZzlCZmY2b0dqeG9mRlkxTjNacUo5SWdQZkcxbTJidmVjX05wLW5aYWxKVkUzZkM1bmhYdUZ5cE0?oc=5"
    }
   ]
  }
