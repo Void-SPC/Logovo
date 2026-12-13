@@ -1,113 +1,112 @@
 {
-  "updatedAt": "2026-12-13T08:40:00+02:00",
-  "edition": "Утренняя сводка",
+  "updatedAt": "2026-12-13T19:56:00+02:00",
+  "edition": "Вечерняя сводка",
   "urgent": null,
   "sections": {
     "estonia": [
       {
-        "title": "В воскресенье снова снегопад, на побережье возможна метель",
-        "text": "До обеда во многих местах идёт снег, на берегу Финского залива и Хийумаа порывы до 17 м/с; после полудня осадки ослабнут. Температура от 0 до −5 градусов.",
+        "title": "Больничная касса расширит э-консультации с врачами-специалистами",
+        "text": "Пациенту не придётся самому искать время приёма: больница свяжется сама. В начале 2027 года решат, какие больницы и специальности подключат первыми.",
         "source": "ERR",
-        "url": "https://rus.err.ee/1610222986/v-jestonii-v-voskresene-ozhidaetsja-snegopad-i-metel",
+        "url": "https://rus.err.ee/1610223259/bolnichnaja-kassa-hochet-chawe-napravljat-pacientov-k-vracham-specialistam-cherez-je-konsultacii",
         "hot": true
       },
       {
+        "title": "Eesti 200 не пойдёт на выборы в Рийгикогу в 2027 году",
+        "text": "Коалиционная партия объяснила решение нехваткой ресурсов, голосование было не единогласным. Партия продолжит работу с прицелом на 2028–2031 годы.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610222947/eesti-200-ne-budet-uchastvovat-v-vyborah-v-rijgikogu"
+      },
+      {
+        "title": "Кадри Симсон возглавит список социал-демократов в Тарту",
+        "text": "Бывший еврокомиссар по энергетике поведёт список SDE на мартовских выборах в Рийгикогу. Хело Пикхоф, возглавлявшая список в 2023 году, баллотироваться не будет.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610223349/kadri-simson-vozglavit-izbiratelnyj-spisok-socdemov-v-tartu-helo-pikhof-ne-ballotiruetsja"
+      },
+      {
         "title": "Мошенники под видом операторов связи выманили почти 500 000 евро",
-        "text": "За два месяца полиция получила около 230 сообщений: звонят якобы от оператора и просят PIN-коды Smart-ID или Mobiil-ID. Полиция советует сразу класть трубку и звонить на 1247.",
+        "text": "Звонящие просят PIN-коды Smart-ID или Mobiil-ID якобы от имени оператора. Полиция советует сразу класть трубку и звонить на 1247.",
         "source": "ERR",
         "url": "https://rus.err.ee/1610222797/za-dva-mesjaca-moshenniki-vymanili-u-zhitelej-jestonii-pochti-500-000-evro",
         "hot": true
       },
       {
-        "title": "Таксистам могут дать больше времени на подтверждение эстонского",
-        "text": "Сейчас проверить уровень B1 у 25 000 владельцев служебных карточек хотят к 1 июля. Министр Террас предлагает применять новые правила к новым карточкам, а остальным дать 1–1,5 года.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610222422/terras-taksistam-nuzhno-dat-vremja-na-podtverzhdenie-znanija-jestonskogo-jazyka"
-      },
-      {
-        "title": "На шоссе Таллинн–Тарту спроектируют четырёхполосный участок Пуурмани–Лаэва",
-        "text": "Транспортный департамент объявил конкурс на предварительный проект, заявки откроют в январе. Сроки стройки пока не определены, всю трассу хотят расширить к 2035 году.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610222276/na-shosse-tallinn-tartu-nachnut-proektirovat-sledujuwij-chetyrehpolosnyj-uchastok"
-      },
-      {
-        "title": "Завершились международные военные учения «Молния-2026»",
-        "text": "Трёхнедельные учения с участием союзников в Эстонии закончились.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610222788/v-jestonii-zavershilis-trehnedelnye-mezhdunarodnye-voennye-uchenija-molnija-2026"
+        "title": "На переезде на улице Копли в Таллинне поставили шлагбаумы",
+        "text": "Eesti Raudtee установила барьеры у квартала Крулли, хотя поезда там ходят редко. Это требование правил, которое нужно выполнить до 31 декабря.",
+        "source": "ERR News",
+        "url": "https://news.err.ee/1610223226/new-barriers-installed-at-tallinn-s-kopli-tanav-railway-crossing"
       }
     ],
     "world": [
       {
-        "title": "Трамп и Путин договорились о перемириях на Новый год и Рождество",
-        "text": "Прекращение огня запланировано на 31 декабря – 2 января и на 6–8 января, перемирие на католическое Рождество ещё обсуждается. Трамп заявил, что поедет в Украину только после мирного соглашения.",
-        "source": "Kyiv Independent",
-        "url": "https://kyivindependent.com/as-soon-as-they-have-peace-ill-go-trump-responds-to-zelensky-invitation-to-visit-ukraine/"
+        "title": "В понедельник во Флориде открывается саммит G20",
+        "text": "Двухдневная встреча пройдёт на курорте Трампа Doral. В повестке продление торгового перемирия США и Китая, истекающего 10 января, и кибератаки с применением ИИ.",
+        "source": "ThePrint / Reuters",
+        "url": "https://theprint.in/world/explainer-what-to-expect-from-this-weeks-g20-summit/3125434/"
       },
       {
-        "title": "Зеленский: после перемирия в Олешках Россия усилила удары по Херсону",
-        "text": "По словам президента Украины, число атак на Херсон выросло до 30%. За прошлые сутки российские удары по Украине унесли 31 жизнь.",
-        "source": "Kyiv Independent",
-        "url": "https://kyivindependent.com/russian-forces-increased-kherson-attacks-by-up-to-30-after-oleshky-humanitarian-ceasefire-zelensky-says/"
+        "title": "Россия и Украина обменяются 1702 пленными с каждой стороны",
+        "text": "Обмен и два коротких праздничных перемирия подтвердил Зеленский. Он призвал партнёров не возвращать Россию в международную жизнь, пока она бьёт по энергосистеме Украины.",
+        "source": "AP",
+        "url": "https://www.news4jax.com/news/world/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/"
+      },
+      {
+        "title": "Число погибших при ударах по автобусам в Запорожье выросло до 27",
+        "text": "Удары 11 декабря пришлись на маршрутку и городской автобус, ранен 51 человек. В ночь на воскресенье Россия выпустила по Украине более 100 дронов.",
+        "source": "Ukraine Daily",
+        "url": "https://thechrissampson.substack.com/p/ukraine-daily-december-13-2026-new"
+      },
+      {
+        "title": "В Германии на обледеневшей трассе перевернулся автобус Flixbus",
+        "text": "Авария произошла на автобане A24 в Мекленбурге – Передней Померании, погибли по меньшей мере один-два человека, 19 пострадали. Трасса была перекрыта в обе стороны.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610223319/dtp-s-avtobusom-flixbus-v-germanii-est-pogibshie-i-postradavshie"
       },
       {
         "title": "Правительство Бельгии ушло в отставку, ЕС опасается паралича бюджета",
-        "text": "Кабинет де Вевера остаётся временным и решает только текущие дела. Это может затянуть бюджет ЕС на 2028–2034 годы и кредит Украине на 45 млрд евро.",
+        "text": "Отставка премьера осложняет согласование бюджета ЕС и помощи Украине на 2027 год.",
         "source": "Kyiv Independent",
         "url": "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/"
-      },
-      {
-        "title": "Новый премьер Израиля Айзенкот приведён к присяге, Нетаньяху зовёт на протесты",
-        "text": "Кнессет утвердил широкую коалицию бывшего начальника генштаба. Сторонники Нетаньяху уже перекрывали трассу в Тель-Авиве.",
-        "source": "SCMP",
-        "url": "https://scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests"
-      },
-      {
-        "title": "Куба объявила оборону главным приоритетом на фоне угроз США",
-        "text": "Президент Диас-Канель заявил, что все оборонные планы обновлены. СМИ пишут, что Вашингтон может начать операцию до 1 января.",
-        "source": "Anadolu",
-        "url": "https://www.aa.com.tr/en/americas/cuba-declares-national-defense-top-priority-amid-reports-of-possible-us-military-intervention/4157157"
       }
     ],
     "tech": [
       {
-        "title": "Утечка у платёжного партнёра Ryanair: данные 500 000 пассажиров",
-        "text": "Утекли имена, контакты и номера бронирований, платёжные данные не пострадали. Остерегайтесь писем и звонков «от Ryanair» с просьбой данных карты.",
-        "source": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-        "hot": true
+        "title": "Мэриленд объявил режим ЧП из-за кибератак с помощью ИИ",
+        "text": "Атаки затронули порталы пособий по безработице и платёжные системы более чем в десятке штатов США. Мэриленд стал первым штатом, объявившим ЧП из-за кибератак.",
+        "source": "OPB / AP",
+        "url": "https://www.opb.org/article/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/"
       },
       {
-        "title": "OpenAI выпустила GPT-6.3 Astra",
-        "text": "Новая флагманская модель лучше пишет код, понимает звук и движение в видео и может часами работать над одной задачей. Доступна в платных тарифах ChatGPT и в Codex.",
-        "source": "9to5Mac",
-        "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
+        "title": "OpenAI раскрыла расход энергии и воды на один запрос ChatGPT",
+        "text": "Типичный запрос тратит около 0,33 ватт-часа, средний около 2,9 ватт-часа. Воды в дата-центре уходит доли миллилитра, ещё около 0,9 мл на выработку электричества.",
+        "source": "Android Headlines",
+        "url": "https://www.androidheadlines.com/2026/12/openai-chatgpt-water-electricity-usage-report.html"
       },
       {
-        "title": "Discord переписывает приложения на Rust",
-        "text": "Новый клиент Phoenix заменит Electron и должен потреблять заметно меньше памяти. Пока он доступен участникам раннего доступа Nitro, шире выйдет в ближайшие дни.",
-        "source": "iPhone in Canada",
-        "url": "https://www.iphoneincanada.ca/2026/12/11/discord-rebuilds-its-mac-and-iphone-apps-in-rust-for-better-speed/"
+        "title": "Anthropic: ИИ может превзойти большинство людей к концу 2028 года",
+        "text": "В новом исследовании компания оценивает ускорение возможностей ИИ и прогнозирует, что модели обгонят большинство людей в когнитивных задачах.",
+        "source": "Anthropic",
+        "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
       },
       {
-        "title": "Huawei отгрузила больше миллиона ИИ-чипов Ascend за год",
-        "text": "Компания ожидает рекордный оборот около 150 млрд долларов в 2026 году. Это важный шаг Китая к независимости от чипов Nvidia.",
-        "source": "Bloomberg via Techmeme",
-        "url": "https://www.techmeme.com/261212/p3"
+        "title": "У Character.AI могут быть чаты более 100 млн несовершеннолетних",
+        "text": "К такому выводу пришёл надзорный орган. Это усиливает давление на сервисы ИИ-компаньонов из-за защиты детей.",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/"
       },
       {
-        "title": "Следующий полёт Starship возможен не раньше 16 декабря",
-        "text": "Дата указана в планах управления воздушным движением, SpaceX её пока не подтвердила. В прошлом полёте корабль вывел 26 спутников Starlink V3.",
-        "source": "Tesla North",
-        "url": "https://teslanorth.com/2026/12/03/starship-flight-16-december-16-target"
+        "title": "Китайский токамак удерживал стабильную плазму три часа",
+        "text": "Это новый шаг к термоядерной энергетике: на результат ушло больше 10 000 попыток.",
+        "source": "Gizmodo",
+        "url": "https://gizmodo.com/it-took-10534-tries-but-a-chinese-fusion-reactor-just-kept-plasma-stable-for-3-hours-2000851001"
       }
     ],
     "tartu": [
       {
-        "title": "В Nature: найдено более 1000 генов, связанных с чертами личности",
-        "text": "Исследование с участием учёных Тартуского университета охватило данные до 1,1 млн человек. Найденные варианты объясняют лишь 5–9% различий, так что среда по-прежнему важна.",
-        "source": "The Factum",
-        "url": "https://thefactum.ai/articles/22c75bb8-7b2b-444c-9261-c8f68865dbf1"
+        "title": "Студенты-информатики ТУ получили награды национального конкурса",
+        "text": "На конкурсе студенческих научных работ Исследовательского совета отметили работы нескольких студентов Института информатики Тартуского университета.",
+        "source": "Тартуский университет",
+        "url": "https://cs.ut.ee/et/uudis/uliopilaste-teadustoode-konkursil-tunnustati-arvutiteaduse-instituudi-tudengite-toid"
       },
       {
         "title": "Учёные ТУ получили гранты ERC почти на 5 млн евро",
@@ -116,24 +115,30 @@
         "url": "https://novaator.err.ee/1610220502/eesti-teadlased-toid-tartu-ulikooli-ligi-viie-miljoni-euro-eest-erc-grante"
       },
       {
-        "title": "Учёные ТУ среди авторов «Отчёта о человеческом развитии 2026»",
-        "text": "Исследователи Тартуского университета участвовали в подготовке нового доклада о развитии эстонского общества.",
-        "source": "Tartu Ülikool",
-        "url": "https://ut.ee/et/uudis/2026-aasta-inimarengu-aruande-autorite-seas-tartu-ulikooli-teadlased"
+        "title": "В Nature: найдено более 1000 генов, связанных с чертами личности",
+        "text": "Исследование с участием учёных Тартуского университета охватило данные до 1,1 млн человек. Найденные варианты объясняют лишь 5–9% различий, так что среда по-прежнему важна.",
+        "source": "Nature",
+        "url": "https://thefactum.ai/articles/22c75bb8-7b2b-444c-9261-c8f68865dbf1"
       }
     ],
     "brawl": [
       {
         "title": "До 16 декабря можно бесплатно забрать Руби или Рея",
-        "text": "Выбор открылся в 12-м окошке адвент-календаря к 8-летию игры. Второй боец получит событие выхода 21 декабря.",
+        "text": "Выбор доступен в адвент-календаре Brawlidays. Второго бойца откроют через событие 21 декабря.",
         "source": "EGW",
         "url": "https://egw.news/gaming/news/39117/to-celebrate-brawl-stars-8th-anniversary-players-c-GqmbAtlER",
         "hot": true
       },
       {
+        "title": "В Brawlidays запустили Jingle Brawls и новые режимы",
+        "text": "С 10 декабря идёт испытание «ёлка» из пяти ярусов, также появились режимы Counterlight и Super Hockey. Сезон 57 продлится до 7 января.",
+        "source": "Timesaver",
+        "url": "https://timesaver.gg/blog/brawl-stars-season-57-brawlidays"
+      },
+      {
         "title": "За весь календарь 24 декабря дадут мифический скин Пэм",
-        "text": "Скин Brawlidays Pam получат те, кто откроет все окошки адвент-календаря. В сезоне также идут режимы CounterLight и Jingle Brawl.",
-        "source": "esports.gg",
+        "text": "Скин Brawlidays Pam получат те, кто откроет все окошки адвент-календаря.",
+        "source": "Esports.gg",
         "url": "https://esports.gg/guides/mobile/brawl-stars-brawlidays-2026-skins-events/"
       }
     ]
