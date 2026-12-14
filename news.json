@@ -1,129 +1,190 @@
 {
-  "updatedAt": "2026-12-14T08:10:00+02:00",
-  "edition": "Утренняя сводка",
-  "urgent": null,
-  "sections": {
-    "estonia": [
-      {
-        "title": "С сегодняшнего дня меняются правила продажи алкоголя",
-        "text": "С 14 декабря алкоголь нельзя выдавать покупателю с 22:00 до 10:00, в том числе через курьера и посылочные автоматы, а возраст можно проверять через Smart-ID. Интернет-магазинам больше не нужен физический магазин.",
-        "source": "Postimees",
-        "url": "https://rus.postimees.ee/8600607/v-estonii-menyayut-pravila-prodazhi-alkogolya-chto-teper-razreshat-a-chto-zapretyat",
-        "hot": true
-      },
-      {
-        "title": "В понедельник снегопад, сильнее всего на севере и западе",
-        "text": "Днём от -2 до -6, снег местами мокрый, после обеда порывы ветра до 13 м/с. На дорогах возможна гололедица, закладывайте время на поездки.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610223448/v-ponedelnik-snegopad-2-6",
-        "hot": true
-      },
-      {
-        "title": "В Таллинне по адвентским воскресеньям ходит второй рождественский трамвай",
-        "text": "По воскресеньям адвента на линию теперь выходят два украшенных праздничных вагона вместо одного.",
-        "source": "ERR News",
-        "url": "https://news.err.ee/1610223268/tallinn-adds-second-decorated-christmas-tram-to-advent-sunday-schedules"
-      },
-      {
-        "title": "Иностранцы уходят с рынка недвижимости Эстонии",
-        "text": "Иностранные владельцы сейчас продают жильё примерно в три раза чаще, чем покупают.",
-        "source": "Postimees",
-        "url": "https://rus.postimees.ee/8600320/inostrancy-uhodyat-s-rynka-nedvizhimost-v-estonii-prodayut-v-tri-raza-chashche-chem-pokupayut"
-      },
-      {
-        "title": "Морской кластер жалуется на запрет приёма судовых отходов у Таллинна",
-        "text": "Морские компании говорят, что ограничения ВМС мешают забирать отходы с судов на рейде у Таллинна.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610222881/morskoj-klaster-jestonii-obespokoen-ogranichenijami-na-priem-sudovyh-othodov-vblizi-tallinna"
-      },
-      {
-        "title": "Wizz Air быстро наращивает рейсы из Таллинна",
-        "text": "В Таллиннском аэропорту отмечают заметный рост лоукостера, что расширяет выбор прямых направлений.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610222800/v-tallinnskom-ajeroportu-otmetili-bystryj-rost-wizz-air"
-      }
-    ],
-    "world": [
-      {
-        "title": "Во Флориде открывается саммит G20",
-        "text": "Саммит проходит 14–15 декабря на курорте Трампа в Дорале. Россию лично представляет Лавров, Путин подключится по видео, Украину не пригласили.",
-        "source": "Kyiv Independent",
-        "url": "https://kyivindependent.com/russias-lavrov-arrives-in-miami-ahead-of-g20-summit/",
-        "hot": true
-      },
-      {
-        "title": "Землетрясение на северо-западе Китая: десятки погибших",
-        "text": "Толчки магнитудой 5,8 ночью ударили по провинции Ганьсу, обрушились дома. Число жертв растёт, часть людей остаётся под завалами.",
-        "source": "РИА Новости",
-        "url": "https://ria.ru/20261214/zemletryasenie-2138168923.html"
-      },
-      {
-        "title": "В Сербии три дня траура после взрывов на оборонном заводе",
-        "text": "На заводе «Прва Искра» в Бариче погибли 14 человек, пострадали почти 1800. Причина не названа, диверсию власти не исключают.",
-        "source": "Kyiv Independent",
-        "url": "https://kyivindependent.com/serbia-begins-3-days-of-mourning-as-more-victims-reported-killed-in-massive-blast/"
-      },
-      {
-        "title": "Польша призывает НАТО сбивать российские ракеты над Украиной",
-        "text": "Варшава предлагает союзникам перехватывать российские ракеты и дроны в небе Украины. Тем временем удары по энергетике оставляют Украину без света.",
-        "source": "Kyiv Independent",
-        "url": "https://kyivindependent.com/before-someone-dies-poland-presses-nato-to-intercept-russian-missiles-drones-over-ukraine/"
-      },
-      {
-        "title": "Путин заявил о постановке ракеты «Сармат» на дежурство",
-        "text": "Тяжёлую межконтинентальную ракету назвали самой мощной в мире, но её испытания годами срывались, и заявления Кремля не проверены.",
-        "source": "Kyiv Independent",
-        "url": "https://kyivindependent.com/russias-most-powerful-missile-sarmat-enters-active-service-putin-claims/"
-      }
-    ],
-    "tech": [
-      {
-        "title": "GTA 6 стала игрой года на The Game Awards",
-        "text": "Игра Rockstar взяла 8 наград из 9 номинаций, включая главную. Версия для ПК пока не анонсирована.",
-        "source": "Beebom",
-        "url": "https://beebom.com/gta-6-wins-game-of-the-year-at-the-game-awards-2026/"
-      },
-      {
-        "title": "Руководство Китая предупреждает о пузыре в ИИ",
-        "text": "Си Цзиньпин и другие лидеры опасаются, что обвал в США ударит по экспорту Китая, а построенные на деньги регионов дата-центры простаивают.",
-        "source": "Bloomberg через Techmeme",
-        "url": "https://www.techmeme.com/261213/p17"
-      },
-      {
-        "title": "Память дорожает: падают продажи ПК, дисков не хватает",
-        "text": "Из-за высоких цен на оперативную память сократились поставки ПК, а нехватка гелия усугубила дефицит жёстких дисков. Samsung из-за этого активнее смотрит на свои чипы Exynos.",
-        "source": "Engadget, GSMArena",
-        "url": "https://headlinesbriefing.substack.com/p/technology-sunday-december-13-2026"
-      },
-      {
-        "title": "Индия смягчила привязку WhatsApp и Telegram к SIM-карте",
-        "text": "Жёсткое требование, по которому мессенджер переставал работать без SIM в телефоне, отозвали. Тем, кто пользуется приложениями до 31 декабря, его не применят.",
-        "source": "Deccan Herald",
-        "url": "https://www.deccanherald.com/india/centre-eases-sim-binding-rules-for-whatsapp-and-other-apps-2-4249801"
-      }
-    ],
-    "tartu": [
-      {
-        "title": "Доцент ТУ: соцсети нужно регулировать как никотин и алкоголь",
-        "text": "Исследователь Тартуского университета предлагает ограничивать соцсети по тем же принципам, что никотин и алкоголь.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610222548/docent-tu-socseti-nado-regulirovat-kak-nikotin-i-alkogol"
-      }
-    ],
-    "brawl": [
-      {
-        "title": "Рей или Руби: выбор в адвент-календаре, второй придёт 21 декабря",
-        "text": "Мифических бойцов из Страны игрушек можно бесплатно выбрать в 12-й ячейке календаря Brawlidays. Для того, кого не выбрали, 21 декабря стартует отдельное событие выхода.",
-        "source": "Timesaver",
-        "url": "https://timesaver.gg/blog/brawl-stars-rey-and-ruby",
-        "hot": true
-      },
-      {
-        "title": "Календарь Brawlidays идёт до 24 декабря",
-        "text": "За выполнение всех ячеек в конце календаря дают мифический скин на Пэм. Ссылки и QR-коды «на бесплатных бойцов» это мошенничество.",
-        "source": "esports.gg",
-        "url": "https://esports.gg/guides/mobile/brawl-stars-brawlidays-2026-skins-events/"
-      }
-    ]
-  }
+ "updatedAt": "2026-12-14T10:15:55+02:00",
+ "edition": "Лента обновлена",
+ "urgent": null,
+ "sections": {
+  "estonia": [
+   {
+    "title": "Кандидатом на пост премьер-министра от Партии реформ стал Урмас Паэт",
+    "text": "По данным ERR, кандидатом в премьер-министры от Партии реформ на выборах в Рийгикогу станет депутат Европейского парламента Урмас Паэт.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610223766/kandidatom-na-post-premer-ministra-ot-partii-reform-stal-urmas-pajet"
+   },
+   {
+    "title": "Транспортный департамент предупреждает: местами дороги могут быть скользкими",
+    "text": "Рано утром в понедельник, 14 декабря, покрытие основных государственных шоссе Эстонии было влажным от соли или немного заснеженным.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610223736/transportnyj-departament-preduprezhdaet-mestami-dorogi-mogut-byt-skolzkimi"
+   },
+   {
+    "title": "Таллинн в декабре раздаст продуктовые наборы одиноким пенсионерам",
+    "text": "С 14 по 22 декабря Таллинн раздаст одиноким пенсионерам с небольшим доходом продуктовые пакеты. Для получения помощи необходимо обратиться в районную управу по месту жительства.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610223679/tallinn-v-dekabre-razdast-produktovye-nabory-odinokim-pensioneram"
+   },
+   {
+    "title": "Союзники проведут тренировочные полеты в воздушном пространстве Эстонии",
+    "text": "На текущей неделе в воздушном пространстве Эстонии истребители союзников проведут серию тренировочных полетов, в том числе на малых высотах. Во время учебных полетов могут также выполняться сверхзвуковые полеты. Они проходят в…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610223727/sojuzniki-provedut-trenirovochnye-polety-v-vozdushnom-prostranstve-jestonii"
+   },
+   {
+    "title": "Пыльваские предприниматели выполнили за политиков их предвыборное обещание",
+    "text": "В минувшие выходные в Пыльва открылся тренажерный зал, который политики обещали построить на протяжении многих лет.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610223674/pylvaskie-predprinimateli-vypolnili-za-politikov-ih-predvybornoe-obewanie"
+   },
+   {
+    "title": "ФОТО: на шпиль церкви Сангасте вернули петуха и яблоко",
+    "text": "На шпиль церкви Сангасте 13 декабря вернули позолоченного петуха и яблоко. Для будущих поколений в капсулу времени поместили различные описания современной жизни, монеты и связанные с Сангасте предметы.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610223656/foto-na-shpil-cerkvi-sangaste-vernuli-petuha-i-jabloko"
+   },
+   {
+    "title": "Оборудованные на городской земле парковки в Таллинне станут платными",
+    "text": "С нового года Таллинн предоставит квартирным товариществам возможность за свой счет обустраивать парковки на городской земле. Уже оборудованные при КТ на городской земле парковки станут платными.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610223641/oborudovannye-na-gorodskoj-zemle-parkovki-v-tallinne-stanut-platnymi"
+   },
+   {
+    "title": "\"AK. Nädal\": выдержит ли западный автопром конкуренцию с Китаем?",
+    "text": "Конкурентное давление со стороны китайской автомобильной промышленности с ее более низкими производственными затратами вынуждают американского автопроизводителя Ford свернуть производство в Германии, которое просуществовало там…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610223640/ak-nadal-vyderzhit-li-zapadnyj-avtoprom-konkurenciju-s-kitaem"
+   }
+  ],
+  "world": [
+   {
+    "title": "Война в Украине: премьер Британии собирается осудить российское вторжение, когда Путин подключится к саммиту G20",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Правительство Латвии инициировало процедуру финансового оздоровления Валки",
+    "text": "Правительство Латвии инициировало процесс финансового оздоровления неплатежеспособного Валкского самоуправления. В этот период средства можно будет использовать только для выполнения основных задач, а это означает, что начало…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610223722/pravitelstvo-latvii-iniciirovalo-proceduru-finansovogo-ozdorovlenija-valki"
+   },
+   {
+    "title": "Кристи Райк: Трамп пытается достичь соглашения по Украине до смены депутатов в Конгрессе",
+    "text": "По оценке директора Международного центра оборонных исследований Кристи Райк, президент США Дональд Трамп пытается достичь соглашения об условиях прекращения войны в Украине до вступления в должность нового состава американского…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610223670/kristi-rajk-tramp-pytaetsja-dostich-soglashenija-po-ukraine-do-smeny-deputatov-v-kongresse"
+   },
+   {
+    "title": "От стартующего в США саммита G20 крупных прорывов не ожидают",
+    "text": "В понедельник в американском Майами начинается саммит \"Большой двадцатки\" (G20). На повестке дня – преимущественно экономические вопросы, а также войны в Украине и Иране, однако существенного прорыва ни по одному из этих пунктов…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610223703/ot-startujuwego-v-ssha-sammita-g20-krupnyh-proryvov-ne-ozhidajut"
+   },
+   {
+    "title": "1755-й день войны: ВСУ ударили по химзаводу в Воронеже и авиационному предприятию в Таганроге",
+    "text": "В ночь на понедельник, 14 декабря, российские регионы подверглись массированной атаке украинских беспилотников. Под удар попали завод синтетического каучука в Воронеже и промзона рядом с военным аэродромом в Таганроге - на обоих…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610223658/1755-j-den-vojny-vsu-udarili-po-himzavodu-v-voronezhe-i-aviacionnomu-predprijatiju-v-taganroge"
+   },
+   {
+    "title": "Каллас: новый пакет санкций против РФ будет введен в действие на этой неделе",
+    "text": "Глава европейской дипломатии Кая Каллас подтвердила на встрече с представителями стран Совета сотрудничества арабских государств Персидского залива, что Евросоюз введет новый пакет санкций против России на этой неделе.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610223643/kallas-novyj-paket-sankcij-protiv-rf-budet-vveden-v-dejstvie-na-jetoj-nedele"
+   },
+   {
+    "title": "Полковник Тынисте: доклад главы Генштаба Путину об успехах на фронте был спектаклем",
+    "text": "Заместитель начальника штаба дивизии полковник Тоомас Тынисте назвал спектаклем публичный доклад о положении дел на фронте, представленный президенту России Владимиру Путину.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610223622/polkovnik-tyniste-doklad-glavy-genshtaba-putinu-ob-uspehah-na-fronte-byl-spektaklem"
+   },
+   {
+    "title": "Великобритания прогнозирует усиление гибридных атак России против стран НАТО",
+    "text": "По оценке начальника штаба обороны Вооруженных сил Великобритании Ричарда Найтона, Россия продолжит расширять масштабы своих гибридных атак на Европу, однако \"с почти стопроцентной вероятностью\" будет избегать открытой войны с…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610223617/velikobritanija-prognoziruet-usilenie-gibridnyh-atak-rossii-protiv-stran-nato"
+   }
+  ],
+  "tech": [
+   {
+    "title": "Глобальный сбой произошёл в работе WhatsApp, I*******m и других сервисов M**a",
+    "text": "Десятки тысяч пользователей в США столкнулись с проблемами в работе сервисов M**a, которые начались поздно вечером в воскресенье и продолжаются сейчас. Больше всего жалоб на работу сервисов поступало на сайт Downdetector.com от…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152594"
+   },
+   {
+    "title": "Раскрыт дизайн геймерского флагманского смартфона Realme 17 Ultra",
+    "text": "Вслед за презентацией обновлённого курса под слоганом «Играй по-своему» (Own Your Game) компания Realme раскрыла дизайн смартфона Realme 17 Ultra — первого флагмана с приставкой Ultra, который вскоре выйдет на мировой рынок. Своё…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152587"
+   },
+   {
+    "title": "CD Projekt Red: на релизе The Witcher 4 будет выглядеть «почти так же» хорошо, как в трейлере",
+    "text": "Игровой процесс горячо ожидаемого ролевого боевика с открытым миром The Witcher 4 от CD Projekt Red не разочарует ценителей качественной графики. В этом уверяют сами разработчики из польской студии. Источник изображений: CD…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152592"
+   },
+   {
+    "title": "Российские власти снова обсуждают лимит на зарубежный трафик — сверх 50 Гбайт придётся доплачивать",
+    "text": "Минцифры России может получить полномочия ограничивать объём международного трафика для абонентов сотовых операторов и устанавливать дополнительную плату за его превышение. Подобные нормы прописаны в готовящемся законопроекте об…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152589"
+   },
+   {
+    "title": "Apple вспомнила о работягах — к марту выйдут доступные iPhone, iPad и MacBook",
+    "text": "После череды анонсов дорогостоящих устройств Apple намерена переключить внимание на более экономных покупателей. Уже к марту 2027 года компания планирует представить пять относительно доступных новинок, включая два смартфона…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152588"
+   },
+   {
+    "title": "Новая статья: Обзор vivo X500 Pro Max: смартфон, который находит лучший баланс между светом и тенью",
+    "text": "Компания vivo в последние годы удивляет уровнем своих старших смартфонов, которыестабильно удерживаются вверху рейтингов лучших аппаратов по качеству съемки фото ивидео. И vivo X500 Pro Max как будто должен закрепить успех…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152313"
+   },
+   {
+    "title": "The Witcher 4 добавили в список желаемого более 1 миллиона раз меньше чем за сутки",
+    "text": "Польская студия CD Projekt Red на прошедшей церемонии The Game Awards 2026 представила сюжетный трейлер The Witcher 4, параллельно открыв страницы игры на всех целевых платформах. Меньше чем за сутки более 1 млн человек добавили…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152586"
+   },
+   {
+    "title": "Microsoft начала брать $20 в год за игру в «Солитер» без рекламы — но она всё равно появляется",
+    "text": "Знакомый многим пользователям Windows пасьянс «Солитер» теперь предлагает платное отключение рекламы. Microsoft продаёт подписку Premium за $3 в месяц или $20 в год, хотя сама игра остаётся бесплатной. При этом некоторые…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152585"
+   }
+  ],
+  "tartu": [
+   {
+    "title": "Doktoritöö: lapsepõlve mängumälestuste tagant kumab läbi karm elutegelikkus",
+    "text": "Teise maailmasõja järgne elutegelikkus imbus ka toonaste laste mängudesse: matkiti küüditamist ja mängiti lõhkemoonaga. Mänguasju oli samas vähe või tuli need ise teha. Mälestustes põimub lapse vahetu kogemus täiskasvanu hilisema…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610223685/doktoritoo-lapsepolve-mangumalestuste-tagant-kumab-labi-karm-elutegelikkus"
+   },
+   {
+    "title": "Профессор Надежда Конги выступит в Тартуском университете с инаугурационной лекцией",
+    "text": "",
+    "source": "ERR",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGxWdmVFTXg0ZU5aajdWeVNBR2tUWTQwbGpEbHUwZ2Z2ZzhqZGZzOHhlVnd5bl9NZDNPRW93TXZUbzB5NVp2ZkowSkxzUkVfNEp0N3VqVXpFNDg1NlZkQnMzNEMtYWdvZWd2TjJ2Z29vck9CV3JhNjdGT2hLT2NHSGF4NGhPTklyeGhQYTJrLXNUanl1aXJHcGdfS24yTzNvOTFtZ1pWdm9QY2h5aV95OEI5MUI?oc=5"
+   },
+   {
+    "title": "ВИДЕООБЗОР | „Тартуский университет“ выиграл в противостоянии двух университетов Эстонско-латвийской баскетбольной лиги",
+    "text": "",
+    "source": "Delfi RUS",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE96WkFlSlZrRElvOU55U1pJT1U1ZHI0WGFkMHlhdnFQZXBSN3J5TjI4aENNbE1vbnNhZXpLR3E0b2NYUXRvM0Fr?oc=5"
+   },
+   {
+    "title": "Uus tööriist valib isejuhtiva auto tarkvarale sobivad simulaatorikatsed",
+    "text": "Isejuhtiva auto juhtimistarkvara saab simulaatoris korduvalt proovile panna, kuid kõiki võimalikke liiklusolukordi ei jõua läbi mängida ka arvutis. Tartu Ülikooli doktorant Fauzia Khan lõi meetodi, mis aitab valida konkreetsele…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610220694/uus-tooriist-valib-isejuhtiva-auto-tarkvarale-sobivad-simulaatorikatsed"
+   },
+   {
+    "title": "Eesti teadlased tõid Tartu Ülikooli ligi viie miljoni euro eest ERC grante",
+    "text": "Tartu Ülikooli bioinformaatika kaasprofessor Kaur Alasoo ja Helsingi Ülikooli teadlane Olle Järv said Euroopa Teadusnõukogu (ERC) väljakujunenud teadlase grandid, mille väärtus ulatub kokku 4,78 miljoni euroni.",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610220502/eesti-teadlased-toid-tartu-ulikooli-ligi-viie-miljoni-euro-eest-erc-grante"
+   }
+  ],
+  "brawl": []
+ }
 }
