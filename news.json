@@ -1,221 +1,129 @@
 {
- "updatedAt": "2026-12-13T20:25:31+02:00",
- "edition": "Лента обновлена",
- "urgent": null,
- "sections": {
-  "estonia": [
-   {
-    "title": "Аналитик: отказ Eesti 200 от выборов может стать началом ухода партии с политической арены",
-    "text": "Решение Eesti 200 пропустить парламентские выборы ставит под вопрос будущее самой партии. Оппоненты подозревают политический расчет, а аналитики не исключают, что Eesti 200 постепенно исчезнет с политической арены.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610223412/analitik-otkaz-eesti-200-ot-vyborov-mozhet-stat-nachalom-uhoda-partii-s-politicheskoj-areny"
-   },
-   {
-    "title": "\"Сервити\" в 16-й раз выиграл Кубок Эстонии по гандболу",
-    "text": "В воскресенье, 13 декабря, определились обладатели Кубка Эстонии по гандболу. Среди мужских команд почетный трофей завоевал пылваский \"Сервити\", который в финале турнира в Кехра обыграл команду \"Вильянди\" - 29:20 (15:12).",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610223427/serviti-v-16-j-raz-vyigral-kubok-jestonii-po-gandbolu"
-   },
-   {
-    "title": "От палубы корабля до лесного бездорожья: в Эстонии испытывают новые дроны",
-    "text": "Дроны - это не только летательные аппараты, они могут быть наземными, а также водными или подводными. Недавно в Эстонии прошли испытания беспилотных технологий: морскую платформу для приема дронов проверили в Таллинне, а наземные…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610218516/ot-paluby-korablja-do-lesnogo-bezdorozhja-v-jestonii-ispytyvajut-novye-drony"
-   },
-   {
-    "title": "Ретроформат и актуальные песни: концерт \"Телевизора\" в Таллинне вышел на кассетах",
-    "text": "Бескомпромиссный Михаил Борзыкин представил в Таллинне свой новый альбом на кассете. С лидером рок-группы \"Телевизор\" пообщался репортер \"Горизонта\".",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610217814/retroformat-i-aktualnye-pesni-koncert-televizora-v-tallinne-vyshel-na-kassetah"
-   },
-   {
-    "title": "Этап КМ по биатлону во Франции: масс-старты выиграли Лу Жанмонно и Мартин Ульдал",
-    "text": "Без участия представителей сборной Эстонии прошли во Франции последние гонки 2026 года в рамках Кубка мира по биатлону. Масс-старты выиграли представители Франции и Норвегии.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610223406/jetap-km-po-biatlonu-vo-francii-mass-starty-vyigrali-lu-zhanmonno-i-martin-uldal"
-   },
-   {
-    "title": "Тармо Юристо скептически оценил перспективы Стальнухина и Вооглайда получить личные мандаты",
-    "text": "Политический аналитик Тармо Юристо заявил, что шансы на получение личного мандата Михаила Стальнухина и Варро Вооглайда, собирающихся идти на выборы в Рийгикогу как независимые кандидаты, невелики.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610223391/tarmo-juristo-skepticheski-ocenil-perspektivy-stalnuhina-i-vooglajda-poluchit-lichnye-mandaty"
-   },
-   {
-    "title": "ЧЭ по футзалу: \"Нарва Юнайтед\" и йыхвиский \"Феникс\" одержали победы",
-    "text": "В субботу, 12 декабря, в чемпионате Эстонии по футзалу состоялись три матча. Победы в них одержали \"Нарва Юнайтед\", йыхвиский \"Феникс\" и таллиннский \"Бункер Партнер\".",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610223379/chje-po-futzalu-narva-junajted-i-jyhviskij-feniks-oderzhali-pobedy"
-   },
-   {
-    "title": "Госсуд рассмотрит дело Светланы Бурцевой полным составом коллегии 6 января",
-    "text": "Государственный суд назначил на 6 января 2026 года письменное рассмотрение кассационной жалобы защиты Светланы Бурцевой, ранее приговоренной к шести годам лишения свободы за государственную измену и нарушение международных…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610222767/gossud-rassmotrit-delo-svetlany-burcevoj-polnym-sostavom-kollegii-6-janvarja"
-   }
-  ],
-  "world": [
-   {
-    "title": "Война в Украине: Россия ударила по электроподстанциям в Житомирской и Черниговской областях, Житомир полностью обесточен",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Сербия после взрыва завода в Бариче берет под усиленную охрану объекты военной промышленности и энергетики",
-    "text": "Власти Сербии после взрыва завода взрывчатки под Белградом серьезно обеспокоены безопасностью военной промышленности, военных объектов и объектов энергетики и усилит их охрану. Об этом заявил в воскресенье исполняющий обязанности…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cvrlg63wx9glo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Михал: Эстония обращала внимание Украины на необходимость реформ для борьбы с коррупцией",
-    "text": "Премьер-министр Кристен Михал (Партия реформ) заявил, что Эстония неоднократно обращала внимание украинских властей на необходимость проведения реформ для укрепления правового государства и борьбы с коррупцией.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610222413/mihal-jestonija-obrawala-vnimanie-ukrainy-na-neobhodimost-reform-dlja-borby-s-korrupciej"
-   },
-   {
-    "title": "Мощный взрыв на заводе по производству взрывчатых веществ в Сербии. 13 человек погибли, почти 1,8 тыс. ранены",
-    "text": "На заводе по производству взрывчатых веществ около Белграда произошел мощный взрыв, в результате которого была разрушена часть населенного пункта Барич, где находится предприятие. По последним данным властей Сербии, пострадали…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cq1md1zr1v2no?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "ДТП с автобусом Flixbus в Германии: есть погибшие и пострадавшие",
-    "text": "На автомагистрали A24 в Мекленбурге - Передней Померании произошло ДТП с участием автобуса, он съехал с обледенелой дороги и перевернулся.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610223319/dtp-s-avtobusom-flixbus-v-germanii-est-pogibshie-i-postradavshie"
-   },
-   {
-    "title": "Букингемский дворец предупреждал власти Люксембурга о связях банкиров бывшего принца Эндрю с Северной Кореей",
-    "text": "В 2019 году Букингемский дворец по закрытым каналам предупредил премьер-министра одной из европейских стран, получив информацию о сомнительных деловых связях Эндрю Маунтбаттена-Виндзора. Об этом свидетельствуют электронные…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cw074r7p8k40o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Взрывы на оборонном заводе в Сербии: число погибших возросло, не исключают диверсию",
-    "text": "В воскресенье в Сербии начался первый день трехдневого траура по жертвам серии мощных взрывов на территории оборонного завода \"Первая искра\" в поселке Барич под Белградом. Они произошли 12 декабря. Как стало известно 13 декабря…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610223304/vzryvy-na-oboronnom-zavode-v-serbii-chislo-pogibshih-vozroslo-ne-iskljuchajut-diversiju"
-   },
-   {
-    "title": "Le Monde: c начала войны из ВС РФ дезертировали более 100 000 солдат",
-    "text": "C начала войны РФ в Украине в феврале 2022 года из Вооруженных сил РФ дезертировали более 100 000 солдат, следует из данных антивоенных правозащитных организаций \"Идите лесом\" и \"Прощай оружие\".",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610223298/le-monde-c-nachala-vojny-iz-vs-rf-dezertirovali-bolee-100-000-soldat"
-   }
-  ],
-  "tech": [
-   {
-    "title": "Microsoft начала брать $20 в год за игру в «Солитер» без рекламы — но она всё равно появляется",
-    "text": "Знакомый многим пользователям Windows пасьянс «Солитер» теперь предлагает платное отключение рекламы. Microsoft продаёт подписку Premium за $3 в месяц или $20 в год, хотя сама игра остаётся бесплатной. При этом некоторые…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152585"
-   },
-   {
-    "title": "Бразильская Furia впервые выиграла мейджор по CS2 — в финале PGL Major Singapore 2026 она разгромила Navi",
-    "text": "Киберспортивная команда Furia стала чемпионом турнира PGL Major Singapore 2026 по Counter-Strike 2. В решающем матче до трёх побед (формат best-of-5) она одолела Natus Vincere (Navi) со счётом 3:1 — 13:5 на Dust2, 13:7 на…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152584"
-   },
-   {
-    "title": "Голуби-биодроны Neiry оказались под вопросом — учёные усомнились в характеристиках и этичности",
-    "text": "Сообщение российской нейротехнологической компании Neiry о создании управляемых голубей-биодронов вызвали сомнения у независимых учёных. Специалисты ставят под вопрос не только возможности технологии, но и её безопасность для…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152583"
-   },
-   {
-    "title": "Samsung наступает на пятки SK hynix — разрыв на рынке памяти HBM для ИИ сократился втрое за год",
-    "text": "Samsung Electronics быстро наращивает присутствие на рынке высокоскоростной памяти HBM, используемой в ИИ-ускорителях. По итогам третьего квартала 2026 года доля компании достигла 35 %, тогда как у лидирующей SK hynix она…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152582"
-   },
-   {
-    "title": "ИИ перегрузили службы кибербезопасности по всему миру: компании экстренно нанимают специалистов и отказывают новым клиентам",
-    "text": "Волна кибератак, усиленная возможностями ИИ, привела к резкому росту нагрузки на специалистов по информационной безопасности. Компании открывают новые вакансии, переводят сотрудников из других подразделений и увеличивают…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152581"
-   },
-   {
-    "title": "Китай строит ИИ-державу, но партия не терпит самостоятельности — под расследование попал экс-глава Шанхая",
-    "text": "Китайские власти начали расследование в отношении бывшего секретаря горкома Шанхая Чэнь Цзинина (Chen Jining), чья политика поддержки местной ИИ-индустрии могла противоречить стратегии Пекина. Разногласия вокруг отрасли могли…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152580"
-   },
-   {
-    "title": "Люди хотят, чтобы ИИ работал за них, но не думал вместо них — Anthropic опросила почти полмиллиона пользователей",
-    "text": "Anthropic опубликовала результаты масштабного исследования отношения людей к искусственному интеллекту. Компания собрала почти 490 тыс. интервью в 180 странах, выяснив, чего пользователи ждут от ИИ, какие сферы жизни хотели бы…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152578"
-   },
-   {
-    "title": "В популярных роутерах Asus, TP-Link и Xiaomi нашли дыру для подключения к Wi-Fi без пароля",
-    "text": "Независимый исследователь информационной безопасности опубликовал список неисправленных уязвимостей и рабочий эксплойт для проприетарного драйвера MediaTek mt_wifi, который используется во многих роутерах Asus, TP-Link, Xiaomi…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152577"
-   }
-  ],
-  "tartu": [
-   {
-    "title": "Tartu päästis Eesti klubide au, pealinnas võidutsesid lätlased",
-    "text": "",
-    "source": "Postimees Sport",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ0xLRVJuOHA1aVNKMXc4bmJaRDB6SDI3Uk53bHNpMTdITE1OeHp0X2JtbTZGaDlyVTVpU0k4R0tBMkRGcGQzM0U5alp2TlAybjF6NVcxX2JjWVNtemtpNUdoYTFhS3JDWkNhVHpFclE4VzZyUkZBR0tEZkJwMVEyZ2RpSnU1b1dJRUswSmdhWVJBYnJOWXkzS3AyYjg?oc=5"
-   },
-   {
-    "title": "Utilitas Karikavõistlused Tartu Ülikool/Metec on U19 noormeeste karikavõitja",
-    "text": "",
-    "source": "Eesti Korvpalliliit",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TaVRVSUxwSDdwWVN1YWZobTFkRnV4WXNLdExuSG1lNVlHNHdpVFRSbUxseFZHSXdKaEFNSWtNR3NXbm56SjJhVVIwTll1LUw3X1lnRWVGR0p1UQ?oc=5"
-   },
-   {
-    "title": "TÄISPIKKUSES | Vaata uuesti Tartu Ülikool Maks & Moorits - Läti Ülikool kohtumist!",
-    "text": "",
-    "source": "Delfi Sport",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb2hMM2pjbE1TdzBIclc3Uk1ldEZpNS1ycWNiSFVwcXM1NFNFUVJTOWRycWducmx4cHZ1MTVhQjZTT1ZKajZkbG1CeV9XakNHOGl0SU80TVVpa2pnSGlXeUNjUHQwWmZuc3VrM2t5NmlKdkVlT3BsUHNQM3pybGZfV0xjOU5hWlBURWVFWGtQZ01lRmFYc2gxNWQ2aW9TZGlNbHpXZk42MmVjbHFReHgwdXJGOWE?oc=5"
-   },
-   {
-    "title": "TIPPHETKED | Tartu Ülikool Maks & Moorits alistas ülikoolide duellis koduväljakul Läti Ülikooli",
-    "text": "",
-    "source": "Delfi Sport",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ29WS3NpYVNJeGJkbHQ1bXQ0X1E3ZUJESlFVNUpZejlXN0JNRWp0NFpYSmRKSkY2MlJHZFV3R05jN2w1TXB2SXR2SWZZYXhyTks1TFhHQkZwVEZvMTBRYmdDMXBfT0lMYS1rcnBQbmsyeHNhWjFnX0xrNlNEc1VRMVE1RmhrWTJPcUpaRUxtQnppNW51eFFYVlFXbURscXhaQjVtcDgyYTkxSVI2YTFjUm56eW5nU1ZRdXV5bFVVWlI0Y1d6blRObWF3?oc=5"
-   },
-   {
-    "title": "ВИДЕООБЗОР | „Тартуский университет“ выиграл в противостоянии двух университетов Эстонско-латвийской баскетбольной лиги",
-    "text": "",
-    "source": "Delfi RUS",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE96WkFlSlZrRElvOU55U1pJT1U1ZHI0WGFkMHlhdnFQZXBSN3J5TjI4aENNbE1vbnNhZXpLR3E0b2NYUXRvM0Fr?oc=5"
-   }
-  ],
-  "brawl": [
-   {
-    "title": "Глобальный выпуск Brawl Stars состоялся восемь лет назад. Brawl Stars празднует своё восьмилетие в глобальном доступе – выпуск игры…",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MSC00SkNIWU9fdnA3bEFvOVRWVGdwTWx2WmZocjhBdHFrVGdnTDZKRFdEU2x1QTJvWV90MUhaVU9lLXB4Qlo2dVZ5cw?oc=5"
-   },
-   {
-    "title": "В честь 8-й годовщины Brawl Stars игроки могут бесплатно получить Руби или Рей",
-    "text": "",
-    "source": "EGW.News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXd0ZHRNVC1rRmhuVHR2TnNBd0dIWXRtZGVlWjZ4SWRDLXlNWVh6a3d2WHMzMjFnY0o0cFpFVXBITlVPR3hqM2w1NnlkUkpMNklLY1NpZVF3djVDU1dYWlBjVmkyX2N5cm1IUjRvX1RDaUN1QWwtTktTUDU3MjV0OV93Rk1IVER6UDR1RHJIQjVRYU94RzR4MFh0TGhYV1dG?oc=5"
-   },
-   {
-    "title": "Во втором сезоне «Secret Level» появятся игры «Brawl Stars» и «Slay the Spire»",
-    "text": "",
-    "source": "EGW.News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQkUyd3p4a3pkZm9peXpnQmVnUEh5V1VjYUR1dzFpakZhSV96ci13cWdrWTcxdE16azYyRm83U3FXNEN4Y1NscTVEUjRMOFFDV2V5WFU1UnBTbGIwMzk4YW9scTgzVW1kYzZ6c3hfeGRjbEkwYl8zZFZPTXpHZTZzTnZLamd0ZDBIbTNGOFFMN29pUW9oSjBpVDBwbVNqMmJt?oc=5"
-   },
-   {
-    "title": "Warhammer, Brawl Stars и Warcraft: второй сезон сериала «Секретный уровень» выйдет летом",
-    "text": "",
-    "source": "https://www.championat.ru/",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUTFjR1RneHlLeXV5bjRYNzNUY1F4OUdNLXI0RVJmWXQ3YmNmOEhlZl9ycHZIVjh6V3RTSUVnamJyT3VzVU0tV1hTTjVEWDZ2bTg0WjhMYUFEQjNQTmdJVDYwSm5kemM5S2ktU3dpV2t6QllybW4tUm5tTDYxUVRhSW1NRFZJeFcxcUdlb0QxQTdXZHNKNGdabFFCOXRfSTNXM3Y2SnQ0RlpmOHF4dWV0S3FqRVhhQ2xiX2l1UURhNUlaMHNjdld0V0JHZ0hqTGpjdkhJNw?oc=5"
-   },
-   {
-    "title": "Шейд в Brawl Stars: гаджеты, звездные силы и лучший билд",
-    "text": "",
-    "source": "games.gg",
-    "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNcjJvaDJOUUs5TzFSOXZoNGJibVVpZG9DNlE3b0VlM21PVjlLU1VSOGFQS2xtQXZBVUZCMmRYVWlYU1A1Uk1Kd0paUVdiQVQwZXVhWDJKYzYyYjdWdENFZWw5T3puUmh1R1FGcTZJTWk5SzV5ZXptMVQ4RWJrWHQtdVg2dkdXQ3dfOTlfQXpTZl9ZbW1lV01LS3FqX1hqTXBsODRpQVJuVTF0dlJGbXJuTXctb1k5NHBTVVFLZmNYcWJXOHVrMXBJekNTS2E1R1VTTWVQUWlzcHJZQTM1N3pyTFhPUVdQdE9hd0QyamRKQUVXSEMxeGFGOTVaUWhLWHVZMFh5TGZUdG4zdDc2LWh2d05lQW53Q1p3R0ZvZXhialVkMWNHMjNkWnNET01qcTdpVHFpX2gwbWI0dDFGUnlaOG41Z3dlX3VvWnJzZzlCZmY2b0dqeG9mRlkxTjNacUo5SWdQZkcxbTJidmVjX05wLW5aYWxKVkUzZkM1bmhYdUZ5cE0?oc=5"
-   }
-  ]
- }
+  "updatedAt": "2026-12-14T08:10:00+02:00",
+  "edition": "Утренняя сводка",
+  "urgent": null,
+  "sections": {
+    "estonia": [
+      {
+        "title": "С сегодняшнего дня меняются правила продажи алкоголя",
+        "text": "С 14 декабря алкоголь нельзя выдавать покупателю с 22:00 до 10:00, в том числе через курьера и посылочные автоматы, а возраст можно проверять через Smart-ID. Интернет-магазинам больше не нужен физический магазин.",
+        "source": "Postimees",
+        "url": "https://rus.postimees.ee/8600607/v-estonii-menyayut-pravila-prodazhi-alkogolya-chto-teper-razreshat-a-chto-zapretyat",
+        "hot": true
+      },
+      {
+        "title": "В понедельник снегопад, сильнее всего на севере и западе",
+        "text": "Днём от -2 до -6, снег местами мокрый, после обеда порывы ветра до 13 м/с. На дорогах возможна гололедица, закладывайте время на поездки.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610223448/v-ponedelnik-snegopad-2-6",
+        "hot": true
+      },
+      {
+        "title": "В Таллинне по адвентским воскресеньям ходит второй рождественский трамвай",
+        "text": "По воскресеньям адвента на линию теперь выходят два украшенных праздничных вагона вместо одного.",
+        "source": "ERR News",
+        "url": "https://news.err.ee/1610223268/tallinn-adds-second-decorated-christmas-tram-to-advent-sunday-schedules"
+      },
+      {
+        "title": "Иностранцы уходят с рынка недвижимости Эстонии",
+        "text": "Иностранные владельцы сейчас продают жильё примерно в три раза чаще, чем покупают.",
+        "source": "Postimees",
+        "url": "https://rus.postimees.ee/8600320/inostrancy-uhodyat-s-rynka-nedvizhimost-v-estonii-prodayut-v-tri-raza-chashche-chem-pokupayut"
+      },
+      {
+        "title": "Морской кластер жалуется на запрет приёма судовых отходов у Таллинна",
+        "text": "Морские компании говорят, что ограничения ВМС мешают забирать отходы с судов на рейде у Таллинна.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610222881/morskoj-klaster-jestonii-obespokoen-ogranichenijami-na-priem-sudovyh-othodov-vblizi-tallinna"
+      },
+      {
+        "title": "Wizz Air быстро наращивает рейсы из Таллинна",
+        "text": "В Таллиннском аэропорту отмечают заметный рост лоукостера, что расширяет выбор прямых направлений.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610222800/v-tallinnskom-ajeroportu-otmetili-bystryj-rost-wizz-air"
+      }
+    ],
+    "world": [
+      {
+        "title": "Во Флориде открывается саммит G20",
+        "text": "Саммит проходит 14–15 декабря на курорте Трампа в Дорале. Россию лично представляет Лавров, Путин подключится по видео, Украину не пригласили.",
+        "source": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russias-lavrov-arrives-in-miami-ahead-of-g20-summit/",
+        "hot": true
+      },
+      {
+        "title": "Землетрясение на северо-западе Китая: десятки погибших",
+        "text": "Толчки магнитудой 5,8 ночью ударили по провинции Ганьсу, обрушились дома. Число жертв растёт, часть людей остаётся под завалами.",
+        "source": "РИА Новости",
+        "url": "https://ria.ru/20261214/zemletryasenie-2138168923.html"
+      },
+      {
+        "title": "В Сербии три дня траура после взрывов на оборонном заводе",
+        "text": "На заводе «Прва Искра» в Бариче погибли 14 человек, пострадали почти 1800. Причина не названа, диверсию власти не исключают.",
+        "source": "Kyiv Independent",
+        "url": "https://kyivindependent.com/serbia-begins-3-days-of-mourning-as-more-victims-reported-killed-in-massive-blast/"
+      },
+      {
+        "title": "Польша призывает НАТО сбивать российские ракеты над Украиной",
+        "text": "Варшава предлагает союзникам перехватывать российские ракеты и дроны в небе Украины. Тем временем удары по энергетике оставляют Украину без света.",
+        "source": "Kyiv Independent",
+        "url": "https://kyivindependent.com/before-someone-dies-poland-presses-nato-to-intercept-russian-missiles-drones-over-ukraine/"
+      },
+      {
+        "title": "Путин заявил о постановке ракеты «Сармат» на дежурство",
+        "text": "Тяжёлую межконтинентальную ракету назвали самой мощной в мире, но её испытания годами срывались, и заявления Кремля не проверены.",
+        "source": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russias-most-powerful-missile-sarmat-enters-active-service-putin-claims/"
+      }
+    ],
+    "tech": [
+      {
+        "title": "GTA 6 стала игрой года на The Game Awards",
+        "text": "Игра Rockstar взяла 8 наград из 9 номинаций, включая главную. Версия для ПК пока не анонсирована.",
+        "source": "Beebom",
+        "url": "https://beebom.com/gta-6-wins-game-of-the-year-at-the-game-awards-2026/"
+      },
+      {
+        "title": "Руководство Китая предупреждает о пузыре в ИИ",
+        "text": "Си Цзиньпин и другие лидеры опасаются, что обвал в США ударит по экспорту Китая, а построенные на деньги регионов дата-центры простаивают.",
+        "source": "Bloomberg через Techmeme",
+        "url": "https://www.techmeme.com/261213/p17"
+      },
+      {
+        "title": "Память дорожает: падают продажи ПК, дисков не хватает",
+        "text": "Из-за высоких цен на оперативную память сократились поставки ПК, а нехватка гелия усугубила дефицит жёстких дисков. Samsung из-за этого активнее смотрит на свои чипы Exynos.",
+        "source": "Engadget, GSMArena",
+        "url": "https://headlinesbriefing.substack.com/p/technology-sunday-december-13-2026"
+      },
+      {
+        "title": "Индия смягчила привязку WhatsApp и Telegram к SIM-карте",
+        "text": "Жёсткое требование, по которому мессенджер переставал работать без SIM в телефоне, отозвали. Тем, кто пользуется приложениями до 31 декабря, его не применят.",
+        "source": "Deccan Herald",
+        "url": "https://www.deccanherald.com/india/centre-eases-sim-binding-rules-for-whatsapp-and-other-apps-2-4249801"
+      }
+    ],
+    "tartu": [
+      {
+        "title": "Доцент ТУ: соцсети нужно регулировать как никотин и алкоголь",
+        "text": "Исследователь Тартуского университета предлагает ограничивать соцсети по тем же принципам, что никотин и алкоголь.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610222548/docent-tu-socseti-nado-regulirovat-kak-nikotin-i-alkogol"
+      }
+    ],
+    "brawl": [
+      {
+        "title": "Рей или Руби: выбор в адвент-календаре, второй придёт 21 декабря",
+        "text": "Мифических бойцов из Страны игрушек можно бесплатно выбрать в 12-й ячейке календаря Brawlidays. Для того, кого не выбрали, 21 декабря стартует отдельное событие выхода.",
+        "source": "Timesaver",
+        "url": "https://timesaver.gg/blog/brawl-stars-rey-and-ruby",
+        "hot": true
+      },
+      {
+        "title": "Календарь Brawlidays идёт до 24 декабря",
+        "text": "За выполнение всех ячеек в конце календаря дают мифический скин на Пэм. Ссылки и QR-коды «на бесплатных бойцов» это мошенничество.",
+        "source": "esports.gg",
+        "url": "https://esports.gg/guides/mobile/brawl-stars-brawlidays-2026-skins-events/"
+      }
+    ]
+  }
 }
