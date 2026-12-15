@@ -1,221 +1,165 @@
 {
- "updatedAt": "2026-12-15T07:39:29+02:00",
- "edition": "Лента обновлена",
- "urgent": null,
- "sections": {
-  "estonia": [
-   {
-    "title": "Касса здоровья будет уделять больше внимания опросникам и шкалам оценки состояния пациентов",
-    "text": "Касса здоровья хочет получить более полное представление о том, какую пользу люди получают от медицинских услуг, и планирует потратить 5,5 млн евро на приобретение необходимого для этого программного обеспечения и единых…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610224525/kassa-zdorovja-budet-udeljat-bolshe-vnimanija-oprosnikam-i-shkalam-ocenki-sostojanija-pacientov"
-   },
-   {
-    "title": "В порт Пярну прибыл ледокол EVA 316",
-    "text": "В ночь на понедельник, 14 декабря, в порт Пярну прибыл ледокол EVA 316. Пока судно останется у причала в ожидании начала ледового сезона.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610224258/v-port-pjarnu-pribyl-ledokol-eva-316"
-   },
-   {
-    "title": "Зарегистрированная безработица продолжает расти",
-    "text": "В Эстонии продолжает увеличиваться зарегистрированная безработица.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610224517/zaregistrirovannaja-bezrabotica-prodolzhaet-rasti"
-   },
-   {
-    "title": "Кылварт: наши избиратели не хотят видеть Партию реформ в следующем правительстве",
-    "text": "По мнению председателя Центристской партии Михаила Кылварта, избиратели его партии не хотят, чтобы после выборов Партия реформ вошла в состав правительства. Кылварт исключил возможность сотрудничества с партией нынешнего…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610224351/kylvart-nashi-izbirateli-ne-hotjat-videt-partiju-reform-v-sledujuwem-pravitelstve"
-   },
-   {
-    "title": "Во вторник снег, -2...-7",
-    "text": "",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610224276/vo-vtornik-sneg-2-7"
-   },
-   {
-    "title": "Миграционное давление на Латвию снизилось, но нелегальные мигранты все еще прибывают в Эстонию",
-    "text": "Хотя в последние недели количество нелегальных мигрантов, прибывающих в Эстонию, сократилось, в минувшие выходные полиция вновь задержала 11 человек. По оценке Департамента полиции и погранохраны (PPA), весной ожидается новый…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610224339/migracionnoe-davlenie-na-latviju-snizilos-no-nelegalnye-migranty-vse-ewe-pribyvajut-v-jestoniju"
-   },
-   {
-    "title": "В театре \"Ванемуйне\" ставят спектакль по пьесе исландского драматурга \"Хельгур, сын Йоханнеса\"",
-    "text": "В тартуском театре \"Ванемуйне\" готовятся к премьере спектакля \"Хельгур, сын Йоханнеса\". Впервые на эстонской сцене представят произведение одного из самых известных современных исландских драматургов Тюрфингура Тюрфингссона.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610224261/v-teatre-vanemujne-stavjat-spektakl-po-pese-islandskogo-dramaturga-helgur-syn-johannesa"
-   },
-   {
-    "title": "ISU не стал отбирать ЧМ по фигурному катанию у Финляндии, но предупредил будущих организаторов",
-    "text": "В понедельник, 14 декабря, Международный союз конькобежцев (ISU) сообщил, что Финляндия, несмотря на введенные ограничения в отношении российских спортсменов, все же сможет провести в марте чемпионат мира по фигурному катанию.…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610224312/isu-ne-stal-otbirat-chm-po-figurnomu-kataniju-u-finljandii-no-predupredil-buduwih-organizatorov"
-   }
-  ],
-  "world": [
-   {
-    "title": "Война в Украине: Путин отказался называть действия РФ вторжением; Москва и Киев подтвердили третье перемирие на Рождество в декабре",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "В ФРГ хотят запретить изъятие жилья у частных концернов из-за победы Левой партии в Берлине",
-    "text": "Министр внутренних дел Германии Александер Добриндт намерен на законодательном уровне запретить экспроприацию правительствами федеральных земель жилья, принадлежащего крупным частным концернам.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610224520/v-frg-hotjat-zapretit-izjatie-zhilja-u-chastnyh-koncernov-iz-za-pobedy-levoj-partii-v-berline"
-   },
-   {
-    "title": "Трамп: для прекращения войны нужны усилия двух сторон",
-    "text": "Президент США Дональд Трамп в очередной раз сказал, что для прекращения войны в Украине требуются усилия двух сторон.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610224519/tramp-dlja-prekrawenija-vojny-nuzhny-usilija-dvuh-storon"
-   },
-   {
-    "title": "Взрыв в Сербии: что производил завод «Прва искра» и какую роль он играл в европейском ВПК",
-    "text": "Завод по производству взрывчатки «Прва искра», на котором произошел взрыв, имел важное значение для ВПК Сербии, но также и для Европы — он входит в список ведущих в мире производителей взрывчатых веществ. Какие последствия его…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/ckm2mqp8nvn9o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Россия, Украина и Трамп объявили о трех коротких перемириях на зимние праздники",
-    "text": "Российское Минобороны в понедельник объявило о прекращении огня в Украине на оба Рождества и на Новый год. Этому предшествовал телефонный разговор президента России Владимира Путина с президентом США Дональдом Трампом. Трамп и…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cqx2xz6xw979o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Путин выступил на саммите G20. Почему ему удобен такой формат и как понимать его слова о Конституционном суде Украины?",
-    "text": "Российский лидер воспроизвел свои тезисы о нелегитимности руководства Украины и ее Конституционного суда как доводы против прекращения войны.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cmn80en77yw4o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Алесь Беляцкий: ситуация с правами человека в Беларуси остается катастрофической",
-    "text": "Ситуация с правами человека в Беларуси остается катастрофической, констатирует известный правозащитник и нобелевский лауреат Алесь Беляцкий, который в понедельник, 14 декабря, прибыл в Таллинн, где встретился с эстонскими…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610224249/ales-beljackij-situacija-s-pravami-cheloveka-v-belarusi-ostaetsja-katastroficheskoj"
-   },
-   {
-    "title": "Британия подозревает Россию в кибератаке на энергетический сектор страны",
-    "text": "По данным британского правительства, за кибератакой на энергетический сектор Великобритании в июне почти наверняка стояла Россия.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610224189/britanija-podozrevaet-rossiju-v-kiberatake-na-jenergeticheskij-sektor-strany"
-   }
-  ],
-  "tech": [
-   {
-    "title": "Новая статья: SSD из другого мира: почему MSI Vortiq E41XHYV6 стоит втрое дороже Samsung 990 Pro",
-    "text": "Серверный MSI Vortiq E41XHYV6 стоит дорого, а в привычных тестах потребительских SSD оказывается вдвое медленнее. Но в действительности это не парадокс, а закономерность. На примере этого накопителя мы решили разобраться, чем…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152487"
-   },
-   {
-    "title": "NASA и десятки госучреждений США были атакованы вооружёнными ИИ хакерами через дыру в Microsoft IIS",
-    "text": "На днях состоялась масштабная кибератака с использованием инструментов искусственного интеллекта, которая затронула от 80 до 300 федеральных, региональных и местных государственных учреждений США. Пострадавшие не дают развёрнутых…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152633"
-   },
-   {
-    "title": "OpenAI представила ИИ-агента Skydive, который управляет ПК со «скоростью мысли» — но стоит он дорого",
-    "text": "OpenAI представила новый инструмент под названием Skydive для управления компьютером с помощью ChatGPT в режиме реального времени. Skydive видит содержимое экрана Mac, взаимодействует с установленными приложениями, нажимает…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152634"
-   },
-   {
-    "title": "Apple испугалась скандала с прослушкой и отложила запуск ИИ-функций для Apple Watch",
-    "text": "Apple решила отложить публичный релиз ИИ-функций Siri Recap и Live Rewind для часов Apple Watch Series 12 и Watch Ultra 4 на фоне скандала вокруг приватности. Программные инструменты из пакета Audio Intelligence должны были…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152632"
-   },
-   {
-    "title": "В России стало сложнее войти в IT: джуны никому не нужны, а более 70 % компаний сокращают специалистов",
-    "text": "Российский рынок IT столкнулся с сокращением найма и ростом конкуренции за рабочие места. Более 70 % компаний планируют сокращать технических специалистов или уже сделали это, а начинающие разработчики, как пишет «Независимая…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152630"
-   },
-   {
-    "title": "Глава Apple признался, что постоянно пользуется не только Siri, но и чужими ИИ",
-    "text": "Генеральный директор Apple Джон Тернус (John Ternus) признался, что ежедневно по нескольку раз обращается к искусственному интеллекту, причем не ограничивается фирменным помощником Siri. При этом он отверг утверждения о пассивной…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152628"
-   },
-   {
-    "title": "США скрывали открытия ИИ в криптографии шесть недель — эксперты опасаются, что Китай скоро повторит их",
-    "text": "Более 200 криптографов и специалистов по информбезопасности подписали открытое письмо с требованием к OpenAI и Anthropic ослабить запрет на использование их ИИ-моделей для поиска уязвимостей в системах шифрования. Поводом стали…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152612"
-   },
-   {
-    "title": "«Чуть инфаркт не хватил»: Valve анонсировала возвращение книги про разработку Half-Life 2 с новой информацией о незаконченном третьем…",
-    "text": "Американская студия Valve не спешит раскрывать детали секретной игры под кодовым названием hlx (предполагаемая Half-Life 3), зато готовится поделиться подробностями незаконченного третьего эпизода Half-Life 2. Источник…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152631"
-   }
-  ],
-  "tartu": [
-   {
-    "title": "Прийт Луйк: Мать спрашивает про субботу",
-    "text": "",
-    "source": "Северное побережье",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTFRGSlpzSGJldFl3QmY3dGRhdTA3VWZDV1U4SURCdXBxVDJTdmZQY0VySTJPTHVBMDJXMXh2TllsR3AyaEl1Ukszclc4ZE50Nnk2VkxrMkdsQ3MzQm9tdzdmSzhHUzBfMWVOMi1KQkdycE9qSE5JdmNZcnVQWDZwWEdRcVFia3RmYW0zWFZyeG0?oc=5"
-   },
-   {
-    "title": "Необычная выставка в библиотеке Тартуского университета – оберток от рулонов туалетной бумаги",
-    "text": "",
-    "source": "ERR",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTGhpTVl1RG5JQ0lKUDhySElxaG83R0FFQks0b2tQdmdTcGo5SmZkZjJwVlRlX2lGVlh2WXYzRUY0VkR0cWNpb2x6XzlTQkl0YmMwX0g4dEJFTjBYTjBMUnQ4Zy1vR0RrNy1NbEFrX0NNRWU1Z0JRQXRZa0Vja0hDNUJzT3ZpM29Hak9COGFtNHJHWUJ1aFJnQWhvMW9rMFBzazhuQlpKa3NucGhsQ0J6WEpiNTE5cks4WHJIcnFYU0E?oc=5"
-   },
-   {
-    "title": "Умер бывший руководитель Тарту",
-    "text": "",
-    "source": "Rus.Postimees.ee",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84WnJ2Z0wxVzViZG93TmhYZjE3cm1XRGlCM1FmTEVYZlUwTFJ4T3VxRkRhaWJ2b3BRZnB6WnBROEpFZmRieU1ZSlZRRzM1cXgydVBHU2ZKZGRlTmllZGotNlJwQWIyYnF3XzZkcFB1clk?oc=5"
-   },
-   {
-    "title": "53. Tartu Maraton",
-    "text": "",
-    "source": "Tartu Ülikooli molekulaar- ja rakubioloogia instituut",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EYVYxMjdHVnIzZmlWSnBWcEtvN0YzbXVfSC1PYU1kSTJmU1JSd1JxTnJnTUJFNmlIQVo2Z3h2UVE5YXFRMTRmWjJReTIzbEtTTG5yUE9TYUUwQQ?oc=5"
-   },
-   {
-    "title": "Doktoritöö: lapsepõlve mängumälestuste tagant kumab läbi karm elutegelikkus",
-    "text": "Teise maailmasõja järgne elutegelikkus imbus ka toonaste laste mängudesse: matkiti küüditamist ja mängiti lõhkemoonaga. Mänguasju oli samas vähe või tuli need ise teha. Mälestustes põimub lapse vahetu kogemus täiskasvanu hilisema…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610223685/doktoritoo-lapsepolve-mangumalestuste-tagant-kumab-labi-karm-elutegelikkus"
-   }
-  ],
-  "brawl": [
-   {
-    "title": "Тизер 2 сезона «Секретного уровня»: «Brawl Stars», «Halo», «Warcraft», «Little Nightmares» и другие игры получат анимацию. - Animation…",
-    "text": "",
-    "source": "Animation Magazine",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWFF1anl1Q1dwbGJiMldoU2xHcmF5cHdBZFJidk81QzhMMExnSGZvTndHY1Bwd19nSnNQbHYtMFhPNnBNLW1ZQXVGaEFTQlNCNGxKRzFEYnNYQm9vdHlTenVHbU56Ym5VRWJwV1VjUGtYNlA4aWNXRFVRbTNDTFhHZnZ3NS10Q0N3dHB5LTZoS09EZ2FZenFwNjFZWWNlQ0h4NmxkVG0ySUdtYzdsR2QzSWZzQjJodlN1X1dOaEhiN2F6dkFoZlVyMDR3?oc=5"
-   },
-   {
-    "title": "Глобальный выпуск Brawl Stars состоялся восемь лет назад. Brawl Stars празднует своё восьмилетие в глобальном доступе – выпуск игры…",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MSC00SkNIWU9fdnA3bEFvOVRWVGdwTWx2WmZocjhBdHFrVGdnTDZKRFdEU2x1QTJvWV90MUhaVU9lLXB4Qlo2dVZ5cw?oc=5"
-   },
-   {
-    "title": "В честь 8-й годовщины Brawl Stars игроки могут бесплатно получить Руби или Рей",
-    "text": "",
-    "source": "EGW.News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXd0ZHRNVC1rRmhuVHR2TnNBd0dIWXRtZGVlWjZ4SWRDLXlNWVh6a3d2WHMzMjFnY0o0cFpFVXBITlVPR3hqM2w1NnlkUkpMNklLY1NpZVF3djVDU1dYWlBjVmkyX2N5cm1IUjRvX1RDaUN1QWwtTktTUDU3MjV0OV93Rk1IVER6UDR1RHJIQjVRYU94RzR4MFh0TGhYV1dG?oc=5"
-   },
-   {
-    "title": "Во втором сезоне «Secret Level» появятся игры «Brawl Stars» и «Slay the Spire»",
-    "text": "",
-    "source": "EGW.News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQkUyd3p4a3pkZm9peXpnQmVnUEh5V1VjYUR1dzFpakZhSV96ci13cWdrWTcxdE16azYyRm83U3FXNEN4Y1NscTVEUjRMOFFDV2V5WFU1UnBTbGIwMzk4YW9scTgzVW1kYzZ6c3hfeGRjbEkwYl8zZFZPTXpHZTZzTnZLamd0ZDBIbTNGOFFMN29pUW9oSjBpVDBwbVNqMmJt?oc=5"
-   },
-   {
-    "title": "Warhammer, Brawl Stars и Warcraft: второй сезон сериала «Секретный уровень» выйдет летом",
-    "text": "",
-    "source": "https://www.championat.ru/",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUTFjR1RneHlLeXV5bjRYNzNUY1F4OUdNLXI0RVJmWXQ3YmNmOEhlZl9ycHZIVjh6V3RTSUVnamJyT3VzVU0tV1hTTjVEWDZ2bTg0WjhMYUFEQjNQTmdJVDYwSm5kemM5S2ktU3dpV2t6QllybW4tUm5tTDYxUVRhSW1NRFZJeFcxcUdlb0QxQTdXZHNKNGdabFFCOXRfSTNXM3Y2SnQ0RlpmOHF4dWV0S3FqRVhhQ2xiX2l1UURhNUlaMHNjdld0V0JHZ0hqTGpjdkhJNw?oc=5"
-   }
-  ]
- }
+  "updatedAt": "2026-12-15T07:57:00+02:00",
+  "edition": "Утренняя сводка",
+  "urgent": null,
+  "sections": {
+    "estonia": [
+      {
+        "title": "У Юлемисте открылись новая трамвайная остановка и тоннель",
+        "text": "Трамвай теперь останавливается прямо у станции Юлемисте под строящимся терминалом Rail Baltic. Новый 32-метровый тоннель позволяет пешком и на велосипеде пересекать железную дорогу в сторону Суур-Сыямяэ и Ülemiste City.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610224138/stroitelstvo-rail-baltic-v-julemiste-otkrylis-novaja-tramvajnaja-ostanovka-i-peshehodnyj-tunnel",
+        "hot": true
+      },
+      {
+        "title": "Во вторник снег и мороз от -2 до -7",
+        "text": "Синоптики обещают на сегодня снег по Эстонии и температуру от -2 до -7 градусов. На дорогах и тротуарах возможна скользкость.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610224276/vo-vtornik-sneg-2-7",
+        "hot": true
+      },
+      {
+        "title": "Опрос Turu-uuringud: центристы набрали 28%",
+        "text": "Центристская партия за месяц прибавила 5 пунктов и уверенно лидирует, у социал-демократов 18%, у Isamaa 14%, у EKRE 13%. Партию реформ поддерживают 10%.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610224252/turu-uuringud-centristy-uhodjat-v-otryv"
+      },
+      {
+        "title": "Партия реформ выдвинула Урмаса Паэта в премьеры",
+        "text": "Кристен Михал заявил, что не будет формировать следующее правительство, и предложил кандидатуру евродепутата Паэта. Выборы в Рийгикогу пройдут в марте 2027 года.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610223766/kandidatom-na-post-premer-ministra-ot-partii-reform-stal-urmas-pajet"
+      },
+      {
+        "title": "Обновлён военный план обороны: ПВО, флот, Нарва",
+        "text": "Министр обороны Херем и командующий Мерило назвали приоритетами ПВО, ВМФ и новые технологии войны при расходах около 5% ВВП. С 1 января Первая пехотная бригада возвращается на постоянную службу в Нарву.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610224093/herem-i-merilo-predstavili-obnovlennyj-voennyj-plan-razvitija-gosoborony"
+      },
+      {
+        "title": "Безработица снова растёт: 38,5 тысячи на учёте",
+        "text": "За неделю безработных стало на 130 больше, уровень держится на 5,5%. В Харьюмаа показатель поднялся до 5,2%, в Ида-Вирумаа он самый высокий, 9,5%.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610224517/zaregistrirovannaja-bezrabotica-prodolzhaet-rasti"
+      }
+    ],
+    "world": [
+      {
+        "title": "Россия подтвердила три праздничных перемирия в Украине",
+        "text": "Огонь должны прекратить на 48 часов 24–25 декабря, 31 декабря–1 января и 6–7 января. Договорённость появилась после разговора Путина и Трампа.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o",
+        "hot": true
+      },
+      {
+        "title": "Саммит G20 в Майами: Трамп о войне и новые торговые сделки",
+        "text": "После выступления Путина Трамп сказал, что для мира нужны усилия обеих сторон. США также подписали торговые соглашения с Вьетнамом и Индией, сегодня последний день саммита.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
+      },
+      {
+        "title": "Лидеры ЕС 16 декабря соберутся на саммит по Украине",
+        "text": "Короткое заседание Европейского совета в Брюсселе пройдёт в среду вечером, Украина единственный пункт повестки. Зеленского ждут в Брюсселе 17 декабря.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610224117/lidery-es-provedut-kratkij-sammit-16-dekabrja-edinstvennyj-punkt-povestki-dnja-ukraina"
+      },
+      {
+        "title": "Взрыв на заводе в Сербии повредил более 2000 зданий",
+        "text": "После взрыва на заводе взрывчатки «Прва искра» в Бариче погибли 14 человек, пострадали более 1700. По спутниковым снимкам BBC, большинство повреждённых зданий жилые.",
+        "source": "BBC",
+        "url": "https://www.bbc.com/russian/articles/cxq6e3pzn8ddo"
+      },
+      {
+        "title": "Землетрясение в Китае: не менее 61 погибшего",
+        "text": "Толчок магнитудой 5,8 ударил по провинции Ганьсу на северо-западе страны. Спасатели ищут людей под завалами в снег и мороз.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro"
+      },
+      {
+        "title": "ЕЦБ показал новый дизайн купюр евро",
+        "text": "Первая крупная переделка банкнот посвящена рекам и птицам, эту тему выбрали почти 10 млн участников голосования. Новые купюры могут появиться в обороте в начале 2030-х.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o"
+      }
+    ],
+    "tech": [
+      {
+        "title": "OpenAI запустила Skydive: ChatGPT управляет Mac голосом",
+        "text": "Новый режим видит экран, кликает и работает в приложениях, по словам OpenAI в 17 раз быстрее прежнего. Пока доступен на macOS для подписок Pro и Business Premium.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+      },
+      {
+        "title": "Хакеры атаковали 80+ госведомств США через дыру в Microsoft",
+        "text": "Исследователи сообщают, что уязвимость в Microsoft .NET использовали против федеральных и местных учреждений, включая NASA и Минэнерго. Масштаб ущерба пока не раскрыт.",
+        "source": "Politico",
+        "url": "https://www.techmeme.com/261214/p56#a261214p56"
+      },
+      {
+        "title": "Вышла iOS 27.3 с расширенной Siri",
+        "text": "Обновление добавляет Siri новые ИИ-возможности и улучшает Safari, Здоровье и Apple TV. Его уже можно установить на iPhone.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+      },
+      {
+        "title": "Apple отложила «слушающие» функции для Apple Watch",
+        "text": "Siri Recap и Live Rewind должны были превратить Watch Series 12 и Ultra 4 в постоянно слушающие устройства. Запуск перенесён на фоне споров о приватности.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+      },
+      {
+        "title": "Google превращает Gemini в ИИ-агента",
+        "text": "Gemini получает большой редизайн и будет сам выполнять задачи, как агент Muse от Meta. Google догоняет конкурентов в гонке ИИ-агентов.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+      },
+      {
+        "title": "Беспилотные фуры Kodiak возят грузы IKEA без водителя",
+        "text": "Kodiak убрала страхующего водителя и запустила ежедневные рейсы между Далласом и Хьюстоном. Это одни из первых регулярных беспилотных грузоперевозок на трассах США.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+      }
+    ],
+    "tartu": [
+      {
+        "title": "Тартуский биоинформатик получил грант ERC",
+        "text": "Доцент Каур Аласоо пять лет будет с помощью ИИ изучать связь генов с риском болезней. Вместе с грантом Олле Ярва это почти 4,8 млн евро.",
+        "source": "Novaator",
+        "url": "https://novaator.err.ee/1610220502/eesti-teadlased-toid-tartu-ulikooli-ligi-viie-miljoni-euro-eest-erc-grante"
+      },
+      {
+        "title": "Диссертация: в играх послевоенных детей отражалась суровая жизнь",
+        "text": "Защищённая в ТУ работа показывает, что дети имитировали депортации и играли с боеприпасами, а игрушки часто делали сами. Воспоминания смешивают детский опыт и взгляд взрослого.",
+        "source": "Novaator",
+        "url": "https://novaator.err.ee/1610223685/doktoritoo-lapsepolve-mangumalestuste-tagant-kumab-labi-karm-elutegelikkus"
+      },
+      {
+        "title": "Химик ТУ Иво Лейто стал академиком",
+        "text": "Профессор аналитической химии избран в Академию наук Эстонии. Он изучает кислотно-основные равновесия, химическую метрологию и масс-спектрометрию.",
+        "source": "Novaator",
+        "url": "https://novaator.err.ee/1610219851/teaduste-akadeemia-sai-juurde-viis-akadeemikut"
+      }
+    ],
+    "brawl": [
+      {
+        "title": "Рей или Руби бесплатно в адвент-календаре",
+        "text": "В 12-й части Brawlidays можно выбрать одного из новых мифических бойцов, забрать до примерно 26 декабря. Для второго 21 декабря стартует событие выхода бойца.",
+        "source": "Timesaver",
+        "url": "https://timesaver.gg/blog/brawl-stars-rey-and-ruby",
+        "hot": true
+      },
+      {
+        "title": "Brawlidays идут до 7 января: новые режимы и скины",
+        "text": "В событии режимы CounterLight и Jingle Brawl, скины Санта-Сквик и Щелкунчик Драко в Brawl Pass. За весь адвент-календарь дают скин Пэм.",
+        "source": "Esports.gg",
+        "url": "https://esports.gg/guides/mobile/brawl-stars-brawlidays-2026-skins-events/"
+      },
+      {
+        "title": "Brawl Stars получит серию в «Секретном уровне»",
+        "text": "Второй сезон анимационной антологии Prime Video анонсировали на The Game Awards, среди игр есть Brawl Stars. Премьера летом 2027 года.",
+        "source": "Pocket Gamer",
+        "url": "https://www.pocketgamer.com/brawl-stars/secret-level-season-two/"
+      }
+    ]
+  }
 }
