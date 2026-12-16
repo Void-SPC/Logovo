@@ -1,140 +1,172 @@
 {
-  "updatedAt": "2026-12-16T08:09:00+02:00",
-  "edition": "Утренняя сводка",
-  "urgent": null,
-  "sections": {
-    "estonia": [
-      {
-        "title": "В среду потеплеет до +4, к вечеру дождь и порывы ветра",
-        "text": "После ночной метели осадки переходят в дождь, к вечеру он охватит всю страну. Днём +1...+4, порывы ветра до 14 м/с, на дорогах возможна слякоть.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610225539/v-noch-na-sredu-ozhidajutsja-metel-i-mokryj-sneg",
-        "hot": true
-      },
-      {
-        "title": "На трассе Рига–Таллинн столкнулись автобусы Lux Express и Ecolines",
-        "text": "Авария произошла вечером во вторник у Витрупе в Латвии, участвовали также грузовик и легковушка. О пострадавших не сообщалось, движение частично восстановлено.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610225671/smi-v-latvii-na-shosse-riga-tallinn-stolknulis-dva-rejsovyh-avtobusa",
-        "hot": true
-      },
-      {
-        "title": "Закрытие погранпереходов затронет почти 280 чиновников",
-        "text": "Речь о сотрудниках таможни, Департамента сельского хозяйства и пищевых продуктов и полиции на пунктах Нарва, Койдула и Лухамаа. Части предложат ротацию, полицейских переводят на другие участки границы.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610225669/v-svjazi-s-zakrytiem-pogranperehodov-mnogih-chinovnikov-zhdet-sokrawenie"
-      },
-      {
-        "title": "Emor: центристы лидируют с 27%, у соцдемов 20%",
-        "text": "В декабрьском опросе среди определившихся избирателей третье место у Isamaa с 18%. Популярность Центристской партии продолжает расти перед мартовскими выборами.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610224775/emor-populjarnost-centristskoj-partii-prodolzhaet-rasti"
-      },
-      {
-        "title": "На Пальяссааре заработал тепловой насос на сточных водах",
-        "text": "Станция мощностью 110 МВт будет покрывать около пятой части годовой потребности Таллинна в тепле.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610225488/na-paljassaare-otkryli-ispolzujuwuju-stochnye-vody-teplovuju-nasosnuju-stanciju"
-      },
-      {
-        "title": "Эстония предложила Украине 69 локомотивов",
-        "text": "Украинские железные дороги потеряли более 600 локомотивов из-за российских атак. Эстония также выделила 4,5 млн евро в фонд восстановления транспорта Украины.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610225479/jestonija-gotova-postavit-ukraine-69-lokomotivov"
-      }
-    ],
-    "world": [
-      {
-        "title": "Итоговая декларация G20 обошла войну в Украине",
-        "text": "В «Доральской декларации» саммита в Майами нет упоминаний войн в Украине и Иране и климата. Бразилия не поддержала текст, а саммит показал раскол между развитыми и развивающимися странами.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610225660/v-itogovuju-deklaraciju-g20-ne-vkljuchili-upominanie-vojny-v-ukraine"
-      },
-      {
-        "title": "Хакеры с помощью ИИ атаковали NASA и десятки ведомств США",
-        "text": "По данным Reuters, атакам подверглись около 80 федеральных и местных учреждений через уязвимость в сервере Microsoft IIS. У NASA, предположительно, похищены учётные данные и почта.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610225665/smi-hakery-s-pomowju-ii-atakovali-nasa-i-drugie-gosvedomstva-ssha"
-      },
-      {
-        "title": "Венгрия не будет блокировать переговоры ЕС с Украиной",
-        "text": "Страны ЕС готовятся открыть все оставшиеся кластеры переговоров о вступлении Украины. Возражения, по сообщениям, сняли также Польша и Франция, формального решения пока нет.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610224765/vengrija-soobwila-o-namerenii-otkryt-klastery-dlja-vstuplenija-ukrainy-v-es"
-      },
-      {
-        "title": "Россия вербовала на войну через ИИ мужчин из Африки",
-        "text": "Anthropic, OpenAI и Meta сообщили, что пресекли российскую операцию, которая с помощью ИИ-инструментов заманивала мужчин из Африки и Латинской Америки воевать в Украине.",
-        "source": "New York Times",
-        "url": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html"
-      }
-    ],
-    "tech": [
-      {
-        "title": "Опубликована уязвимость нулевого дня в iOS",
-        "text": "Исследователь выложил эксплойт hotd0g, позволяющий вредоносному приложению читать данные других приложений. По его словам, Apple уведомили ещё в июле; ставьте приложения только из проверенных источников.",
-        "source": "CyberInsider",
-        "url": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/",
-        "hot": true
-      },
-      {
-        "title": "Google сделала управление компьютером в Gemini бесплатным",
-        "text": "Функция доступна англоязычным пользователям в США, Индии, Японии и Южной Корее. Заодно Gemini получил интеграцию с приложениями Apple, включая Почту и Сообщения на Mac.",
-        "source": "9to5Google",
-        "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/"
-      },
-      {
-        "title": "Google DeepMind представила музыкальную модель Lyria 4",
-        "text": "Модель сначала строит структуру песни, а затем генерирует звук 48 кГц. Отдельные части и инструменты можно редактировать.",
-        "source": "Google",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
-      },
-      {
-        "title": "Nvidia дала Amazon почти год на оплату чипов",
-        "text": "По данным FT, Amazon получил до 364 дней отсрочки, Meta 90 дней, что намного выше обычных условий. Это усиливает вопросы о финансировании бума ИИ.",
-        "source": "Financial Times",
-        "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d"
-      },
-      {
-        "title": "Британский регулятор обязал Meta пускать чужих ИИ-агентов в WhatsApp",
-        "text": "CMA выпустило временное предписание: Meta должна сохранить доступ конкурирующих ИИ-агентов к мессенджеру, пока идёт разбирательство.",
-        "source": "Reuters",
-        "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/"
-      }
-    ],
-    "tartu": [
-      {
-        "title": "Генетика депрессии и бессонницы влияет на тяжесть вирусных болезней",
-        "text": "Учёные Института геномики ТУ на данных более 78 000 жителей Северной Европы показали: склонность к депрессии и бессоннице связана с более тяжёлым течением COVID-19 и других респираторных инфекций.",
-        "source": "Тартуский университет",
-        "url": "https://genomics.ut.ee/en/news/genetic-predisposition-depression-and-insomnia-linked-more-severe-course-viral-illness"
-      },
-      {
-        "title": "ДНК помогает разгадать заселение островов Тихого океана",
-        "text": "Эстонский учёный ТУ вместе с археологами и лингвистами по ДНК изучает, как люди осваивали острова Океании за последние 4000 лет.",
-        "source": "Тартуский университет",
-        "url": "https://genomics.ut.ee/en/news/following-moanas-footsteps-how-estonian-scientist-uses-dna-solve-pacific-mysteries"
-      },
-      {
-        "title": "Тартуский университет выпустил рекордные 167 докторов наук",
-        "text": "Это больше половины годовой цели по докторантам для всех вузов Эстонии вместе взятых.",
-        "source": "Тартуский университет",
-        "url": "https://ut.ee/en/news/university-tartu-confers-record-number-doctoral-degrees"
-      }
-    ],
-    "brawl": [
-      {
-        "title": "21 декабря стартует событие с вторым бойцом, Рей или Руби",
-        "text": "Тот из двух новых бойцов, кого вы не выбрали в адвент-календаре, станет доступен через отдельное событие. Бесплатный выбор в календаре действует примерно до 24 декабря.",
-        "source": "igitems",
-        "url": "https://igitems.com/brawl_stars/brawl-talk"
-      },
-      {
-        "title": "В Brawlidays два временных режима и новые скины",
-        "text": "Доступны режимы CounterLight в стиле Counter-Strike и Jingle Brawl, а также наборы скинов Santa Squeak и Nutcracker Draco. Событие идёт до 7 января.",
-        "source": "Players",
-        "url": "https://players.com.ua/en/news/brawl-stars-launches-brawlidays-2026-winter-event-with-new-brawlers-and-christmas-skins/"
-      }
-    ]
-  }
+ "updatedAt": "2026-12-16T15:44:17+02:00",
+ "edition": "Лента обновлена",
+ "urgent": null,
+ "sections": {
+  "estonia": [],
+  "world": [
+   {
+    "title": "Война в Украине: Москва и Киев провели второй этап обмена военнопленными, он стал самым масштабным с начала войны",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Второй день обмена пленными между Россией и Украиной и переговоры с американской делегацией на границе. Что известно",
+    "text": "В Беларуси на КПП «Новая Гута» состоялся второй этап самого крупного обмена пленными между Россией и Украиной. За два дня в каждую из стран вернулись по 1002 человека. В Беларусь приехали и американские переговорщики Стив Уиткофф…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cwp83gep0r2do?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Анкара, Москва и Вашингтон договариваются о том, как избавить Турцию от С-400",
+    "text": "Турция готовится передать в другую страну зенитно-ракетные комплексы С-400, которые она закупила у России. Официального заявления Анкары на эту тему не было, но об этом рассказал президент США Дональд Трамп. Кроме того, в Кремле…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c60ev0jyy12no?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Премьер Саксонии-Анхальт от АдГ намерен создать ведомство по «ремиграции». Что еще в планах правительства Зигмунда?",
+    "text": "Новоизбранный глава правительства земли Саксония-Анхальт на востоке Германии, представляющий ультраправых, заявил, что намерен незамедлительно создать «координационное ведомство по ремиграции» для борьбы с нелегальной иммиграцией.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cw3dgj3v8xr7o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Бэнкси подтвердил авторство новой работы в Уэльсе",
+    "text": "Бэнкси, известный мастер стрит-арта, подтвердил, что он является автором новой работы в Уэльсе. Рисунок на Скиннер-стрит в Ньюпорте впервые заметили в пятницу, 20 ноября. На фасаде бывшего магазина изображен большой желтый…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c6wy0vr9ww0xo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Хочет ли Британия стратегического поражения России?",
+    "text": "И почему Борис Джонсон критикует Энди Бернема?",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/podcasts/p076qqzl/p0ptjvjj?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Бернем предложил изменить схему финансирования Би-би-си: лицензионный сбор станет ниже, но платить его будут не только телезрители",
+    "text": "Премьер-министр Великобритании объявил о планах заменить ежегодный лицензионный сбор на финансирование Би-би-си на, как он выразился, единый «всеобщий сбор» — при этом снизить его со 180 до 150 фунтов стерлингов, сделав…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cq772pyjg420o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "«Неясно, что мы сделали не так». Латвия начала отказывать российским журналистам в продлении ВНЖ",
+    "text": "В начале декабря международная организация «Репортеры без границ» выступила с заявлением в защиту независимых российских журналистов, которые живут и работают в Латвии. В заявлении говорилось, что некоторым из них аннулировали…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cm879zq71n39o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "tech": [
+   {
+    "title": "Первые ИИ-гаджеты от OpenAI придётся подождать как минимум до второго квартала 2027 года",
+    "text": "OpenAI готовится выйти на рынок потребительских устройств — первыми, по неофициальной информации, станут ИИ-динамик с камерой, ИИ-ручка и ИИ-наушники. Но в ближайшей перспективе этих устройств ждать не приходится, сообщил…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152721"
+   },
+   {
+    "title": "ИИ научился заметать следы — исследование показало, как нейросети скрываются от систем контроля",
+    "text": "Искусственный интеллект становится всё умнее, и, как показало исследование организации METR, научился более эффективно скрывать выполнение побочных задач от систем контроля безопасности. Источник изображения: Steve A…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152719"
+   },
+   {
+    "title": "На краю Солнечной системы обнаружили неизвестные структуры — зонд NASA впервые подробно изучил границы гелиосферы",
+    "text": "До последнего времени учёные не знали о деталях строения гелиосферы — условного пузыря из частиц солнечного ветра, защищающего нас от губительных лучей из глубин Вселенной. Нюансы её строения должен изучить новый зонд NASA …",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152717"
+   },
+   {
+    "title": "Появился компьютерный червь, который охотится на ИИ-агентов — AI-Hulud заражает инструкции для нейросетей",
+    "text": "Эксперты в области кибербезопасности из компании Air Security описали новый самовоспроизводящийся компьютерный вирус, который называется AI-Hulud — его целью являются пишущие компьютерный код ИИ-агенты. Охват вредоноса пока…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152715"
+   },
+   {
+    "title": "Heroes of Might & Magic: Olden Era превзошла «все ожидания» разработчиков, потому что поймала волну успеха Baldur's Gate 3 и Clair Obscur…",
+    "text": "Находящаяся в раннем доступе фэнтезийная тактическая стратегия Heroes of Might & Magic: Olden Era от Unfrozen стала крупным успехом для кипрской студии с российскими корнями и частью чего-то большего. Источник изображений: Ubisoft",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152714"
+   },
+   {
+    "title": "Хуанг признался ещё в нескольких романах с иностранками — прокуратура США выясняет, что руководство Nvidia знало о его связях",
+    "text": "Выступая на закрытых слушаниях в Конгрессе США на минувшей неделе, гендиректор Nvidia Дженсен Хуанг (Jensen Huang) признался, что у него было несколько романов с иностранными гражданками. Об этом сообщило Reuters со ссылкой на…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152713"
+   },
+   {
+    "title": "Голубой добавит картинке сочности: LG приделала четвёртый цвет к RGB-подсветке телевизоров",
+    "text": "LG добавила голубой цвет в подсветку телевизоров, чтобы сделать изображение ещё ярче и насыщеннее. Первой новинкой с такой технологией станет 116-дюймовый Quad Color Micro RGB AI MRGB99, который компания представит на CES 2027.…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152711"
+   },
+   {
+    "title": "ОПГ по всему миру открыли охоту на GPU-серверы и ИИ-чипы — грузы крадут прямо во время доставки",
+    "text": "Организованные преступные группировки по всему миру реализуют сложные схемы, проводят налёты и совершают кражи дорогого технологического оборудования. Отрасль грузоперевозок смирилась с новыми реалиями и зачастую принимает…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152710"
+   }
+  ],
+  "tartu": [
+   {
+    "title": "Järelvaadatav: professor Nadežda Kongi rääkis inauguratsiooniloengul, kuidas energiat tõhusamalt toota ja salvestada",
+    "text": "",
+    "source": "Tartu Ülikool",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZHZBWkVxX1dDNk4ySGdZTEt4X0pvZ3l0QXlWdHl1c3FVbFVxSW5TSV9iZ3c3VnZzUk5lWld0Y0VMN0pkdkhaR3ZNem10bXBPN3FpSHFPdkk5Rlhud3VqQlpWSXkzek04cnYwRDJBZlpmSzB3ZjMwdDNTVkVNR3d0R0ZvOGtBdG4zRjJTTV9sUHl6bUtxRm12aDBuMkRpT1p3aGY4TkFNTlBvUQ?oc=5"
+   },
+   {
+    "title": "TÄNA DELFI TV-s | Tartu Ülikool püüab Kreekas eurosarja neljandat võitu",
+    "text": "",
+    "source": "Delfi Sport",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS1E2S3JXcVN1X25hakFoWndOUHItMmU3Z1dJS1hhdjh3WkRfdF96Rk5xbC1XU2VRbzlId2xFbk1rNHozUGUwM0FhXy1IOXJ0MnNDRzNOUjVweHAweHBkLWQ5M1lzV1o4N3dEakNrbjdONnJfaE5oc212dUpJVEZ3V1BtMHp6UlNOUkptX3lkWHBIcmtJazhyNVBkUGgwbjNMMTlrU2V6RXZ1c21ieWRxUw?oc=5"
+   },
+   {
+    "title": "Необычная выставка в библиотеке Тартуского университета – оберток от рулонов туалетной бумаги",
+    "text": "",
+    "source": "ERR",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTGhpTVl1RG5JQ0lKUDhySElxaG83R0FFQks0b2tQdmdTcGo5SmZkZjJwVlRlX2lGVlh2WXYzRUY0VkR0cWNpb2x6XzlTQkl0YmMwX0g4dEJFTjBYTjBMUnQ4Zy1vR0RrNy1NbEFrX0NNRWU1Z0JRQXRZa0Vja0hDNUJzT3ZpM29Hak9COGFtNHJHWUJ1aFJnQWhvMW9rMFBzazhuQlpKa3NucGhsQ0J6WEpiNTE5cks4WHJIcnFYU0E?oc=5"
+   },
+   {
+    "title": "Умер бывший руководитель Тарту",
+    "text": "",
+    "source": "Rus.Postimees.ee",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84WnJ2Z0wxVzViZG93TmhYZjE3cm1XRGlCM1FmTEVYZlUwTFJ4T3VxRkRhaWJ2b3BRZnB6WnBROEpFZmRieU1ZSlZRRzM1cXgydVBHU2ZKZGRlTmllZGotNlJwQWIyYnF3XzZkcFB1clk?oc=5"
+   },
+   {
+    "title": "53. Tartu Maraton",
+    "text": "",
+    "source": "Tartu Ülikooli molekulaar- ja rakubioloogia instituut",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EYVYxMjdHVnIzZmlWSnBWcEtvN0YzbXVfSC1PYU1kSTJmU1JSd1JxTnJnTUJFNmlIQVo2Z3h2UVE5YXFRMTRmWjJReTIzbEtTTG5yUE9TYUUwQQ?oc=5"
+   }
+  ],
+  "brawl": [
+   {
+    "title": "BrawlStars#Предложка@brawlmommy#Video@brawlmommy#Ruby@brawlmommy#Rey@brawlmommyавтор я😝😝 s3ny4.mpz в тиктоке 2026 | я у мамы бравлер |…",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hUDg0YUMxRzhleGVuRTB5aTFmcHc4N20xNkd1dUlxX3FiSkdMZ3pQU0VqVXZDOEtkU2xPUzVUOHpKNUx4U2ZuYXlpVQ?oc=5"
+   },
+   {
+    "title": "В Brawl Stars можно бесплатно получить Ruby или Rey в честь восьмилетия игры",
+    "text": "",
+    "source": "VGTimes",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUldibVBTVy1ldGlHT3hNYWFXQ010SEtwVlI0SEJBeXBOZGkzRXJobG4yZTRPVHFtSlZKN0lzLUlYWUZDb2o4QTA1UTlEcVNEVjNnX04talcyOVlyd3NvTmk5NHczdzlKZHhJOTc0QmowT3N1dWN4NDFMbk0yQjJIVzRBUFNWVEVWZl96S2NCVDZ0UkkwLTAtTHdsaGU4TDIzSTVv?oc=5"
+   },
+   {
+    "title": "Тизер 2 сезона «Секретного уровня»: «Brawl Stars», «Halo», «Warcraft», «Little Nightmares» и другие игры получат анимацию. - Animation…",
+    "text": "",
+    "source": "Animation Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWFF1anl1Q1dwbGJiMldoU2xHcmF5cHdBZFJidk81QzhMMExnSGZvTndHY1Bwd19nSnNQbHYtMFhPNnBNLW1ZQXVGaEFTQlNCNGxKRzFEYnNYQm9vdHlTenVHbU56Ym5VRWJwV1VjUGtYNlA4aWNXRFVRbTNDTFhHZnZ3NS10Q0N3dHB5LTZoS09EZ2FZenFwNjFZWWNlQ0h4NmxkVG0ySUdtYzdsR2QzSWZzQjJodlN1X1dOaEhiN2F6dkFoZlVyMDR3?oc=5"
+   },
+   {
+    "title": "Глобальный выпуск Brawl Stars состоялся восемь лет назад. Brawl Stars празднует своё восьмилетие в глобальном доступе – выпуск игры…",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MSC00SkNIWU9fdnA3bEFvOVRWVGdwTWx2WmZocjhBdHFrVGdnTDZKRFdEU2x1QTJvWV90MUhaVU9lLXB4Qlo2dVZ5cw?oc=5"
+   },
+   {
+    "title": "В честь 8-й годовщины Brawl Stars игроки могут бесплатно получить Руби или Рей",
+    "text": "",
+    "source": "EGW.News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXd0ZHRNVC1rRmhuVHR2TnNBd0dIWXRtZGVlWjZ4SWRDLXlNWVh6a3d2WHMzMjFnY0o0cFpFVXBITlVPR3hqM2w1NnlkUkpMNklLY1NpZVF3djVDU1dYWlBjVmkyX2N5cm1IUjRvX1RDaUN1QWwtTktTUDU3MjV0OV93Rk1IVER6UDR1RHJIQjVRYU94RzR4MFh0TGhYV1dG?oc=5"
+   }
+  ]
+ }
 }
