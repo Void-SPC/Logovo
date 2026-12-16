@@ -1,151 +1,220 @@
 {
- "updatedAt": "2026-12-16T19:57:10+02:00",
- "edition": "Вечерняя сводка",
+ "updatedAt": "2026-12-17T00:10:10+02:00",
+ "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
   "estonia": [
    {
-    "title": "Минимальная зарплата учителей вырастет до 2130 евро",
-    "text": "В государственных школах Эстонии повышают минимальную ставку учителя до 2130 евро в месяц.",
+    "title": "В четверг облачно и дождливо, +3..+7",
+    "text": "В четверг днем сохранится облачная погода, пройдут дожди.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610225785/v-gosudarstvennyh-shkolah-jestonii-minimalnuju-zarplatu-uchitelej-povysjat-do-2130-evro",
-    "hot": true
+    "url": "https://rus.err.ee/1610226298/v-chetverg-oblachno-i-dozhdlivo-3-7"
    },
    {
-    "title": "С марта полиция откажется от мобильных камер скорости",
-    "text": "Полиция прекратит использовать передвижные камеры контроля скорости начиная с марта.",
+    "title": "Житель Тартумаа превратил свой участок в рождественскую сказку",
+    "text": "С наступлением декабря одни только начинают готовиться к Рождеству, а другие уже завершают создавать праздничную атмосферу. Житель Тартумаа много лет украшает свой участок и превращает его в зимнюю сказку, радуя не только себя…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610225725/policija-s-marta-prekratit-ispolzovat-mobilnye-kamery-kontrolja-skorosti",
-    "hot": true
+    "url": "https://rus.err.ee/1610226502/zhitel-tartumaa-prevratil-svoj-uchastok-v-rozhdestvenskuju-skazku"
    },
    {
-    "title": "В Эстонии растут грипп, covid-19 и РСВ",
-    "text": "Заболеваемость респираторными инфекциями в стране увеличивается.",
+    "title": "В Нарве обсудят бюджет на следующий год: на инвестиции планируют направить свыше 36 млн евро",
+    "text": "В четверг Нарвское городское собрание приступит к рассмотрению бюджета на следующий год. Его объем - более 135 миллионов евро, что на 1,6 процента больше бюджета нынешнего года. По словам мэра, экономические последствия закрытия…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610226025/v-jestonii-rastet-rasprostranenie-grippa-covid-19-i-rsv"
+    "url": "https://rus.err.ee/1610226424/v-narve-obsudjat-bjudzhet-na-sledujuwij-god-na-investicii-planirujut-napravit-svyshe-36-mln-evro"
    },
    {
-    "title": "Продолжаются испытания системы оповещения EE-ALARM",
-    "text": "Спасательный департамент продолжает технические тесты мгновенных оповещений на телефоны.",
+    "title": "Новая многофункциональная арена обойдется примерно в 150-200 млн евро",
+    "text": "Эстонский олимпийский комитет намерен построить многофункциональную арену в Таллинне. Решение было принято после анализа потенциальных мест в Таллинне, Тарту и Пярну. Государство обещает свою помощь в реализации проекта, однако…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610225890/spasatelnyj-departament-prodolzhajutsja-tehnicheskie-ispytanija-mgnovennogo-opovewenija-ee-alarm"
+    "url": "https://rus.err.ee/1610226415/novaja-mnogofunkcionalnaja-arena-obojdetsja-primerno-v-150-200-mln-evro"
    },
    {
-    "title": "Рийгикогу принял поправки к закону об ERR",
-    "text": "Финансирование общественного вещателя должно стать более стабильным и предсказуемым.",
+    "title": "Глава таможенного пункта Лухамаа: мы можем трудоустроить около 80% сотрудников",
+    "text": "Закрытие пограничных пунктов в Нарве, Койдула и Лухамаа оставило без работы почти 280 человек - сотрудников таможни и других ведомств. Части из них предстоит сокращение, остальным пытаются найти новые места, но они могут…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610226229/rijgikogu-prinjal-popravki-k-zakonu-ob-err-finansirovanie-vewatelja-stanet-bolee-stabilnym"
+    "url": "https://rus.err.ee/1610226388/glava-tamozhennogo-punkta-luhamaa-my-mozhem-trudoustroit-okolo-80-sotrudnikov"
    },
    {
-    "title": "В Ида-Вирумаа при взрыве погиб человек",
-    "text": "Обстоятельства взрыва выясняются.",
+    "title": "\"Актуальная камера\" 16.12.2026 (20:00)",
+    "text": "",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610226236/v-ida-virumaa-pri-vzryve-pogib-chelovek"
+    "url": "https://rus.err.ee/1610226526/aktualnaja-kamera-16-12-2026-20-00"
+   },
+   {
+    "title": "Нина Петрыкина защитила титул чемпионки Эстонии по фигурному катанию",
+    "text": "В среду, 16 декабря, в таллиннском ледовом холле \"Тондираба\" на чемпионате Эстонии по фигурному катанию золото в женских соревнованиях завоевала Нина Петрыкина, защитившая чемпионский титул.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610226565/nina-petrykina-zawitila-titul-chempionki-jestonii-po-figurnomu-kataniju"
+   },
+   {
+    "title": "Кубок Европы ФИБА: клубы из Пярну и Тарту потерпели поражения",
+    "text": "В среду, 16 декабря, баскетболисты команды \"Пярну\" потерпели домашнее поражение от словацкого клуба \"Нитра Блю Уингз\" со счетом 64:76 (20:30, 5:15, 24:18, 15:13) в матче группового этапа Кубка Европы ФИБА. Проиграл и \"Тартуский…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610226559/kubok-evropy-fiba-kluby-iz-pjarnu-i-tartu-poterpeli-porazhenija"
    }
   ],
   "world": [
    {
-    "title": "Ракетный удар по Киеву: семь погибших, 20 раненых",
-    "text": "Россия ударила по Киеву баллистическими ракетами, среди раненых дети, повреждена теплосеть. Зеленский заявил, что Москва мешает мирным усилиям.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610225719/1757-j-den-vojny-v-kieve-semero-pogibli-20-postradali-posle-ataki-ballisticheskimi-raketamii"
-   },
-   {
-    "title": "Завершился крупнейший за войну обмен пленными",
-    "text": "За два дня в Беларуси Россия и Украина вернули домой по 1002 человека. На обмене присутствовали американские переговорщики.",
+    "title": "Война в Украине: Зеленский прибыл на саммит ЕС в Брюсселе; удары по Харькову и Запорожью, есть жертвы",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
     "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cwp83gep0r2do"
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "Зеленский готов уйти, если это остановит войну",
-    "text": "Он пообещал не баллотироваться ради мира, но выборы возможны лишь после перемирия на 60–90 дней. Отдавать остаток Донбасса Киев не готов.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/europe/zelenskiy-says-he-is-ready-step-aside-if-russia-stops-war-2026-12-15/"
+    "title": "«Трамп затягивает войну в Украине». Что мировая пресса пишет об итогах саммита G20 с Путиным и Лавровым",
+    "text": "В официальной повестке саммита вопроса о войне в Украине не было, но видеовыступление российского лидера Путина, комментарии президента США Дональда Трампа и реакция ведущих европейских политиков заставили многие ведущие издания…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c6r7ggr8gzm9o?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "G20 приняла декларацию в Майами без Бразилии",
-    "text": "Итоговый документ саммита не упоминает войну в Украине, Китай подписал его после смягчения формулировок о торговле.",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
-   },
-   {
-    "title": "Разведки Европы: Россия усилит диверсии, но не войну с НАТО",
-    "text": "По оценкам спецслужб, Москва наращивает саботаж, кибератаки и дезинформацию в Европе, а в следующем году активность может вырасти.",
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/spies-across-europe-see-russia-wanting-chaos-without-wider-war"
-   },
-   {
-    "title": "Рига лишит пенсионеров с гражданством РФ и Беларуси льготы",
-    "text": "Бесплатный общественный транспорт для них в латвийской столице отменят.",
+    "title": "ЕС и Индия заключили историческое торговое соглашение",
+    "text": "Евросоюз и Индия официально заключили масштабный договор о свободной торговле.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610226277/riga-lishit-pensionerov-s-grazhdanstvom-rf-i-belarusi-besplatnogo-obwestvennogo-transporta"
+    "url": "https://rus.err.ee/1610226571/es-i-indija-zakljuchili-istoricheskoe-torgovoe-soglashenie"
+   },
+   {
+    "title": "Израильские военные ударили по объекту ООН в Сирии, есть погибшие",
+    "text": "Как минимум два миротворца Организации объединенных наций погибли и свыше десяти были ранены на юге Сирии в результате попадания снаряда выпущенного израильскими военными по объекту ООН, заявил генсек организации Антонио Гутерриш.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610226562/izrailskie-voennye-udarili-po-obektu-oon-v-sirii-est-pogibshie"
+   },
+   {
+    "title": "ЕП одобрил послабления в правилах обращения с упаковочными отходами для малого бизнеса",
+    "text": "Европарламент одобрил смягчение требований к обращению с упаковочными отходами для малого бизнеса.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610226292/ep-odobril-poslablenija-v-pravilah-obrawenija-s-upakovochnymi-othodami-dlja-malogo-biznesa"
+   },
+   {
+    "title": "Премьер Великобритании объявил о планах изменить систему финансирования BBC",
+    "text": "Премьер-министр Великобритании Энди Бернем объявил о планах изменить систему финансирования общественного вещателя BBC.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610226286/premer-velikobritanii-objavil-o-planah-izmenit-sistemu-finansirovanija-bbc"
+   },
+   {
+    "title": "Макрон и Зеленский обсудили итоги саммита G20",
+    "text": "Президент Франции Эммануэль Макрон принял в Париже президента Украины Владимира Зеленского для обсуждения итогов саммита \"Большой двадцатки\", возможного рождественского перемирия и запуска европейского проекта по развитию…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610226304/makron-i-zelenskij-obsudili-itogi-sammita-g20"
+   },
+   {
+    "title": "Власти Британии хотят изменить схему финансирования Би-би-си: лицензия станет дешевле, но платить будут все",
+    "text": "Премьер-министр Великобритании объявил о планах заменить ежегодный лицензионный сбор на финансирование Би-би-си на, как он выразился, единый «всеобщий сбор» — при этом снизить его со 180 до 150 фунтов стерлингов, сделав…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cq772pyjg420o?at_medium=RSS&at_campaign=rss"
    }
   ],
   "tech": [
    {
-    "title": "Штаты США подали в суд на OpenAI, Anthropic, Google и Meta",
-    "text": "Генпрокуроры ряда штатов пытаются остановить выпуск новых мощных ИИ-моделей; среди ответчиков также SpaceX, Alibaba и DeepSeek.",
-    "source": "NYT",
-    "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+    "title": "Сапожник без сапог: специалисты по кибербезопасности Trend Micro защитили от NemesIIS 50 тыс. ресурсов, но не самих себя",
+    "text": "Авторитетная в сфере кибербезопасности компания Trend Micro сама оказалась жертвой атаки, сообщает The Register. Злоумышленники достигли своей цели, воспользовавшись уязвимостью NemesIIS — критической брешью в веб-сервере…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152745"
    },
    {
-    "title": "Саудовский PIF объединит EA и Savvy Games",
-    "text": "Появится игровой гигант Savvy Entertainment, его возглавит глава EA Эндрю Уилсон.",
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-s-pif-to-unite-ea-and-savvy-to-create-video-game-giant"
+    "title": "Новая статья: Обзор маршрутизатора ROG Rapture GT-BN98: как, уже Wi-Fi 8?",
+    "text": "Не успели мы освоить Wi-Fi 7, а на подходе восьмая версия. Перед нами один из первых маршрутизаторов нового стандарта — и настоящий четырехдиапазонный монстр со скоростной формулой BN25000, двумя портами 10GbE и четырьмя 2.5GbE",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152551"
    },
    {
-    "title": "Nvidia потеряла около 2,9 трлн долларов капитализации",
-    "text": "Столько компания подешевела с пика в начале октября.",
-    "source": "FT",
-    "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867"
+    "title": "Боты захватывают интернет — в 2026 году они впервые обогнали людей по числу запросов",
+    "text": "Согласно ежегодному обзору Cloudflare, в 2026 году боты впервые создали в интернете больше запросов, чем люди: на каждые три действия программного агента только два были человеческие. За весь год интернет-трафик ботов почти…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152744"
    },
    {
-    "title": "Anthropic ведёт переговоры о кредите на ~17 млрд долларов",
-    "text": "Деньги пойдут на покупку чипов Nvidia в рамках их большого партнёрства, пишут источники Bloomberg.",
-    "source": "Techmeme",
-    "url": "https://www.techmeme.com/261216/p53"
+    "title": "SSD Micron могут внезапно замедлиться в 500 раз после 7,5 лет работы — и дело не в памяти",
+    "text": "Владельцы корпоративных твердотельных накопителей Micron четырех серий могут столкнуться с резким падением производительности после 65 535 часов работы. Причиной оказалась ошибка микропрограммы, из-за которой скорость передачи…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152743"
    },
    {
-    "title": "Databricks привлекла 4 млрд долларов при оценке 236 млрд",
-    "text": "Годовая выручка компании превысила 8 млрд долларов.",
-    "source": "WSJ",
-    "url": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1"
+    "title": "Роботы-курьеры бывшей Yandex впервые захватили целый город в США",
+    "text": "Американский стартап Avride, принадлежащий голландской компании Nebius Group (бывшей Yandex N.V.), запустил доставку роботами по всей территории города Джерси-Сити (штат Нью-Джерси). Это первый случай в США, когда автономные…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152742"
    },
    {
-    "title": "ИИ-агенты дают уже 76% корпоративного трафика OpenAI",
-    "text": "В ноябре на агентные инструменты пришлось 76% выходных токенов бизнес-клиентов против 38% в мае.",
-    "source": "OpenAI",
-    "url": "https://www.techmeme.com/261216/p18"
+    "title": "Полиция Калифорнии перехватила грузовик с украденными чипами Nvidia на более чем $200 млн",
+    "text": "Полиция Южной Калифорнии обнаружила украденные чипы Nvidia стоимостью более $200 млн и задержала двух мужчин, подозреваемых в причастности к масштабной краже. Расследование началось после угона грузовика с полуприцепом, а…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152741"
+   },
+   {
+    "title": "Apple поможет Micron наладить выпуск передовой памяти в США — но сделка на $8,5 млрд дефицит не остановит",
+    "text": "Передовая память для будущих устройств Apple будет производиться в США — по крайней мере, таков план компании и Micron. Американский производитель вложит более $1 млрд в расширение своего завода в Вирджинии, чтобы наладить выпуск…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152738"
+   },
+   {
+    "title": "Фотографы добились своего: Adobe дала пользователям Photoshop кнопку «Выключить генеративный ИИ»",
+    "text": "Adobe предоставила пользователям Photoshop и Lightroom возможность полностью отключать встроенные генеративные функции искусственного интеллекта. Нововведение появилось после жалоб фотографов и представителей творческих…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152740"
    }
   ],
   "tartu": [
    {
-    "title": "Учёные ТУ нашли более 1000 генов, связанных с характером",
-    "text": "Исследование в Nature на данных до 1,1 млн человек, включая Эстонский биобанк, показало: гены объясняют лишь 5–9% различий в личности.",
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm"
+    "title": "TIPPHETKED | Tartu Ülikool Maks & Moorits sai eurosarjas kuuenda kaotuse",
+    "text": "",
+    "source": "Delfi Sport",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS1E2S3JXcVN1X25hakFoWndOUHItMmU3Z1dJS1hhdjh3WkRfdF96Rk5xbC1XU2VRbzlId2xFbk1rNHozUGUwM0FhXy1IOXJ0MnNDRzNOUjVweHAweHBkLWQ5M1lzV1o4N3dEakNrbjdONnJfaE5oc212dUpJVEZ3V1BtMHp6UlNOUkptX3lkWHBIcmtJazhyNVBkUGgwbjNMMTlrU2V6RXZ1c21ieWRxUw?oc=5"
+   },
+   {
+    "title": "Rae naiskond loovutas finaalis Tartule ühe geimi, aga kaitses karikat",
+    "text": "",
+    "source": "sport | ERR",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY3gydklsVklWSmJ3QmFiZDZYamd6VnJHZGZZUzhKU2xaUmFDZUtHa1Qzd2M3ZTNKdW1nb3BlZll3SFZXUk1yTFg1emhHaWlZRGduaFU2NTZoLWkzem4xbXBHc2pSUWRZS25MWjljNWpTVWZ4UjBKOW9Zakl2cWw3MUFYNkRaTHBWQkYxNEh4T2xaMk5CajNaemc4MjRCZzJjS3c?oc=5"
+   },
+   {
+    "title": "Tallinna Ülikool kaitses väikest karikat geimigi loovutamata",
+    "text": "",
+    "source": "sport | ERR",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnNzeFZZWFZja25PNXkxQk9lNV9jcmM1X0FIMGp3SHlSeUhDTnJINVYxUF9EWXNjaFNvZDNNUEZuTmZLOGx5TjdGd3FiM1ZJRkE5RGQybTlCb1A5UXU3ZlpMZFh5WFU4c1VqdG1jVWJRdDVsZGJHTlBmdHB0cV9idzF5M056bXo4OVVZeVRLMk9kZXFaZDBv?oc=5"
+   },
+   {
+    "title": "Järelvaadatav: professor Nadežda Kongi rääkis inauguratsiooniloengul, kuidas energiat tõhusamalt toota ja salvestada",
+    "text": "",
+    "source": "Tartu Ülikool",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZHZBWkVxX1dDNk4ySGdZTEt4X0pvZ3l0QXlWdHl1c3FVbFVxSW5TSV9iZ3c3VnZzUk5lWld0Y0VMN0pkdkhaR3ZNem10bXBPN3FpSHFPdkk5Rlhud3VqQlpWSXkzek04cnYwRDJBZlpmSzB3ZjMwdDNTVkVNR3d0R0ZvOGtBdG4zRjJTTV9sUHl6bUtxRm12aDBuMkRpT1p3aGY4TkFNTlBvUQ?oc=5"
+   },
+   {
+    "title": "Teadlased lõid maailma kõige pisema kuuse",
+    "text": "Samal ajal, kui Tallinn ja Tartu võistlevad selles, kumma linnaväljakule kerkib kõrgem jõulupuu, lõid teadlased maailma kõige pisema kuuse. Vaid 56 aatomist koosnev puuke on inimese juuksekarvast 50 000 korda peenem ja vilgub…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610225779/teadlased-loid-maailma-koige-pisema-kuuse"
    }
   ],
   "brawl": [
    {
-    "title": "Сегодня последний день забрать Rey или Ruby бесплатно",
-    "text": "В адвент-календаре Brawlidays одного из новых мифических бойцов можно выбрать бесплатно до 16 декабря.",
-    "source": "EGW",
-    "url": "https://egw.news/gaming/news/38930/brawl-stars-kicks-off-brawlidays-2026-with-new-bra-aYmJ3HDHy",
-    "hot": true
+    "title": "BrawlStars#Предложка@brawlmommy#Video@brawlmommy#Ruby@brawlmommy#Rey@brawlmommyавтор я😝😝 s3ny4.mpz в тиктоке 2026 | я у мамы бравлер |…",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hUDg0YUMxRzhleGVuRTB5aTFmcHc4N20xNkd1dUlxX3FiSkdMZ3pQU0VqVXZDOEtkU2xPUzVUOHpKNUx4U2ZuYXlpVQ?oc=5"
    },
    {
-    "title": "Техперерыв 16 декабря: после него обещаны правки баланса",
-    "text": "Supercell провела внеплановое обслуживание серверов, новых материалов не ждут, но анонсированы изменения баланса и исправления.",
-    "source": "Sportsdunia",
-    "url": "https://www.sportsdunia.com/gaming/brawl-stars-maintenance-break-today-16-december-2026"
+    "title": "NAVI расстались с составом по Brawl Stars",
+    "text": "",
+    "source": "Natus Vincere",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YY3kwdmhtSnFYa29RVkdxQmRpeXk3Zi1VOEtFQ0xNdkw1Tk5XUlBNalNLblFJeGwzWk9wNTlEVk1ySXZERnNIRWZ5UVJPR3h3Rm5oZElBdG1TWDY5SjJrTEpBM1gzdw?oc=5"
    },
    {
-    "title": "Сезон Brawlidays идёт до 7 января",
-    "text": "В сезоне праздничные режимы Jingle Brawls и Counterlight, шесть новогодних скинов, а 21 декабря стартует событие с выдачей второго бойца пары.",
-    "source": "Timesaver",
-    "url": "https://timesaver.gg/blog/brawl-stars-season-57-brawlidays"
+    "title": "Тизер 2 сезона «Секретного уровня»: «Brawl Stars», «Halo», «Warcraft», «Little Nightmares» и другие игры получат анимацию. - Animation…",
+    "text": "",
+    "source": "Animation Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWFF1anl1Q1dwbGJiMldoU2xHcmF5cHdBZFJidk81QzhMMExnSGZvTndHY1Bwd19nSnNQbHYtMFhPNnBNLW1ZQXVGaEFTQlNCNGxKRzFEYnNYQm9vdHlTenVHbU56Ym5VRWJwV1VjUGtYNlA4aWNXRFVRbTNDTFhHZnZ3NS10Q0N3dHB5LTZoS09EZ2FZenFwNjFZWWNlQ0h4NmxkVG0ySUdtYzdsR2QzSWZzQjJodlN1X1dOaEhiN2F6dkFoZlVyMDR3?oc=5"
+   },
+   {
+    "title": "Глобальный выпуск Brawl Stars состоялся восемь лет назад. Brawl Stars празднует своё восьмилетие в глобальном доступе – выпуск игры…",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MSC00SkNIWU9fdnA3bEFvOVRWVGdwTWx2WmZocjhBdHFrVGdnTDZKRFdEU2x1QTJvWV90MUhaVU9lLXB4Qlo2dVZ5cw?oc=5"
+   },
+   {
+    "title": "В честь 8-й годовщины Brawl Stars игроки могут бесплатно получить Руби или Рей",
+    "text": "",
+    "source": "EGW.News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXd0ZHRNVC1rRmhuVHR2TnNBd0dIWXRtZGVlWjZ4SWRDLXlNWVh6a3d2WHMzMjFnY0o0cFpFVXBITlVPR3hqM2w1NnlkUkpMNklLY1NpZVF3djVDU1dYWlBjVmkyX2N5cm1IUjRvX1RDaUN1QWwtTktTUDU3MjV0OV93Rk1IVER6UDR1RHJIQjVRYU94RzR4MFh0TGhYV1dG?oc=5"
    }
   ]
  }
