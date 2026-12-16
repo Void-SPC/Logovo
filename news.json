@@ -1,172 +1,221 @@
 {
-  "updatedAt": "2026-12-15T20:03:00+02:00",
-  "edition": "Вечерняя сводка",
-  "urgent": null,
-  "sections": {
-    "estonia": [
-      {
-        "title": "Сегодня последний день оплаты второй части автоналога",
-        "text": "15 декабря истекает срок второго платежа: его должны около 371 тысячи человек и 57 тысяч фирм, всего около 44 млн евро. Налоговый департамент просит входить только через emta.ee из-за фишинговых писем.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610224672/15-dekabrja-istekaet-srok-uplaty-vtoroj-chasti-avtonaloga",
-        "hot": true
-      },
-      {
-        "title": "Парковки на городской земле в Таллинне станут платными",
-        "text": "Стоянки, которые товарищества построили на земле города, начнут облагать платой по мере окончания договоров, сначала в Мустамяэ и Ласнамяэ. Для начала это около 5 евро за место в месяц.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610223641/oborudovannye-na-gorodskoj-zemle-parkovki-v-tallinne-stanut-platnymi",
-        "hot": true
-      },
-      {
-        "title": "Вооглайд оспаривает закрытие границы с Россией",
-        "text": "С 1 декабря все автомобильные погранпереходы с РФ закрыты, через полгода правительство пересмотрит решение. Депутат Варро Вооглайд просит канцлера права проверить, не нарушает ли это Конституцию.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610225434/varro-vooglajd-prosit-kanclera-prava-proverit-konstitucionnost-zakrytija-granicy-s-rf"
-      },
-      {
-        "title": "Viking Line запустит линию Мууга–Вуосаари",
-        "text": "С 27 января 2027 года паром Huckleberry Finn будет ходить между грузовыми портами Мууга в Таллинне и Вуосаари в Хельсинки.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610223877/viking-line-otkroet-novuju-liniju-mezhdu-tallinnom-i-helsinki"
-      },
-      {
-        "title": "Новогодняя ночь на площади Свободы: Getter Jaani, NOËP, Smilers",
-        "text": "Детский праздник пройдёт с 18:30 до 20:00, концерт начнётся в 22:00, в полночь выступят Smilers. Завершит вечер большой, но тихий фейерверк, вход свободный.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610225470/v-novogodnjuju-noch-na-plowadi-vabaduze-v-tallinne-vystupjat-getter-jaani-no-p-i-smilers"
-      },
-      {
-        "title": "В ледовом холле Хааберсти появится третий каток",
-        "text": "Новый каток 30 на 60 метров с трибуной на 200 мест откроют к осеннему сезону 2027 года. Проект стоит около 5 млн евро.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610225482/v-ledovom-holle-haabersti-k-oseni-2027-goda-pojavitsja-tretij-katok"
-      }
-    ],
-    "world": [
-      {
-        "title": "Россия и Украина обмениваются пленными: 1702 на 1702",
-        "text": "Обмен начался 15 декабря в Гомельской области, первый этап 500 на 500. ООН сообщает, что потери среди мирных жителей с июня по ноябрь стали самыми высокими с 2022 года.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610224576/1756-j-den-vojny-rossija-i-ukraina-provodjat-obmen-voennoplennymi-po-formule-1702-na-1702",
-        "hot": true
-      },
-      {
-        "title": "Россия резко нарастила военные рейсы в Калининград",
-        "text": "По данным ISW, с 9 по 12 декабря туда прилетели минимум 20 тяжёлых транспортников Ил-76 и Ан-124. Аналитики видят в этом давление на Запад или подготовку к возможному конфликту с НАТО.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610224658/rossija-rezko-uvelichila-chislo-rejsov-voenno-transportnyh-samoletov-v-kaliningrad",
-        "hot": true
-      },
-      {
-        "title": "G20 в Майами: споры об ИИ, торговле и Украине",
-        "text": "Лидеры разошлись в приоритетах, Путин выступил по видео и получил резкую критику европейцев. На полях саммита США и Индия подписали торговое соглашение.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610224633/sammit-g20-nachalsja-s-raznoglasij-po-voprosam-ii-torgovli-i-vojny-v-ukraine"
-      },
-      {
-        "title": "Британия обвинила ФСБ в кибератаке на энергетику",
-        "text": "Лондон почти уверен, что разрушительную атаку на энергосектор в июне провело подразделение ФСБ, хотя снабжение не пострадало. В Кремле обвинения отвергли.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610224189/britanija-podozrevaet-rossiju-v-kiberatake-na-jenergeticheskij-sektor-strany"
-      },
-      {
-        "title": "В Ормузском проливе поражён газовоз из Катара",
-        "text": "СПГ-танкер Al Kharsaah компании Nakilat задел неизвестный объект, экипаж не пострадал. Обстановка в проливе остаётся напряжённой, Иран сообщает о подрыве танкеров на минах.",
-        "source": "Anadolu",
-        "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
-      },
-      {
-        "title": "Албания хочет завершить переговоры с ЕС в 2027 году",
-        "text": "Тирана рассчитывает закрыть все главы переговоров о вступлении в Евросоюз уже в следующем году.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610225458/albanija-planiruet-v-sledujuwem-godu-zavershit-peregovory-o-vstuplenii-v-es"
-      }
-    ],
-    "tech": [
-      {
-        "title": "Google и New York Times заключили сделку по ИИ",
-        "text": "По многолетнему соглашению Google сможет обучать модели на текстах NYT и показывать краткие пересказы и цитаты в реальном времени.",
-        "source": "TheWrap",
-        "url": "https://www.techmeme.com/261215/p29"
-      },
-      {
-        "title": "Страны ЕС одобрили ассистент вождения Tesla",
-        "text": "Голосование стран-членов сняло регуляторное препятствие для запуска системы Assisted Driving в Европе. Предварительное разрешение ранее дал нидерландский регулятор.",
-        "source": "Bloomberg",
-        "url": "https://www.techmeme.com/261215/p18"
-      },
-      {
-        "title": "Франция оштрафовала Meta на 275 млн евро",
-        "text": "Регулятор счёл, что компания злоупотребляла доминирующим положением на рынке рекламы в соцсетях и навязывала рекламодателям несправедливые условия.",
-        "source": "Bloomberg",
-        "url": "https://www.techmeme.com/261215/p10"
-      },
-      {
-        "title": "OpenAI предлагает создать госагентство по безопасности ИИ",
-        "text": "Альтман и Брокман продвигают в Конгрессе и администрации США идею федерального регулятора и международного органа по ИИ.",
-        "source": "Axios",
-        "url": "https://www.techmeme.com/261215/p19"
-      },
-      {
-        "title": "Apple отгружает первые Mac mini, собранные в США",
-        "text": "Компьютеры с завода в Хьюстоне дойдут до американских покупателей на следующей неделе. Площадка, где также делают ИИ-серверы, выросла вдвое.",
-        "source": "CNBC",
-        "url": "https://www.techmeme.com/261215/p21"
-      },
-      {
-        "title": "Акции Nvidia упали до минимума с мая 2025 года",
-        "text": "Бумаги подешевели на 3,1% до 123,62 доллара, стерев весь рост после возвращения Дженсена Хуанга в ноябре.",
-        "source": "CNBC",
-        "url": "https://www.techmeme.com/261215/p17"
-      }
-    ],
-    "tartu": [
-      {
-        "title": "Профессор ТУ Надежда Конги прочла инаугурационную лекцию",
-        "text": "Специалист по электрокатализу рассказала, как катализаторы и электрохимия помогают сделать промышленность экологичнее. Ранее она занималась водородными технологиями и топливными элементами.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610223614/professor-nadezhda-kongi-vystupit-v-tartuskom-universitete-s-inauguracionnoj-lekciej"
-      },
-      {
-        "title": "Тартуский биоинформатик получил грант ERC",
-        "text": "Доцент Каур Аласоо пять лет будет с помощью ИИ изучать связь генов с риском болезней. Вместе с грантом Олле Ярва это почти 4,8 млн евро.",
-        "source": "Novaator",
-        "url": "https://novaator.err.ee/1610220502/eesti-teadlased-toid-tartu-ulikooli-ligi-viie-miljoni-euro-eest-erc-grante"
-      },
-      {
-        "title": "Диссертация: в играх послевоенных детей отражалась суровая жизнь",
-        "text": "Защищённая в ТУ работа показывает, что дети имитировали депортации и играли с боеприпасами, а игрушки часто делали сами. Воспоминания смешивают детский опыт и взгляд взрослого.",
-        "source": "Novaator",
-        "url": "https://novaator.err.ee/1610223685/doktoritoo-lapsepolve-mangumalestuste-tagant-kumab-labi-karm-elutegelikkus"
-      },
-      {
-        "title": "Химик ТУ Иво Лейто стал академиком",
-        "text": "Профессор аналитической химии избран в Академию наук Эстонии. Он изучает кислотно-основные равновесия, химическую метрологию и масс-спектрометрию.",
-        "source": "Novaator",
-        "url": "https://novaator.err.ee/1610219851/teaduste-akadeemia-sai-juurde-viis-akadeemikut"
-      }
-    ],
-    "brawl": [
-      {
-        "title": "Рей или Руби бесплатно в адвент-календаре",
-        "text": "В 12-й части Brawlidays можно выбрать одного из новых мифических бойцов, забрать до примерно 26 декабря. Для второго 21 декабря стартует событие выхода бойца.",
-        "source": "Timesaver",
-        "url": "https://timesaver.gg/blog/brawl-stars-rey-and-ruby",
-        "hot": true
-      },
-      {
-        "title": "Brawlidays идут до 7 января: новые режимы и скины",
-        "text": "В событии режимы CounterLight и Jingle Brawl, скины Санта-Сквик и Щелкунчик Драко в Brawl Pass. За весь адвент-календарь дают скин Пэм.",
-        "source": "Esports.gg",
-        "url": "https://esports.gg/guides/mobile/brawl-stars-brawlidays-2026-skins-events/"
-      },
-      {
-        "title": "Brawl Stars получит серию в «Секретном уровне»",
-        "text": "Второй сезон анимационной антологии Prime Video анонсировали на The Game Awards, среди игр есть Brawl Stars. Премьера летом 2027 года.",
-        "source": "Pocket Gamer",
-        "url": "https://www.pocketgamer.com/brawl-stars/secret-level-season-two/"
-      }
-    ]
-  }
+ "updatedAt": "2026-12-16T04:13:57+02:00",
+ "edition": "Лента обновлена",
+ "urgent": null,
+ "sections": {
+  "estonia": [
+   {
+    "title": "В ночь на среду ожидаются метель и мокрый снег",
+    "text": "В ночь со вторника на среду будет облачно. Ожидаются снег, мокрый снег и метель.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610225539/v-noch-na-sredu-ozhidajutsja-metel-i-mokryj-sneg"
+   },
+   {
+    "title": "Последствия закрытия границы хотят смягчить дополнительным финансированием Вируского фонда кино",
+    "text": "Одной из мер по смягчению экономических последствий закрытия границы станет дополнительное финансирование Вируского фонда кино. Правительство решило выделить на эти цели 230 000 евро.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610225491/posledstvija-zakrytija-granicy-hotjat-smjagchit-dopolnitelnym-finansirovaniem-viruskogo-fonda-kino"
+   },
+   {
+    "title": "Кубок Европы ФИБА: столичный \"Бигбанк/Калев\" одержал пятую победу на групповом этапе",
+    "text": "Баскетболисты таллиннского клуба \"Бигбанк/Калев\" одержали пятую победу на групповом этапе Кубка Европы ФИБА и продолжают сохранять шансы на выход в следующую стадию турнира.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610225545/kubok-evropy-fiba-stolichnyj-bigbank-kalev-oderzhal-pjatuju-pobedu-na-gruppovom-jetape"
+   },
+   {
+    "title": "На Пальяссааре открыли использующую сточные воды тепловую насосную станцию",
+    "text": "Совместное предприятие компании Utilitas и Таллинна открыло на полуострове Пальяссааре тепловую насосную станцию стоимостью 115 млн евро, в которой для производства тепла используются сточные и морские воды. В странах Балтии до…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610225488/na-paljassaare-otkryli-ispolzujuwuju-stochnye-vody-teplovuju-nasosnuju-stanciju"
+   },
+   {
+    "title": "Антон Аникин: чем больше мы строим электронное государство, тем больше должны о нем заботиться",
+    "text": "Развитие искусственного интеллекта приближает момент, когда привычные методы шифрования могут перестать быть надежными. Эстонии, построившей значительную часть государственного управления на цифровых технологиях, необходимо…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610225449/anton-anikin-chem-bolshe-my-stroim-jelektronnoe-gosudarstvo-tem-bolshe-dolzhny-o-nem-zabotitsja"
+   },
+   {
+    "title": "\"Актуальная камера\" 15.12.2026 (20:00)",
+    "text": "",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610225542/aktualnaja-kamera-15-12-2026-20-00"
+   },
+   {
+    "title": "Михал: Рейнсалу и Кылварт сейчас соревнуются в том, кто из них больший консерватор",
+    "text": "Оппозиционные политические силы пообещали не вести после мартовских выборов коалиционные переговоры с Партией реформ. Лидер реформистов Кристен Михал заявил, что председатели \"Отечества\" и Центристской партии сейчас всеми силами…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610225485/mihal-rejnsalu-i-kylvart-sejchas-sorevnujutsja-v-tom-kto-iz-nih-bolshij-konservator"
+   },
+   {
+    "title": "ЧЭ по фигурному катанию: короткие программы выиграли Нина Петрыкина и Александр Селевко",
+    "text": "Во вторник, 15 декабря, в таллиннском ледовом холле \"Тондираба\" стартовал чемпионат Эстонии по фигурному катанию. У женщин после короткой программы лидирует действующая чемпионка Европы Нина Петрыкина, а у мужчин - Александр…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610225524/chje-po-figurnomu-kataniju-korotkie-programmy-vyigrali-nina-petrykina-i-aleksandr-selevko"
+   }
+  ],
+  "world": [
+   {
+    "title": "Война в Украине: 13 погибших при обстреле Киева и Днепра баллистическими ракетами",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Начался самый большой обмен пленными между Россией и Украиной — на первом этапе по формуле «500 на 500»",
+    "text": "Россия и Украина передали друг другу по 500 военнопленных в рамках первого этапа масштабного обмена, сообщило Минобороны России. Обмен прошел на пограничном пункте пропуска «Новая Гута» в Гомельской области Беларуси.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cmeq43jx39ewo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Эстония готова поставить Украине 69 локомотивов",
+    "text": "Украинские железные дороги являются важным инфраструктурным и логистическим объектом, тем более для воюющей страны. Они постоянно подвергаются российским атакам, в результате которых из почти 2000 локомотивов на сегодняшний день…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610225479/jestonija-gotova-postavit-ukraine-69-lokomotivov"
+   },
+   {
+    "title": "Израиль и Евросоюз готовы начать отношения с чистого листа. Что изменится с уходом Нетаньяху?",
+    "text": "Глава европейской дипломатии Кая Каллас совершает визит в Израиль. Она стала первым высокопоставленным иностранным дипломатом, посетившим страну после того, как на прошлой неделе к власти пришло новое правительство во главе с…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cxyvdrqj0r98o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Трамп согласился дать показания под присягой по своему иску к Би-би-си на 10 млрд долларов",
+    "text": "Президент США Дональд Трамп согласился в январе дать показания под присягой в рамках его судебной тяжбы с Британской вещательной корпорацией, от которой он требует 10 млрд долларов, обвиняя в клевете. О согласии Трампа объявил во…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c6wy94q31ne0o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "В Саксонии-Анхальт планируют создать ведомство по вопросам \"ремиграции\"",
+    "text": "Новый премьер-министр немецкой федеральной земли Саксония-Анхальт Ульрих Зигмунд в своем первом официальном выступлении пообещал создать так называемое ведомство по ремиграции. Новая структура будет заниматься высылкой…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610225503/v-saksonii-anhalt-planirujut-sozdat-vedomstvo-po-voprosam-remigracii"
+   },
+   {
+    "title": "«Британия не хочет стратегического поражения России». Что имел в виду Энди Бернем?",
+    "text": "На саммите G20 премьер-министр Великобритании Энди Бернем потребовал от Владимира Путина немедленно закончить войну в Украине, добавив при этом, что Лондон не стремится к стратегическому поражению России. Экс-премьер Борис…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cvlyjd3gxn8jo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Албания планирует в следующем году завершить переговоры о вступлении в ЕС",
+    "text": "В следующем году Албания рассчитывает завершить переговоры о вступлении в Европейский союз – 15 декабря страна закрыла еще две переговорные главы.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610225458/albanija-planiruet-v-sledujuwem-godu-zavershit-peregovory-o-vstuplenii-v-es"
+   }
+  ],
+  "tech": [
+   {
+    "title": "ИИ-агент M**a Muse наконец может управлять компьютерами на Windows",
+    "text": "Компания M**a выпустила нативное приложение своего персонального ИИ-агента Muse, впервые представленного в сентябре 2026 года, для компьютеров на базе Windows. Программа уже доступна в магазине Microsoft Store для устройств с…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152697"
+   },
+   {
+    "title": "Nvidia готова давать ИИ-чипы в долг на целый год — всё ради удержания больших клиентов",
+    "text": "Nvidia настолько заинтересована в сохранении крупнейших покупателей своих ИИ-ускорителей, что готова фактически давать им чипы в долг с отсрочкой оплаты на сотни дней. Amazon получила возможность расплачиваться за поставки в…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152695"
+   },
+   {
+    "title": "США усложнили TSMC переход к 1,6 нм — ПО для проектирования чипов с обратным питанием попало под экспортные ограничения",
+    "text": "США ввели новые экспортные ограничения, которые могут создать большие проблемы для TSMC при выпуске передовых чипов. Вашингтон ограничил поставки программного обеспечения и технологий для проектирования микросхем с обратной…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152691"
+   },
+   {
+    "title": "Весь эффект от возвращения Хуанга испарился: акции Nvidia рухнули до минимума с мая 2025 года",
+    "text": "В понедельник ценные бумаги Nvidia подешевели на 3,1 % и завершили торги на отметке $123,62. Это минимальная цена закрытия с мая 2025 года, а котировки опустились ниже уровня, зафиксированного перед объявлением о возвращении…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152690"
+   },
+   {
+    "title": "Intel придумала, как геймерам экономить видеопамять и место на SSD — и открыла технологию TSNC даже конкурентам",
+    "text": "Intel предлагает разработчикам игр новый способ экономить видеопамять и место на SSD: технология TSNC с помощью нейросетей сжимает игровые текстуры эффективнее традиционных методов. По данным компании, в некоторых случаях она…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152689"
+   },
+   {
+    "title": "Новая статья: Обзор мини-ПК MSI PRO MAX EDGE AI+ 11M: четыре литра искусственного интеллекта",
+    "text": "В MSI задумали сделать мини-ПК с огромным по современным меркам объёмом оперативной памяти — для развертывания локальных ИИ-моделей. А на деле получился универсальный компактный компьютер, способный решать практически любые задачи",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152495"
+   },
+   {
+    "title": "ИИ разогнал потребление проводного интернета в России: рекордные 177,5 млрд гигабайт за девять месяцев",
+    "text": "Россияне и отечественный бизнес стали значительно активнее пользоваться проводным интернетом: за девять месяцев 2026 года объём переданных данных достиг рекордных 177,5 млрд гигабайт — на 33 % больше, чем годом ранее. Одной из…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152688"
+   },
+   {
+    "title": "«Одноручный» гоночный боевик Half Grip выйдет на трассу раннего доступа Steam в 2027 году — новый трейлер и дата релиза",
+    "text": "Заинтриговавший игроков «одноручный» боевой гоночный роглайк Half Grip (никакого отношения к Half Sword) от разработчиков из независимой румынской студии Half Games оказался дальше от релиза, чем предполагалось изначально.…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152692"
+   }
+  ],
+  "tartu": [
+   {
+    "title": "Olle Järv: hargmaised inimesed elavad riikide hallis tsoonis",
+    "text": "Helsingi Ülikooli teadlane Olle Järv pälvis möödunud nädalal ERC-i väljakujunenud teadlase grandi, et luua Tartu Ülikoolis esimene üleilmne piiriüleste toimepiirkondade andmebaas. Väljaspool Euroopat ja Põhja-Ameerikat toetusid…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610225035/olle-jarv-hargmaised-inimesed-elavad-riikide-hallis-tsoonis"
+   },
+   {
+    "title": "Необычная выставка в библиотеке Тартуского университета – оберток от рулонов туалетной бумаги",
+    "text": "",
+    "source": "ERR",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRktGUkJfZFdHWWNKLThWSy14NU1HZnBLVElqenFrOW5KOVhPUWJ5MVBENlA5WHVYRjFmcV9adUpHT1Rfd3paQjNsallTMmpMcm1rMlc2UWRkVFZOZEFQQjFLYTdPZnB3TDhSY0pGcXZTM0lSSnhkQnlNcVE5VlBvT3d1dHpGbVlvOVIxVDRoT1lyb1VSZ3JoSWozTnFYTEpJdHc?oc=5"
+   },
+   {
+    "title": "Kodukootud lainemudel edestab Liivi lahel udupeeneid modelleerimissüsteeme",
+    "text": "Lihtsad lainemudelid annavad Liivi lahel kohati täpsemaid tulemusi kui kallid tippsüsteemid, leiavad Tallinna Tehnikaülikooli ja Tartu ülikooli mereteadlased. Edu tagab eelkõige rannikul mõõdetud kvaliteetne tuuleinfo.",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610224669/kodukootud-lainemudel-edestab-liivi-lahel-udupeeneid-modelleerimissusteeme"
+   },
+   {
+    "title": "Прийт Луйк: Мать спрашивает про субботу",
+    "text": "",
+    "source": "Северное побережье",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTFRGSlpzSGJldFl3QmY3dGRhdTA3VWZDV1U4SURCdXBxVDJTdmZQY0VySTJPTHVBMDJXMXh2TllsR3AyaEl1Ukszclc4ZE50Nnk2VkxrMkdsQ3MzQm9tdzdmSzhHUzBfMWVOMi1KQkdycE9qSE5JdmNZcnVQWDZwWEdRcVFia3RmYW0zWFZyeG0?oc=5"
+   },
+   {
+    "title": "Умер бывший руководитель Тарту",
+    "text": "",
+    "source": "Rus.Postimees.ee",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84WnJ2Z0wxVzViZG93TmhYZjE3cm1XRGlCM1FmTEVYZlUwTFJ4T3VxRkRhaWJ2b3BRZnB6WnBROEpFZmRieU1ZSlZRRzM1cXgydVBHU2ZKZGRlTmllZGotNlJwQWIyYnF3XzZkcFB1clk?oc=5"
+   }
+  ],
+  "brawl": [
+   {
+    "title": "В Brawl Stars можно бесплатно получить Ruby или Rey в честь восьмилетия игры",
+    "text": "",
+    "source": "VGTimes",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUldibVBTVy1ldGlHT3hNYWFXQ010SEtwVlI0SEJBeXBOZGkzRXJobG4yZTRPVHFtSlZKN0lzLUlYWUZDb2o4QTA1UTlEcVNEVjNnX04talcyOVlyd3NvTmk5NHczdzlKZHhJOTc0QmowT3N1dWN4NDFMbk0yQjJIVzRBUFNWVEVWZl96S2NCVDZ0UkkwLTAtTHdsaGU4TDIzSTVv?oc=5"
+   },
+   {
+    "title": "Тизер 2 сезона «Секретного уровня»: «Brawl Stars», «Halo», «Warcraft», «Little Nightmares» и другие игры получат анимацию. - Animation…",
+    "text": "",
+    "source": "Animation Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWFF1anl1Q1dwbGJiMldoU2xHcmF5cHdBZFJidk81QzhMMExnSGZvTndHY1Bwd19nSnNQbHYtMFhPNnBNLW1ZQXVGaEFTQlNCNGxKRzFEYnNYQm9vdHlTenVHbU56Ym5VRWJwV1VjUGtYNlA4aWNXRFVRbTNDTFhHZnZ3NS10Q0N3dHB5LTZoS09EZ2FZenFwNjFZWWNlQ0h4NmxkVG0ySUdtYzdsR2QzSWZzQjJodlN1X1dOaEhiN2F6dkFoZlVyMDR3?oc=5"
+   },
+   {
+    "title": "Глобальный выпуск Brawl Stars состоялся восемь лет назад. Brawl Stars празднует своё восьмилетие в глобальном доступе – выпуск игры…",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MSC00SkNIWU9fdnA3bEFvOVRWVGdwTWx2WmZocjhBdHFrVGdnTDZKRFdEU2x1QTJvWV90MUhaVU9lLXB4Qlo2dVZ5cw?oc=5"
+   },
+   {
+    "title": "В честь 8-й годовщины Brawl Stars игроки могут бесплатно получить Руби или Рей",
+    "text": "",
+    "source": "EGW.News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXd0ZHRNVC1rRmhuVHR2TnNBd0dIWXRtZGVlWjZ4SWRDLXlNWVh6a3d2WHMzMjFnY0o0cFpFVXBITlVPR3hqM2w1NnlkUkpMNklLY1NpZVF3djVDU1dYWlBjVmkyX2N5cm1IUjRvX1RDaUN1QWwtTktTUDU3MjV0OV93Rk1IVER6UDR1RHJIQjVRYU94RzR4MFh0TGhYV1dG?oc=5"
+   },
+   {
+    "title": "Во втором сезоне «Secret Level» появятся игры «Brawl Stars» и «Slay the Spire»",
+    "text": "",
+    "source": "EGW.News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQkUyd3p4a3pkZm9peXpnQmVnUEh5V1VjYUR1dzFpakZhSV96ci13cWdrWTcxdE16azYyRm83U3FXNEN4Y1NscTVEUjRMOFFDV2V5WFU1UnBTbGIwMzk4YW9scTgzVW1kYzZ6c3hfeGRjbEkwYl8zZFZPTXpHZTZzTnZLamd0ZDBIbTNGOFFMN29pUW9oSjBpVDBwbVNqMmJt?oc=5"
+   }
+  ]
+ }
 }
