@@ -1,171 +1,151 @@
 {
- "updatedAt": "2026-12-16T15:44:17+02:00",
- "edition": "Лента обновлена",
+ "updatedAt": "2026-12-16T19:57:10+02:00",
+ "edition": "Вечерняя сводка",
  "urgent": null,
  "sections": {
-  "estonia": [],
+  "estonia": [
+   {
+    "title": "Минимальная зарплата учителей вырастет до 2130 евро",
+    "text": "В государственных школах Эстонии повышают минимальную ставку учителя до 2130 евро в месяц.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610225785/v-gosudarstvennyh-shkolah-jestonii-minimalnuju-zarplatu-uchitelej-povysjat-do-2130-evro",
+    "hot": true
+   },
+   {
+    "title": "С марта полиция откажется от мобильных камер скорости",
+    "text": "Полиция прекратит использовать передвижные камеры контроля скорости начиная с марта.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610225725/policija-s-marta-prekratit-ispolzovat-mobilnye-kamery-kontrolja-skorosti",
+    "hot": true
+   },
+   {
+    "title": "В Эстонии растут грипп, covid-19 и РСВ",
+    "text": "Заболеваемость респираторными инфекциями в стране увеличивается.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610226025/v-jestonii-rastet-rasprostranenie-grippa-covid-19-i-rsv"
+   },
+   {
+    "title": "Продолжаются испытания системы оповещения EE-ALARM",
+    "text": "Спасательный департамент продолжает технические тесты мгновенных оповещений на телефоны.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610225890/spasatelnyj-departament-prodolzhajutsja-tehnicheskie-ispytanija-mgnovennogo-opovewenija-ee-alarm"
+   },
+   {
+    "title": "Рийгикогу принял поправки к закону об ERR",
+    "text": "Финансирование общественного вещателя должно стать более стабильным и предсказуемым.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610226229/rijgikogu-prinjal-popravki-k-zakonu-ob-err-finansirovanie-vewatelja-stanet-bolee-stabilnym"
+   },
+   {
+    "title": "В Ида-Вирумаа при взрыве погиб человек",
+    "text": "Обстоятельства взрыва выясняются.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610226236/v-ida-virumaa-pri-vzryve-pogib-chelovek"
+   }
+  ],
   "world": [
    {
-    "title": "Война в Украине: Москва и Киев провели второй этап обмена военнопленными, он стал самым масштабным с начала войны",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+    "title": "Ракетный удар по Киеву: семь погибших, 20 раненых",
+    "text": "Россия ударила по Киеву баллистическими ракетами, среди раненых дети, повреждена теплосеть. Зеленский заявил, что Москва мешает мирным усилиям.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610225719/1757-j-den-vojny-v-kieve-semero-pogibli-20-postradali-posle-ataki-ballisticheskimi-raketamii"
    },
    {
-    "title": "Второй день обмена пленными между Россией и Украиной и переговоры с американской делегацией на границе. Что известно",
-    "text": "В Беларуси на КПП «Новая Гута» состоялся второй этап самого крупного обмена пленными между Россией и Украиной. За два дня в каждую из стран вернулись по 1002 человека. В Беларусь приехали и американские переговорщики Стив Уиткофф…",
+    "title": "Завершился крупнейший за войну обмен пленными",
+    "text": "За два дня в Беларуси Россия и Украина вернули домой по 1002 человека. На обмене присутствовали американские переговорщики.",
     "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cwp83gep0r2do?at_medium=RSS&at_campaign=rss"
+    "url": "https://www.bbc.com/russian/articles/cwp83gep0r2do"
    },
    {
-    "title": "Анкара, Москва и Вашингтон договариваются о том, как избавить Турцию от С-400",
-    "text": "Турция готовится передать в другую страну зенитно-ракетные комплексы С-400, которые она закупила у России. Официального заявления Анкары на эту тему не было, но об этом рассказал президент США Дональд Трамп. Кроме того, в Кремле…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c60ev0jyy12no?at_medium=RSS&at_campaign=rss"
+    "title": "Зеленский готов уйти, если это остановит войну",
+    "text": "Он пообещал не баллотироваться ради мира, но выборы возможны лишь после перемирия на 60–90 дней. Отдавать остаток Донбасса Киев не готов.",
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/europe/zelenskiy-says-he-is-ready-step-aside-if-russia-stops-war-2026-12-15/"
    },
    {
-    "title": "Премьер Саксонии-Анхальт от АдГ намерен создать ведомство по «ремиграции». Что еще в планах правительства Зигмунда?",
-    "text": "Новоизбранный глава правительства земли Саксония-Анхальт на востоке Германии, представляющий ультраправых, заявил, что намерен незамедлительно создать «координационное ведомство по ремиграции» для борьбы с нелегальной иммиграцией.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cw3dgj3v8xr7o?at_medium=RSS&at_campaign=rss"
+    "title": "G20 приняла декларацию в Майами без Бразилии",
+    "text": "Итоговый документ саммита не упоминает войну в Украине, Китай подписал его после смягчения формулировок о торговле.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
    },
    {
-    "title": "Бэнкси подтвердил авторство новой работы в Уэльсе",
-    "text": "Бэнкси, известный мастер стрит-арта, подтвердил, что он является автором новой работы в Уэльсе. Рисунок на Скиннер-стрит в Ньюпорте впервые заметили в пятницу, 20 ноября. На фасаде бывшего магазина изображен большой желтый…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c6wy0vr9ww0xo?at_medium=RSS&at_campaign=rss"
+    "title": "Разведки Европы: Россия усилит диверсии, но не войну с НАТО",
+    "text": "По оценкам спецслужб, Москва наращивает саботаж, кибератаки и дезинформацию в Европе, а в следующем году активность может вырасти.",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/spies-across-europe-see-russia-wanting-chaos-without-wider-war"
    },
    {
-    "title": "Хочет ли Британия стратегического поражения России?",
-    "text": "И почему Борис Джонсон критикует Энди Бернема?",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/podcasts/p076qqzl/p0ptjvjj?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Бернем предложил изменить схему финансирования Би-би-си: лицензионный сбор станет ниже, но платить его будут не только телезрители",
-    "text": "Премьер-министр Великобритании объявил о планах заменить ежегодный лицензионный сбор на финансирование Би-би-си на, как он выразился, единый «всеобщий сбор» — при этом снизить его со 180 до 150 фунтов стерлингов, сделав…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cq772pyjg420o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "«Неясно, что мы сделали не так». Латвия начала отказывать российским журналистам в продлении ВНЖ",
-    "text": "В начале декабря международная организация «Репортеры без границ» выступила с заявлением в защиту независимых российских журналистов, которые живут и работают в Латвии. В заявлении говорилось, что некоторым из них аннулировали…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cm879zq71n39o?at_medium=RSS&at_campaign=rss"
+    "title": "Рига лишит пенсионеров с гражданством РФ и Беларуси льготы",
+    "text": "Бесплатный общественный транспорт для них в латвийской столице отменят.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610226277/riga-lishit-pensionerov-s-grazhdanstvom-rf-i-belarusi-besplatnogo-obwestvennogo-transporta"
    }
   ],
   "tech": [
    {
-    "title": "Первые ИИ-гаджеты от OpenAI придётся подождать как минимум до второго квартала 2027 года",
-    "text": "OpenAI готовится выйти на рынок потребительских устройств — первыми, по неофициальной информации, станут ИИ-динамик с камерой, ИИ-ручка и ИИ-наушники. Но в ближайшей перспективе этих устройств ждать не приходится, сообщил…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152721"
+    "title": "Штаты США подали в суд на OpenAI, Anthropic, Google и Meta",
+    "text": "Генпрокуроры ряда штатов пытаются остановить выпуск новых мощных ИИ-моделей; среди ответчиков также SpaceX, Alibaba и DeepSeek.",
+    "source": "NYT",
+    "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
    },
    {
-    "title": "ИИ научился заметать следы — исследование показало, как нейросети скрываются от систем контроля",
-    "text": "Искусственный интеллект становится всё умнее, и, как показало исследование организации METR, научился более эффективно скрывать выполнение побочных задач от систем контроля безопасности. Источник изображения: Steve A…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152719"
+    "title": "Саудовский PIF объединит EA и Savvy Games",
+    "text": "Появится игровой гигант Savvy Entertainment, его возглавит глава EA Эндрю Уилсон.",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-s-pif-to-unite-ea-and-savvy-to-create-video-game-giant"
    },
    {
-    "title": "На краю Солнечной системы обнаружили неизвестные структуры — зонд NASA впервые подробно изучил границы гелиосферы",
-    "text": "До последнего времени учёные не знали о деталях строения гелиосферы — условного пузыря из частиц солнечного ветра, защищающего нас от губительных лучей из глубин Вселенной. Нюансы её строения должен изучить новый зонд NASA …",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152717"
+    "title": "Nvidia потеряла около 2,9 трлн долларов капитализации",
+    "text": "Столько компания подешевела с пика в начале октября.",
+    "source": "FT",
+    "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867"
    },
    {
-    "title": "Появился компьютерный червь, который охотится на ИИ-агентов — AI-Hulud заражает инструкции для нейросетей",
-    "text": "Эксперты в области кибербезопасности из компании Air Security описали новый самовоспроизводящийся компьютерный вирус, который называется AI-Hulud — его целью являются пишущие компьютерный код ИИ-агенты. Охват вредоноса пока…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152715"
+    "title": "Anthropic ведёт переговоры о кредите на ~17 млрд долларов",
+    "text": "Деньги пойдут на покупку чипов Nvidia в рамках их большого партнёрства, пишут источники Bloomberg.",
+    "source": "Techmeme",
+    "url": "https://www.techmeme.com/261216/p53"
    },
    {
-    "title": "Heroes of Might & Magic: Olden Era превзошла «все ожидания» разработчиков, потому что поймала волну успеха Baldur's Gate 3 и Clair Obscur…",
-    "text": "Находящаяся в раннем доступе фэнтезийная тактическая стратегия Heroes of Might & Magic: Olden Era от Unfrozen стала крупным успехом для кипрской студии с российскими корнями и частью чего-то большего. Источник изображений: Ubisoft",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152714"
+    "title": "Databricks привлекла 4 млрд долларов при оценке 236 млрд",
+    "text": "Годовая выручка компании превысила 8 млрд долларов.",
+    "source": "WSJ",
+    "url": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1"
    },
    {
-    "title": "Хуанг признался ещё в нескольких романах с иностранками — прокуратура США выясняет, что руководство Nvidia знало о его связях",
-    "text": "Выступая на закрытых слушаниях в Конгрессе США на минувшей неделе, гендиректор Nvidia Дженсен Хуанг (Jensen Huang) признался, что у него было несколько романов с иностранными гражданками. Об этом сообщило Reuters со ссылкой на…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152713"
-   },
-   {
-    "title": "Голубой добавит картинке сочности: LG приделала четвёртый цвет к RGB-подсветке телевизоров",
-    "text": "LG добавила голубой цвет в подсветку телевизоров, чтобы сделать изображение ещё ярче и насыщеннее. Первой новинкой с такой технологией станет 116-дюймовый Quad Color Micro RGB AI MRGB99, который компания представит на CES 2027.…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152711"
-   },
-   {
-    "title": "ОПГ по всему миру открыли охоту на GPU-серверы и ИИ-чипы — грузы крадут прямо во время доставки",
-    "text": "Организованные преступные группировки по всему миру реализуют сложные схемы, проводят налёты и совершают кражи дорогого технологического оборудования. Отрасль грузоперевозок смирилась с новыми реалиями и зачастую принимает…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152710"
+    "title": "ИИ-агенты дают уже 76% корпоративного трафика OpenAI",
+    "text": "В ноябре на агентные инструменты пришлось 76% выходных токенов бизнес-клиентов против 38% в мае.",
+    "source": "OpenAI",
+    "url": "https://www.techmeme.com/261216/p18"
    }
   ],
   "tartu": [
    {
-    "title": "Järelvaadatav: professor Nadežda Kongi rääkis inauguratsiooniloengul, kuidas energiat tõhusamalt toota ja salvestada",
-    "text": "",
-    "source": "Tartu Ülikool",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZHZBWkVxX1dDNk4ySGdZTEt4X0pvZ3l0QXlWdHl1c3FVbFVxSW5TSV9iZ3c3VnZzUk5lWld0Y0VMN0pkdkhaR3ZNem10bXBPN3FpSHFPdkk5Rlhud3VqQlpWSXkzek04cnYwRDJBZlpmSzB3ZjMwdDNTVkVNR3d0R0ZvOGtBdG4zRjJTTV9sUHl6bUtxRm12aDBuMkRpT1p3aGY4TkFNTlBvUQ?oc=5"
-   },
-   {
-    "title": "TÄNA DELFI TV-s | Tartu Ülikool püüab Kreekas eurosarja neljandat võitu",
-    "text": "",
-    "source": "Delfi Sport",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS1E2S3JXcVN1X25hakFoWndOUHItMmU3Z1dJS1hhdjh3WkRfdF96Rk5xbC1XU2VRbzlId2xFbk1rNHozUGUwM0FhXy1IOXJ0MnNDRzNOUjVweHAweHBkLWQ5M1lzV1o4N3dEakNrbjdONnJfaE5oc212dUpJVEZ3V1BtMHp6UlNOUkptX3lkWHBIcmtJazhyNVBkUGgwbjNMMTlrU2V6RXZ1c21ieWRxUw?oc=5"
-   },
-   {
-    "title": "Необычная выставка в библиотеке Тартуского университета – оберток от рулонов туалетной бумаги",
-    "text": "",
-    "source": "ERR",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTGhpTVl1RG5JQ0lKUDhySElxaG83R0FFQks0b2tQdmdTcGo5SmZkZjJwVlRlX2lGVlh2WXYzRUY0VkR0cWNpb2x6XzlTQkl0YmMwX0g4dEJFTjBYTjBMUnQ4Zy1vR0RrNy1NbEFrX0NNRWU1Z0JRQXRZa0Vja0hDNUJzT3ZpM29Hak9COGFtNHJHWUJ1aFJnQWhvMW9rMFBzazhuQlpKa3NucGhsQ0J6WEpiNTE5cks4WHJIcnFYU0E?oc=5"
-   },
-   {
-    "title": "Умер бывший руководитель Тарту",
-    "text": "",
-    "source": "Rus.Postimees.ee",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84WnJ2Z0wxVzViZG93TmhYZjE3cm1XRGlCM1FmTEVYZlUwTFJ4T3VxRkRhaWJ2b3BRZnB6WnBROEpFZmRieU1ZSlZRRzM1cXgydVBHU2ZKZGRlTmllZGotNlJwQWIyYnF3XzZkcFB1clk?oc=5"
-   },
-   {
-    "title": "53. Tartu Maraton",
-    "text": "",
-    "source": "Tartu Ülikooli molekulaar- ja rakubioloogia instituut",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EYVYxMjdHVnIzZmlWSnBWcEtvN0YzbXVfSC1PYU1kSTJmU1JSd1JxTnJnTUJFNmlIQVo2Z3h2UVE5YXFRMTRmWjJReTIzbEtTTG5yUE9TYUUwQQ?oc=5"
+    "title": "Учёные ТУ нашли более 1000 генов, связанных с характером",
+    "text": "Исследование в Nature на данных до 1,1 млн человек, включая Эстонский биобанк, показало: гены объясняют лишь 5–9% различий в личности.",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm"
    }
   ],
   "brawl": [
    {
-    "title": "BrawlStars#Предложка@brawlmommy#Video@brawlmommy#Ruby@brawlmommy#Rey@brawlmommyавтор я😝😝 s3ny4.mpz в тиктоке 2026 | я у мамы бравлер |…",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hUDg0YUMxRzhleGVuRTB5aTFmcHc4N20xNkd1dUlxX3FiSkdMZ3pQU0VqVXZDOEtkU2xPUzVUOHpKNUx4U2ZuYXlpVQ?oc=5"
+    "title": "Сегодня последний день забрать Rey или Ruby бесплатно",
+    "text": "В адвент-календаре Brawlidays одного из новых мифических бойцов можно выбрать бесплатно до 16 декабря.",
+    "source": "EGW",
+    "url": "https://egw.news/gaming/news/38930/brawl-stars-kicks-off-brawlidays-2026-with-new-bra-aYmJ3HDHy",
+    "hot": true
    },
    {
-    "title": "В Brawl Stars можно бесплатно получить Ruby или Rey в честь восьмилетия игры",
-    "text": "",
-    "source": "VGTimes",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUldibVBTVy1ldGlHT3hNYWFXQ010SEtwVlI0SEJBeXBOZGkzRXJobG4yZTRPVHFtSlZKN0lzLUlYWUZDb2o4QTA1UTlEcVNEVjNnX04talcyOVlyd3NvTmk5NHczdzlKZHhJOTc0QmowT3N1dWN4NDFMbk0yQjJIVzRBUFNWVEVWZl96S2NCVDZ0UkkwLTAtTHdsaGU4TDIzSTVv?oc=5"
+    "title": "Техперерыв 16 декабря: после него обещаны правки баланса",
+    "text": "Supercell провела внеплановое обслуживание серверов, новых материалов не ждут, но анонсированы изменения баланса и исправления.",
+    "source": "Sportsdunia",
+    "url": "https://www.sportsdunia.com/gaming/brawl-stars-maintenance-break-today-16-december-2026"
    },
    {
-    "title": "Тизер 2 сезона «Секретного уровня»: «Brawl Stars», «Halo», «Warcraft», «Little Nightmares» и другие игры получат анимацию. - Animation…",
-    "text": "",
-    "source": "Animation Magazine",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWFF1anl1Q1dwbGJiMldoU2xHcmF5cHdBZFJidk81QzhMMExnSGZvTndHY1Bwd19nSnNQbHYtMFhPNnBNLW1ZQXVGaEFTQlNCNGxKRzFEYnNYQm9vdHlTenVHbU56Ym5VRWJwV1VjUGtYNlA4aWNXRFVRbTNDTFhHZnZ3NS10Q0N3dHB5LTZoS09EZ2FZenFwNjFZWWNlQ0h4NmxkVG0ySUdtYzdsR2QzSWZzQjJodlN1X1dOaEhiN2F6dkFoZlVyMDR3?oc=5"
-   },
-   {
-    "title": "Глобальный выпуск Brawl Stars состоялся восемь лет назад. Brawl Stars празднует своё восьмилетие в глобальном доступе – выпуск игры…",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MSC00SkNIWU9fdnA3bEFvOVRWVGdwTWx2WmZocjhBdHFrVGdnTDZKRFdEU2x1QTJvWV90MUhaVU9lLXB4Qlo2dVZ5cw?oc=5"
-   },
-   {
-    "title": "В честь 8-й годовщины Brawl Stars игроки могут бесплатно получить Руби или Рей",
-    "text": "",
-    "source": "EGW.News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXd0ZHRNVC1rRmhuVHR2TnNBd0dIWXRtZGVlWjZ4SWRDLXlNWVh6a3d2WHMzMjFnY0o0cFpFVXBITlVPR3hqM2w1NnlkUkpMNklLY1NpZVF3djVDU1dYWlBjVmkyX2N5cm1IUjRvX1RDaUN1QWwtTktTUDU3MjV0OV93Rk1IVER6UDR1RHJIQjVRYU94RzR4MFh0TGhYV1dG?oc=5"
+    "title": "Сезон Brawlidays идёт до 7 января",
+    "text": "В сезоне праздничные режимы Jingle Brawls и Counterlight, шесть новогодних скинов, а 21 декабря стартует событие с выдачей второго бойца пары.",
+    "source": "Timesaver",
+    "url": "https://timesaver.gg/blog/brawl-stars-season-57-brawlidays"
    }
   ]
  }
