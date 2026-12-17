@@ -1,159 +1,220 @@
 {
- "updatedAt": "2026-12-17T20:02:37+02:00",
- "edition": "Вечерняя сводка",
+ "updatedAt": "2026-12-17T22:45:34+02:00",
+ "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
   "estonia": [
    {
-    "title": "С 1 января ужесточаются правила полётов дронов над Эстонией",
-    "text": "Правительство утвердило новые запретные зоны над объектами обороны, тюрьмами и важной инфраструктурой, а также в заповедниках. Полёты там возможны только с разрешения, у границы пилоты должны заранее уведомлять ВВС.",
+    "title": "В пятницу во многих районах туман, возможен небольшой дождь, 0..+4",
+    "text": "В пятницу в Эстонии облачно. Во многих районах туман, местами возможен небольшой дождь.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610227684/gosudarstvo-vvodit-dopogranichenija-na-polety-vozdushnyh-sudov-dlja-zawity-vazhnoj-infrastruktury",
-    "hot": true
+    "url": "https://rus.err.ee/1610227657/v-pjatnicu-vo-mnogih-rajonah-tuman-vozmozhen-nebolshoj-dozhd-0-4"
    },
    {
-    "title": "Теплосети просят поднять предельную цену на отопление",
-    "text": "Союз теплоснабжающих компаний ссылается на подорожавшую щепу. Департамент конкуренции проверяет обоснованность запроса, срок решения не назван.",
+    "title": "\"Очевидец\": взлет и падение Eesti 200 на примере Марека Рейнааса",
+    "text": "Партия Eesti 200 стремительно взлетела вверх, но в минувшую субботу решила, что в предстоящих выборах в парламент участвовать не будет. \"Очевидец\" решил рассказать об истории взлёта и падения партии через призму одного из её…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610227630/departament-konkurencii-proverjaet-obosnovannost-povyshenija-predelnoj-ceny-na-teplo",
-    "hot": true
+    "url": "https://rus.err.ee/1610227531/ochevidec-vzlet-i-padenie-eesti-200-na-primere-mareka-rejnaasa"
    },
    {
-    "title": "Цахкна не пойдёт на выборы в Рийгикогу в марте 2027 года",
-    "text": "Министр иностранных дел Маргус Цахкна объявил, что уходит в частный сектор.",
+    "title": "Белобровцев: уходящей власти не стоит начинать серьезные реформы перед сменой правительства",
+    "text": "В четверг Рийгикогу завершил осеннюю сессию, за время которой было принято 75 правовых актов. Следующая сессия начнется 11 января и будет недолгой из-за парламентских выборов в марте – до них необходимо успеть принять ряд важных…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610227508"
+    "url": "https://rus.err.ee/1610228263/belobrovcev-uhodjawej-vlasti-ne-stoit-nachinat-sereznye-reformy-pered-smenoj-pravitelstva"
    },
    {
-    "title": "Рийгикогу передумал снижать налог на азартные игры",
-    "text": "Вместо снижения налог на азартные игры со следующего лета вырастет до 5,5%.",
+    "title": "Таран как крайняя мера: как полиция останавливает убегающих водителей",
+    "text": "В Эстонии резко выросло число случаев, когда полиция останавливает пытающихся скрыться водителей с помощью силового вытеснения автомобилей с дороги. \"Очевидец\" разбирался, почему правоохранители все чаще используют силовые методы…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610227561/rijgikogu-povysil-nalog-na-azartnye-igry"
+    "url": "https://rus.err.ee/1610227549/taran-kak-krajnjaja-mera-kak-policija-ostanavlivaet-ubegajuwih-voditelej"
    },
    {
-    "title": "Лиги: бизнес-план Estonian Cell просто не работал",
-    "text": "Министр финансов прокомментировал остановку завода, где сокращают 60 человек; министр экономики называет другие причины закрытия.",
+    "title": "В Пярнуской общей гимназии прошла рождественская олимпиада",
+    "text": "В Пярнуской общей гимназии прошла традиционная рождественская олимпиада. В соревнованиях участвовали 12 гимназических классов, каждый из которых представлял выбранную по жребию страну.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610227501/ligi-ob-estonian-cell-nekotorye-biznes-plany-prosto-ne-rabotajut"
+    "url": "https://rus.err.ee/1610227720/v-pjarnuskoj-obwej-gimnazii-proshla-rozhdestvenskaja-olimpiada"
    },
    {
-    "title": "Рийгикогу завершил осеннюю сессию",
-    "text": "За осеннюю сессию парламент принял 75 правовых актов.",
+    "title": "Глава МВД Германии о гибридных атаках в Европе: ИИ повысил нашу уязвимость",
+    "text": "Чтобы предотвратить российские диверсии и гибридные атаки, европейским странам необходимо быстрее обмениваться разведывательной и оперативной информацией, согласились министры внутренних дел стран Балтийского региона, собравшиеся…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610227495"
+    "url": "https://rus.err.ee/1610227750/glava-mvd-germanii-o-gibridnyh-atakah-v-evrope-ii-povysil-nashu-ujazvimost"
+   },
+   {
+    "title": "\"Актуальная камера\" 17.12.2026 (20:00)",
+    "text": "",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228266/aktualnaja-kamera-17-12-2026-20-00"
+   },
+   {
+    "title": "\"Очевидец\": следствие о возможной медицинской ошибке в PERH зашло в тупик",
+    "text": "Почти два года назад, в феврале 2025 года, \"Очевидец\" рассказал о том, что у 27 мужчин из-за ошибки в расчетах лучевой терапии могли возникнуть тяжелейшие осложнения, приведшие к смерти некоторых из них. СМИ уже сообщали, что…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227579/ochevidec-sledstvie-o-vozmozhnoj-medicinskoj-oshibke-v-perh-zashlo-v-tupik"
    }
   ],
   "world": [
    {
-    "title": "Кибератака на Orlen: в Литве закрыты все заправки компании",
-    "text": "Польский энергогигант отключил часть IT-систем и остановил торговлю газом, в Литве временно закрыты все 30 АЗС Orlen. В компании считают, что атака, вероятно, пришла «с Востока».",
-    "source": "LRT",
-    "url": "https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland",
-    "hot": true
+    "title": "Война в Украине: ЕС принял 22-й пакет санкций против России и договорился с Украиной об оборонном сотрудничестве",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "ЕЦБ в третий раз за год поднял ставки",
-    "text": "Депозитная ставка выросла до 2,75% из-за энергетического шока и инфляции 3,7%. Для заёмщиков это означает дальнейшее удорожание кредитов.",
+    "title": "Конгресс преодолел вето Трампа на законопроект о публикации архивов Эпштейна. Трамп сказал, что ему нечего скрывать",
+    "text": "Палата представителей и Сенат США преодолели вето президента Дональда Трампа на законопроект, который обязывает его администрацию обнародовать дополнительные материалы по делу Джеффри Эпштейна. Теперь закон вступает в силу.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cwdr115ngzdlo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Власти Сицилии хотят ежемесячно платить 500 евро молодым людям, которые останутся жить на острове",
+    "text": "Власти Сицилии одобрили экспериментальную программу, которая предусматривает ежемесячные выплаты в размере 500 евро для молодых людей, которые решат остаться жить на острове.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/crx2004j2400o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Страны Балтийского региона ускорят обмен данными для борьбы с диверсиями",
+    "text": "В ходе встречи в Таллинне министры внутренних дел европейских стран Балтийского региона договорились ускорить обмен данными между странами, чтобы противостоять гибридным угрозам со стороны России. Министры отметили, что…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610227597/ecb-tretij-raz-v-2026-godu-podnjal-stavki-iz-za-jenergeticheskogo-shoka-i-vysokoj-infljacii",
-    "hot": true
+    "url": "https://rus.err.ee/1610227672/strany-baltijskogo-regiona-uskorjat-obmen-dannymi-dlja-borby-s-diversijami"
    },
    {
-    "title": "Иран расширяет удары по судам у Ормузского пролива",
-    "text": "Под удар попал танкер под флагом Гонконга, трое членов экипажа пропали. Экспорт нефти из региона держится примерно на 73% от довоенного уровня.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/middle-east/iran-says-oil-tankers-fire-hormuz-announces-new-phase-management-2026-12-16/"
+    "title": "Бернэм планирует заменить Палату лордов британского парламента выборным Сенатом",
+    "text": "Премьер-министр Великобритании Энди Бернем намерен добиваться упразднения Палаты лордов - верхней неизбираемой палаты британского парламента - и замены её \"Сенатом наций и регионов\", члены которого избирались бы голосованием.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227723/bernjem-planiruet-zamenit-palatu-lordov-britanskogo-parlamenta-vybornym-senatom"
    },
    {
-    "title": "ЕС и Индия подписали соглашение о свободной торговле",
-    "text": "Договор снимает пошлины на большинство товаров после почти 20 лет переговоров. Его ещё должен одобрить Европарламент.",
-    "source": "AP",
-    "url": "https://apnews.com/article/eu-india-trade-agreement-brussels-modi-summit-6e79f355bb60a90d8f9b063a723c5b0c"
+    "title": "Глава канадской разведки заявил об усилении угроз со стороны России, Ирана и Китая",
+    "text": "Директор Канадской службы безопасности и разведки Дэн Роджерс заявил об усилении угроз безопасности со стороны России, Ирана и Китая.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227663/glava-kanadskoj-razvedki-zajavil-ob-usilenii-ugroz-so-storony-rossii-irana-i-kitaja"
    },
    {
-    "title": "Совбез ООН не может выбрать преемника Гутерриша",
-    "text": "Генсек уходит 31 декабря, ни один кандидат не набирает поддержки, поэтому возможно временное назначение.",
-    "source": "Arab News",
-    "url": "https://www.arabnews.com/world/departing-un-chief-guterres-blames-big-powers-for-war-ridden-world-3016753"
+    "title": "Польская компания Orlen подверглась кибератаке",
+    "text": "Польский энергетический гигант Orlen столкнулся с кибератакой, из-за которой перестали функционировать инфосистемы.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227660/polskaja-kompanija-orlen-podverglas-kiberatake"
    },
    {
-    "title": "Европейская ПВО Freyja: первое испытание в начале 2027 года",
-    "text": "Макрон поддержал проект 13 стран, который должен снизить зависимость Европы от ракет Patriot. По данным Politico, разработку тормозят споры промышленников.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/europe/frances-macron-says-first-freyja-missile-test-take-place-early-2027-2026-12-16/"
+    "title": "Politico: европейские бизнес-интересы осложняют разработку новой системы ПВО",
+    "text": "По данным Politico, конкурирующие промышленные интересы стран осложняют усилия Европы по разработке альтернативы американской системе ПВО Patriot.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227648/politico-evropejskie-biznes-interesy-oslozhnjajut-razrabotku-novoj-sistemy-pvo"
    }
   ],
   "tech": [
    {
-    "title": "ЕС оштрафовал TikTok на рекордные 1,91 млрд евро",
-    "text": "Еврокомиссия по закону о цифровых услугах наказала платформу за дизайн, вызывающий зависимость, и потребовала отказаться от таких функций.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610227510",
-    "hot": true
+    "title": "Сыграть в го против квантового компьютера с ИИ теперь можно прямо в браузере — без регистрации и СМС",
+    "text": "Спустя десять лет после победы AlphaGo компании Google DeepMind над чемпионом мира по го Ли Седолем (Lee Sedol) компания Moth представила игровую платформу MothGo, в которой в эту игру с человеком может сыграть искусственный…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152794"
    },
    {
-    "title": "Более 35 стран в ООН поддержали контроль за передовым ИИ",
-    "text": "На Генассамблее ООН страны выступили за усиление надзора за самыми мощными моделями искусственного интеллекта.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610227600/bolee-35-stran-podderzhali-usilenie-kontrolja-za-peredovymi-modeljami-ii"
+    "title": "В Steam стартовала масштабная зимняя распродажа и голосование за лучшие игры 2026 года",
+    "text": "Как и было обещано, 17 декабря в сервисе цифровой дистрибуции Steam стартовала традиционно масштабная зимняя распродажа. Одновременно с акцией началось голосование за финалистов ежегодной премии Steam. Источник изображений: Steam",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152793"
    },
    {
-    "title": "Google заплатит $1 млрд по делу о детях и ИИ",
-    "text": "Компания урегулировала претензии FTC: школы и родители смогут пользоваться поиском Google без ИИ-режима.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+    "title": "Клин клином: Сэм Альтман пообещал победить дефицит оперативной памяти... с помощью ИИ",
+    "text": "Глава OpenAI Сэм Альтман (Sam Altman) заявил, что искусственный интеллект поможет найти способ производить оперативную память в больших количествах и по низкой цене. Его комментарий появился в X на фоне резкого подорожания DRAM и…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152791"
    },
    {
-    "title": "NYT: Nvidia годами добивалась ослабления экспортного контроля",
-    "text": "Расследование описывает кампанию Nvidia и Дженсена Хуанга против ограничений на продажу чипов в Китай, включая давление на аналитические центры.",
-    "source": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html"
+    "title": "Дорогая память обрушила производство смартфонов на 20 % — Apple неожиданно обогнала Samsung",
+    "text": "Мировое производство смартфонов в III квартале 2026 года сократилось на 19,9 % в годовом выражении, до 263 млн устройств. Основной причиной спада стало подорожание микросхем памяти, однако даже в этих условиях Apple удалось…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152790"
    },
    {
-    "title": "Meta выпустила Muse Video 2 и Muse Image 2",
-    "text": "Новая модель создаёт видео длиной до 30 секунд сразу со звуком.",
-    "source": "Meta",
-    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    "title": "Из Samsung — в китайскую тюрьму: экс-инженера осудили за кражу секретов CXMT для Южной Кореи",
+    "text": "Китайский суд приговорил бывшего инженера Samsung Electronics к восьми годам лишения свободы по обвинению в шпионаже в пользу Южной Кореи, сообщила Reuters дочь специалиста. После ухода из Samsung он работал в китайской компании…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152786"
    },
    {
-    "title": "Крупнейшая энергосеть США не справляется с дата-центрами",
-    "text": "Оператор PJM предлагает отменить аукцион мощностей на май 2027 года и проводить их чаще из-за спроса со стороны ИИ-центров.",
-    "source": "Techmeme",
-    "url": "https://www.techmeme.com/261217/p2"
+    "title": "Ученые разработали ткань для эры глобального потепления — футболка из неё охладит кожу на 12,3 °C ниже хлопковой",
+    "text": "Кто-то с тревогой ожидает роста температуры на планете, а кто-то ищет способ выжить в новых условиях. Приспособиться к глобальному потеплению можно по-разному, открывая новые материалы для строительства зданий, технологии и даже…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152784"
+   },
+   {
+    "title": "Company of Heroes: Definitive Edition прокачает культовую военную стратегию 20-летней давности — новый трейлер и дата выхода",
+    "text": "Культовая военная стратегия в реальном времени Company of Heroes от разработчиков из независимой канадской студии Relic Entertainment спустя 21 год после изначального релиза получит обновлённую версию. Источник изображений: Relic…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152783"
+   },
+   {
+    "title": "Nintendo Switch 2 стала популярнее PS5 и Xbox в ноябре, — а GTA VI и новая Zelda разогнали продажи игр в США до рекорда",
+    "text": "Nintendo Switch 2 стала самой продаваемой игровой консолью в США по итогам ноября 2026 года, опередив PlayStation 5 и Xbox Series X/S. За этот же период американцы потратили на видеоигры рекордные $7,13 млрд — на 31 % больше, чем…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152781"
    }
   ],
   "tartu": [
    {
-    "title": "ИИ поможет понять, как гены вызывают болезни",
-    "text": "Доцент биоинформатики Каур Алазоо получил грант ERC почти на 2 млн евро. Его инструмент может сократить анализы с месяцев до минут.",
-    "source": "Тартуский университет",
-    "url": "https://cs.ut.ee/en/news/european-research-council-grant-helps-university-tartu-researchers-use-ai-study-how-genes"
+    "title": "Tartule ei jäänud Kreekas sõnaõigust, Pärnu viskas veerandajal viis punkti",
+    "text": "",
+    "source": "sport | ERR",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ3gzR2thQl9wLW4xWnQ0ekFDN0pJNWluamE5OFl4WFI2cUp5b0JrWGV6TzN1X0dDT2JRLXdGVXhUWVVZRU01cmgzSy1rRnRxNjV3SDJwbmgybEdqc0h3MHZLWEtyakxNWDhseTFiY3VZRVh1STJ5Qmt4cVEyZlpCSDlKRkJsU3UyX2NYSzBwaWFsNWo1U0xQNnhTYmFYM29uaHB4UnNhVVM?oc=5"
    },
    {
-    "title": "Олле Ярв изучит жизнь людей между странами",
-    "text": "Географ получил грант ERC почти на 3 млн евро и создаст открытую базу приграничных регионов мира.",
-    "source": "Тартуский университет",
-    "url": "https://ut.ee/en/news/olle-jarv-received-prestigious-erc-grant-global-research-cross-border-regions"
+    "title": "TÄISPIKKUSES | Vaata uuesti Iraklis BC - Tartu Ülikool Maks & Moorits kohtumist!",
+    "text": "",
+    "source": "Delfi Sport",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZUhvVW5UdlRiZTBNNEtKYkIySHBsTldubUNDN0lUY3JlQkIySWkyeFRvRnJGSkhGQzV6Z1F6a29yWXhGYmctcVltLTYtUEZnbXBiWUFWVXNIYTVDakZyZnZheDd4N3NLVERsVFZ1NTc2N05zV214bTFfOFVGTGIwcElBY25lYVpPTzdINkhTYkhVSFZJX0tZdHlGV2xpYnJTMlRRaVJXNDc5MWx6aFlFN2FmUHpLbkJobDA0?oc=5"
    },
    {
-    "title": "Профессор Иво Лейто избран в Академию наук Эстонии",
-    "text": "Химик Тартуского университета стал академиком.",
-    "source": "Тартуский университет",
-    "url": "https://ut.ee/en/news/professor-ivo-leito-was-elected-member-estonian-academy-sciences"
+    "title": "TIPPHETKED | Tartu Ülikool Maks & Moorits sai eurosarjas kuuenda kaotuse",
+    "text": "",
+    "source": "Delfi Sport",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS1E2S3JXcVN1X25hakFoWndOUHItMmU3Z1dJS1hhdjh3WkRfdF96Rk5xbC1XU2VRbzlId2xFbk1rNHozUGUwM0FhXy1IOXJ0MnNDRzNOUjVweHAweHBkLWQ5M1lzV1o4N3dEakNrbjdONnJfaE5oc212dUpJVEZ3V1BtMHp6UlNOUkptX3lkWHBIcmtJazhyNVBkUGgwbjNMMTlrU2V6RXZ1c21ieWRxUw?oc=5"
+   },
+   {
+    "title": "Teadlased lõid maailma kõige pisema kuuse",
+    "text": "Samal ajal, kui Tallinn ja Tartu võistlevad selles, kumma linnaväljakule kerkib kõrgem jõulupuu, lõid teadlased maailma kõige pisema kuuse. Vaid 56 aatomist koosnev puuke on inimese juuksekarvast 50 000 korda peenem ja vilgub…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610225779/teadlased-loid-maailma-koige-pisema-kuuse"
+   },
+   {
+    "title": "Olle Järv: hargmaised inimesed elavad riikide hallis tsoonis",
+    "text": "Helsingi Ülikooli teadlane Olle Järv pälvis möödunud nädalal ERC-i väljakujunenud teadlase grandi, et luua Tartu Ülikoolis esimene üleilmne piiriüleste toimepiirkondade andmebaas. Väljaspool Euroopat ja Põhja-Ameerikat toetusid…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610225035/olle-jarv-hargmaised-inimesed-elavad-riikide-hallis-tsoonis"
    }
   ],
   "brawl": [
    {
-    "title": "21 декабря выходит второй мифический боец",
-    "text": "Тот из пары Рей и Руби, которого вы не выбрали бесплатно, получит своё событие выпуска 21 декабря.",
-    "source": "TimeSaver",
-    "url": "https://timesaver.gg/blog/brawl-stars-rey-and-ruby"
+    "title": "BrawlStars #Arts@brawlmommy #Dynamike@brawlmommy#Carl@brawlmommy#Jacky@brawlmommy Автор: kaccha83 2026 | я у мамы бравлер | brawl stars …",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6cVVIV3JtQXpiMTVwaXFaUWZkdWRYd3k3eUNWRkotRlRxN2plcEJLZFhITzhlYnk4STV5V21YcWNCejBmcmpGc1RTcw?oc=5"
    },
    {
-    "title": "Сезон Brawlidays продлится до 7 января",
-    "text": "Текущий зимний сезон с адвент-календарём идёт с 3 декабря до 7 января. Срок бесплатного выбора Рей или Руби Supercell пока не объявила.",
-    "source": "Epinpay",
-    "url": "https://www.epinpay.com/en/blog/brawl-stars-november-2026-update"
+    "title": "Демка войны миров классная, играли? 2026 | я у мамы бравлер | brawl stars",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mX3BqY0dnOXZRQi1WU3NLb1JXSF9kbklWM3JxdlJvOHBVU2ppWFVuN3B5SUZDMmlhZXNuZ09BV1QtMTVLQnlud0JqRQ?oc=5"
+   },
+   {
+    "title": "BrawlStars#Arts@brawlmommy#StarrNova@brawlmommyАвтор: kaloksketch 2026 | я у мамы бравлер | brawl stars",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yUEwyQjBvS3JUaV82alZPQUhJeVhBN1Yxbk50SXlISGxNcUk5ZnZvNW9lc0tFdXRkYVZqdW4td2lTaTRYdDdEZHNzcw?oc=5"
+   },
+   {
+    "title": "BrawlStars#Предложка@brawlmommy#Video@brawlmommy#Ruby@brawlmommy#Rey@brawlmommyавтор я😝😝 s3ny4.mpz в тиктоке 2026 | я у мамы бравлер |…",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hUDg0YUMxRzhleGVuRTB5aTFmcHc4N20xNkd1dUlxX3FiSkdMZ3pQU0VqVXZDOEtkU2xPUzVUOHpKNUx4U2ZuYXlpVQ?oc=5"
+   },
+   {
+    "title": "NAVI расстались с составом по Brawl Stars",
+    "text": "",
+    "source": "Natus Vincere",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YY3kwdmhtSnFYa29RVkdxQmRpeXk3Zi1VOEtFQ0xNdkw1Tk5XUlBNalNLblFJeGwzWk9wNTlEVk1ySXZERnNIRWZ5UVJPR3h3Rm5oZElBdG1TWDY5SjJrTEpBM1gzdw?oc=5"
    }
   ]
  }
