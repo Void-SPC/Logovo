@@ -1,38 +1,221 @@
 {
-  "updatedAt": "2026-12-17T08:07:02+02:00",
-  "edition": "Утренняя сводка",
-  "urgent": null,
-  "sections": {
-    "estonia": [
-      {"title": "Мошенники за неделю выманили у жителей Эстонии более 400 000 евро", "text": "Перед праздниками приходят поддельные SMS от курьеров и банков со ссылками. Полиция советует проверять адрес сайта и внимательно читать, что подтверждаете в Smart-ID и Mobiil-ID.", "source": "ERR", "url": "https://rus.err.ee/1610226403/za-nedelju-moshenniki-vymanili-u-zhitelej-jestonii-bolee-400-000-evro", "hot": true},
-      {"title": "В четверг облачно и дождливо, до +7", "text": "Днём пасмурно, пройдут дожди, температура от +3 до +7 градусов.", "source": "ERR", "url": "https://rus.err.ee/1610226298/v-chetverg-oblachno-i-dozhdlivo-3-7"},
-      {"title": "В Эстонии растёт заболеваемость гриппом, COVID-19 и RSV", "text": "За неделю выявлено 529 случаев гриппа и 435 случаев COVID-19, рост продолжается. Больше всего рискуют пожилые и люди с хроническими болезнями.", "source": "ERR", "url": "https://rus.err.ee/1610226025/v-jestonii-rastet-rasprostranenie-grippa-covid-19-i-rsv"},
-      {"title": "Учителя госшкол с января будут получать минимум 2130 евро", "text": "По коллективному договору минимальная ставка в государственных школах будет на 100 евро выше общегосударственного минимума.", "source": "ERR", "url": "https://rus.err.ee/1610225785/v-gosudarstvennyh-shkolah-jestonii-minimalnuju-zarplatu-uchitelej-povysjat-do-2130-evro"},
-      {"title": "Полиция с марта 2027 года откажется от мобильных камер скорости", "text": "После обязательных предупреждающих знаков камеры стали малоэффективны и слишком дорогими в обслуживании.", "source": "ERR", "url": "https://rus.err.ee/1610225725/policija-s-marta-prekratit-ispolzovat-mobilnye-kamery-kontrolja-skorosti"},
-      {"title": "Новая арена в Таллинне может стоить 150–200 млн евро", "text": "Эксперты рекомендуют строить многофункциональную арену, а лучшим местом для нового национального стадиона назван район товарной станции Юлемисте.", "source": "ERR", "url": "https://rus.err.ee/1610226415/novaja-mnogofunkcionalnaja-arena-obojdetsja-primerno-v-150-200-mln-evro"}
-    ],
-    "world": [
-      {"title": "Словакия и Венгрия сняли блок с переговоров Украины о вступлении в ЕС", "text": "Разблокированы два последних кластера, по сельскому хозяйству и экологии. Их рассчитывают открыть до конца года, вместе с Молдовой.", "source": "ERR", "url": "https://rus.err.ee/1610227114/slovakija-i-vengrija-razblokirovali-peregovory-o-vstuplenii-ukrainy-v-es"},
-      {"title": "Удар Израиля по позиции ООН в Сирии: погибли четверо миротворцев", "text": "Артиллерия попала по наблюдательному посту в районе горы Хермон, ранены ещё около десятка человек. Израиль назвал удар непреднамеренным.", "source": "BBC", "url": "https://www.bbc.com/russian/articles/cw62pprm1p86o"},
-      {"title": "ЕС и Индия заключили крупное торговое соглашение", "text": "Стороны официально завершили переговоры о свободной торговле, которые шли много лет.", "source": "ERR", "url": "https://rus.err.ee/1610226571/es-i-indija-zakljuchili-istoricheskoe-torgovoe-soglashenie"},
-      {"title": "Новым главой ЕЦБ станет испанец Пабло Эрнандес де Кос", "text": "ЕС официально утвердил его преемником Кристин Лагард, он возглавит Европейский центробанк в феврале.", "source": "Axios", "url": "https://www.axios.com/2026/12/16/ecb-president-hernandez-de-cos-lagarde"},
-      {"title": "Британия изменит систему финансирования BBC", "text": "Премьер объявил о планах заменить нынешнюю телелицензию новой медийной платой для домохозяйств.", "source": "ERR", "url": "https://rus.err.ee/1610226286/premer-velikobritanii-objavil-o-planah-izmenit-sistemu-finansirovanija-bbc"}
-    ],
-    "tech": [
-      {"title": "Google заплатит FTC 1 млрд долларов из-за ИИ для детей", "text": "Это крупнейший штраф по закону о защите детей в интернете. Школы и родители смогут пользоваться поиском без режима AI Mode.", "source": "Reuters", "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"},
-      {"title": "Google представила Gemini Titanium для кибербезопасности", "text": "По словам компании, модель помогла найти более 100 уязвимостей нулевого дня за 48 часов. Доступ пока только у одобренных партнёров.", "source": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"},
-      {"title": "Apple сворачивает продажи Vision Pro", "text": "Гарнитуры нет в наличии почти во всех магазинах Apple в США, продажи идут до исчерпания запасов.", "source": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup"},
-      {"title": "Physical Intelligence показала модель π1 для роботов", "text": "Стартап также привлёк 1,5 млрд долларов при оценке 20,6 млрд, почти вдвое выше, чем в начале года.", "source": "Forbes", "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/"},
-      {"title": "В Photoshop и Lightroom можно будет отключить генеративный ИИ", "text": "Adobe добавит переключатель после жалоб фотографов на ИИ-функции в своих программах.", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"}
-    ],
-    "tartu": [
-      {"title": "Каур Аласоо получил грант ERC почти на 2 млн евро", "text": "Биоинформатик ТУ изучит, как крупные перестройки ДНК и наследственные варианты влияют на риск болезней, с помощью ИИ и данных Биобанка.", "source": "Novaator", "url": "https://novaator.err.ee/1610220502/eesti-teadlased-toid-tartu-ulikooli-ligi-viie-miljoni-euro-eest-erc-grante"},
-      {"title": "Доклад о развитии человека 2026 посвящён образованию", "text": "Доклад «Образование в зеркале общества» о неравенстве в образовании возглавила доцент ТУ Энели Киндсико, среди авторов более 30 учёных университета.", "source": "ut.ee", "url": "https://ut.ee/et/uudis/2026-aasta-inimarengu-aruande-autorite-seas-tartu-ulikooli-teadlased"},
-      {"title": "Тартуский университет присвоил рекордные 167 докторских степеней", "text": "Это больше половины годовой цели для всех университетов Эстонии вместе взятых.", "source": "ut.ee", "url": "https://ut.ee/en/news/university-tartu-confers-record-number-doctoral-degrees"}
-    ],
-    "brawl": [
-      {"title": "21 декабря стартует событие выхода второго бойца", "text": "Это событие с тем бойцом из пары Rey и Ruby, которого вы не выбрали в календаре. Адвент-календарь продолжается до 24 декабря.", "source": "Timesaver", "url": "https://timesaver.gg/blog/brawl-stars-season-57-brawlidays"},
-      {"title": "Новогодний режим Jingle Brawls и сезон Brawlidays", "text": "В игре идёт рождественское испытание с ёлкой из пяти ярусов, а сезон Brawlidays продлится до 7 января.", "source": "GamingOnPhone", "url": "https://gamingonphone.com/news/brawl-stars-celebrates-its-8th-brawliversary-with-free-brawlers-jingle-brawls-and-a-festive-advent-calendar"}
-    ]
-  }
+ "updatedAt": "2026-12-17T11:39:51+02:00",
+ "edition": "Лента обновлена",
+ "urgent": null,
+ "sections": {
+  "estonia": [
+   {
+    "title": "Tallinna Vesi: зимой сдвинутые люки приходится возвращать на место несколько раз в неделю",
+    "text": "Открытые и сдвинутые канализационные люки зимой становятся повторяющейся проблемой в Таллинне. Одной из причин может быть работа снегоуборочной техники. Представитель Tallinna Vesi рассказал в эфире Радио 4, как часто происходят…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227321/tallinna-vesi-zimoj-sdvinutye-ljuki-prihoditsja-vozvrawat-na-mesto-neskolko-raz-v-nedelju"
+   },
+   {
+    "title": "Ученые: на рождественских деревьях можно обнаружить редкую кривоногую пихтовую тлю",
+    "text": "Вместе с рождественской елкой в дом могут попасть насекомые и другие мелкие членистоногие, которые просыпаются в тепле. Эстонские энтомологи призывают жителей внимательно осматривать деревья и сообщать ученым о найденных…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227261/uchenye-na-rozhdestvenskih-derevjah-mozhno-obnaruzhit-redkuju-krivonoguju-pihtovuju-tlju"
+   },
+   {
+    "title": "Пурга выразила надежду на то, что бюджет ERR будет увеличен",
+    "text": "Хотя обновленный закон устанавливает для национального телерадиовещания четырехлетние бюджетные рамки, размер финансирования, вместо того чтобы определяться на основе конкретного индекса, по-прежнему будет зависеть от решения…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227258/purga-vyrazila-nadezhdu-na-to-chto-bjudzhet-err-budet-uvelichen"
+   },
+   {
+    "title": "Марко Михкельсон: саммит G20 в Майами показал, что мир движется к углублению кризиса",
+    "text": "Если война России в Европе ставит под сомнение силу международного права, то развитие искусственного интеллекта испытывает на прочность способность человечества контролировать созданные им же технологии, а фрагментация мировой…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227201/marko-mihkelson-sammit-g20-v-majami-pokazal-chto-mir-dvizhetsja-k-uglubleniju-krizisa"
+   },
+   {
+    "title": "Госсуд отменил наказание водителю, не сообщившему о ДТП",
+    "text": "Государственный суд отменил наказание, назначенное за то, что водитель не сообщил полиции о дорожно-транспортном происшествии, и взыскал с государства в пользу заявителя 1150 евро на покрытие юридических расходов. По словам…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227174/gossud-otmenil-nakazanie-voditelju-ne-soobwivshemu-o-dtp"
+   },
+   {
+    "title": "ERM ищет новые возможности использования оцифрованного культурного наследия",
+    "text": "В находящихся в ведении государства учреждениях памяти хранится в общей сложности более 900 миллионов объектов наследия, имеющих значение для эстонской культуры. Через три года более половины культурного наследия должно быть…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227207/erm-iwet-novye-vozmozhnosti-ispolzovanija-ocifrovannogo-kulturnogo-nasledija"
+   },
+   {
+    "title": "Жизнь в Эстонии за 10 лет стала лучше: десять показателей, которые это подтверждают",
+    "text": "За последние десять лет продолжительность жизни мужчин в Эстонии выросла на 2,5 года, расходы на научные исследования утроились, а экспорт услуг увеличился на 164%. Департамент статистики собрал десять показателей, которые…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227156/zhizn-v-jestonii-za-10-let-stala-luchshe-desjat-pokazatelej-kotorye-jeto-podtverzhdajut"
+   },
+   {
+    "title": "Цахкна приветствовал открытие переговорных кластеров о вступлении Украины и Молдовы в ЕС",
+    "text": "По словам министра иностранных дел Эстонии Маргуса Цахкна, договоренность об открытии двух последних переговорных кластеров о вступлении Украины и Молдовы в ЕС является большим достижением, подтверждающим, что обе страны уверенно…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227168/cahkna-privetstvoval-otkrytie-peregovornyh-klasterov-o-vstuplenii-ukrainy-i-moldovy-v-es"
+   }
+  ],
+  "world": [
+   {
+    "title": "Война в Украине: после крупнейшего обмена пленными стороны ожидают еще один обмен до Нового года",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Министерство финансов Финляндии ухудшило прогноз роста экономики",
+    "text": "Министерство финансов Финляндии снизило прогноз экономического роста на этот год с прежних 1,6% до 1,4%.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227330/ministerstvo-finansov-finljandii-uhudshilo-prognoz-rosta-jekonomiki"
+   },
+   {
+    "title": "Иран активизирует нападения на суда, следующие через Ормузский пролив",
+    "text": "Газета The Wall Street Journal пишет, что снижение цен на энергоносители ослабляет позиции Тегерана в противостоянии с Вашингтоном. Поэтому Иран активизирует нападения на грузовые суда и нефтяные танкеры, курсирующие в Персидском…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227318/iran-aktiviziruet-napadenija-na-suda-sledujuwie-cherez-ormuzskij-proliv"
+   },
+   {
+    "title": "Северные страны НАТО формируют совместные ВВС для более оперативного реагирования на кризисы",
+    "text": "Страны Северной Европы фактически создают региональные военно-воздушные силы, в состав которых войдут около 250 современных боевых самолетов, с целью сдерживания России.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227279/severnye-strany-nato-formirujut-sovmestnye-vvs-dlja-bolee-operativnogo-reagirovanija-na-krizisy"
+   },
+   {
+    "title": "Украина начинает применять рои дронов: что это такое и почему это может стать революцией",
+    "text": "Генштаб ВСУ 11 декабря сообщил, что украинская армия впервые применила в бою рой дронов. Если говорить простыми словами, речь идет о том, что один человек управляет десятками беспилотников, которые также смогут взаимодействовать…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/ckdd18pqmq8zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Совет Безопасности ООН не может договориться о новом генсеке всемирной организации",
+    "text": "Совет Безопасности ООН в минувшую среду не смог в очередной раз договориться о кандидате на пост генерального секретаря всемирной организации: результаты 11-го неформального голосования показали отсутствие консенсуса между…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227162/sovet-bezopasnosti-oon-ne-mozhet-dogovoritsja-o-novom-genseke-vsemirnoj-organizacii"
+   },
+   {
+    "title": "1758-й день войны: украинские дроны атаковали Рязань",
+    "text": "В ночь на четверг украинские дроны атаковали Рязань: повреждены жилой дом и тяговая подстанция.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227171/1758-j-den-vojny-ukrainskie-drony-atakovali-rjazan"
+   },
+   {
+    "title": "Трамп наложил вето на законопроект о публикации документов по делу Эпштейна",
+    "text": "Президент США Дональд Трамп наложил вето на принятый американским Конгрессом законопроект, обязывающий Министерство юстиции обнародовать дополнительные документы по делу сексуального преступника Джеффри Эпштейна.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610227138/tramp-nalozhil-veto-na-zakonoproekt-o-publikacii-dokumentov-po-delu-jepshtejna"
+   }
+  ],
+  "tech": [
+   {
+    "title": "SpaceX одновременно скупает чипы Nvidia и разрабатывает собственные — помочь вызвалась Broadcom",
+    "text": "Компания SpaceX Илона Маска (Elon Musk) совместно с Broadcom ведёт разработку собственного ИИ-ускорителя. Эта мера поможет SpaceX снизить зависимость от продукции Nvidia — производство может стартовать в середине 2028 или в 2029…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152758"
+   },
+   {
+    "title": "OpenAI и Anthropic пожертвовали безопасностью ИИ ради гонки за лидерство — бывшие сотрудники рассказали о закулисье",
+    "text": "OpenAI и Anthropic, вероятно, ослабляли требования безопасности и ускоряли выпуск ИИ-моделей ради конкуренции, заявили бывшие сотрудники обеих компаний. Anthropic перед выпуском новых систем пересматривала правила защиты, а…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152755"
+   },
+   {
+    "title": "Видеокарта теперь сама себе компьютер — представлена ОС для запуска ИИ-агентов прямо на GPU Nvidia",
+    "text": "Исследовательская лаборатория Generated Computers представила GCPU — операционную систему с открытым исходным кодом для ИИ-агентов, способную работать непосредственно внутри графического процессора Nvidia. Все данные, файлы и…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152751"
+   },
+   {
+    "title": "Более двух миллионов игроков добавили The Witcher 4 в список желаемого, а «Ведьмаку» исполнилось 40 лет",
+    "text": "Дебютировавший на The Game Awards 2026 трейлер привлёк к горячо ожидаемому ролевому боевику с открытым миром The Witcher 4 от разработчиков из польской студии CD Projekt Red повышенное внимание. Источник изображений: CD Projekt…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152750"
+   },
+   {
+    "title": "Anker представила в России наушники, робот-пылесос, умное зарядное устройство и другие гаджеты",
+    "text": "Компания Anker Innovations представила единую локальную экосистему: «Твоя жизнь. Твой Anker». Концепция объединяет ключевые продуктовые направления бренда вокруг реальных жизненных сценариев человека — от продуктивной работы и…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152416"
+   },
+   {
+    "title": "Андроиды одобряют: продажи Detroit: Become Human превысили 20 миллионов копий",
+    "text": "Несмотря на преклонный по меркам индустрии возраст, интерактивная драма о нелёгкой жизни андроидов Detroit: Become Human от французской Quantic Dream (Heavy Rain, Beyond: Two Souls) продолжает привлекать новую аудиторию. Источник…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152747"
+   },
+   {
+    "title": "Apple похоронила Vision Pro — гарнитура почти исчезла из магазинов, а её преемник заморожен",
+    "text": "Apple почти перестала продавать гарнитуры смешанной реальности Vision Pro и практически остановила разработку её преемника. Гарнитуру нельзя купить в магазинах Apple в США, а заказы через интернет-магазин предлагается ждать до…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152746"
+   },
+   {
+    "title": "Сапожник без сапог: специалисты по кибербезопасности Trend Micro защитили от NemesIIS 50 тыс. ресурсов, но не самих себя",
+    "text": "Авторитетная в сфере кибербезопасности компания Trend Micro сама оказалась жертвой атаки, сообщает The Register. Злоумышленники достигли своей цели, воспользовавшись уязвимостью NemesIIS — критической брешью в веб-сервере…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152745"
+   }
+  ],
+  "tartu": [
+   {
+    "title": "Tartule ei jäänud Kreekas sõnaõigust, Pärnu viskas veerandajal viis punkti",
+    "text": "",
+    "source": "sport | ERR",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ3gzR2thQl9wLW4xWnQ0ekFDN0pJNWluamE5OFl4WFI2cUp5b0JrWGV6TzN1X0dDT2JRLXdGVXhUWVVZRU01cmgzSy1rRnRxNjV3SDJwbmgybEdqc0h3MHZLWEtyakxNWDhseTFiY3VZRVh1STJ5Qmt4cVEyZlpCSDlKRkJsU3UyX2NYSzBwaWFsNWo1U0xQNnhTYmFYM29uaHB4UnNhVVM?oc=5"
+   },
+   {
+    "title": "TÄISPIKKUSES | Vaata uuesti Iraklis BC - Tartu Ülikool Maks & Moorits kohtumist!",
+    "text": "",
+    "source": "Delfi Sport",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZUhvVW5UdlRiZTBNNEtKYkIySHBsTldubUNDN0lUY3JlQkIySWkyeFRvRnJGSkhGQzV6Z1F6a29yWXhGYmctcVltLTYtUEZnbXBiWUFWVXNIYTVDakZyZnZheDd4N3NLVERsVFZ1NTc2N05zV214bTFfOFVGTGIwcElBY25lYVpPTzdINkhTYkhVSFZJX0tZdHlGV2xpYnJTMlRRaVJXNDc5MWx6aFlFN2FmUHpLbkJobDA0?oc=5"
+   },
+   {
+    "title": "Rae naiskond loovutas finaalis Tartule ühe geimi, aga kaitses karikat",
+    "text": "",
+    "source": "sport | ERR",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY3gydklsVklWSmJ3QmFiZDZYamd6VnJHZGZZUzhKU2xaUmFDZUtHa1Qzd2M3ZTNKdW1nb3BlZll3SFZXUk1yTFg1emhHaWlZRGduaFU2NTZoLWkzem4xbXBHc2pSUWRZS25MWjljNWpTVWZ4UjBKOW9Zakl2cWw3MUFYNkRaTHBWQkYxNEh4T2xaMk5CajNaemc4MjRCZzJjS3c?oc=5"
+   },
+   {
+    "title": "Järelvaadatav: professor Nadežda Kongi rääkis inauguratsiooniloengul, kuidas energiat tõhusamalt toota ja salvestada",
+    "text": "",
+    "source": "Tartu Ülikool",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZHZBWkVxX1dDNk4ySGdZTEt4X0pvZ3l0QXlWdHl1c3FVbFVxSW5TSV9iZ3c3VnZzUk5lWld0Y0VMN0pkdkhaR3ZNem10bXBPN3FpSHFPdkk5Rlhud3VqQlpWSXkzek04cnYwRDJBZlpmSzB3ZjMwdDNTVkVNR3d0R0ZvOGtBdG4zRjJTTV9sUHl6bUtxRm12aDBuMkRpT1p3aGY4TkFNTlBvUQ?oc=5"
+   },
+   {
+    "title": "Teadlased lõid maailma kõige pisema kuuse",
+    "text": "Samal ajal, kui Tallinn ja Tartu võistlevad selles, kumma linnaväljakule kerkib kõrgem jõulupuu, lõid teadlased maailma kõige pisema kuuse. Vaid 56 aatomist koosnev puuke on inimese juuksekarvast 50 000 korda peenem ja vilgub…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610225779/teadlased-loid-maailma-koige-pisema-kuuse"
+   }
+  ],
+  "brawl": [
+   {
+    "title": "BrawlStars#Предложка@brawlmommy#Video@brawlmommy#Ruby@brawlmommy#Rey@brawlmommyавтор я😝😝 s3ny4.mpz в тиктоке 2026 | я у мамы бравлер |…",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hUDg0YUMxRzhleGVuRTB5aTFmcHc4N20xNkd1dUlxX3FiSkdMZ3pQU0VqVXZDOEtkU2xPUzVUOHpKNUx4U2ZuYXlpVQ?oc=5"
+   },
+   {
+    "title": "NAVI расстались с составом по Brawl Stars",
+    "text": "",
+    "source": "Natus Vincere",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YY3kwdmhtSnFYa29RVkdxQmRpeXk3Zi1VOEtFQ0xNdkw1Tk5XUlBNalNLblFJeGwzWk9wNTlEVk1ySXZERnNIRWZ5UVJPR3h3Rm5oZElBdG1TWDY5SjJrTEpBM1gzdw?oc=5"
+   },
+   {
+    "title": "В Brawl Stars можно бесплатно получить Ruby или Rey в честь восьмилетия игры",
+    "text": "",
+    "source": "VGTimes",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUldibVBTVy1ldGlHT3hNYWFXQ010SEtwVlI0SEJBeXBOZGkzRXJobG4yZTRPVHFtSlZKN0lzLUlYWUZDb2o4QTA1UTlEcVNEVjNnX04talcyOVlyd3NvTmk5NHczdzlKZHhJOTc0QmowT3N1dWN4NDFMbk0yQjJIVzRBUFNWVEVWZl96S2NCVDZ0UkkwLTAtTHdsaGU4TDIzSTVv?oc=5"
+   },
+   {
+    "title": "Глобальный выпуск Brawl Stars состоялся восемь лет назад. Brawl Stars празднует своё восьмилетие в глобальном доступе – выпуск игры…",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MSC00SkNIWU9fdnA3bEFvOVRWVGdwTWx2WmZocjhBdHFrVGdnTDZKRFdEU2x1QTJvWV90MUhaVU9lLXB4Qlo2dVZ5cw?oc=5"
+   },
+   {
+    "title": "В честь 8-й годовщины Brawl Stars игроки могут бесплатно получить Руби или Рей",
+    "text": "",
+    "source": "EGW.News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXd0ZHRNVC1rRmhuVHR2TnNBd0dIWXRtZGVlWjZ4SWRDLXlNWVh6a3d2WHMzMjFnY0o0cFpFVXBITlVPR3hqM2w1NnlkUkpMNklLY1NpZVF3djVDU1dYWlBjVmkyX2N5cm1IUjRvX1RDaUN1QWwtTktTUDU3MjV0OV93Rk1IVER6UDR1RHJIQjVRYU94RzR4MFh0TGhYV1dG?oc=5"
+   }
+  ]
+ }
 }
