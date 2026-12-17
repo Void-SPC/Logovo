@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T00:10:10+02:00",
+ "updatedAt": "2026-12-17T04:47:18+02:00",
  "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
@@ -55,10 +55,16 @@
   ],
   "world": [
    {
-    "title": "Война в Украине: Зеленский прибыл на саммит ЕС в Брюсселе; удары по Харькову и Запорожью, есть жертвы",
+    "title": "Война в Украине: после крупнейшего обмена пленными стороны ожидают еще один обмен до Нового года",
     "text": "Последние новости, комментарии и видео о войне России против Украины.",
     "source": "BBC",
     "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Четверо миротворцев ООН погибли в Сирии в результате артиллерийского удара Израиля",
+    "text": "По меньшей мере четверо миротворцев из Непала были убиты и несколько ранены после того, как снаряд, выпущенный израильскими военными, попал по расположению миротворческого контингента ООН на Голанских высотах на юге Сирии.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cw62pprm1p86o?at_medium=RSS&at_campaign=rss"
    },
    {
     "title": "«Трамп затягивает войну в Украине». Что мировая пресса пишет об итогах саммита G20 с Путиным и Лавровым",
@@ -95,20 +101,26 @@
     "text": "Президент Франции Эммануэль Макрон принял в Париже президента Украины Владимира Зеленского для обсуждения итогов саммита \"Большой двадцатки\", возможного рождественского перемирия и запуска европейского проекта по развитию…",
     "source": "ERR",
     "url": "https://rus.err.ee/1610226304/makron-i-zelenskij-obsudili-itogi-sammita-g20"
-   },
-   {
-    "title": "Власти Британии хотят изменить схему финансирования Би-би-си: лицензия станет дешевле, но платить будут все",
-    "text": "Премьер-министр Великобритании объявил о планах заменить ежегодный лицензионный сбор на финансирование Би-би-си на, как он выразился, единый «всеобщий сбор» — при этом снизить его со 180 до 150 фунтов стерлингов, сделав…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cq772pyjg420o?at_medium=RSS&at_campaign=rss"
    }
   ],
   "tech": [
+   {
+    "title": "Apple похоронила Vision Pro — гарнитура почти исчезла из магазинов, а её преемник заморожен",
+    "text": "Apple почти перестала продавать гарнитуры смешанной реальности Vision Pro и практически остановила разработку её преемника. Гарнитуру нельзя купить в магазинах Apple в США, а заказы через интернет-магазин предлагается ждать до…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152746"
+   },
    {
     "title": "Сапожник без сапог: специалисты по кибербезопасности Trend Micro защитили от NemesIIS 50 тыс. ресурсов, но не самих себя",
     "text": "Авторитетная в сфере кибербезопасности компания Trend Micro сама оказалась жертвой атаки, сообщает The Register. Злоумышленники достигли своей цели, воспользовавшись уязвимостью NemesIIS — критической брешью в веб-сервере…",
     "source": "3DNews",
     "url": "https://3dnews.ru/1152745"
+   },
+   {
+    "title": "Новая статья: Обзор смартфона vivo X500 E: мастер-портретист",
+    "text": "В этом году vivo подготовила целый ряд вариаций на тему своего флагманского смартфона – от базовой X500 до старшей X500 Pro Max, о которой мы недавно писали. Также, судя по всему, готовится к выходу компактная версия X500 FE. Но…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152677"
    },
    {
     "title": "Новая статья: Обзор маршрутизатора ROG Rapture GT-BN98: как, уже Wi-Fi 8?",
@@ -139,83 +151,40 @@
     "text": "Полиция Южной Калифорнии обнаружила украденные чипы Nvidia стоимостью более $200 млн и задержала двух мужчин, подозреваемых в причастности к масштабной краже. Расследование началось после угона грузовика с полуприцепом, а…",
     "source": "3DNews",
     "url": "https://3dnews.ru/1152741"
-   },
-   {
-    "title": "Apple поможет Micron наладить выпуск передовой памяти в США — но сделка на $8,5 млрд дефицит не остановит",
-    "text": "Передовая память для будущих устройств Apple будет производиться в США — по крайней мере, таков план компании и Micron. Американский производитель вложит более $1 млрд в расширение своего завода в Вирджинии, чтобы наладить выпуск…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152738"
-   },
-   {
-    "title": "Фотографы добились своего: Adobe дала пользователям Photoshop кнопку «Выключить генеративный ИИ»",
-    "text": "Adobe предоставила пользователям Photoshop и Lightroom возможность полностью отключать встроенные генеративные функции искусственного интеллекта. Нововведение появилось после жалоб фотографов и представителей творческих…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152740"
    }
   ],
   "tartu": [
-   {
-    "title": "TIPPHETKED | Tartu Ülikool Maks & Moorits sai eurosarjas kuuenda kaotuse",
-    "text": "",
-    "source": "Delfi Sport",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS1E2S3JXcVN1X25hakFoWndOUHItMmU3Z1dJS1hhdjh3WkRfdF96Rk5xbC1XU2VRbzlId2xFbk1rNHozUGUwM0FhXy1IOXJ0MnNDRzNOUjVweHAweHBkLWQ5M1lzV1o4N3dEakNrbjdONnJfaE5oc212dUpJVEZ3V1BtMHp6UlNOUkptX3lkWHBIcmtJazhyNVBkUGgwbjNMMTlrU2V6RXZ1c21ieWRxUw?oc=5"
-   },
-   {
-    "title": "Rae naiskond loovutas finaalis Tartule ühe geimi, aga kaitses karikat",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY3gydklsVklWSmJ3QmFiZDZYamd6VnJHZGZZUzhKU2xaUmFDZUtHa1Qzd2M3ZTNKdW1nb3BlZll3SFZXUk1yTFg1emhHaWlZRGduaFU2NTZoLWkzem4xbXBHc2pSUWRZS25MWjljNWpTVWZ4UjBKOW9Zakl2cWw3MUFYNkRaTHBWQkYxNEh4T2xaMk5CajNaemc4MjRCZzJjS3c?oc=5"
-   },
-   {
-    "title": "Tallinna Ülikool kaitses väikest karikat geimigi loovutamata",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnNzeFZZWFZja25PNXkxQk9lNV9jcmM1X0FIMGp3SHlSeUhDTnJINVYxUF9EWXNjaFNvZDNNUEZuTmZLOGx5TjdGd3FiM1ZJRkE5RGQybTlCb1A5UXU3ZlpMZFh5WFU4c1VqdG1jVWJRdDVsZGJHTlBmdHB0cV9idzF5M056bXo4OVVZeVRLMk9kZXFaZDBv?oc=5"
-   },
-   {
-    "title": "Järelvaadatav: professor Nadežda Kongi rääkis inauguratsiooniloengul, kuidas energiat tõhusamalt toota ja salvestada",
-    "text": "",
-    "source": "Tartu Ülikool",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZHZBWkVxX1dDNk4ySGdZTEt4X0pvZ3l0QXlWdHl1c3FVbFVxSW5TSV9iZ3c3VnZzUk5lWld0Y0VMN0pkdkhaR3ZNem10bXBPN3FpSHFPdkk5Rlhud3VqQlpWSXkzek04cnYwRDJBZlpmSzB3ZjMwdDNTVkVNR3d0R0ZvOGtBdG4zRjJTTV9sUHl6bUtxRm12aDBuMkRpT1p3aGY4TkFNTlBvUQ?oc=5"
-   },
    {
     "title": "Teadlased lõid maailma kõige pisema kuuse",
     "text": "Samal ajal, kui Tallinn ja Tartu võistlevad selles, kumma linnaväljakule kerkib kõrgem jõulupuu, lõid teadlased maailma kõige pisema kuuse. Vaid 56 aatomist koosnev puuke on inimese juuksekarvast 50 000 korda peenem ja vilgub…",
     "source": "Novaator",
     "url": "https://novaator.err.ee/1610225779/teadlased-loid-maailma-koige-pisema-kuuse"
+   },
+   {
+    "title": "Olle Järv: hargmaised inimesed elavad riikide hallis tsoonis",
+    "text": "Helsingi Ülikooli teadlane Olle Järv pälvis möödunud nädalal ERC-i väljakujunenud teadlase grandi, et luua Tartu Ülikoolis esimene üleilmne piiriüleste toimepiirkondade andmebaas. Väljaspool Euroopat ja Põhja-Ameerikat toetusid…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610225035/olle-jarv-hargmaised-inimesed-elavad-riikide-hallis-tsoonis"
+   },
+   {
+    "title": "Kodukootud lainemudel edestab Liivi lahel udupeeneid modelleerimissüsteeme",
+    "text": "Lihtsad lainemudelid annavad Liivi lahel kohati täpsemaid tulemusi kui kallid tippsüsteemid, leiavad Tallinna Tehnikaülikooli ja Tartu ülikooli mereteadlased. Edu tagab eelkõige rannikul mõõdetud kvaliteetne tuuleinfo.",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610224669/kodukootud-lainemudel-edestab-liivi-lahel-udupeeneid-modelleerimissusteeme"
+   },
+   {
+    "title": "Doktoritöö: lapsepõlve mängumälestuste tagant kumab läbi karm elutegelikkus",
+    "text": "Teise maailmasõja järgne elutegelikkus imbus ka toonaste laste mängudesse: matkiti küüditamist ja mängiti lõhkemoonaga. Mänguasju oli samas vähe või tuli need ise teha. Mälestustes põimub lapse vahetu kogemus täiskasvanu hilisema…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610223685/doktoritoo-lapsepolve-mangumalestuste-tagant-kumab-labi-karm-elutegelikkus"
+   },
+   {
+    "title": "Uus tööriist valib isejuhtiva auto tarkvarale sobivad simulaatorikatsed",
+    "text": "Isejuhtiva auto juhtimistarkvara saab simulaatoris korduvalt proovile panna, kuid kõiki võimalikke liiklusolukordi ei jõua läbi mängida ka arvutis. Tartu Ülikooli doktorant Fauzia Khan lõi meetodi, mis aitab valida konkreetsele…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610220694/uus-tooriist-valib-isejuhtiva-auto-tarkvarale-sobivad-simulaatorikatsed"
    }
   ],
-  "brawl": [
-   {
-    "title": "BrawlStars#Предложка@brawlmommy#Video@brawlmommy#Ruby@brawlmommy#Rey@brawlmommyавтор я😝😝 s3ny4.mpz в тиктоке 2026 | я у мамы бравлер |…",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hUDg0YUMxRzhleGVuRTB5aTFmcHc4N20xNkd1dUlxX3FiSkdMZ3pQU0VqVXZDOEtkU2xPUzVUOHpKNUx4U2ZuYXlpVQ?oc=5"
-   },
-   {
-    "title": "NAVI расстались с составом по Brawl Stars",
-    "text": "",
-    "source": "Natus Vincere",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YY3kwdmhtSnFYa29RVkdxQmRpeXk3Zi1VOEtFQ0xNdkw1Tk5XUlBNalNLblFJeGwzWk9wNTlEVk1ySXZERnNIRWZ5UVJPR3h3Rm5oZElBdG1TWDY5SjJrTEpBM1gzdw?oc=5"
-   },
-   {
-    "title": "Тизер 2 сезона «Секретного уровня»: «Brawl Stars», «Halo», «Warcraft», «Little Nightmares» и другие игры получат анимацию. - Animation…",
-    "text": "",
-    "source": "Animation Magazine",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWFF1anl1Q1dwbGJiMldoU2xHcmF5cHdBZFJidk81QzhMMExnSGZvTndHY1Bwd19nSnNQbHYtMFhPNnBNLW1ZQXVGaEFTQlNCNGxKRzFEYnNYQm9vdHlTenVHbU56Ym5VRWJwV1VjUGtYNlA4aWNXRFVRbTNDTFhHZnZ3NS10Q0N3dHB5LTZoS09EZ2FZenFwNjFZWWNlQ0h4NmxkVG0ySUdtYzdsR2QzSWZzQjJodlN1X1dOaEhiN2F6dkFoZlVyMDR3?oc=5"
-   },
-   {
-    "title": "Глобальный выпуск Brawl Stars состоялся восемь лет назад. Brawl Stars празднует своё восьмилетие в глобальном доступе – выпуск игры…",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MSC00SkNIWU9fdnA3bEFvOVRWVGdwTWx2WmZocjhBdHFrVGdnTDZKRFdEU2x1QTJvWV90MUhaVU9lLXB4Qlo2dVZ5cw?oc=5"
-   },
-   {
-    "title": "В честь 8-й годовщины Brawl Stars игроки могут бесплатно получить Руби или Рей",
-    "text": "",
-    "source": "EGW.News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXd0ZHRNVC1rRmhuVHR2TnNBd0dIWXRtZGVlWjZ4SWRDLXlNWVh6a3d2WHMzMjFnY0o0cFpFVXBITlVPR3hqM2w1NnlkUkpMNklLY1NpZVF3djVDU1dYWlBjVmkyX2N5cm1IUjRvX1RDaUN1QWwtTktTUDU3MjV0OV93Rk1IVER6UDR1RHJIQjVRYU94RzR4MFh0TGhYV1dG?oc=5"
-   }
-  ]
+  "brawl": []
  }
 }
