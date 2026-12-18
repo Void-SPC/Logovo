@@ -1,221 +1,38 @@
 {
- "updatedAt": "2026-12-18T19:52:53+02:00",
- "edition": "Лента обновлена",
- "urgent": null,
- "sections": {
-  "estonia": [
-   {
-    "title": "Фармацевтический завод в Пылва сократит 80 рабочих мест",
-    "text": "Один из крупнейших работодателей Пылва - фармацевтический завод Acino Estonia - планирует в течение ближайших двух лет перенести упаковку лекарственных препаратов из Эстонии в Швейцарию и закрыть подразделение в Пылва. В…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229058/farmacevticheskij-zavod-v-pylva-sokratit-80-rabochih-mest"
-   },
-   {
-    "title": "В Нарве завершают подготовку к открытию рождественской деревни",
-    "text": "В этом году организаторы рассчитывают, что праздничная программа заинтересует не только местных жителей, но и гостей из других регионов Эстонии.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229070/v-narve-zavershajut-podgotovku-k-otkrytiju-rozhdestvenskoj-derevni"
-   },
-   {
-    "title": "Postimees и Delfi спорят о том, что именно Стубб сказал Мадизе во время ее визита в Хельсинки",
-    "text": "В эстонских СМИ возникла разноголосица по поводу того, просил ли президент Финляндии Александр Стубб президента Эстонии Юлле Мадизе призвать эстонских политиков к порядку в связи с их публичными высказываниями по международной…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229041/postimees-i-delfi-sporjat-o-tom-chto-imenno-stubb-skazal-madize-vo-vremja-ee-vizita-v-helsinki"
-   },
-   {
-    "title": "\"Актуальная камера\" 18.12.2026 (18:00)",
-    "text": "",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229073/aktualnaja-kamera-18-12-2026-18-00"
-   },
-   {
-    "title": "ФОТО: на восточной границе завершилось строительство защитной инфраструктуры",
-    "text": "Проект по строительству защитной инфраструктуры на восточной границе Эстонии, продлившийся более десяти лет, завершился.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610228978/foto-na-vostochnoj-granice-zavershilos-stroitelstvo-zawitnoj-infrastruktury"
-   },
-   {
-    "title": "СДП планирует исключить из партии должников по алиментам, другие партии решения пока не приняли",
-    "text": "Издание Eesti Ekspress выяснило, сколько должников по алиментам состоит в каждой партии. В то время как Социал-демократическая партия (СДП) решила исключить из партии должников по алиментам, руководство других партий ещё…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229007/sdp-planiruet-iskljuchit-iz-partii-dolzhnikov-po-alimentam-drugie-partii-reshenija-poka-ne-prinjali"
-   },
-   {
-    "title": "Правоохранительным органам станет проще получать данные о пользователях от цифровых гигантов",
-    "text": "Эстонская полиция, прокуратура и суды смогут запрашивать электронные данные и доказательства напрямую у телекоммуникационных компаний, расположенных в другой стране ЕC или вне союза.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610228984/pravoohranitelnym-organam-stanet-prowe-poluchat-dannye-o-polzovateljah-ot-cifrovyh-gigantov"
-   },
-   {
-    "title": "У школ нет полной ясности относительно организации весенних электронных экзаменов",
-    "text": "Весной выпускники основной школы будут сдавать электронные экзамены по английскому языку и по эстонскому как второму, однако у школ нет полной ясности по деталям их проведения. В ходе тестирований возникали сбои, однако в…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610228875/u-shkol-net-polnoj-jasnosti-otnositelno-organizacii-vesennih-jelektronnyh-jekzamenov"
-   }
-  ],
-  "world": [
-   {
-    "title": "Война в Украине: Залужный подал заявление об отставке с поста посла Украины в Британии, сообщила Би-би-си его советница",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Япония представила план подготовки к затяжному конфликту",
-    "text": "Япония представила новый план национальной безопасности, предусматривающий подготовку армии и общества к затяжному конфликту",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229055/japonija-predstavila-plan-podgotovki-k-zatjazhnomu-konfliktu"
-   },
-   {
-    "title": "«Он разваливается». РПЦ забрала из Третьяковки древний Дмитровский крест, за который опасаются реставраторы",
-    "text": "Реставраторы и искусствоведы ранее предупреждали, что ветхий памятник древнерусского искусства может быть утрачен, если условия хранения не будут идеальными.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cvde11eyr9p8o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Число погибших в результате взрыва на угольной шахте в Индии возросло до 42 человек",
-    "text": "Более десятка по-прежнему остаются под землёй.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229076/chislo-pogibshih-v-rezultate-vzryva-na-ugolnoj-shahte-v-indii-vozroslo-do-42-chelovek"
-   },
-   {
-    "title": "Британский премьер Бернем хочет заменить Палату лордов выборным Сенатом. Кто за, а кто против этой реформы и почему?",
-    "text": "Премьер-министр Великобритании Энди Бернем объявил о планах заменить Палату лордов, члены которой сейчас назначаются пожизненно, более компактным и выборным Сенатом. Это одно из самых радикальных предложений по реформированию…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c6j9mm9dzezeo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Orlen временно закрыл все свои автозаправочные станции в Словакии после кибератаки",
-    "text": "Польский топливный концерн Orlen временно приостановил работу всех своих автозаправочных станций в Словакии после кибератаки.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229052/orlen-vremenno-zakryl-vse-svoi-avtozapravochnye-stancii-v-slovakii-posle-kiberataki"
-   },
-   {
-    "title": "Федеральные земли Германии проголосовали за создание комиссии для изучения возможности запрета партии АдГ",
-    "text": "Верхняя палата парламента Германии (Бундесрат) в пятницу проголосовала за создание комиссии, которая изучит правовые основания для запрета ультраправой партии «Альтернатива для Германии» (АдГ), на прошлой неделе впервые пришедшей…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c5zjrjym09g2o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "В России вновь увеличена численность армии",
-    "text": "Президент РФ подписал указ, согласно которому численность ВС страны будет доведена до 2 443 830 человек, из которых 1 552 700 человек – военнослужащие.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229031/v-rossii-vnov-uvelichena-chislennost-armii"
-   }
-  ],
-  "tech": [
-   {
-    "title": "«Он понятия не имеет, что такое веселье»: создатель BioShock и Judas рассказал, как применяет генеративный ИИ в разработке",
-    "text": "Перспективы использования генеративного искусственного интеллекта в разработке игр заворожили многих творцов, но создатель BioShock и режиссёр нелинейного сюжетного шутера Judas Кен Левин (Ken Levine) не из их числа. Источник…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152835"
-   },
-   {
-    "title": "Китайские геймеры настолько обленились, что отдали игровой фарм на аутсорс в Африку",
-    "text": "В последние годы популярность онлайн-игр в Африке стремительно растёт. Многие молодые африканцы превратили своё увлечение в источник дохода. Как минимум в десяти африканских странах действуют так называемые «игровые студии»…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152829"
-   },
-   {
-    "title": "На МКС начали варить пиво — японцы изучат брожение в невесомости ради нового сорта на Земле",
-    "text": "Японские компании Takasago Electric Industry и пивоварня ISEKADO начали эксперимент по приготовлению пива на борту МКС. Проект предусматривает изучение процесса брожения в условиях микрогравитации с последующим использованием…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152827"
-   },
-   {
-    "title": "Micron увидела первые признаки ослабления дефицита NAND, но с оперативной памятью всё становится только хуже",
-    "text": "Micron смягчила прогноз по рынку флеш-памяти NAND на ближайшие два года — обозначились первые признаки ослабления спроса. Теперь компания прогнозирует, что в 2027 и 2028 году предложение будет ограниченным в той же мере, что и в…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152823"
-   },
-   {
-    "title": "«Идёт настоящая война»: Сергей Брин захватил управление Google и перекроил её под ИИ-гонку — жертвой стала научная работа",
-    "text": "В этом году на фоне бума ИИ в Google обострилась борьба за доступ к ресурсам, а решения о приоритете проектов перестали приниматься без участия сооснователя компании Сергея Брина (Sergey Brin). После восьмилетнего перерыва в…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152826"
-   },
-   {
-    "title": "Micron предупредила, что для HBM5 потребуется впятеро больше кремния, чем для обычной DRAM — дефицит памяти усугубится",
-    "text": "Micron предупредила, что переход к новым поколениям высокоскоростной памяти HBM будет отбирать всё больше производственных мощностей у обычной DRAM. Для производства HBM5 при том же количестве битов потребуется впятеро больше…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152822"
-   },
-   {
-    "title": "Micron признала, что выпускать обычную DRAM стало выгоднее, чем HBM — но дефицит никуда не делся",
-    "text": "Micron отчиталась о рекордных финансовых результатах за I квартал 2027 финансового года и сообщила, что заранее продала всю HBM, которую планирует выпустить в течение 2027 календарного года. Руководство компании отметило, что…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152818"
-   },
-   {
-    "title": "Джеймс Бонд снова берётся за дело: шпионский боевик 007 First Light от создателей Hitman всё-таки получит продолжение",
-    "text": "Нашумевший шпионский боевик 007 First Light от разработчиков из независимой датской студии IO Interactive (серия Hitman) стал хитом продаж и, похоже, уже заработал себе на продолжение. Источник изображений: IO Interactive",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152825"
-   }
-  ],
-  "tartu": [
-   {
-    "title": "„Jõulutunneli“ annetusliinid raskustes üliõpilaste toetamiseks on avatud",
-    "text": "",
-    "source": "Tartu Ülikool",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0pRUjVxLWdKbWN6aEp5eFRrNjRMTzhXOE01WEwteG5WLVZTOGc1dTVhOXJRRlhTVFo3OFZlRjctcnJqZHJuT3oxcGpLbjdOMk5lb3ljUXRuZGpoLUh0QzZna1NPOFFLejJaczkyN1J6WG1kSTcxSFFfSnlpZE5vS1VNR3YwWXVXeUEwcDNVbm9yZTlT?oc=5"
-   },
-   {
-    "title": "Vask lülitab bakterites tööle mitmekihilise hädakaitse",
-    "text": "Teaduses ei ole tänaseni täpselt selge, kuidas vask tapab baktereid. Tartu Ülikooli teadlaste uuringust järeldub, et punakarva metall häirib korraga mitmeid bakteri jaoks olulisi protsesse ega toimi pelgalt ühe mehhanismi kaudu.",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610228836/vask-lulitab-bakterites-toole-mitmekihilise-hadakaitse"
-   },
-   {
-    "title": "Keskkonnatehnoloogiate import suurendab ettevõtete tootlikkust",
-    "text": "Tartu Ülikoolis valminud magistritöö järgi oli keskkonnatehnoloogiaid importinud Eesti ettevõtete tootlikkus esmakordsele impordile järgnenud viie aasta jooksul keskmiselt 17 protsenti suurem kui neid tehnoloogiaid mitte…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610228566/keskkonnatehnoloogiate-import-suurendab-ettevotete-tootlikkust"
-   },
-   {
-    "title": "Loodusmuuseumi raamatu „Loodusmuuseum ja loodusteaduslikud kogud“ esitlus",
-    "text": "",
-    "source": "Tartu Ülikool",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeWdYR29wWEhrOU5JVUlBemVIcWE5b3poMTEzX1RPUHhaaXR2M3JENDVQYnZaNFU0NFp5ekF1anlRZmhfb09MdF9IMW1xaHY3ZmlhVkFRRzVhYXNiWnB5eXhCeTAxU3dmWlBfNkRwMmd4aEFQME82dEZtTVo3U1JoNTBpQWs3MDVWMkdkMEpMYy1mYkd6RlhrNER1UQ?oc=5"
-   },
-   {
-    "title": "Tartule ei jäänud Kreekas sõnaõigust, Pärnu viskas veerandajal viis punkti",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ3gzR2thQl9wLW4xWnQ0ekFDN0pJNWluamE5OFl4WFI2cUp5b0JrWGV6TzN1X0dDT2JRLXdGVXhUWVVZRU01cmgzSy1rRnRxNjV3SDJwbmgybEdqc0h3MHZLWEtyakxNWDhseTFiY3VZRVh1STJ5Qmt4cVEyZlpCSDlKRkJsU3UyX2NYSzBwaWFsNWo1U0xQNnhTYmFYM29uaHB4UnNhVVM?oc=5"
-   }
-  ],
-  "brawl": [
-   {
-    "title": "NAVI попрощались со своим ростером по Brawl Stars",
-    "text": "",
-    "source": "Tribuna.com",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWc3TE14emJhTFZqMzl3S0VXbjJyMENuM1EwMWdNRktfcXFHTWl4RVozVXZBXzRlbjFJRGVINFlKTzVHdVhnMnRSN2lwbTZqb01NVTFZVFU1bDljZVBFT0N0bWc3M1M3RXdUTkgzUDd3TWN0dUY2ck9IMzFXclJGR0dwUnpua3VqZnRLdGdfYk1RUjVrT056SUgwRzc1UWFPVzFCMW9B0gGrAUFVX3lxTFBEb1E2RWZ2Q2ZXV3RNQklvblhwaWNFWVBDTWZidUh5bWtKYng2cGg3UkxVNkxzUjViUkV5YTZ6ZzJGVEdwYnlWQTlQRHd1Z1FDTllrMUItdlotTjZTYXZoMHlrUDQ5SFA0YnJGRk56SE5YRlpYRUN5eHFiVXpIUlotS25mT2U3eGxuWW5pVmJTUFJVY0s2Wk5fNWxqaGhvdWUzUUNSOFVMVGM3OA?oc=5"
-   },
-   {
-    "title": "Демка войны миров классная, играли? 2026 | я у мамы бравлер | brawl stars",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mX3BqY0dnOXZRQi1WU3NLb1JXSF9kbklWM3JxdlJvOHBVU2ppWFVuN3B5SUZDMmlhZXNuZ09BV1QtMTVLQnlud0JqRQ?oc=5"
-   },
-   {
-    "title": "BrawlStars#Arts@brawlmommy#StarrNova@brawlmommyАвтор: kaloksketch 2026 | я у мамы бравлер | brawl stars",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yUEwyQjBvS3JUaV82alZPQUhJeVhBN1Yxbk50SXlISGxNcUk5ZnZvNW9lc0tFdXRkYVZqdW4td2lTaTRYdDdEZHNzcw?oc=5"
-   },
-   {
-    "title": "Почему Brawl Stars полтора года не пускали в мировой релиз",
-    "text": "",
-    "source": "MySlo",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lzZVJHX1htYVBFSFJ4bXEwdVRoZlY1UUQxQ3lxakpNNGt6TE9ROHpUV1ZjNHYtbUhWVWVHRldyTVNNTXJaUElzX09KS0F0aVRqTXF2RU96ZkQ3QVJhalhkbnVSRnozM1paLXItWkJwTTBxNVNVRWlTdnA0TS05ampRbkI1bV9tcnpiaDJxbTBNSGfSAZgBQVVfeXFMTmZoS2swc185WkdPbGlzUG9LOTg5NTdXNDZ3RXpfbU5COG1fQnBOLW51Z0FpQm5lQ2pXa1BpdkhVLXVpb1BKQVk5aWlsOVFNMXpZUnNkQlg4RVNKa0tIeXRSQWpDVHNBdE9sdmdZRDFSeXhHeE5zR05Cck10VnppOVMzX0pGQXdNZnBtczNQdWpjdWQtSnZUWlM?oc=5"
-   },
-   {
-    "title": "💎 СКОЛЬКО ГЕМОВ СТОИТ ОТКРЫТЬ ВСЕХ БОЙЦОВ В БРАВЛ СТАРС | КЛЕО BRAWL STARS",
-    "text": "",
-    "source": "YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ydi1mSWdNeWQ5ODRJRXprcTRQbjdoUDgyYzhxRGJxdUxkMHBwOTJTeDlBMExpdk5tMEREeC1XTEFkdw?oc=5"
-   }
-  ]
- }
+  "updatedAt": "2026-12-18T20:05:00+02:00",
+  "edition": "Вечерняя сводка",
+  "urgent": null,
+  "sections": {
+    "estonia": [
+      {"title": "Полиция сможет напрямую запрашивать данные у Meta, Google и Microsoft", "text": "По новому регламенту ЕС об электронных доказательствах полиция, прокуратура и суды Эстонии будут получать данные пользователей от техкомпаний напрямую, без долгих международных запросов. Компании обязаны назначить представителя в ЕС.", "source": "ERR", "url": "https://rus.err.ee/1610228984/pravoohranitelnym-organam-stanet-prowe-poluchat-dannye-o-polzovateljah-ot-cifrovyh-gigantov", "hot": true},
+      {"title": "На восточной границе достроили защитную инфраструктуру", "text": "Департамент полиции и погранохраны завершил проект, начатый в 2015 году: 105 км патрульных дорог, 91 км заграждений и 26 наблюдательных вышек. Всего потрачено 167 млн евро.", "source": "ERR", "url": "https://rus.err.ee/1610228978/foto-na-vostochnoj-granice-zavershilos-stroitelstvo-zawitnoj-infrastruktury"},
+      {"title": "Фармзавод Acino в Пылва сократит около 80 рабочих мест", "text": "Компания за два года перенесёт упаковку лекарств в Швейцарию и закроет подразделение в Пылва. Сокращения пройдут поэтапно.", "source": "ERR", "url": "https://rus.err.ee/1610229058/farmacevticheskij-zavod-v-pylva-sokratit-80-rabochih-mest"},
+      {"title": "SDP исключит из партии должников по алиментам", "text": "По подсчётам Eesti Ekspress, больше всего должников в Центристской партии (104) и EKRE (91). Реформисты думают, как поступить, центристы и Isamaa пока не решили.", "source": "ERR", "url": "https://rus.err.ee/1610229007/sdp-planiruet-iskljuchit-iz-partii-dolzhnikov-po-alimentam-drugie-partii-reshenija-poka-ne-prinjali"},
+      {"title": "Глава МИД Цахкна не пойдёт на мартовские выборы", "text": "Маргус Цахкна после выборов в Рийгикогу в марте 2027 года планирует уйти из политики в частный сектор.", "source": "ERR News", "url": "https://news.err.ee/1610227516"}
+    ],
+    "world": [
+      {"title": "Кибератака закрыла все АЗС Orlen в Словакии", "text": "Польская Orlen временно закрыла около 100 заправок в Словакии; накануне атака уже нарушила работу компании в Польше и других странах. В компании считают, что удар нанесли с востока.", "source": "ERR", "url": "https://rus.err.ee/1610229052/orlen-vremenno-zakryl-vse-svoi-avtozapravochnye-stancii-v-slovakii-posle-kiberataki"},
+      {"title": "Япония готовится к затяжному конфликту", "text": "Новый план нацбезопасности предусматривает крупнейшее со Второй мировой расширение армии и рост оборонных расходов на 50%. Ещё около 124 млрд долларов за пять лет пойдут на ИИ, кибербезопасность и космос.", "source": "ERR", "url": "https://rus.err.ee/1610229055/japonija-predstavila-plan-podgotovki-k-zatjazhnomu-konfliktu"},
+      {"title": "Путин в пятый раз за год увеличил численность армии", "text": "По новому указу в вооружённых силах России будет почти 2,44 млн человек, из них 1,55 млн военнослужащих. За 2026 год штат вырос более чем на 54 тысячи.", "source": "ERR", "url": "https://rus.err.ee/1610229031/v-rossii-vnov-uvelichena-chislennost-armii"},
+      {"title": "США перепроверяют уже одобренные визы в Европе", "text": "До 60 сотрудников иммиграционной службы USCIS работают в Лондоне, Париже и Риме и могут отменить иммиграционные визы, уже выданные консульствами.", "source": "ERR", "url": "https://rus.err.ee/1610228962/smi-ssha-napravili-v-evropu-specagentov-dlja-proverki-uzhe-odobrennyh-viz"},
+      {"title": "Взрыв на угольной шахте в Индии: 42 погибших", "text": "Под землёй остаются более десяти горняков, но на шестой день спасатели почти не надеются найти выживших.", "source": "ERR", "url": "https://rus.err.ee/1610229076/chislo-pogibshih-v-rezultate-vzryva-na-ugolnoj-shahte-v-indii-vozroslo-do-42-chelovek"}
+    ],
+    "tech": [
+      {"title": "ЕС оштрафовал TikTok на рекордные 1,91 млрд евро", "text": "Еврокомиссия наказала TikTok по Закону о цифровых услугах за вызывающий зависимость дизайн ленты. Это крупнейший штраф по DSA, компания будет обжаловать.", "source": "Irish Independent", "url": "https://www.independent.ie/business/tiktok-hit-with-record-1.9bn-eu-fine-for-slot-machine-style-addictive-algorithms/a/166353153.html", "hot": true},
+      {"title": "Google заплатит 1 млрд долларов по соглашению с FTC", "text": "Школы и родители в США смогут пользоваться поиском Google без режима AI Mode.", "source": "Reuters", "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"},
+      {"title": "Mistral выпустила открытые модели Mistral 5 Flash и Nano", "text": "Европейский стартап нацелен на конкуренцию с китайскими открытыми моделями; Nano работает на одной видеокарте Nvidia H100.", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"},
+      {"title": "Anthropic открыла каталог научных гипотез Claude Conjectures", "text": "Сотни биологических гипотез, найденных агентами Claude в открытых данных о ДНК и белках. Учёные могут получить грант на их проверку: 120 тысяч долларов и кредиты Claude.", "source": "Anthropic", "url": "https://www.anthropic.com/conjectures"},
+      {"title": "Microsoft и Amazon присоединились к ИИ-пакту Белого дома", "text": "Добровольное соглашение о безопасности ИИ уже подписали Google, OpenAI и Anthropic. Юридической силы оно не имеет.", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"}
+    ],
+    "tartu": [
+      {"title": "Медь бьёт по бактериям сразу по нескольким фронтам", "text": "Учёные ТУ выяснили, что под действием меди у кишечной палочки включаются 486 генов: медь нарушает сразу несколько процессов, а не действует одним механизмом. Это важно для антибактериальных покрытий.", "source": "Novaator", "url": "https://novaator.err.ee/1610228836/vask-lulitab-bakterites-toole-mitmekihilise-hadakaitse"},
+      {"title": "В Nature: более 1000 генетических вариантов связаны с характером", "text": "Исследование под руководством ТУ на данных 1,1 млн человек, включая Эстонский биобанк. Гены объясняют лишь 5–9% различий в чертах личности.", "source": "ScienceDaily", "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm"},
+      {"title": "Два гранта ERC на 5 млн евро для учёных ТУ", "text": "Каур Алазоо создаст ИИ-инструмент, объясняющий связь генов и болезней, а Олле Ярв изучит приграничные регионы мира.", "source": "ETAG", "url": "https://etag.ee/en/news/two-erc-grants-support-university-of-tartu-research-into-gene-disease-associations-and-into-functional-cross-border-regions/"}
+    ],
+    "brawl": [
+      {"title": "21 декабря: событие для второго мифика", "text": "Тот из бойцов Рей и Руби, кого вы не выбрали бесплатно, станет доступен через отдельное событие. Условия пока не объявлены.", "source": "TheClick", "url": "https://www.theclick.gg/brawl-stars-brawlidays-advent-calendar-2026/"},
+      {"title": "Адвент-календарь: финальная неделя и скин Пэм 24 декабря", "text": "До 23 декабря в заданиях можно выбрать гарантированную или случайную награду. Последний день, по данным гайдов, принесёт мифический скин Brawlidays Pam.", "source": "TheClick", "url": "https://www.theclick.gg/brawl-stars-brawlidays-advent-calendar-2026/"},
+      {"title": "Brawlidays идут до 7 января", "text": "В праздничном сезоне доступны режим CounterLight с захватом ёлок и лестница случайных режимов Jingle Brawl с наградами.", "source": "esports.gg", "url": "https://esports.gg/guides/mobile/brawl-stars-brawlidays-2026-skins-events/"}
+    ]
+  }
 }
