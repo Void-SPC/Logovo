@@ -1,38 +1,221 @@
 {
-  "updatedAt": "2026-12-18T08:03:19+02:00",
-  "edition": "Утренняя сводка",
-  "urgent": null,
-  "sections": {
-    "estonia": [
-      {"title": "Минимальная зарплата в 2027 году составит 997 евро", "text": "Правительство утвердило рост минималки на 51 евро (5,4%) с 1 января. Минимальная почасовая ставка поднимется до 5,93 евро.", "source": "ERR", "url": "https://rus.err.ee/1610227345/pravitelstvo-utverdilo-minimalnuju-zarplatu-na-2027-god-v-razmere-997-evro", "hot": true},
-      {"title": "У Кристийне появится транспортный узел за 10 млн евро", "text": "Таллинн показал эскиз: автобусные полосы и общая остановка перед центром Kristiine. Узел должны достроить осенью 2027 года.", "source": "ERR News", "url": "https://news.err.ee/1610227492/tallinn-releases-preliminary-design-for-kristiine-public-transport-hub", "hot": true},
-      {"title": "Полиция с марта откажется от мобильных камер скорости", "text": "Передвижные камеры контроля скорости на дорогах Эстонии перестанут использовать с весны.", "source": "ERR", "url": "https://rus.err.ee/1610225725/policija-s-marta-prekratit-ispolzovat-mobilnye-kamery-kontrolja-skorosti"},
-      {"title": "Мэры Тарту и Пярну против арены ЭОК только в Таллинне", "text": "Они считают, что при выборе места нужно учитывать развитие регионов, а государство должно вложиться и в арены поменьше в их городах.", "source": "ERR", "url": "https://rus.err.ee/1610228485/mjery-tartu-i-pjarnu-nedovolny-planom-postroit-v-tallinne-mnogofunkcionalnuju-arenu-jeok"},
-      {"title": "Глава Coop: покупательная способность так и не восстановилась", "text": "Продажи продуктов летом росли лишь на 1–2%, а в октябре остановились. По данным МВФ, эстонские семьи потеряли 12% покупательной способности за инфляцию 2021–2022 годов.", "source": "ERR", "url": "https://rus.err.ee/1610228477/glava-coop-produkty-dlja-semi-pokupajutsja-ne-na-srednjuju-zarplatu-a-na-realnye-dengi"},
-      {"title": "В пятницу туман и небольшой дождь, 0..+4", "text": "Во многих районах ожидается туман, на дорогах местами скользко. Стоит закладывать больше времени на дорогу.", "source": "ERR", "url": "https://rus.err.ee/1610227657/v-pjatnicu-vo-mnogih-rajonah-tuman-vozmozhen-nebolshoj-dozhd-0-4"}
-    ],
-    "world": [
-      {"title": "Иран атаковал рекордные 8 танкеров за сутки", "text": "Удары пришлись на суда у Ормузского пролива в ответ на блокаду США. Стражи революции объявили новый этап контроля судоходства и грозят преследовать нарушителей и за пределами пролива.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll", "hot": true},
-      {"title": "Расходы России на армию на 54% выше плана", "text": "По расчётам Reuters, в 2026 году РФ потратит на военные нужды около 223 млрд долларов, примерно 8% ВВП. Деньги всё больше уходят на ПВО и защиту от дронов.", "source": "ERR", "url": "https://rus.err.ee/1610228479/smi-rossijskaja-voennaja-mashina-poglowaet-znachitelno-bolshe-sredstv-chem-prognozirovalos"},
-      {"title": "Румыния сорвала несколько диверсий, связанных с Россией", "text": "Целями были авиабаза НАТО, оборонные заводы и энергообъекты. Исполнителей вербовали через Telegram за криптовалюту.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"},
-      {"title": "Конгресс США преодолел вето Трампа по делу Эпштейна", "text": "Палата представителей и Сенат почти единогласно поддержали закон о раскрытии материалов дела. Он вступает в силу без подписи президента.", "source": "ERR", "url": "https://rus.err.ee/1610228471/kongress-ssha-preodolel-veto-trampa-na-zakonoproekt-o-publikacii-dokumentov-po-delu-jepshtejna"},
-      {"title": "Словакия и Венгрия сняли блок с переговоров Украины о вступлении в ЕС", "text": "Последние два кластера могут открыть до конца года. Тогда у Украины и Молдовы будут открыты все направления переговоров.", "source": "ERR", "url": "https://rus.err.ee/1610227114/slovakija-i-vengrija-razblokirovali-peregovory-o-vstuplenii-ukrainy-v-es"}
-    ],
-    "tech": [
-      {"title": "Google представила Gemini Titanium для киберзащиты", "text": "Модель ищет уязвимости, предлагает исправления и моделирует атаки. Команда Chrome с её помощью нашла 140 ранее неизвестных дыр, доступ пока ограничен.", "source": "The Neuron", "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"},
-      {"title": "Apple закупит у Micron памяти на 8,5 млрд долларов", "text": "Чипы памяти будут производить в США. Сделка на фоне дефицита и подорожания оперативной памяти.", "source": "BitDigest", "url": "https://bitdigest.substack.com/p/thursday-december-17-2026"},
-      {"title": "Meta вводит лимиты времени для подростков", "text": "В Instagram и Facebook появятся ограничения на время использования для подростков. Это часть соглашения с генпрокурорами штатов США.", "source": "BitDigest", "url": "https://bitdigest.substack.com/p/thursday-december-17-2026"},
-      {"title": "В Photoshop и Lightroom можно отключить генеративный ИИ", "text": "Adobe добавила настройку, которая выключает генеративные функции, но оставляет полезные вроде выделения объекта.", "source": "The Neuron", "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"},
-      {"title": "Музыкальные лейблы оспаривают победу OpenAI в Индии", "text": "Sony, Warner и Universal хотят отменить решение суда, разрешившее обучать ИИ на их записях.", "source": "BitDigest", "url": "https://bitdigest.substack.com/p/thursday-december-17-2026"}
-    ],
-    "tartu": [
-      {"title": "Гены депрессии и бессонницы связаны с тяжестью инфекций", "text": "Учёные Института геномики ТУ по данным 78 тысяч человек выяснили: у людей с генетической склонностью к депрессии, бессоннице или тревожности COVID-19 и другие респираторные инфекции протекают тяжелее.", "source": "Postimees", "url": "https://tervis.postimees.ee/8601970/miks-uks-poeb-viirust-kergelt-teine-jaab-nadalaks-siruli-tartu-teadlased-leidsid-ootamatu-pohjuse"},
-      {"title": "ИИ поможет понять, как гены вызывают болезни", "text": "Исследователи Тартуского университета получили грант Европейского исследовательского совета на изучение связи генов и болезней с помощью ИИ.", "source": "ТУ", "url": "https://cs.ut.ee/en/news/european-research-council-grant-helps-university-tartu-researchers-use-ai-study-how-genes"}
-    ],
-    "brawl": [
-      {"title": "21 декабря стартует событие второго мифика", "text": "Тот из пары Рей и Руби, кого вы не выбрали бесплатно, получит собственное событие выхода.", "source": "Timesaver", "url": "https://timesaver.gg/blog/brawl-stars-rey-and-ruby"},
-      {"title": "Бесплатный выбор Рея или Руби доступен до ~26 декабря", "text": "Выбор лежит в 12-й ячейке адвент-календаря Brawlidays, код или покупка не нужны. Сайтам, которые просят Supercell ID, не верьте.", "source": "Timesaver", "url": "https://timesaver.gg/blog/brawl-stars-rey-and-ruby"},
-      {"title": "Рей и Руби стартовали с очень высоким винрейтом", "text": "В первые дни оба мифика выигрывали заметно чаще среднего. Их общая черта Power Couple лечит и ускоряет напарника.", "source": "BrawlUp", "url": "https://brawl-up.com/news/rey-and-ruby-brawl-stars"}
-    ]
-  }
+ "updatedAt": "2026-12-18T14:33:49+02:00",
+ "edition": "Лента обновлена",
+ "urgent": null,
+ "sections": {
+  "estonia": [
+   {
+    "title": "Госсуд: требование об отчуждении квартиры является крайней мерой",
+    "text": "Учитывая неприкосновенность права собственности, требование об отчуждении квартиры является крайней мерой, которую можно применять только в случае грубого нарушения. Ее цель состоит не в том, чтобы наказать или дисциплинировать…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228866/gossud-trebovanie-ob-otchuzhdenii-kvartiry-javljaetsja-krajnej-meroj"
+   },
+   {
+    "title": "Полиция надеется заменить мобильные камеры контроля скорости другими мерами",
+    "text": "Отказ от мобильных камер контроля скорости оставит в надзоре за дорожным движением определенный пробел, однако его компенсируют другими мерами контроля, сообщили ERR в Департаменте полиции и погранохраны (PPA). По словам министра…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228851/policija-nadeetsja-zamenit-mobilnye-kamery-kontrolja-skorosti-drugimi-merami"
+   },
+   {
+    "title": "Как эффективнее взыскивать алименты: министерства начнут год с поиска решений",
+    "text": "В начале следующего года профильные министерства соберутся за одним столом, чтобы пересмотреть систему взыскания алиментов. Ведомствам предстоит распределить зоны ответственности и найти более действенные способы взыскания долгов.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228833/kak-jeffektivnee-vzyskivat-alimenty-ministerstva-nachnut-god-s-poiska-reshenij"
+   },
+   {
+    "title": "Артур Тооман: кино вместо экономики",
+    "text": "Если не получается наладить жизнь в Нарве, можно хотя бы снять об этом кино. Правда, есть риск, что единственными, кто заработает на этой истории, окажутся кинематографисты. Об эпизодических вливаниях вместо долгосрочной…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228797/artur-tooman-kino-vmesto-jekonomiki"
+   },
+   {
+    "title": "Кивисельг: РФ ведет информационную войну в регионе Балтийского моря",
+    "text": "Хотя интенсивность боевых действий на фронте немного снизилась, Россия продолжает масштабные удары по украинской энергетической инфраструктуре и ведет активную информационную войну в регионе Балтийского моря, сказал глава…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228791/kiviselg-rf-vedet-informacionnuju-vojnu-v-regione-baltijskogo-morja"
+   },
+   {
+    "title": "Из-за сбоя электроники люди оказались заблокированы в машине",
+    "text": "Вечером 17 декабря помощь спасателей потребовалась в поселке Кехтна, где люди не могли выбраться из машины.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228786/iz-za-sboja-jelektroniki-ljudi-okazalis-zablokirovany-v-mashine"
+   },
+   {
+    "title": "Давид Всевиов: отсутствие культуры – тоже культура",
+    "text": "Историк, радиоведущий и писатель Давид Всевиов в программе \"OP\" отметил, что, хотя в сфере культуры постоянно говорят о деньгах, на самом деле между культурой и деньгами нет никакой связи.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228800/david-vseviov-otsutstvie-kultury-tozhe-kultura"
+   },
+   {
+    "title": "Член совета Национальной оперы: \"Эстонии\" нужен новый руководитель",
+    "text": "Член совета Национальной оперы \"Эстония\" Маргус Ринк заявил, что находящийся в кризисе управления театр должен возглавить новый руководитель. По словам председателя совета Мерилин Пийпуу, обновления требует и Закон о Национальной…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228740/chlen-soveta-nacionalnoj-opery-jestonii-nuzhen-novyj-rukovoditel"
+   }
+  ],
+  "world": [
+   {
+    "title": "Война в Украине: движение по Крымскому мосту возобновлено, заявил российский Минтранс",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Anthropic опубликовала результаты генетических анализов, проведенных Claude. Они могут содержать научные открытия",
+    "text": "ИИ Claude компании Anthropic проанализировал геномные данные человека и животных и обнаружил в них ранее не изученные элементы, которые могут представлять научный интерес.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cm9300z12v5po?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Латвия может отказаться от строительства завода Rheinmetall по производству снарядов",
+    "text": "Министерство обороны Латвии намерено до Рождества обратиться к правительству за разрешением прекратить проект строительства завода по производству артиллерийских боеприпасов совместно с немецким оборонным концерном Rheinmetall.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228761/latvija-mozhet-otkazatsja-ot-stroitelstva-zavoda-rheinmetall-po-proizvodstvu-snarjadov"
+   },
+   {
+    "title": "Германия расширяет полномочия разведслужб",
+    "text": "Парламент Германии в пятницу намерен окончательно одобрить масштабную реформу разведывательных служб, которая предоставит органам внешней и внутренней безопасности страны значительно более широкие полномочия.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228779/germanija-rasshirjaet-polnomochija-razvedsluzhb"
+   },
+   {
+    "title": "Украина и ЕС официально открыли последние переговорные кластеры",
+    "text": "В пятницу, 18 декабря, в Брюсселе состоялась церемония открытия переговорных кластеров № 4 (по энергетике, окружающей среде и транспорту) и № 5 (аграрные вопросы).",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228767/ukraina-i-es-oficialno-otkryli-poslednie-peregovornye-klastery"
+   },
+   {
+    "title": "Румыния заявила о предотвращении серии диверсий, координируемых из РФ",
+    "text": "Власти Румынии заявили, что выявили и предотвратили несколько недавних попыток диверсий, координируемых Россией и направленных против военных объектов, энергетической инфраструктуры и бизнеса.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228725/rumynija-zajavila-o-predotvrawenii-serii-diversij-koordiniruemyh-iz-rf"
+   },
+   {
+    "title": "Суд утвердил основные условия получения транша в 125 млн евро для AirBaltic",
+    "text": "Суд по делам о неплатежеспособности Южного округа Нью-Йорка (США) в четверг, 17 декабря, утвердил основные условия для того, чтобы латвийская национальная авиакомпания AirBaltic могла получить вторую часть операционного…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228626/sud-utverdil-osnovnye-uslovija-poluchenija-transha-v-125-mln-evro-dlja-airbaltic"
+   },
+   {
+    "title": "Израиль поставит Германии ракеты на 4,7 млрд евро",
+    "text": "Израиль заключил соглашение на сумму около 4,7 млрд евро о поставке ракет Германии, сообщило Министерство обороны еврейского государства.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228623/izrail-postavit-germanii-rakety-na-4-7-mlrd-evro"
+   }
+  ],
+  "tech": [
+   {
+    "title": "Дубай решил победить пробки с воздуха — аэротакси Joby впервые связало аэропорт с Dubai Marina",
+    "text": "Поездка из международного аэропорта до района Dubai Marina в часы пик может занимать до 45 минут. Компания Joby Aviation предложила сократить это время до 10-минутного перелёта: 14 декабря её электрическое аэротакси совершило…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152813"
+   },
+   {
+    "title": "Будите королеву: ретрофэнтезийный ролевой боевик Queen’s Domain в духе King's Field стал хитом продаж",
+    "text": "Ретрофэнтезийный ролевой боевик от первого лица Queen’s Domain в духе King's Field порадовал продажами издательство Future Friends Games и разработчиков из ирландской студии Freshly Baked Games. Источник изображения: Steam (Ad-m1)",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152812"
+   },
+   {
+    "title": "Шведская резня бензопилой — санитарной вырубкой леса с воздуха займутся беспилотники",
+    "text": "Шведская компания AirForestry разработала электрический беспилотник тяжёлого класса, предназначенный для прореживания лесов без использования наземной лесозаготовительной техники. В отличие от обычных промышленных дронов, эти…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152809"
+   },
+   {
+    "title": "Эпический финал, циклопы и эндгейм: разработчики Titan Quest 2 рассказали, чем удивит версия 1.0",
+    "text": "Выход мифологического ролевого экшена Titan Quest 2 из раннего доступа всё ближе, и издатель THQ Nordic с разработчиками из немецкой студии Grimlore Games наконец прояснил, что ждёт игроков на релизе. Источник изображений: THQ…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152807"
+   },
+   {
+    "title": "«Дела у PS5 идут очень хорошо»: Гендиректор Sony заявил, что не спешит с выпуском PlayStation 6",
+    "text": "Несмотря на недавнее повышение цен, PlayStation 5 по-прежнему демонстрирует хорошие продажи, заявил гендиректор Sony Хироки Тотоки (Hiroki Totoki). В связи с этим он не видит «необходимости форсировать смену поколений». Источник…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152803"
+   },
+   {
+    "title": "Выбираем электронику от партнёров 3DNews в подарок к Новому году. Часть 1",
+    "text": "Подготовленная 3DNews совместно с партнёрами-производителями электроники небольшая подборка устройств поможет выбрать подходящий подарок к Новому году своим друзьям и близким",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152637"
+   },
+   {
+    "title": "Atomic Heart: The Cube впечатлила журналистов — новые подробности и 25 минут геймплея амбициозного мультиплеерного шутера",
+    "text": "Разработчики из кипрской студии с российскими корнями Mundfish пока не дают простым игрокам попробовать амбициозный мультиплеерный ролевой шутер Atomic Heart: The Cube, зато разрешили оценить проект журналистам. Источник…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152800"
+   },
+   {
+    "title": "За майнинг в реестровых ЦОД готовятся ввести штрафы до 10 млн руб.",
+    "text": "Комитет Госдумы по уголовному и административному законодательству одобрил ко второму чтению поправку, предусматривающую введение штрафов в размере до 10 млн руб. за майнинг в ЦОД из реестра Минцифры, передаёт «Коммерсантъ».…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152789"
+   }
+  ],
+  "tartu": [
+   {
+    "title": "„Jõulutunneli“ annetusliinid raskustes üliõpilaste toetamiseks on avatud",
+    "text": "",
+    "source": "Tartu Ülikool",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0pRUjVxLWdKbWN6aEp5eFRrNjRMTzhXOE01WEwteG5WLVZTOGc1dTVhOXJRRlhTVFo3OFZlRjctcnJqZHJuT3oxcGpLbjdOMk5lb3ljUXRuZGpoLUh0QzZna1NPOFFLejJaczkyN1J6WG1kSTcxSFFfSnlpZE5vS1VNR3YwWXVXeUEwcDNVbm9yZTlT?oc=5"
+   },
+   {
+    "title": "Vask lülitab bakterites tööle mitmekihilise hädakaitse",
+    "text": "Teaduses ei ole tänaseni täpselt selge, kuidas vask tapab baktereid. Tartu Ülikooli teadlaste uuringust järeldub, et punakarva metall häirib korraga mitmeid bakteri jaoks olulisi protsesse ega toimi pelgalt ühe mehhanismi kaudu.",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610228836/vask-lulitab-bakterites-toole-mitmekihilise-hadakaitse"
+   },
+   {
+    "title": "Keskkonnatehnoloogiate import suurendab ettevõtete tootlikkust",
+    "text": "Tartu Ülikoolis valminud magistritöö järgi oli keskkonnatehnoloogiaid importinud Eesti ettevõtete tootlikkus esmakordsele impordile järgnenud viie aasta jooksul keskmiselt 17 protsenti suurem kui neid tehnoloogiaid mitte…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610228566/keskkonnatehnoloogiate-import-suurendab-ettevotete-tootlikkust"
+   },
+   {
+    "title": "Loodusmuuseumi raamatu „Loodusmuuseum ja loodusteaduslikud kogud“ esitlus",
+    "text": "",
+    "source": "Tartu Ülikool",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeWdYR29wWEhrOU5JVUlBemVIcWE5b3poMTEzX1RPUHhaaXR2M3JENDVQYnZaNFU0NFp5ekF1anlRZmhfb09MdF9IMW1xaHY3ZmlhVkFRRzVhYXNiWnB5eXhCeTAxU3dmWlBfNkRwMmd4aEFQME82dEZtTVo3U1JoNTBpQWs3MDVWMkdkMEpMYy1mYkd6RlhrNER1UQ?oc=5"
+   },
+   {
+    "title": "Tartule ei jäänud Kreekas sõnaõigust, Pärnu viskas veerandajal viis punkti",
+    "text": "",
+    "source": "sport | ERR",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ3gzR2thQl9wLW4xWnQ0ekFDN0pJNWluamE5OFl4WFI2cUp5b0JrWGV6TzN1X0dDT2JRLXdGVXhUWVVZRU01cmgzSy1rRnRxNjV3SDJwbmgybEdqc0h3MHZLWEtyakxNWDhseTFiY3VZRVh1STJ5Qmt4cVEyZlpCSDlKRkJsU3UyX2NYSzBwaWFsNWo1U0xQNnhTYmFYM29uaHB4UnNhVVM?oc=5"
+   }
+  ],
+  "brawl": [
+   {
+    "title": "Демка войны миров классная, играли? 2026 | я у мамы бравлер | brawl stars",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mX3BqY0dnOXZRQi1WU3NLb1JXSF9kbklWM3JxdlJvOHBVU2ppWFVuN3B5SUZDMmlhZXNuZ09BV1QtMTVLQnlud0JqRQ?oc=5"
+   },
+   {
+    "title": "BrawlStars#Arts@brawlmommy#StarrNova@brawlmommyАвтор: kaloksketch 2026 | я у мамы бравлер | brawl stars",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yUEwyQjBvS3JUaV82alZPQUhJeVhBN1Yxbk50SXlISGxNcUk5ZnZvNW9lc0tFdXRkYVZqdW4td2lTaTRYdDdEZHNzcw?oc=5"
+   },
+   {
+    "title": "💎 СКОЛЬКО ГЕМОВ СТОИТ ОТКРЫТЬ ВСЕХ БОЙЦОВ В БРАВЛ СТАРС | КЛЕО BRAWL STARS",
+    "text": "",
+    "source": "YouTube",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ydi1mSWdNeWQ5ODRJRXprcTRQbjdoUDgyYzhxRGJxdUxkMHBwOTJTeDlBMExpdk5tMEREeC1XTEFkdw?oc=5"
+   },
+   {
+    "title": "BrawlStars#Предложка@brawlmommy#Video@brawlmommy#Ruby@brawlmommy#Rey@brawlmommyавтор я😝😝 s3ny4.mpz в тиктоке 2026 | я у мамы бравлер |…",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hUDg0YUMxRzhleGVuRTB5aTFmcHc4N20xNkd1dUlxX3FiSkdMZ3pQU0VqVXZDOEtkU2xPUzVUOHpKNUx4U2ZuYXlpVQ?oc=5"
+   },
+   {
+    "title": "NAVI расстались с составом по Brawl Stars",
+    "text": "",
+    "source": "Natus Vincere",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YY3kwdmhtSnFYa29RVkdxQmRpeXk3Zi1VOEtFQ0xNdkw1Tk5XUlBNalNLblFJeGwzWk9wNTlEVk1ySXZERnNIRWZ5UVJPR3h3Rm5oZElBdG1TWDY5SjJrTEpBM1gzdw?oc=5"
+   }
+  ]
+ }
 }
