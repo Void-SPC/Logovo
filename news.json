@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T22:45:34+02:00",
+ "updatedAt": "2026-12-18T02:28:49+02:00",
  "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
@@ -61,6 +61,18 @@
     "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
    },
    {
+    "title": "Из США уезжает больше людей, чем приезжает. Рост населения — на историческом минимуме",
+    "text": "Экономисты считают, что это приведет к сокращению числа налогоплательщиков",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cmkgddz1yyxko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Как возродить Британию за 10 лет. У Энди Бернема есть план",
+    "text": "Что будет с Британией через 10 лет, неизвестно. Зато из плана двух пятилеток Бернема ясно, что с ней не так сейчас. Вот пять главных проблем, за которые обещает взяться британский премьер.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/crp3eez7jkyko?at_medium=RSS&at_campaign=rss"
+   },
+   {
     "title": "Конгресс преодолел вето Трампа на законопроект о публикации архивов Эпштейна. Трамп сказал, что ему нечего скрывать",
     "text": "Палата представителей и Сенат США преодолели вето президента Дональда Трампа на законопроект, который обязывает его администрацию обнародовать дополнительные материалы по делу Джеффри Эпштейна. Теперь закон вступает в силу.",
     "source": "BBC",
@@ -89,21 +101,27 @@
     "text": "Директор Канадской службы безопасности и разведки Дэн Роджерс заявил об усилении угроз безопасности со стороны России, Ирана и Китая.",
     "source": "ERR",
     "url": "https://rus.err.ee/1610227663/glava-kanadskoj-razvedki-zajavil-ob-usilenii-ugroz-so-storony-rossii-irana-i-kitaja"
-   },
-   {
-    "title": "Польская компания Orlen подверглась кибератаке",
-    "text": "Польский энергетический гигант Orlen столкнулся с кибератакой, из-за которой перестали функционировать инфосистемы.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610227660/polskaja-kompanija-orlen-podverglas-kiberatake"
-   },
-   {
-    "title": "Politico: европейские бизнес-интересы осложняют разработку новой системы ПВО",
-    "text": "По данным Politico, конкурирующие промышленные интересы стран осложняют усилия Европы по разработке альтернативы американской системе ПВО Patriot.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610227648/politico-evropejskie-biznes-interesy-oslozhnjajut-razrabotku-novoj-sistemy-pvo"
    }
   ],
   "tech": [
+   {
+    "title": "Samsung построит в Техасе ещё три завода и будет выпускать чипы тоньше 2 нм — инвестиции вырастут до $133 млрд",
+    "text": "Samsung Electronics объявила о планах построить на своей площадке в Тейлоре (штат Техас, США) ещё три завода по производству чипов, в связи с чем увеличит объём инвестиций в этот штат с $37 млрд до $133 млрд. Новые мощности…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152795"
+   },
+   {
+    "title": "Новая статья: Обзор игрового QD-OLED-монитора ASUS ROG Swift OLED PG32UCDM3: давай по новой!",
+    "text": "На рынке игровых 4К OLED уже мало просто поставить знакомую панель в новый корпус. Особенно если речь идёт о 32-дюймовой модели, у которой было два предшественника с теми же разрешением и частотой. В ASUS решили снова взяться за…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152295"
+   },
+   {
+    "title": "Новая статья: За человечеством должок! Когнитивный",
+    "text": "ИИ — отличный справочник и деятельный помощник, но не слишком ли много он на себя берёт — точнее, не многовато ли мы сами ему передоверяем?",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152299"
+   },
    {
     "title": "Сыграть в го против квантового компьютера с ИИ теперь можно прямо в браузере — без регистрации и СМС",
     "text": "Спустя десять лет после победы AlphaGo компании Google DeepMind над чемпионом мира по го Ли Седолем (Lee Sedol) компания Moth представила игровую платформу MothGo, в которой в эту игру с человеком может сыграть искусственный…",
@@ -118,7 +136,7 @@
    },
    {
     "title": "Клин клином: Сэм Альтман пообещал победить дефицит оперативной памяти... с помощью ИИ",
-    "text": "Глава OpenAI Сэм Альтман (Sam Altman) заявил, что искусственный интеллект поможет найти способ производить оперативную память в больших количествах и по низкой цене. Его комментарий появился в X на фоне резкого подорожания DRAM и…",
+    "text": "Глава OpenAI Сэм Альтман (Sam Altman) заявил, что искусственный интеллект поможет найти способ производить оперативную память в больших количествах и по низкой цене. Его комментарий появился на фоне резкого подорожания DRAM и…",
     "source": "3DNews",
     "url": "https://3dnews.ru/1152791"
    },
@@ -133,27 +151,15 @@
     "text": "Китайский суд приговорил бывшего инженера Samsung Electronics к восьми годам лишения свободы по обвинению в шпионаже в пользу Южной Кореи, сообщила Reuters дочь специалиста. После ухода из Samsung он работал в китайской компании…",
     "source": "3DNews",
     "url": "https://3dnews.ru/1152786"
-   },
-   {
-    "title": "Ученые разработали ткань для эры глобального потепления — футболка из неё охладит кожу на 12,3 °C ниже хлопковой",
-    "text": "Кто-то с тревогой ожидает роста температуры на планете, а кто-то ищет способ выжить в новых условиях. Приспособиться к глобальному потеплению можно по-разному, открывая новые материалы для строительства зданий, технологии и даже…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152784"
-   },
-   {
-    "title": "Company of Heroes: Definitive Edition прокачает культовую военную стратегию 20-летней давности — новый трейлер и дата выхода",
-    "text": "Культовая военная стратегия в реальном времени Company of Heroes от разработчиков из независимой канадской студии Relic Entertainment спустя 21 год после изначального релиза получит обновлённую версию. Источник изображений: Relic…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152783"
-   },
-   {
-    "title": "Nintendo Switch 2 стала популярнее PS5 и Xbox в ноябре, — а GTA VI и новая Zelda разогнали продажи игр в США до рекорда",
-    "text": "Nintendo Switch 2 стала самой продаваемой игровой консолью в США по итогам ноября 2026 года, опередив PlayStation 5 и Xbox Series X/S. За этот же период американцы потратили на видеоигры рекордные $7,13 млрд — на 31 % больше, чем…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152781"
    }
   ],
   "tartu": [
+   {
+    "title": "Loodusmuuseumi raamatu „Loodusmuuseum ja loodusteaduslikud kogud“ esitlus",
+    "text": "",
+    "source": "Tartu Ülikool",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeWdYR29wWEhrOU5JVUlBemVIcWE5b3poMTEzX1RPUHhaaXR2M3JENDVQYnZaNFU0NFp5ekF1anlRZmhfb09MdF9IMW1xaHY3ZmlhVkFRRzVhYXNiWnB5eXhCeTAxU3dmWlBfNkRwMmd4aEFQME82dEZtTVo3U1JoNTBpQWs3MDVWMkdkMEpMYy1mYkd6RlhrNER1UQ?oc=5"
+   },
    {
     "title": "Tartule ei jäänud Kreekas sõnaõigust, Pärnu viskas veerandajal viis punkti",
     "text": "",
@@ -165,12 +171,6 @@
     "text": "",
     "source": "Delfi Sport",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZUhvVW5UdlRiZTBNNEtKYkIySHBsTldubUNDN0lUY3JlQkIySWkyeFRvRnJGSkhGQzV6Z1F6a29yWXhGYmctcVltLTYtUEZnbXBiWUFWVXNIYTVDakZyZnZheDd4N3NLVERsVFZ1NTc2N05zV214bTFfOFVGTGIwcElBY25lYVpPTzdINkhTYkhVSFZJX0tZdHlGV2xpYnJTMlRRaVJXNDc5MWx6aFlFN2FmUHpLbkJobDA0?oc=5"
-   },
-   {
-    "title": "TIPPHETKED | Tartu Ülikool Maks & Moorits sai eurosarjas kuuenda kaotuse",
-    "text": "",
-    "source": "Delfi Sport",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS1E2S3JXcVN1X25hakFoWndOUHItMmU3Z1dJS1hhdjh3WkRfdF96Rk5xbC1XU2VRbzlId2xFbk1rNHozUGUwM0FhXy1IOXJ0MnNDRzNOUjVweHAweHBkLWQ5M1lzV1o4N3dEakNrbjdONnJfaE5oc212dUpJVEZ3V1BtMHp6UlNOUkptX3lkWHBIcmtJazhyNVBkUGgwbjNMMTlrU2V6RXZ1c21ieWRxUw?oc=5"
    },
    {
     "title": "Teadlased lõid maailma kõige pisema kuuse",
@@ -205,16 +205,16 @@
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yUEwyQjBvS3JUaV82alZPQUhJeVhBN1Yxbk50SXlISGxNcUk5ZnZvNW9lc0tFdXRkYVZqdW4td2lTaTRYdDdEZHNzcw?oc=5"
    },
    {
+    "title": "💎 СКОЛЬКО ГЕМОВ СТОИТ ОТКРЫТЬ ВСЕХ БОЙЦОВ В БРАВЛ СТАРС | КЛЕО BRAWL STARS",
+    "text": "",
+    "source": "YouTube",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ydi1mSWdNeWQ5ODRJRXprcTRQbjdoUDgyYzhxRGJxdUxkMHBwOTJTeDlBMExpdk5tMEREeC1XTEFkdw?oc=5"
+   },
+   {
     "title": "BrawlStars#Предложка@brawlmommy#Video@brawlmommy#Ruby@brawlmommy#Rey@brawlmommyавтор я😝😝 s3ny4.mpz в тиктоке 2026 | я у мамы бравлер |…",
     "text": "",
     "source": "ВКонтакте",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hUDg0YUMxRzhleGVuRTB5aTFmcHc4N20xNkd1dUlxX3FiSkdMZ3pQU0VqVXZDOEtkU2xPUzVUOHpKNUx4U2ZuYXlpVQ?oc=5"
-   },
-   {
-    "title": "NAVI расстались с составом по Brawl Stars",
-    "text": "",
-    "source": "Natus Vincere",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YY3kwdmhtSnFYa29RVkdxQmRpeXk3Zi1VOEtFQ0xNdkw1Tk5XUlBNalNLblFJeGwzWk9wNTlEVk1ySXZERnNIRWZ5UVJPR3h3Rm5oZElBdG1TWDY5SjJrTEpBM1gzdw?oc=5"
    }
   ]
  }
