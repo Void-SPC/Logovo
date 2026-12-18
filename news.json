@@ -1,9 +1,27 @@
 {
- "updatedAt": "2026-12-18T02:28:49+02:00",
+ "updatedAt": "2026-12-18T07:53:16+02:00",
  "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
   "estonia": [
+   {
+    "title": "Мэры Тарту и Пярну недовольны планом построить в Таллинне многофункциональную арену ЭОК",
+    "text": "По словам мэров Тарту и Пярну, при подготовке анализа воздействия строительства многофункциональной арены, заказанного Эстонским олимпийским комитетом (ЭОК), следовало учитывать и региональный аспект. По их мнению, строительство…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228485/mjery-tartu-i-pjarnu-nedovolny-planom-postroit-v-tallinne-mnogofunkcionalnuju-arenu-jeok"
+   },
+   {
+    "title": "Глава Coop: продукты для семьи покупаются не на среднюю зарплату, а на реальные деньги",
+    "text": "Людям не хватает уверенности в завтрашнем дне, и для восстановления покупательной способности необходим положительный импульс, сказал глава центрального кооператива Coop Eesti Райнер Рохтла.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228477/glava-coop-produkty-dlja-semi-pokupajutsja-ne-na-srednjuju-zarplatu-a-na-realnye-dengi"
+   },
+   {
+    "title": "В Тарту пешеход попал под колеса BMW",
+    "text": "Вечером 17 декабря в ДТП в Тарту пострадал 31-летний мужчина.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228474/v-tartu-peshehod-popal-pod-kolesa-bmw"
+   },
    {
     "title": "В пятницу во многих районах туман, возможен небольшой дождь, 0..+4",
     "text": "В пятницу в Эстонии облачно. Во многих районах туман, местами возможен небольшой дождь.",
@@ -33,24 +51,6 @@
     "text": "В Пярнуской общей гимназии прошла традиционная рождественская олимпиада. В соревнованиях участвовали 12 гимназических классов, каждый из которых представлял выбранную по жребию страну.",
     "source": "ERR",
     "url": "https://rus.err.ee/1610227720/v-pjarnuskoj-obwej-gimnazii-proshla-rozhdestvenskaja-olimpiada"
-   },
-   {
-    "title": "Глава МВД Германии о гибридных атаках в Европе: ИИ повысил нашу уязвимость",
-    "text": "Чтобы предотвратить российские диверсии и гибридные атаки, европейским странам необходимо быстрее обмениваться разведывательной и оперативной информацией, согласились министры внутренних дел стран Балтийского региона, собравшиеся…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610227750/glava-mvd-germanii-o-gibridnyh-atakah-v-evrope-ii-povysil-nashu-ujazvimost"
-   },
-   {
-    "title": "\"Актуальная камера\" 17.12.2026 (20:00)",
-    "text": "",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610228266/aktualnaja-kamera-17-12-2026-20-00"
-   },
-   {
-    "title": "\"Очевидец\": следствие о возможной медицинской ошибке в PERH зашло в тупик",
-    "text": "Почти два года назад, в феврале 2025 года, \"Очевидец\" рассказал о том, что у 27 мужчин из-за ошибки в расчетах лучевой терапии могли возникнуть тяжелейшие осложнения, приведшие к смерти некоторых из них. СМИ уже сообщали, что…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610227579/ochevidec-sledstvie-o-vozmozhnoj-medicinskoj-oshibke-v-perh-zashlo-v-tupik"
    }
   ],
   "world": [
@@ -59,6 +59,24 @@
     "text": "Последние новости, комментарии и видео о войне России против Украины.",
     "source": "BBC",
     "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "СМИ: российская военная машина поглощает значительно больше средств, чем прогнозировалось",
+    "text": "Согласно расчетам информационного агентства Reuters, в 2026 году Россия потратит на военные нужды примерно на 54% больше средств, чем первоначально было предусмотрено в государственном бюджете.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228479/smi-rossijskaja-voennaja-mashina-poglowaet-znachitelno-bolshe-sredstv-chem-prognozirovalos"
+   },
+   {
+    "title": "Футболистка и еще трое бразильцев сидят в России за наркотики. Москва готова обменять их на своего «наркоторговца»",
+    "text": "Москва предложила вернуть Бразилии четверых ее граждан, осужденных в России по делам о наркотиках. Взамен она просит выдать Сергея Черкасова, которого спецслужбы Бразилии, США и Нидерландов считают российским разведчиком. В…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cjlyddgv1xqko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Конгресс США преодолел вето Трампа на законопроект о публикации документов по делу Эпштейна",
+    "text": "Палата представителей и Сенат США подавляющим большинством голосов преодолели вето президента Дональда Трампа на законопроект, который обязывает его администрацию обнародовать дополнительные материалы по делу Джеффри Эпштейна –…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228471/kongress-ssha-preodolel-veto-trampa-na-zakonoproekt-o-publikacii-dokumentov-po-delu-jepshtejna"
    },
    {
     "title": "Из США уезжает больше людей, чем приезжает. Рост населения — на историческом минимуме",
@@ -83,27 +101,15 @@
     "text": "Власти Сицилии одобрили экспериментальную программу, которая предусматривает ежемесячные выплаты в размере 500 евро для молодых людей, которые решат остаться жить на острове.",
     "source": "BBC",
     "url": "https://www.bbc.com/russian/articles/crx2004j2400o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Страны Балтийского региона ускорят обмен данными для борьбы с диверсиями",
-    "text": "В ходе встречи в Таллинне министры внутренних дел европейских стран Балтийского региона договорились ускорить обмен данными между странами, чтобы противостоять гибридным угрозам со стороны России. Министры отметили, что…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610227672/strany-baltijskogo-regiona-uskorjat-obmen-dannymi-dlja-borby-s-diversijami"
-   },
-   {
-    "title": "Бернэм планирует заменить Палату лордов британского парламента выборным Сенатом",
-    "text": "Премьер-министр Великобритании Энди Бернем намерен добиваться упразднения Палаты лордов - верхней неизбираемой палаты британского парламента - и замены её \"Сенатом наций и регионов\", члены которого избирались бы голосованием.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610227723/bernjem-planiruet-zamenit-palatu-lordov-britanskogo-parlamenta-vybornym-senatom"
-   },
-   {
-    "title": "Глава канадской разведки заявил об усилении угроз со стороны России, Ирана и Китая",
-    "text": "Директор Канадской службы безопасности и разведки Дэн Роджерс заявил об усилении угроз безопасности со стороны России, Ирана и Китая.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610227663/glava-kanadskoj-razvedki-zajavil-ob-usilenii-ugroz-so-storony-rossii-irana-i-kitaja"
    }
   ],
   "tech": [
+   {
+    "title": "За майнинг в реестровых ЦОД готовятся ввести штрафы до 10 млн руб.",
+    "text": "Комитет Госдумы по уголовному и административному законодательству одобрил ко второму чтению поправку, предусматривающую введение штрафов в размере до 10 млн руб. за майнинг в ЦОД из реестра Минцифры, передаёт «Коммерсантъ».…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152789"
+   },
    {
     "title": "Samsung построит в Техасе ещё три завода и будет выпускать чипы тоньше 2 нм — инвестиции вырастут до $133 млрд",
     "text": "Samsung Electronics объявила о планах построить на своей площадке в Тейлоре (штат Техас, США) ещё три завода по производству чипов, в связи с чем увеличит объём инвестиций в этот штат с $37 млрд до $133 млрд. Новые мощности…",
@@ -145,12 +151,6 @@
     "text": "Мировое производство смартфонов в III квартале 2026 года сократилось на 19,9 % в годовом выражении, до 263 млн устройств. Основной причиной спада стало подорожание микросхем памяти, однако даже в этих условиях Apple удалось…",
     "source": "3DNews",
     "url": "https://3dnews.ru/1152790"
-   },
-   {
-    "title": "Из Samsung — в китайскую тюрьму: экс-инженера осудили за кражу секретов CXMT для Южной Кореи",
-    "text": "Китайский суд приговорил бывшего инженера Samsung Electronics к восьми годам лишения свободы по обвинению в шпионаже в пользу Южной Кореи, сообщила Reuters дочь специалиста. После ухода из Samsung он работал в китайской компании…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152786"
    }
   ],
   "tartu": [
@@ -170,7 +170,7 @@
     "title": "TÄISPIKKUSES | Vaata uuesti Iraklis BC - Tartu Ülikool Maks & Moorits kohtumist!",
     "text": "",
     "source": "Delfi Sport",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZUhvVW5UdlRiZTBNNEtKYkIySHBsTldubUNDN0lUY3JlQkIySWkyeFRvRnJGSkhGQzV6Z1F6a29yWXhGYmctcVltLTYtUEZnbXBiWUFWVXNIYTVDakZyZnZheDd4N3NLVERsVFZ1NTc2N05zV214bTFfOFVGTGIwcElBY25lYVpPTzdINkhTYkhVSFZJX0tZdHlGV2xpYnJTMlRRaVJXNDc5MWx6aFlFN2FmUHpLbkJobDA0?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbkZ3aVNvUXoxSkJ0OXZHdWNKa0NsZm9MMDBZekxjdURtVzF0NnEzQ21kdXN4RlVOZGQzYkJXbnFLSjhXWFN5UFlTeFl1NmoydTVVdGNoQmZCM2NBZk9YOFpkMVV4MTlNNURGckVjd21JRlEyZFNIeFVkcEZyTnhzdXNLRmdSZkJ0N3lJMFV3RkdwTFNlWmRlUll0N3Q4d0RKUlNudW9XNnMtVmwxX2c1ZTFn?oc=5"
    },
    {
     "title": "Teadlased lõid maailma kõige pisema kuuse",
@@ -187,12 +187,6 @@
   ],
   "brawl": [
    {
-    "title": "BrawlStars #Arts@brawlmommy #Dynamike@brawlmommy#Carl@brawlmommy#Jacky@brawlmommy Автор: kaccha83 2026 | я у мамы бравлер | brawl stars …",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6cVVIV3JtQXpiMTVwaXFaUWZkdWRYd3k3eUNWRkotRlRxN2plcEJLZFhITzhlYnk4STV5V21YcWNCejBmcmpGc1RTcw?oc=5"
-   },
-   {
     "title": "Демка войны миров классная, играли? 2026 | я у мамы бравлер | brawl stars",
     "text": "",
     "source": "ВКонтакте",
@@ -203,6 +197,12 @@
     "text": "",
     "source": "ВКонтакте",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yUEwyQjBvS3JUaV82alZPQUhJeVhBN1Yxbk50SXlISGxNcUk5ZnZvNW9lc0tFdXRkYVZqdW4td2lTaTRYdDdEZHNzcw?oc=5"
+   },
+   {
+    "title": "Почему Brawl Stars полтора года не пускали в мировой релиз",
+    "text": "",
+    "source": "MySlo",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lzZVJHX1htYVBFSFJ4bXEwdVRoZlY1UUQxQ3lxakpNNGt6TE9ROHpUV1ZjNHYtbUhWVWVHRldyTVNNTXJaUElzX09KS0F0aVRqTXF2RU96ZkQ3QVJhalhkbnVSRnozM1paLXItWkJwTTBxNVNVRWlTdnA0TS05ampRbkI1bV9tcnpiaDJxbTBNSGfSAZgBQVVfeXFMTmZoS2swc185WkdPbGlzUG9LOTg5NTdXNDZ3RXpfbU5COG1fQnBOLW51Z0FpQm5lQ2pXa1BpdkhVLXVpb1BKQVk5aWlsOVFNMXpZUnNkQlg4RVNKa0tIeXRSQWpDVHNBdE9sdmdZRDFSeXhHeE5zR05Cck10VnppOVMzX0pGQXdNZnBtczNQdWpjdWQtSnZUWlM?oc=5"
    },
    {
     "title": "💎 СКОЛЬКО ГЕМОВ СТОИТ ОТКРЫТЬ ВСЕХ БОЙЦОВ В БРАВЛ СТАРС | КЛЕО BRAWL STARS",
