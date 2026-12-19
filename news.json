@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T23:53:54+02:00",
+ "updatedAt": "2026-12-19T03:14:02+02:00",
  "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
@@ -55,10 +55,16 @@
   ],
   "world": [
    {
-    "title": "Война в Украине: отставка Залужного с поста посла Украины в Британии и удар по Крымскому мосту",
+    "title": "Война в Украине: удары по Запорожью, Днепру и Житомиру, отставка Залужного и атака на Крымский мост",
     "text": "Последние новости, комментарии и видео о войне России против Украины.",
     "source": "BBC",
     "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Джастин Тимберлейк в документальном фильме о себе рассказал о насилии, пережитом в детстве",
+    "text": "В третьей серии документального сериала «Тимберлейк», который вышел на стриминговом сервисе Apple TV, американский певец Джастин Тимберлейк признался, что в детстве подвергся насилию. Отец поп-звезды рассказал, что это произошло…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cq1mdm5xpzm1o?at_medium=RSS&at_campaign=rss"
    },
    {
     "title": "Приговор по делу об убийстве главы страховой компании UnitedHealthcare в США: Луиджи Манджоне получил 35 лет",
@@ -95,12 +101,6 @@
     "text": "Более десятка по-прежнему остаются под землёй.",
     "source": "ERR",
     "url": "https://rus.err.ee/1610229076/chislo-pogibshih-v-rezultate-vzryva-na-ugolnoj-shahte-v-indii-vozroslo-do-42-chelovek"
-   },
-   {
-    "title": "Британский премьер Бернем хочет заменить Палату лордов выборным Сенатом. Кто за, а кто против этой реформы и почему?",
-    "text": "Премьер-министр Великобритании Энди Бернем объявил о планах заменить Палату лордов, члены которой сейчас назначаются пожизненно, более компактным и выборным Сенатом. Это одно из самых радикальных предложений по реформированию…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c6j9mm9dzezeo?at_medium=RSS&at_campaign=rss"
    }
   ],
   "tech": [
@@ -155,6 +155,12 @@
   ],
   "tartu": [
    {
+    "title": "Uudised - Saku I liiga: Tartu ülikoolide derbi võitis EMÜ, Los Toros üllatas Rae Kossu",
+    "text": "",
+    "source": "Basket.ee",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PSmV0aHkyamFLZDdxc21YNDlZcjdTSTBHNkM4bVFGVXJRQVRiYjRqak9pUlNma3pHZTV3U0FIQ3pTaUUzbEhOUmJuV0xyb3R3TmpJelNJY2ZjZw?oc=5"
+   },
+   {
     "title": "„Jõulutunneli“ annetusliinid raskustes üliõpilaste toetamiseks on avatud",
     "text": "",
     "source": "Tartu Ülikool",
@@ -177,12 +183,6 @@
     "text": "",
     "source": "Tartu Ülikool",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeWdYR29wWEhrOU5JVUlBemVIcWE5b3poMTEzX1RPUHhaaXR2M3JENDVQYnZaNFU0NFp5ekF1anlRZmhfb09MdF9IMW1xaHY3ZmlhVkFRRzVhYXNiWnB5eXhCeTAxU3dmWlBfNkRwMmd4aEFQME82dEZtTVo3U1JoNTBpQWs3MDVWMkdkMEpMYy1mYkd6RlhrNER1UQ?oc=5"
-   },
-   {
-    "title": "Tartule ei jäänud Kreekas sõnaõigust, Pärnu viskas veerandajal viis punkti",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ3gzR2thQl9wLW4xWnQ0ekFDN0pJNWluamE5OFl4WFI2cUp5b0JrWGV6TzN1X0dDT2JRLXdGVXhUWVVZRU01cmgzSy1rRnRxNjV3SDJwbmgybEdqc0h3MHZLWEtyakxNWDhseTFiY3VZRVh1STJ5Qmt4cVEyZlpCSDlKRkJsU3UyX2NYSzBwaWFsNWo1U0xQNnhTYmFYM29uaHB4UnNhVVM?oc=5"
    }
   ],
   "brawl": [
