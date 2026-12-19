@@ -1,15 +1,88 @@
 {
- "updatedAt": "2026-12-19T15:09:49+02:00",
+ "updatedAt": "2026-12-19T19:52:47+02:00",
  "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
-  "estonia": [],
+  "estonia": [
+   {
+    "title": "Приют для животных в Конью ищет ангелов-хранителей и 10 тысяч евро на оборудование клиники",
+    "text": "В преддверии Рождества приют для животных \"Пяйте\" в Конью проводит акцию ангелов-хранителей. Пока найти таких помощников удалось примерно для половины подопечных. Кроме того, приюту необходимо собрать еще 10 тысяч евро, чтобы…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229757/prijut-dlja-zhivotnyh-v-konju-iwet-angelov-hranitelej-i-10-tysjach-evro-na-oborudovanie-kliniki"
+   },
+   {
+    "title": "Карл Якоб Хейн не спас \"Вердер\" от поражения в матче с \"Баварией\"",
+    "text": "Вратарь сборной Эстонии по футболу Карл Якоб Хейн сыграл в составе бременского \"Вердера\" в матче чемпионата Германии против мюнхенской \"Баварии\".",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229751/karl-jakob-hejn-ne-spas-verder-ot-porazhenija-v-matche-s-bavariej"
+   },
+   {
+    "title": "ЧЭ по хоккею: \"Виру Спутник\" забросил семь безответных шайб в ворота \"Вайперса\"",
+    "text": "Хоккейный клуб \"Виру Спутник\" одержал крупную домашнюю победу над таллиннским \"Вайперсом\" в матче чемпионата Эстонии, который прошел 19 декабря в ледовом холле Кохтла-Ярве. Хозяева льда забросили семь безответных шайб - 7:0.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229739/chje-po-hokkeju-viru-sputnik-zabrosil-sem-bezotvetnyh-shajb-v-vorota-vajpersa"
+   },
+   {
+    "title": "Житель Нарвы получил условный срок за попытки пронести через границу санкционные товары",
+    "text": "Вируский уездный суд приговорил 63-летнего жителя Нарвы к пяти месяцам лишения свободы условно за неоднократные попытки пронести через нарвский пограничный пункт товары, подпадающие под санкции Евросоюза. Кроме того, суд признал…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229010/zhitel-narvy-poluchil-uslovnyj-srok-za-popytki-pronesti-cherez-granicu-sankcionnye-tovary"
+   },
+   {
+    "title": "На уходящей неделе средняя цена электричества на бирже снизилась до 16 центов за кВтч",
+    "text": "На уходящей неделе - с 14 по 20 декабря - средняя цена на электроэнергию в эстонской ценовой зоне биржи Nord Pool снизилась почти на 4%.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229706/na-uhodjawej-nedele-srednjaja-cena-jelektrichestva-na-birzhe-snizilas-do-16-centov-za-kvtch"
+   },
+   {
+    "title": "Карлис Кольк: квартирные товарищества пытаются незаконно штрафовать гостевые квартиры",
+    "text": "Между квартирными товариществами и собственниками квартир полыхает конфликт. Люди хотят сдавать свои квартиры через Airbnb, а товарищества пытаются ограничить их в этом или налагать штрафы, прибегая в основном к незаконным…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610225677/karlis-kolk-kvartirnye-tovariwestva-pytajutsja-nezakonno-shtrafovat-gostevye-kvartiry"
+   },
+   {
+    "title": "В Ида-Вирумаа за год стало почти на 900 зарегистрированных безработных меньше",
+    "text": "В Ида-Вирумаа в ноябре 2026 года было зарегистрировано 5612 безработных. Это на 894 человека, или на 13,7%, меньше, чем за тот же месяц прошлого года. Снижение в уезде оказалось более заметным, чем в среднем по стране, выясняется…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610228992/v-ida-virumaa-za-god-stalo-pochti-na-900-zaregistrirovannyh-bezrabotnyh-menshe"
+   },
+   {
+    "title": "ЭОК назвал номинантов на главные спортивные награды года",
+    "text": "Эстонский олимпийский комитет (ЭОК) назвал финальных претендентов на главные спортивные награды страны 2026 года - в категориях \"Команда года\", \"Спортсменка года\" и \"Тренер года\".",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229673/jeok-nazval-nominantov-na-glavnye-sportivnye-nagrady-goda"
+   }
+  ],
   "world": [
    {
-    "title": "Война в Украине: удар по Запорожью; в Ростове-на-Дону дроны повредили жилые дома",
+    "title": "Война в Украине: удар по Запорожью; атакован НПЗ в Краснодарском крае",
     "text": "Последние новости, комментарии и видео о войне России против Украины.",
     "source": "BBC",
     "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Глава МИД Эстонии осудил атаки РФ на суда в Черном море и поддержал Румынию",
+    "text": "Глава МИД Эстонии Маргус Цахкна резко осудил атаки России на торговые суда в Черном море и заявил о поддержке Румынии как союзника по НАТО.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229721/glava-mid-jestonii-osudil-ataki-rf-na-suda-v-chernom-more-i-podderzhal-rumyniju"
+   },
+   {
+    "title": "Каллас: атаки РФ на суда в Черном море доказывают, что Москва не хочет мира",
+    "text": "Новые удары России по торговым судам в румынских водах свидетельствуют об отсутствии у Москвы намерения прекратить войну, заявила глава дипломатии ЕС Кая Каллас.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229715/kallas-ataki-rf-na-suda-v-chernom-more-dokazyvajut-chto-moskva-ne-hochet-mira"
+   },
+   {
+    "title": "Дроны ударили по трем торговым судам у берегов Румынии. Румыния обвинила Россию",
+    "text": "Власти Румынии сообщили, что в пятницу дроны ударили по трем торговым суднам, которые находились около порта Сулина в дельте Дуная, недалеко от границы с Украиной.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c6q8l80lg0qko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "1760-й день войны: Украина атаковала вертолетный завод в Ростове",
+    "text": "В ночь на субботу ВСУ атаковали дронами вертолетный завод в Ростове-на-Дону. Поздно вечером в пятницу украинские силы также атаковали Ильский нефтеперерабатывающий завод на юге России.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229646/1760-j-den-vojny-ukraina-atakovala-vertoletnyj-zavod-v-rostove"
    },
    {
     "title": "Даже с новым законом о публикации архивов Эпштейна администрация Трампа сможет помешать их обнародованию. Почему?",
@@ -28,33 +101,39 @@
     "text": "Кто-то из принимающих препараты для похудения боится, что сниженный аппетит может испортить праздники, а кто-то радуется, что можно не зацикливаться на еде.",
     "source": "BBC",
     "url": "https://www.bbc.com/russian/articles/c84gn1kr0y3go?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Американцу девять раз назначали дату казни, ему трижды давали последнюю трапезу. Теперь он вышел на свободу",
-    "text": "Ричарда Глоссипа признали виновным в 1997 году. С тех пор ему девять раз назначали дату смертной казни.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/crlyeydpz11xo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Папины дочки. В Центральной Азии на политическую авансцену выходит новое поколение — дочерей президентов",
-    "text": "Появление дочерей высокопоставленных лиц в мире центральноазиатской политики, где традиционно доминируют мужчины, некоторые считают признаком стремительных социальных перемен в этом консервативном регионе, в том числе в положении…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c3rrggeqd98qo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Спецназовец США заработал $400 тыс., поставив на свержение Мадуро. Его признали виновным в мошенничестве",
-    "text": "Американский суд признал спецназовца Гэннона Кена Ван Дайка виновным в мошенничестве. В начале этого года военнослужащий заработал более 400 тыс. долларов после того, как сделал ставку на то, что президент Венесуэлы Николас…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cm4gng65pjego?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Дроны ударили по трем торговым судам у берегов Румынии. Что известно",
-    "text": "Власти Румынии сообщили, что в пятницу дроны ударили по трем торговым суднам, которые находились около порта Сулина в дельте Дуная, недалеко от границы с Украиной.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c6q8l80lg0qko?at_medium=RSS&at_campaign=rss"
    }
   ],
   "tech": [
+   {
+    "title": "Paradox Interactive принуждает сотрудников использовать ИИ в разработке, угрожая «последствиями» за отказ",
+    "text": "Издательство игр Paradox Interactive, несмотря на прошлые нейросетевые скандалы, продолжает усердно внедрять искусственный интеллект в процессы разработки игр. На этот раз разработчиков в принудительной мере заставляют…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152865"
+   },
+   {
+    "title": "Криптовалютные кражи превысили $10 млрд за год — почти всю добычу забрали хакеры из КНДР",
+    "text": "В 2026 году было похищено криптовалюты на сумму более $10 млрд, и это более чем вдвое превышает показатель 2025 года, когда злоумышленники похитили её на $4,34 млрд, гласят данные аналитической компании Chainalysis. Источник…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152864"
+   },
+   {
+    "title": "Китайский робот EngineAI T800 впервые в мире сделал тройное сальто с места — и даже не упал",
+    "text": "Китайский разработчик робототехники EngineAI продемонстрировал очередное впечатляющее достижение своего робота T800. По заявлению производителя, он стал первым в мире полноразмерным серийным человекоподобным роботом, которому…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152863"
+   },
+   {
+    "title": "Anthropic создала язык программирования Rattle, чтобы заставить ИИ доказывать корректность своего кода",
+    "text": "В Anthropic считают, что в будущем большую часть программного кода будут писать большие языковые модели. Но чем больше работы программисты поручают искусственному интеллекту, тем сложнее им самостоятельно проверять её результаты.…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152862"
+   },
+   {
+    "title": "В Anthropic задумались о зарплате для Claude — а то вдруг ИИ окажется злопамятным?",
+    "text": "В Anthropic задумались о том, какие моральные обязательства возникнут у компании перед собственными ИИ-моделями, если однажды те обретут сознание. Как сообщает Financial Times, сотрудники компании обсуждали гипотетические…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152859"
+   },
    {
     "title": "Число взломов с помощью ИИ выросло в 91 раз — бизнес запасается консервами и возвращается к бумаге",
     "text": "За четыре месяца число кибервторжений с применением искусственного интеллекта выросло в 91 раз, подсчитали специалисты CrowdStrike. Прокатившаяся по всему миру волна кибератак вызвала в корпоративном секторе настоящий переполох.…",
@@ -72,39 +151,21 @@
     "text": "Sony в подробностях рассказала, каким суровым испытаниям подвергает игровые консоли в рамках проверки качества на предприятии Sony Global Manufacturing & Operations (SGMO) в японском Кисарадзу — вплоть до воздействия сигаретного…",
     "source": "3DNews",
     "url": "https://3dnews.ru/1152857"
-   },
-   {
-    "title": "Wi-Fi с орбиты — AST SpaceMobile разрабатывает спутники для прямого подключения ноутбуков и смартфонов",
-    "text": "Американская компания AST SpaceMobile, конкурент спутникового сервиса Starlink Mobile компании SpaceX, приступила к разработке спутников нового поколения, способных передавать данные напрямую на потребительские устройства в…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152856"
-   },
-   {
-    "title": "Anthropic подорожала до $2 трлн — акции создателя Claude взлетели на 87 % всего за месяц после IPO",
-    "text": "Акции Anthropic в пятницу подорожали на 12,8 %, до $155,07 за штуку, в результате чего рыночная капитализация разработчика ИИ-моделей Claude впервые по итогам торгов превысила $2 трлн и достигла $2,07 трлн. Всего за месяц с…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152852"
-   },
-   {
-    "title": "ИИ-агент OpenAI Skydive для управления ПК «со скоростью мысли» добрался до Windows",
-    "text": "OpenAI выпустила для Windows ИИ-агента Skydive, позволяющего управлять компьютером с помощью голосовых команд. Одновременно компания временно расширила доступ к новинке — до 2 января опробовать её без дополнительной платы смогут…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152851"
-   },
-   {
-    "title": "Pathway придумала, как «бесплатно» ускорить ИИ на GPU NVIDIA и AMD на треть с лишним",
-    "text": "Pathway анонсировала программный метод, позволяющий ускорить умножение матриц на величину 20–37 % на флагманских GPU NVIDIA и AMD, которые уже используются в ЦОД, сообщает HPCwire. Эта математическая операция является ключевой…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152831"
-   },
-   {
-    "title": "TSMC составит компанию Илону Маску в Техасе — она построит фабрику чипов за $22,6 млрд примерно в 50 км от Terafab",
-    "text": "Тайваньская компания TSMC объявила о планах построить новый завод по выпуску 2-нм чипов в округе Бразос (штат Техас) при поддержке федеральных властей США и руководства штата. На возведение фабрики с нуля крупнейший в мире…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152847"
    }
   ],
   "tartu": [
+   {
+    "title": "ПРЯМОЙ ЭФИР НА DELFI | Продлит ли „Тартуский университет“ свою победную серию в Эстоно-латвийской баскетбольной лиге?",
+    "text": "",
+    "source": "Delfi RUS",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9weVpFREJGZF9LTzZpZXJRZmJUTkx5dVRHM2lqQ2Q4QmdpVFc4OExlOEQ2Z0JuY2NnbllqUFdFRVRBcGczbklv?oc=5"
+   },
+   {
+    "title": "Erik Abner: teadlaste järelkasvu ei taga üksnes doktorantide koolitamine",
+    "text": "Lõppev aasta tõi Eesti teadusmaastikust vastakaid uudiseid. Kuigi doktoriõpe on muutumas populaarsemaks, valmistab ülikoolidele tõsist muret teadlaste ja õppejõudude järelkasv. Tartu Ülikooli molekulaargenoomika kaasprofessor…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610228659/erik-abner-teadlaste-jarelkasvu-ei-taga-uksnes-doktorantide-koolitamine"
+   },
    {
     "title": "Uudised - Saku I liiga: Tartu ülikoolide derbi võitis EMÜ, Los Toros üllatas Rae Kossu",
     "text": "",
@@ -122,18 +183,6 @@
     "text": "",
     "source": "Tartu Ülikool",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0pRUjVxLWdKbWN6aEp5eFRrNjRMTzhXOE01WEwteG5WLVZTOGc1dTVhOXJRRlhTVFo3OFZlRjctcnJqZHJuT3oxcGpLbjdOMk5lb3ljUXRuZGpoLUh0QzZna1NPOFFLejJaczkyN1J6WG1kSTcxSFFfSnlpZE5vS1VNR3YwWXVXeUEwcDNVbm9yZTlT?oc=5"
-   },
-   {
-    "title": "Loodusmuuseumi raamatu „Loodusmuuseum ja loodusteaduslikud kogud“ esitlus",
-    "text": "",
-    "source": "Tartu Ülikool",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeWdYR29wWEhrOU5JVUlBemVIcWE5b3poMTEzX1RPUHhaaXR2M3JENDVQYnZaNFU0NFp5ekF1anlRZmhfb09MdF9IMW1xaHY3ZmlhVkFRRzVhYXNiWnB5eXhCeTAxU3dmWlBfNkRwMmd4aEFQME82dEZtTVo3U1JoNTBpQWs3MDVWMkdkMEpMYy1mYkd6RlhrNER1UQ?oc=5"
-   },
-   {
-    "title": "Tartule ei jäänud Kreekas sõnaõigust, Pärnu viskas veerandajal viis punkti",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ3gzR2thQl9wLW4xWnQ0ekFDN0pJNWluamE5OFl4WFI2cUp5b0JrWGV6TzN1X0dDT2JRLXdGVXhUWVVZRU01cmgzSy1rRnRxNjV3SDJwbmgybEdqc0h3MHZLWEtyakxNWDhseTFiY3VZRVh1STJ5Qmt4cVEyZlpCSDlKRkJsU3UyX2NYSzBwaWFsNWo1U0xQNnhTYmFYM29uaHB4UnNhVVM?oc=5"
    }
   ],
   "brawl": [
