@@ -1,152 +1,221 @@
 {
-  "updatedAt": "2026-12-19T07:56:00+02:00",
-  "edition": "Утренняя сводка",
-  "urgent": null,
-  "sections": {
-    "estonia": [
-      {
-        "title": "Суббота: дождь и мокрый снег, на востоке возможна метель",
-        "text": "Облачно, 0...+3 градуса, на островах до +5. Юго-восточный ветер с порывами до 15 м/с, на востоке снег.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610229154/v-subbotu-dozhd-mokryj-sneg-0-3",
-        "hot": true
-      },
-      {
-        "title": "Минимальная зарплата с 2027 года вырастет до 997 евро",
-        "text": "Правительство утвердило повышение на 5,4% с 1 января. Минимальная почасовая ставка составит 5,93 евро.",
-        "source": "ERR News",
-        "url": "https://news.err.ee/1610228728/government-approves-raising-minimum-wage-to-997-in-2027",
-        "hot": true
-      },
-      {
-        "title": "Банк Эстонии: в следующем году цены вырастут на 3,4%",
-        "text": "Центробанк опубликовал свежий прогноз и снова призвал правительство сокращать дефицит бюджета, который держится около 4% ВВП.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610229115/bank-jestonii-v-sledujuwem-godu-ceny-vyrastut-na-3-4"
-      },
-      {
-        "title": "Разведка: Россия не готовит нападение на НАТО в ближайшее время",
-        "text": "Глава военной разведки Антс Кивисельг считает, что к весне Москве придётся выбирать между новой мобилизацией и реальными переговорами. Сообщения о наращивании сил в Калининграде он называет информационным шумом.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610229085/razvedka-jestonii-rossija-ne-planiruet-napadenie-na-strany-nato-v-blizhajshee-vremja"
-      },
-      {
-        "title": "Школьный автобус с 30 учениками съехал в кювет у Адавере",
-        "text": "Авария произошла в пятницу утром на шоссе Таллинн–Тарту. Дети и учителя выбрались сами, спасатели помогли водителю.",
-        "source": "ERR News",
-        "url": "https://news.err.ee/1610228896/school-bus-with-30-young-people-overturns-in-poltsamaa-municipality"
-      },
-      {
-        "title": "В Кильтси построят центр испытаний дронов и РЭБ",
-        "text": "Минобороны вложит 1,7 млн евро в полигон у Хаапсалу, где дроны и средства борьбы с ними будут проверять в условиях глушения связи. Открытие планируется в 2029 году.",
-        "source": "ERR News",
-        "url": "https://news.err.ee/1610228773/estonia-to-build-1-7-million-electronic-warfare-center-at-kiltsi-airfield"
-      }
-    ],
-    "world": [
-      {
-        "title": "Залужный подал в отставку с поста посла в Британии",
-        "text": "Об уходе бывшего главкома ВСУ первыми сообщили СМИ, в Офисе президента заявили, что заявления не получали. По данным FT, отставка застала МИД Украины врасплох.",
-        "source": "Meduza",
-        "url": "https://meduza.io/news/2026/12/18/zaluzhnyy-podal-v-otstavku-s-dolzhnosti-posla-ukrainy-v-velikobritanii"
-      },
-      {
-        "title": "Украина снова ударила по Крымскому мосту",
-        "text": "Движение по мосту ночью приостанавливали, масштаб повреждений неясен. Россия за ту же ночь выпустила по Украине 192 дрона.",
-        "source": "BBC",
-        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
-      },
-      {
-        "title": "Япония пересмотрела стратегию безопасности",
-        "text": "Правительство утвердило новую стратегию с резким ростом военных расходов и подготовкой к затяжному конфликту.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610229055/japonija-predstavila-plan-podgotovki-k-zatjazhnomu-konfliktu"
-      },
-      {
-        "title": "Германия начнёт проверку возможного запрета AfD",
-        "text": "12 из 16 земель поддержали создание комиссии, которая оценит, допустим ли запрет партии по конституции. Само решение о запрете пока не принято.",
-        "source": "BBC",
-        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
-      },
-      {
-        "title": "У Лампедузы погибли не менее 15 мигрантов",
-        "text": "Надувная лодка разбилась о скалы у итальянского острова, среди погибших есть дети. 32 человека спасены, часть пропала без вести.",
-        "source": "BBC",
-        "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo"
-      },
-      {
-        "title": "Конгресс США преодолел вето Трампа по делу Эпштейна",
-        "text": "Закон обязывает опубликовать дополнительные материалы по делу Джеффри Эпштейна.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610228471/kongress-ssha-preodolel-veto-trampa-na-zakonoproekt-o-publikacii-dokumentov-po-delu-jepshtejna"
-      }
-    ],
-    "tech": [
-      {
-        "title": "Google выпустила модель Gemini Helium",
-        "text": "По словам Google, она не уступает Hydrogen по уровню интеллекта, но тратит на 40% меньше токенов. Модель доступна в приложении Gemini и через API по той же цене.",
-        "source": "CNBC",
-        "url": "https://www.techmeme.com/261218/p18"
-      },
-      {
-        "title": "ChatGPT научился видеочату в реальном времени",
-        "text": "Новая голосовая модель OpenAI GPT-Live-1.2 одновременно слушает, говорит и смотрит видео. Видеосвязь и показ экрана доступны в платных тарифах.",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
-      },
-      {
-        "title": "Кибератаки с ИИ остановили выплаты пособий в США",
-        "text": "По данным WSJ, волна атак затронула около 40 штатных служб занятости. Штатам пришлось приостановить выплаты пособий по безработице десяткам тысяч людей.",
-        "source": "WSJ",
-        "url": "https://www.techmeme.com/261218/p14"
-      },
-      {
-        "title": "Взлом Binance на 6,3 млрд начался с фейкового собеседования",
-        "text": "Биржа связала рекордную кражу со стартапом, который пригласил сотрудника на ложное интервью. ФБР приписывает атаку Северной Корее.",
-        "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance"
-      },
-      {
-        "title": "Microsoft ускоряет переход на постквантовое шифрование",
-        "text": "Срок для критических систем перенесён с 2029 на конец 2027 года. Компания ссылается на растущие угрозы со стороны ИИ.",
-        "source": "CyberScoop",
-        "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
-      }
-    ],
-    "tartu": [
-      {
-        "title": "Медь бьёт по бактериям сразу по нескольким фронтам",
-        "text": "Учёные ТУ выяснили, что под действием меди у кишечной палочки включаются 486 генов: медь нарушает сразу несколько процессов, а не действует одним механизмом. Это важно для антибактериальных покрытий.",
-        "source": "Novaator",
-        "url": "https://novaator.err.ee/1610228836/vask-lulitab-bakterites-toole-mitmekihilise-hadakaitse"
-      },
-      {
-        "title": "Два гранта ERC на 5 млн евро для учёных ТУ",
-        "text": "Каур Алазоо создаст ИИ-инструмент, объясняющий связь генов и болезней, а Олле Ярв изучит приграничные регионы мира.",
-        "source": "ETAG",
-        "url": "https://etag.ee/en/news/two-erc-grants-support-university-of-tartu-research-into-gene-disease-associations-and-into-functional-cross-border-regions/"
-      }
-    ],
-    "brawl": [
-      {
-        "title": "21 декабря: событие для второго мифика",
-        "text": "Тот из бойцов Рей и Руби, кого вы не выбрали бесплатно, станет доступен через отдельное событие. Условия пока не объявлены.",
-        "source": "TheClick",
-        "url": "https://www.theclick.gg/brawl-stars-brawlidays-advent-calendar-2026/",
-        "hot": true
-      },
-      {
-        "title": "Адвент-календарь: финальная неделя и скин Пэм 24 декабря",
-        "text": "До 23 декабря в заданиях можно выбрать гарантированную или случайную награду. Последний день, по данным гайдов, принесёт мифический скин Brawlidays Pam.",
-        "source": "TheClick",
-        "url": "https://www.theclick.gg/brawl-stars-brawlidays-advent-calendar-2026/"
-      },
-      {
-        "title": "Сезон Brawlidays идёт до 7 января",
-        "text": "В праздничном сезоне доступны режимы CounterLight и Super Hockey, а также лестница наград Jingle Brawls.",
-        "source": "Timesaver",
-        "url": "https://timesaver.gg/blog/brawl-stars-season-57-brawlidays"
-      }
-    ]
-  }
+ "updatedAt": "2026-12-19T08:56:09+02:00",
+ "edition": "Лента обновлена",
+ "urgent": null,
+ "sections": {
+  "estonia": [
+   {
+    "title": "Пакоста: из-за долгов в Эстонии арестованы счета примерно 100 000 человек",
+    "text": "В Эстонии банковские счета примерно 100 000 человек арестованы из-за задолженности. Однако многие оказались в долговой ловушке не только по собственной вине: существенную роль сыграли недобросовестное взыскание долгов и чрезмерно…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229499/pakosta-iz-za-dolgov-v-jestonii-arestovany-scheta-primerno-100-000-chelovek"
+   },
+   {
+    "title": "Нарвская больница приняла на работу шесть студентов-медиков",
+    "text": "Нарвская больница этой осенью приняла на работу шесть студентов-медиков Тартуского университета. Они работают помощниками врачей и медсестер. В больнице рассчитывают, что знакомство с работой в Ида-Вирумаа еще во время учебы…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229508/narvskaja-bolnica-prinjala-na-rabotu-shest-studentov-medikov"
+   },
+   {
+    "title": "В Вирумаа пассажирка легкового автомобиля пострадала в столкновении с грузовиком",
+    "text": "За минувшие сутки в Эстонии произошло четыре ДТП с пострадавшими, одно из них - в Ляэне-Вирумаа, где в результате столкновения легкового автомобиля с грузовиком в больницу доставили 76-летнюю пассажирку.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229481/v-virumaa-passazhirka-legkovogo-avtomobilja-postradala-v-stolknovenii-s-gruzovikom"
+   },
+   {
+    "title": "В субботу дождь, мокрый снег, 0...+3",
+    "text": "",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229154/v-subbotu-dozhd-mokryj-sneg-0-3"
+   },
+   {
+    "title": "В Кохтла-Ярве стартовал чемпионат Эстонии по плаванию",
+    "text": "В бассейне Кохтла-Ярве стартовал чемпионат Эстонии по плаванию на короткой воде. В пятницу вечером прошли первые финалы.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229103/v-kohtla-jarve-startoval-chempionat-jestonii-po-plavaniju"
+   },
+   {
+    "title": "Эстонскому радиовещанию исполнилось 100 лет",
+    "text": "Эстонское радиовещание в пятницу, 18 декабря, отмечает солидный юбилей - ровно сто лет назад в эфир вышла первая радиопередача. За эти годы поменялись и технологии, и форматы, но и по сей день радио остается важной частью нашей…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229139/jestonskomu-radiovewaniju-ispolnilos-100-let"
+   },
+   {
+    "title": "Чемпионат Эстонии по шахматам выиграл Александр Володин",
+    "text": "Чемпионом Эстонии по шахматам стал нарвитянин Александр Володин.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229100/chempionat-jestonii-po-shahmatam-vyigral-aleksandr-volodin"
+   },
+   {
+    "title": "Банк Эстонии: в следующем году цены вырастут на 3,4%",
+    "text": "В своем новом прогнозе Банк Эстонии ожидает умеренного роста экономики в ближайшие годы и замедления инфляции в более долгосрочной перспективе.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229115/bank-jestonii-v-sledujuwem-godu-ceny-vyrastut-na-3-4"
+   }
+  ],
+  "world": [
+   {
+    "title": "Война в Украине: удар по Запорожью; в Ростове-на-Дону дроны повредили жилые дома; Залужный подал в отставку",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Папины дочки. В Центральной Азии на политическую авансцену выходит новое поколение — дочерей президентов",
+    "text": "Появление дочерей высокопоставленных лиц в мире центральноазиатской политики, где традиционно доминируют мужчины, некоторые считают признаком стремительных социальных перемен в этом консервативном регионе, в том числе в положении…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c3rrggeqd98qo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Спецназовец США заработал $400 тыс., поставив на свержение Мадуро. Его признали виновным в мошенничестве",
+    "text": "Американский суд признал спецназовца Гэннона Кена Ван Дайка виновным в мошенничестве. В начале этого года военнослужащий заработал более 400 тыс. долларов после того, как сделал ставку на то, что президент Венесуэлы Николас…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cm4gng65pjego?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Дроны ударили по трем торговым судам у берегов Румынии. Что известно",
+    "text": "Власти Румынии сообщили, что в пятницу дроны ударили по трем торговым суднам, которые находились около порта Сулина в дельте Дуная, недалеко от границы с Украиной.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c6q8l80lg0qko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Джастин Тимберлейк в документальном фильме о себе рассказал о насилии, пережитом в детстве",
+    "text": "В третьей серии документального сериала «Тимберлейк», который вышел на стриминговом сервисе Apple TV, американский певец Джастин Тимберлейк признался, что в детстве подвергся насилию. Отец поп-звезды рассказал, что это произошло…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cq1mdm5xpzm1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Приговор по делу об убийстве главы страховой компании UnitedHealthcare в США: Луиджи Манджоне получил 35 лет",
+    "text": "Суд в Нью-Йорке приговорил 28-летнего Луиджи Манджоне к 35 годам тюрьмы за убийство генерального директора американской страховой компании UnitedHealthcare Брайана Томпсона в 2024 году. Заседание состоялось в Федеральном суде…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cmqj5jr20ye4o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Залужный подал в отставку с поста посла в Британии. Офис Зеленского узнал об этом из СМИ",
+    "text": "Валерий Залужный, бывший главнокомандующий ВСУ, подал в отставку с должности посла Украины в Великобритании, подтвердила Украинской службе Би-би-си его медиа-советница Оксана Тороп. В офисе президента Украины сообщили, что пока…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c9gklk1nvzlvo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Расходы российского министерства обороны в 2026 году достигли 8% ВВП РФ",
+    "text": "По словам министра обороны РФ Андрея Белоусова, расходы российского военного ведомства в 2026 году составили около 8% валового внутреннего продукта России.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229145/rashody-rossijskogo-ministerstva-oborony-v-2026-godu-dostigli-8-vvp-rf"
+   }
+  ],
+  "tech": [
+   {
+    "title": "Anthropic подорожала до $2 трлн — акции создателя Claude взлетели на 87 % всего за месяц после IPO",
+    "text": "Акции Anthropic в пятницу подорожали на 12,8 %, до $155,07 за штуку, в результате чего рыночная капитализация разработчика ИИ-моделей Claude впервые по итогам торгов превысила $2 трлн и достигла $2,07 трлн. Всего за месяц с…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152852"
+   },
+   {
+    "title": "ИИ-агент OpenAI Skydive для управления ПК «со скоростью мысли» добрался до Windows",
+    "text": "OpenAI выпустила для Windows ИИ-агента Skydive, позволяющего управлять компьютером с помощью голосовых команд. Одновременно компания временно расширила доступ к новинке — до 2 января опробовать её без дополнительной платы смогут…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152851"
+   },
+   {
+    "title": "Pathway придумала, как «бесплатно» ускорить ИИ на GPU NVIDIA и AMD на треть с лишним",
+    "text": "Pathway анонсировала программный метод, позволяющий ускорить умножение матриц на величину 20–37 % на флагманских GPU NVIDIA и AMD, которые уже используются в ЦОД, сообщает HPCwire. Эта математическая операция является ключевой…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152831"
+   },
+   {
+    "title": "TSMC составит компанию Илону Маску в Техасе — она построит фабрику чипов за $22,6 млрд примерно в 50 км от Terafab",
+    "text": "Тайваньская компания TSMC объявила о планах построить новый завод по выпуску 2-нм чипов в округе Бразос (штат Техас) при поддержке федеральных властей США и руководства штата. На возведение фабрики с нуля крупнейший в мире…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152847"
+   },
+   {
+    "title": "Новая статья: Total War: Warhammer 40,000 — как война за планеты изменит формулу серии. Предварительный обзор",
+    "text": "В новой Total War можно выиграть сражение, но при этом лишиться незаменимых ветеранов и поссориться с губернатором планеты, которую только что освободил. Creative Assembly намеревается перенести войну в космос, связать кампании в…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152629"
+   },
+   {
+    "title": "Продажи компакт-дисков в США стремительно растут — зумеры устали от бездушных соцсетей и жадности стримингов",
+    "text": "В США в 2026 году наметился неожиданный всплеск продаж компакт-дисков: продажи CD выросли на фоне интереса поколения зуммеров к физическим музыкальным носителям и усталости от стриминговых сервисов. Аналитики отмечают, что такое…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152846"
+   },
+   {
+    "title": "Обновление Windows 11 сломало обновление Windows 11 — выйти из рекурсии Microsoft предлагает переустановкой",
+    "text": "Компания Microsoft рекомендовала владельцам ПК на базе Windows 11 переустановить операционную систему в качестве крайней меры, если декабрьский пакет патчей безопасности и последующие обновления не удаётся установить из-за…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152844"
+   },
+   {
+    "title": "Россиянам с eSIM грозит отключение связи — Минцифры потребует повторно подтвердить личность до 15 марта",
+    "text": "Минцифры собирается ввести новые правила онлайн-покупки сим-карт, согласно которым абонентам будет необходимо подтверждать свои данные с помощью биометрии и усиленной квалифицированной электронной подписи, пишет «Коммерсантъ» со…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152842"
+   }
+  ],
+  "tartu": [
+   {
+    "title": "Erik Abner: teadlaste järelkasvu ei taga üksnes doktorantide koolitamine",
+    "text": "Lõppev aasta tõi Eesti teadusmaastikust vastakaid uudiseid. Kuigi doktoriõpe on muutumas populaarsemaks, valmistab ülikoolidele tõsist muret teadlaste ja õppejõudude järelkasv. Tartu Ülikooli molekulaargenoomika kaasprofessor…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610228659/erik-abner-teadlaste-jarelkasvu-ei-taga-uksnes-doktorantide-koolitamine"
+   },
+   {
+    "title": "Uudised - Saku I liiga: Tartu ülikoolide derbi võitis EMÜ, Los Toros üllatas Rae Kossu",
+    "text": "",
+    "source": "Basket.ee",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PSmV0aHkyamFLZDdxc21YNDlZcjdTSTBHNkM4bVFGVXJRQVRiYjRqak9pUlNma3pHZTV3U0FIQ3pTaUUzbEhOUmJuV0xyb3R3TmpJelNJY2ZjZw?oc=5"
+   },
+   {
+    "title": "TÄNA DELFI TV-s | Kas Tartu Ülikool Maks & Moorits jätab Liepaja vastu pikka võiduseeriat?",
+    "text": "",
+    "source": "Delfi Sport",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdGNYMnlKcWl3R3FWVm96SjFkR3NxaTZGb3NiN2pZVGxHSVNGRUJPYjZ6TENNcnhXUWFhbEg1SXpsLTQ4bnZkd2Q4RmF3TFhDbURyY3FjS1cwVjFBc0llY2lBMGUzZnk5RTBwbzZzOW4tUlhtTmx5MnVXOXo5TEFHMDlHOGxDZ2g0VFU3VFBsMXpZWXZVOFB4aFN0M3RzYkF6SnlDemJCM25QRDlxOHhJdWFLUW5VcHRzQlNkRkxJX3lmUQ?oc=5"
+   },
+   {
+    "title": "„Jõulutunneli“ annetusliinid raskustes üliõpilaste toetamiseks on avatud",
+    "text": "",
+    "source": "Tartu Ülikool",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0pRUjVxLWdKbWN6aEp5eFRrNjRMTzhXOE01WEwteG5WLVZTOGc1dTVhOXJRRlhTVFo3OFZlRjctcnJqZHJuT3oxcGpLbjdOMk5lb3ljUXRuZGpoLUh0QzZna1NPOFFLejJaczkyN1J6WG1kSTcxSFFfSnlpZE5vS1VNR3YwWXVXeUEwcDNVbm9yZTlT?oc=5"
+   },
+   {
+    "title": "Vask lülitab bakterites tööle mitmekihilise hädakaitse",
+    "text": "Teaduses ei ole tänaseni täpselt selge, kuidas vask tapab baktereid. Tartu Ülikooli teadlaste uuringust järeldub, et punakarva metall häirib korraga mitmeid bakteri jaoks olulisi protsesse ega toimi pelgalt ühe mehhanismi kaudu.",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610228836/vask-lulitab-bakterites-toole-mitmekihilise-hadakaitse"
+   }
+  ],
+  "brawl": [
+   {
+    "title": "NAVI попрощались со своим ростером по Brawl Stars",
+    "text": "",
+    "source": "Tribuna.com",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWc3TE14emJhTFZqMzl3S0VXbjJyMENuM1EwMWdNRktfcXFHTWl4RVozVXZBXzRlbjFJRGVINFlKTzVHdVhnMnRSN2lwbTZqb01NVTFZVFU1bDljZVBFT0N0bWc3M1M3RXdUTkgzUDd3TWN0dUY2ck9IMzFXclJGR0dwUnpua3VqZnRLdGdfYk1RUjVrT056SUgwRzc1UWFPVzFCMW9B0gGrAUFVX3lxTFBEb1E2RWZ2Q2ZXV3RNQklvblhwaWNFWVBDTWZidUh5bWtKYng2cGg3UkxVNkxzUjViUkV5YTZ6ZzJGVEdwYnlWQTlQRHd1Z1FDTllrMUItdlotTjZTYXZoMHlrUDQ5SFA0YnJGRk56SE5YRlpYRUN5eHFiVXpIUlotS25mT2U3eGxuWW5pVmJTUFJVY0s2Wk5fNWxqaGhvdWUzUUNSOFVMVGM3OA?oc=5"
+   },
+   {
+    "title": "BrawlStars#Arts@brawlmommy#StarrNova@brawlmommyАвтор: kaloksketch 2026 | я у мамы бравлер | brawl stars",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yUEwyQjBvS3JUaV82alZPQUhJeVhBN1Yxbk50SXlISGxNcUk5ZnZvNW9lc0tFdXRkYVZqdW4td2lTaTRYdDdEZHNzcw?oc=5"
+   },
+   {
+    "title": "Почему Brawl Stars полтора года не пускали в мировой релиз",
+    "text": "",
+    "source": "MySlo",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lzZVJHX1htYVBFSFJ4bXEwdVRoZlY1UUQxQ3lxakpNNGt6TE9ROHpUV1ZjNHYtbUhWVWVHRldyTVNNTXJaUElzX09KS0F0aVRqTXF2RU96ZkQ3QVJhalhkbnVSRnozM1paLXItWkJwTTBxNVNVRWlTdnA0TS05ampRbkI1bV9tcnpiaDJxbTBNSGfSAZgBQVVfeXFMTmZoS2swc185WkdPbGlzUG9LOTg5NTdXNDZ3RXpfbU5COG1fQnBOLW51Z0FpQm5lQ2pXa1BpdkhVLXVpb1BKQVk5aWlsOVFNMXpZUnNkQlg4RVNKa0tIeXRSQWpDVHNBdE9sdmdZRDFSeXhHeE5zR05Cck10VnppOVMzX0pGQXdNZnBtczNQdWpjdWQtSnZUWlM?oc=5"
+   },
+   {
+    "title": "💎 СКОЛЬКО ГЕМОВ СТОИТ ОТКРЫТЬ ВСЕХ БОЙЦОВ В БРАВЛ СТАРС | КЛЕО BRAWL STARS",
+    "text": "",
+    "source": "YouTube",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ydi1mSWdNeWQ5ODRJRXprcTRQbjdoUDgyYzhxRGJxdUxkMHBwOTJTeDlBMExpdk5tMEREeC1XTEFkdw?oc=5"
+   },
+   {
+    "title": "BrawlStars#Предложка@brawlmommy#Video@brawlmommy#Ruby@brawlmommy#Rey@brawlmommyавтор я😝😝 s3ny4.mpz в тиктоке 2026 | я у мамы бравлер |…",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hUDg0YUMxRzhleGVuRTB5aTFmcHc4N20xNkd1dUlxX3FiSkdMZ3pQU0VqVXZDOEtkU2xPUzVUOHpKNUx4U2ZuYXlpVQ?oc=5"
+   }
+  ]
+ }
 }
