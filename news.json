@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T23:11:47+02:00",
+ "updatedAt": "2026-12-20T01:59:52+02:00",
  "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
@@ -61,6 +61,18 @@
     "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
    },
    {
+    "title": "Первая леди Мелания Трамп назвала ложью утверждения конгрессмена-республиканца по делу Эпштейна",
+    "text": "Томас Масси обвинил Дональда Трампа в том, что тот препятствует обнародованию документов, касающихся осужденного за сексуальное насилие покойного Джеффри Эпштейна, поскольку в них содержится компрометирующая информация о первой…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/ck7v2vgzz7qmo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "В Израиле сторонники Нетаньяху и националистов вышли протестовать против правительства Айзенкота, ранены шестеро полицейских",
+    "text": "Тысячи сторонников бывшего премьер-министра Израиля Биньямина Нетаньяху и партий, входивших в его коалицию, вышли в субботу в Тель-Авиве и Иерусалиме на крупнейшие акции протеста против нового правительства во главе с Гади…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cq2d9dkxz13yo?at_medium=RSS&at_campaign=rss"
+   },
+   {
     "title": "\"Орбита\": обзор событий на украинском фронте",
     "text": "По докладам из Москвы российские войска уже почти у черты Запорожья, но открытые карты и оценки наблюдателей говорят о другом разрыве - в десятки километров. Пока Кремль пытается убедить в неизбежности своей победы прежде всего…",
     "source": "ERR",
@@ -89,21 +101,21 @@
     "text": "Новые удары России по торговым судам в румынских водах свидетельствуют об отсутствии у Москвы намерения прекратить войну, заявила глава дипломатии ЕС Кая Каллас.",
     "source": "ERR",
     "url": "https://rus.err.ee/1610229715/kallas-ataki-rf-na-suda-v-chernom-more-dokazyvajut-chto-moskva-ne-hochet-mira"
-   },
-   {
-    "title": "Дроны ударили по трем торговым судам у берегов Румынии. Румыния обвинила Россию",
-    "text": "Власти Румынии сообщили, что в пятницу дроны ударили по трем торговым суднам, которые находились около порта Сулина в дельте Дуная, недалеко от границы с Украиной.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c6q8l80lg0qko?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "1760-й день войны: Украина атаковала вертолетный завод в Ростове",
-    "text": "В ночь на субботу ВСУ атаковали дронами вертолетный завод в Ростове-на-Дону. Поздно вечером в пятницу украинские силы также атаковали Ильский нефтеперерабатывающий завод на юге России.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229646/1760-j-den-vojny-ukraina-atakovala-vertoletnyj-zavod-v-rostove"
    }
   ],
   "tech": [
+   {
+    "title": "Пятилетняя GeForce RTX 3070 Ti собралась вернуться в Европу — в исполнении Gigabyte",
+    "text": "Вслед за появлением в продаже обновлённой Gainward GeForce RTX 3070 Ti в Китае аналогичная видеокарта обнаружилась в каталогах европейских продавцов. На этот раз речь идёт о Gigabyte GeForce RTX 3070 Ti Gaming OC 8G Rev. 2.0…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152869"
+   },
+   {
+    "title": "SpaceX пообещала покрыть все США гигабитным спутниковым интернетом Starlink уже к 2029 году",
+    "text": "SpaceX и её гендиректор Илон Маск (Elon Musk) давно обещают пользователям спутникового интернета Starlink гигабитные скорости подключения. Теперь компания обозначила сроки, в которые рассчитывает сделать такие скорости доступными…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152870"
+   },
    {
     "title": "Новая статья: Guns of Eschaton — сырой алмаз. Рецензия",
     "text": "Под конец года вышел любопытный проект — соулслайк с видом от первого лица в антураже вестерна, Guns of Eschaton. А ещё это последняя работа прославленного Виктора Антонова, художественного директора Half-Life 2. Такое точно…",
@@ -139,18 +151,6 @@
     "text": "Китайский разработчик робототехники EngineAI продемонстрировал очередное впечатляющее достижение своего робота T800. По заявлению производителя, он стал первым в мире полноразмерным серийным человекоподобным роботом, которому…",
     "source": "3DNews",
     "url": "https://3dnews.ru/1152863"
-   },
-   {
-    "title": "Anthropic создала язык программирования Rattle, чтобы заставить ИИ доказывать корректность своего кода",
-    "text": "В Anthropic считают, что в будущем большую часть программного кода будут писать большие языковые модели. Но чем больше работы программисты поручают искусственному интеллекту, тем сложнее им самостоятельно проверять её результаты.…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152862"
-   },
-   {
-    "title": "В Anthropic задумались о зарплате для Claude — а то вдруг ИИ окажется злопамятным?",
-    "text": "В Anthropic задумались о том, какие моральные обязательства возникнут у компании перед собственными ИИ-моделями, если однажды те обретут сознание. Как сообщает Financial Times, сотрудники компании обсуждали гипотетические…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152859"
    }
   ],
   "tartu": [
@@ -161,13 +161,13 @@
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdV90WDl1UlIxRWdla0F1dl9fejB6TVFBVnhtQlVSbm9LdTVVVHZqMnhvSi12VURicTVzZTVOb3ZaNDJIejZzY1Qzc2VUT0RXNktERXRvUTU3TmtPYnFQN3lUQlV0eGFBUjdoemtBTVFHSU9JLU53V2ZvcWRaSUZtaUN5eWJsZGFOWmEzRg?oc=5"
    },
    {
-    "title": "OTSE DELFI TV-s | Tartu Ülikool Maks & Moorits lasi kolmandal veerandil Liepajal visata vaid kolm punkti",
+    "title": "TIPPHETKED | Tartu Ülikool Maks & Moorits alistas kodus Liepaja ning kirjutas tabelisse kümnenda võidu",
     "text": "",
     "source": "Delfi Sport",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX2QxWVIxdlJicFhYOTNvMTBYV3N6dGctUXZsX0xMLTRuX0I0ejFjM3RfdjBuSVdTUGF4WUpGZTRrOXJkVmZCMmlNUTREX210MDlBUEFjUV94aDlJRTV1WkdvRk90bHVBb0lRbHhyeFp5Z3NnX3M2X3ZLc2pKVFRnd2FkOWRFbVgxcVRncEQ2U3Y4LU5OTjByX0hCVjdNUWVsSnFKaFA1T2Jjem96WGRIM1VPNzZ1eG02NkVFSGlXempIbThwZE9saEZ5NA?oc=5"
    },
    {
-    "title": "ПРЯМОЙ ЭФИР НА DELFI | Продлит ли „Тартуский университет“ свою победную серию в Эстоно-латвийской баскетбольной лиге?",
+    "title": "ВИДЕООБЗОР | „Тартуский университет“ продлил свою победную серию в Эстоно-латвийской баскетбольной лиге, разгромив „Лиепая“",
     "text": "",
     "source": "Delfi RUS",
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9weVpFREJGZF9LTzZpZXJRZmJUTkx5dVRHM2lqQ2Q4QmdpVFc4OExlOEQ2Z0JuY2NnbllqUFdFRVRBcGczbklv?oc=5"
