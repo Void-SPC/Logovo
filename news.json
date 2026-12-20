@@ -1,40 +1,110 @@
 {
-  "updatedAt": "2026-12-20T19:58:00+02:00",
-  "edition": "Вечерняя сводка",
-  "urgent": null,
-  "sections": {
-    "estonia": [
-      {"title": "Херем: Россия агрессивнее, но прямой военной угрозы нет", "text": "Министр обороны считает, что в долгосрочной перспективе угрозы для НАТО растут. При этом обстановка у границ Эстонии за полгода не изменилась.", "source": "ERR", "url": "https://rus.err.ee/1610230189/herem-o-bolee-shirokoj-ocenke-ugroz-v-dolgosrochnoj-perspektive-nichego-ne-uluchshitsja", "hot": true},
-      {"title": "Таллинн с 1 января меняет правила парковок у жилых домов", "text": "Квартирные товарищества, чьи парковки стоят на городской земле, смогут обустраивать их за свой счёт. Для части жителей парковка станет платной.", "source": "ERR", "url": "https://rus.err.ee/1610230009/parkovka-u-zhilyh-domov-dlja-kogo-stanet-platnoj-i-chto-izmenitsja", "hot": true},
-      {"title": "Минимальная зарплата в 2027 году составит 997 евро", "text": "Правительство утвердило повышение с 1 января: почасовая ставка вырастет до 5,93 евро.", "source": "ERR News", "url": "https://news.err.ee/1610228728/government-approves-raising-minimum-wage-to-997-in-2027"},
-      {"title": "Свиноводы на грани закрытия, свинина может подорожать", "text": "Закупочные цены упали ниже себестоимости, а корма дорожают. В следующем году это может отразиться на ценах в магазинах.", "source": "ERR", "url": "https://rus.err.ee/1610230135/jestonskie-svinovody-rassmatrivajut-vozmozhnost-prekrawenija-dejatelnosti"},
-      {"title": "Таможня перехватила почти 1500 запрещённых петард", "text": "Перед Новым годом выросло число курьерских посылок с нелегальной пиротехникой, в основном из Латвии.", "source": "ERR News", "url": "https://news.err.ee/1610229995/shipments-of-illegal-pyrotechnics-to-estonia-increase-ahead-of-new-year-s-eve"},
-      {"title": "В понедельник дожди и усиление ветра на побережье", "text": "Циклон с запада принесёт пасмурную погоду и дождь во многих районах. На островах и побережье ветер усилится.", "source": "Postimees", "url": "https://rus.postimees.ee/8604907/ponedelnik-budet-dozhdlivym-i-vetrenym"}
-    ],
-    "world": [
-      {"title": "Новые удары по Крымскому мосту остановили движение поездов", "text": "Генштаб ВСУ заявляет, что железнодорожная часть моста после ночных атак непригодна для использования. Движение по мосту приостанавливали.", "source": "BBC", "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo", "hot": true},
-      {"title": "Сенат США провалил оборонный бюджет на 1,15 трлн долларов", "text": "Закон не набрал нужных 60 голосов. Его принимали ежегодно с 1961 года.", "source": "ERR", "url": "https://rus.err.ee/1610230168/v-ssha-provalilsja-zakon-o-krupnejshem-v-istorii-oboronnom-bjudzhete"},
-      {"title": "Румыния обвинила Россию в атаках на три судна в своих водах", "text": "Инцидент в водах страны НАТО усилил тревогу в Европе из-за действий России против сторонников Украины.", "source": "BBC", "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"},
-      {"title": "Латвия намерена отказаться от завода Rheinmetall", "text": "Стороны не договорились об инвестициях, объёмах выпуска снарядов и обязательных госзакупках.", "source": "Postimees", "url": "https://rus.postimees.ee/8604887/latviya-namerena-otkazatsya-ot-stroitelstva-zavoda-rheinmetall"},
-      {"title": "В Израиле протесты сторонников Нетаньяху переросли в беспорядки", "text": "Тысячи людей вышли на улицы Тель-Авива и Иерусалима. Премьер Айзенкот заявил, что правительство не уступит.", "source": "BBC", "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"},
-      {"title": "Десятки тысяч сторонников «Хезболлы» вышли на протест в Бейруте", "text": "Это самое серьёзное противостояние группировки с ливанскими властями почти за 20 лет.", "source": "BBC", "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"}
-    ],
-    "tech": [
-      {"title": "OpenAI заявила о решении ещё одной задачи тысячелетия", "text": "Компания утверждает, что её ИИ справился с одной из самых известных открытых проблем математики. Результат ещё предстоит проверить.", "source": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem", "hot": true},
-      {"title": "Сенат США одобрил пакет законов об экспорте ИИ-чипов", "text": "Меры по контролю за экспортом чипов, застрявшие в оборонном законе, приняли отдельно. Палата представителей проголосует в понедельник.", "source": "Yahoo Finance", "url": "https://www.techmeme.com/261220/p14"},
-      {"title": "Учителя в Эстонии могут готовить уроки по госпрограмме в ChatGPT", "text": "Национальная учебная программа встроена в ChatGPT для создания уроков и тестов. Критики опасаются за самостоятельность учителей.", "source": "ERR News", "url": "https://news.err.ee/1610229625/estonia-s-national-school-curriculum-now-integrated-into-chatgpt"},
-      {"title": "Иран запретил продажу GTA 6", "text": "Игровой регулятор страны сослался на насилие, обнажёнку и сцены, неподходящие для детей.", "source": "BBC", "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o"},
-      {"title": "Утечка в Quest Diagnostics затронула 2,45 млн человек", "text": "Взлом обнаружили в октябре: могли утечь номера соцстрахования, результаты анализов и данные страховок.", "source": "BleepingComputer", "url": "https://www.techmeme.com/261220/p12"},
-      {"title": "Волна кибератак в Австралии задела МВД страны", "text": "За последние недели от серии атак пострадали несколько организаций, теперь и Департамент внутренних дел.", "source": "BBC", "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o"}
-    ],
-    "tartu": [
-      {"title": "Медь бьёт по бактериям сразу с нескольких сторон", "text": "Учёные Тартуского университета выяснили, что медь нарушает сразу несколько жизненно важных процессов бактерий, а не действует одним способом.", "source": "Novaator", "url": "https://novaator.err.ee/1610228836/vask-lulitab-bakterites-toole-mitmekihilise-hadakaitse"},
-      {"title": "Грант ERC: в Тарту создадут мировую базу приграничных регионов", "text": "Олле Ярв получил престижный грант ERC и построит в Тартуском университете первую глобальную базу данных трансграничных зон.", "source": "Тартуский университет", "url": "https://ut.ee/en/news/olle-jarv-received-prestigious-erc-grant-global-research-cross-border-regions"},
-      {"title": "Импорт экотехнологий повышает производительность фирм на 17%", "text": "Магистерская работа в Тартуском университете показала эффект за пять лет после первой закупки таких технологий эстонскими компаниями.", "source": "Novaator", "url": "https://novaator.err.ee/1610228566/keskkonnatehnoloogiate-import-suurendab-ettevotete-tootlikkust"}
-    ],
-    "brawl": [
-      {"title": "Адвент-календарь Brawlidays: финал 24 декабря", "text": "С 17 по 23 декабря в каждой ячейке гарантированный приз плюс случайный. Последняя награда 24 декабря: скин Пэм Brawlidays.", "source": "TheClick.gg", "url": "https://www.theclick.gg/brawl-stars-brawlidays-advent-calendar-2026/"},
-      {"title": "Киберсезон 2027 стартует 16–17 января", "text": "Региональные квалификации пройдут в Токио, Франкфурте, Сан-Паулу и Далласе. Brawl Cup примет Южная Корея, а финал чемпионата мира пройдёт в Париже.", "source": "Esports.gg", "url": "https://esports.gg/guides/mobile/brawl-stars-season-2027-format-locations/"}
-    ]
-  }
+ "updatedAt": "2026-12-20T22:01:04+02:00",
+ "edition": "Лента обновлена",
+ "urgent": null,
+ "sections": {
+  "estonia": [],
+  "world": [
+   {
+    "title": "Война в Украине: Генштаб ВСУ заявляет, что новые удары по Крымскому мосту сделали его полностью нефункциональным",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Принц Уильям и принцесса Уэльская Кэтрин опубликовали серию семейных фотографий к Рождеству",
+    "text": "На снимках члены королевской семьи вместе несут елку домой.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/crx22n68d4e6o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Десятки тысяч сторонников «Хезболлы» вышли на акцию протеста в центре Бейрута",
+    "text": "«Хезболла» добивается отмены направленных против нее решений правительства. Власти, в свою очередь, намерены разоружить группировку.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/ck98854p46l1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Правые демонстрации в Тель-Авиве, поддержанные Нетаньяху, обернулись насилием",
+    "text": "Израильская полиция в воскресенье утром объявила, что в Тель-Авиве в столкновениях с демонстрантами получили травмы 43 ее сотрудника, 13 из них были госпитализированы.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cq2d9dkxz13yo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Рождественское обращение короля Карла III впервые прозвучит из его поместья Хайгроув",
+    "text": "Поместье стало для короля местом, где он может укрыться от тягот общественной жизни, и он часто проводит там время в преддверии Рождества.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c6x22xdppqx9o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Выступление Вэнса на консервативной конференции встретили недовольными выкриками",
+    "text": "Вэнс считается одним из главных претендентов на выдвижение от Республиканской партии на президентских выборах 2028 года. Однако во время выступления на конференции консерваторов в Аризоне в субботу его Вэнса неоднократно…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cmewwl1j85xvo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Я попыталась снизить биологический возраст на 10 лет за 10 недель. Вот что у меня получилось",
+    "text": "Можно ли обмануть старение? Попыталась выяснить корреспондентка BBC.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c65y1143vvxzo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "«Мы думали, что она умирает»: как крошечные донорские легкие спасли жизнь младенцу",
+    "text": "В Испании жизнь маленькой девочки спасла пересадка обоих легких, донором которых стал трехдневный младенец — предположительно, один из самых юных доноров легких в мире.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cre3ddjnkvzxo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "tech": [
+   {
+    "title": "От чипов Nvidia до литографов ASML — скандал с Хуангом заставляет США радикально ужесточить экспортный контроль",
+    "text": "Американские законодатели неожиданно приблизились к принятию самого масштабного за последние годы пакета ограничений на экспорт передовых полупроводниковых технологий. Ранним утром в воскресенье, 20 декабря, Сенат США единогласно…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152887/ot-chipov-nvidia-do-litografov-asml-skandal-s-huangom-zastavlyaet-ssha-radikalno-ugestochit-eksportniy-kontrol"
+   },
+   {
+    "title": "Sony поторопилась с отказом от дисков для PlayStation — спрос на физические носители в США пошёл вверх",
+    "text": "Sony намерена с января 2028 года свернуть выпуск новых игр для PlayStation 5 на дисках, но расставаться с физическими носителями готовы далеко не все геймеры. Петиция с призывом к японской компании пересмотреть своё решение…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152886/sony-potoropilas-s-otkazom-ot-diskov-dlya-playstation-spros-na-fizicheskie-nositeli-v-ssha-poshyol-vverh"
+   },
+   {
+    "title": "Видео станет на 30 % компактнее — вышла первая версия открытого кодировщика SVT-AV2",
+    "text": "Alliance for Open Media (AOMedia) опубликовал первую общедоступную предварительную версию программного кодировщика видео SVT-AV2. Это важный шаг на пути к массовому внедрению формата AV2, который обещает примерно на 30 % более…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152885/video-stanet-na-30-kompaktnee-vishla-pervaya-versiya-otkritogo-kodirovshchika-svtav2"
+   },
+   {
+    "title": "ИИ, похоже, решил третью задачу тысячелетия за три месяца — за предыдущие 25 лет люди осилили лишь одну",
+    "text": "За четверть века существования премии за решение семи математических задач тысячелетия официального признания удостоилось лишь одно решение — доказательство гипотезы Пуанкаре российским математиком Григорием Перельманом. Теперь…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152883/ii-pohoge-reshil-tretyu-zadachu-tisyacheletiya-za-tri-mesyatsa-za-predidushchie-25-let-lyudi-osilili-lish-odnu"
+   },
+   {
+    "title": "Сила есть, ума не надо? Американский ИИ способен лишить Китай лидерства в робототехнике",
+    "text": "Китай доминирует на мировом рынке человекоподобных роботов, а США лидируют в разработке передовых моделей искусственного интеллекта. До недавнего времени это были две относительно независимые технологические гонки, но теперь…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152882/sila-est-uma-ne-nado-amerikanskiy-ii-sposoben-lishit-kitay-liderstva-v-robototehnike"
+   },
+   {
+    "title": "Маск ставит выпуск Grok на конвейер — на подходе три нейросети с 1,7, 1,8 и 3,6 трлн параметров",
+    "text": "Илон Маск (Elon Musk) раскрыл планы по выпуску сразу трёх новых моделей искусственного интеллекта семейства Grok. Ближайшая из них, Grok 4.8 с 1,7 трлн параметров, выйдет уже на следующей неделе, с 21 по 27 декабря. По словам…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152881/mask-stavit-vipusk-grok-na-konveyer-na-podhode-tri-neyroseti-s-17-18-i-36-trln-parametrov"
+   },
+   {
+    "title": "Kioxia выкупит у Toshiba завод по сборке SSD, а та удвоит производство жёстких дисков — всё ради ИИ",
+    "text": "Японская Kioxia договорилась о покупке у своей бывшей материнской компании Toshiba филиппинского производства твердотельных накопителей. Сейчас на этом предприятии по заказу Kioxia собирают SSD корпоративного класса и накопители…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152880/kioxia-vikupit-u-toshiba-zavod-po-sborke-ssd-a-ta-udvoit-proizvodstvo-gyostkih-diskov-vsyo-radi-ii"
+   },
+   {
+    "title": "Они что-то знают — специалисты по безопасности ИИ эвакуируются из Google, OpenAI и Anthropic",
+    "text": "С июня компании OpenAI, Anthropic и Google потеряли как минимум 24 специалиста, занимавшихся вопросами безопасности и этики искусственного интеллекта, подсчитало издание Axios. Многие из них опасаются, что возможности нейросетей…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152876/oni-chtoto-znayut-spetsialisti-po-bezopasnosti-ii-evakuiruyutsya-iz-google-openai-i-anthropic"
+   }
+  ],
+  "tartu": [],
+  "brawl": []
+ }
 }
