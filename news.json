@@ -1,221 +1,34 @@
 {
- "updatedAt": "2026-12-20T06:50:33+02:00",
- "edition": "Лента обновлена",
- "urgent": null,
- "sections": {
-  "estonia": [
-   {
-    "title": "В воскресенье в Эстонии ожидаются дожди, на востоке возможен мокрый снег",
-    "text": "В ночь на воскресенье в Эстонии сохранится облачная погода. В начале ночи во многих районах пройдут дожди, а на востоке страны возможен мокрый снег. Наиболее интенсивные осадки ожидаются в Северной Эстонии и на островах.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229787/v-voskresene-v-jestonii-ozhidajutsja-dozhdi-na-vostoke-vozmozhen-mokryj-sneg"
-   },
-   {
-    "title": "В торговых центрах Нарвы открылись рождественские ярмарки местных мастеров",
-    "text": "В декабре в торговых центрах Astri и Fama традиционно работают рождественские ярмарки, где нарвские мастера представляют изделия ручной работы. Для одних это возможность заработать на своем творчестве, для других - показать его…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229802/v-torgovyh-centrah-narvy-otkrylis-rozhdestvenskie-jarmarki-mestnyh-masterov"
-   },
-   {
-    "title": "В Нарве за 16 лет выросло число предприятий на тысячу жителей",
-    "text": "В Нарве представили новый статистический сборник \"Нарва в цифрах\". Он позволяет проследить изменения в городе в разных сферах - от демографии и рынка труда до предпринимательства, недвижимости и туризма. Среди положительных…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229763/v-narve-za-16-let-vyroslo-chislo-predprijatij-na-tysjachu-zhitelej"
-   },
-   {
-    "title": "Партии предлагают изменить систему взыскания алиментов и увеличить пособие родителям",
-    "text": "Заявление министра финансов Юргена Лиги (Партия реформ) о том, что государство не должно компенсировать родителям невыплаченные алименты, вызвало дискуссию о необходимости реформировать систему их взыскания. Представители…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229766/partii-predlagajut-izmenit-sistemu-vzyskanija-alimentov-i-uvelichit-posobie-roditeljam"
-   },
-   {
-    "title": "15-летняя Эмили-Пярли Яаратс обошла Энели Ефимову и установила юниорский рекорд Эстонии",
-    "text": "В Кохтла-Ярве продолжается чемпионат Эстонии по плаванию на короткой воде. Главной неожиданностью второго соревновательного дня стала победа 15-летней Эмили-Пярли Яаратс на дистанции 100 метров комплексным плаванием. Она…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229778/15-letnjaja-jemili-pjarli-jaarats-oboshla-jeneli-efimovu-i-ustanovila-juniorskij-rekord-jestonii"
-   },
-   {
-    "title": "\"Актуальная камера\" 19.12.2026 (20:00)",
-    "text": "",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229775/aktualnaja-kamera-19-12-2026-20-00"
-   },
-   {
-    "title": "\"Народу важно\": как живет благотворительность на Северо-Востоке?",
-    "text": "В субботу, 19 декабря, в эфир ETV+ вышел очередной выпуск передачи \"Нарвская студия. Народу важно\".",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610228551/narodu-vazhno-kak-zhivet-blagotvoritelnost-na-severo-vostoke"
-   },
-   {
-    "title": "Пауль Пуустусмаа: ERK рассчитывает преодолеть пятипроцентный барьер на выборах в Рийгикогу",
-    "text": "Партия \"Эстонские националисты и консерваторы\" (ERK) рассчитывает принять участие в парламентских выборах во всех 12 избирательных округах, однако пока не определилась с численностью списков. Главной целью партия считает…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229700/paul-puustusmaa-erk-rasschityvaet-preodolet-pjatiprocentnyj-barer-na-vyborah-v-rijgikogu"
-   }
-  ],
-  "world": [
-   {
-    "title": "Война в Украине: Россия вновь атаковала Запорожье, Румыния сбила дрон над Черным морем",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Сербия проведет международное расследование взрывов на заводе в Бариче; NYT сообщила о «российском следе». Что известно",
-    "text": "Власти Сербии объявили, что проведут международное расследование взрывов на крупном заводе по производству взрывчатых веществ недалеко от Белграда. В субботу американская газета New York Times сообщила со ссылкой на анонимные…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cq8j4jz14v0xo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "В Израиле сторонники Нетаньяху и националистов вышли протестовать против правительства Айзенкота, ранены 29 полицейских",
-    "text": "Тысячи сторонников бывшего премьер-министра Израиля Биньямина Нетаньяху и партий, входивших в его коалицию, вышли в субботу в Тель-Авиве и Иерусалиме на крупнейшие акции протеста против нового правительства во главе с Гади…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cq2d9dkxz13yo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Первая леди Мелания Трамп назвала ложью утверждения конгрессмена-республиканца по делу Эпштейна",
-    "text": "Томас Масси обвинил Дональда Трампа в том, что тот препятствует обнародованию документов, касающихся осужденного за сексуальное насилие покойного Джеффри Эпштейна, поскольку в них содержится компрометирующая информация о первой…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/ck7v2vgzz7qmo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "\"Орбита\": обзор событий на украинском фронте",
-    "text": "По докладам из Москвы российские войска уже почти у черты Запорожья, но открытые карты и оценки наблюдателей говорят о другом разрыве - в десятки километров. Пока Кремль пытается убедить в неизбежности своей победы прежде всего…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610228953/orbita-obzor-sobytij-na-ukrainskom-fronte"
-   },
-   {
-    "title": "\"Орбита\": об итогах саммита G20 в Майами",
-    "text": "На саммите G20 в Майами крупнейшие экономики фактически договорились о новом приоритете - развитии ИИ и увеличении объемов производства энергии, но разошлись в цене вопроса. Вашингтон делает ставку на ископаемое топливо и…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610228971/orbita-ob-itogah-sammita-g20-v-majami"
-   },
-   {
-    "title": "Трамп пригрозил вывести войска из Южной Кореи и заявил о возможных переменах на Кубе",
-    "text": "Президент США Дональд Трамп допустил вывод американских войск из Южной Кореи, если Сеул не увеличит расходы на их содержание. Об этом он заявил во время встречи с президентом Южной Кореи Ли Чжэ Мёном в своей резиденции Мар-а-Лаго.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229784/tramp-prigrozil-vyvesti-vojska-iz-juzhnoj-korei-i-zajavil-o-vozmozhnyh-peremenah-na-kube"
-   },
-   {
-    "title": "Глава МИД Эстонии осудил атаки РФ на суда в Черном море и поддержал Румынию",
-    "text": "Глава МИД Эстонии Маргус Цахкна резко осудил атаки России на торговые суда в Черном море и заявил о поддержке Румынии как союзника по НАТО.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229721/glava-mid-jestonii-osudil-ataki-rf-na-suda-v-chernom-more-i-podderzhal-rumyniju"
-   }
-  ],
-  "tech": [
-   {
-    "title": "Пятилетняя GeForce RTX 3070 Ti собралась вернуться в Европу — в исполнении Gigabyte",
-    "text": "Вслед за появлением в продаже обновлённой Gainward GeForce RTX 3070 Ti в Китае аналогичная видеокарта обнаружилась в каталогах европейских продавцов. На этот раз речь идёт о Gigabyte GeForce RTX 3070 Ti Gaming OC 8G Rev. 2.0…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152869/pyatiletnyaya-geforce-rtx-3070-ti-sobralas-vernutsya-v-evropu-v-ispolnenii-gigabyte"
-   },
-   {
-    "title": "SpaceX пообещала покрыть все США гигабитным спутниковым интернетом Starlink уже к 2029 году",
-    "text": "SpaceX и её гендиректор Илон Маск (Elon Musk) давно обещают пользователям спутникового интернета Starlink гигабитные скорости подключения. Теперь компания обозначила сроки, в которые рассчитывает сделать такие скорости доступными…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152870/spacex-poobeshchala-pokrit-vse-ssha-gigabitnim-sputnikovim-internetom-starlink-uge-k-2029-godu"
-   },
-   {
-    "title": "Новая статья: Guns of Eschaton — сырой алмаз. Рецензия",
-    "text": "Под конец года вышел любопытный проект — соулслайк с видом от первого лица в антураже вестерна, Guns of Eschaton. А ещё это последняя работа прославленного Виктора Антонова, художественного директора Half-Life 2. Такое точно…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152724/guns-of-eschaton-review"
-   },
-   {
-    "title": "Valve запретила проводить в Steam крупные сторонние фестивали демоверсий вместо отменённого «Играм быть»",
-    "text": "Компания Valve обновила правила организации сторонних мероприятий в Steam, запретив устраивать в магазине общие фестивали демоверсий вместо отменённого «Играм быть» (Steam Next Fest). Получив множество заявок на проведение…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152871/valve-zapretila-provodit-v-steam-krupnie-storonnie-festivali-demoversiy-vmesto-otmenyonnogo-igram-bit"
-   },
-   {
-    "title": "FSP представила компьютерные БП со встроенным LiFePO₄-аккумулятором — ПК проработает без розетки до 25 минут",
-    "text": "Тайваньская компания FSP Group представила серию блоков питания EnerXCube, которые позволяют обойтись без отдельного источника бесперебойного питания (ИБП). В корпусе формата ATX производитель совместил традиционный компьютерный…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152867/fsp-predstavila-kompyuternie-bp-so-vstroennim-lifepoakkumulyatorom-pk-prorabotaet-bez-rozetki-do-25-minut"
-   },
-   {
-    "title": "Paradox Interactive принуждает сотрудников использовать ИИ в разработке, угрожая «последствиями» за отказ",
-    "text": "Издательство игр Paradox Interactive, несмотря на прошлые нейросетевые скандалы, продолжает усердно внедрять искусственный интеллект в процессы разработки игр. На этот раз разработчиков в принудительной мере заставляют…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152865/paradox-interactive-prinugdaet-sotrudnikov-ispolzovat-iivrazrabotke-ugrogaya-posledstviyami-zaotkaz"
-   },
-   {
-    "title": "Криптовалютные кражи превысили $10 млрд за год — почти всю добычу забрали хакеры из КНДР",
-    "text": "В 2026 году было похищено криптовалюты на сумму более $10 млрд, и это более чем вдвое превышает показатель 2025 года, когда злоумышленники похитили её на $4,34 млрд, гласят данные аналитической компании Chainalysis. Источник…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152864/kriptovalyutnie-kragi-previsili-10-mlrd-za-god-pochti-vsyu-dobichu-zabrali-hakeri-iz-kndr"
-   },
-   {
-    "title": "Китайский робот EngineAI T800 впервые в мире сделал тройное сальто с места — и даже не упал",
-    "text": "Китайский разработчик робототехники EngineAI продемонстрировал очередное впечатляющее достижение своего робота T800. По заявлению производителя, он стал первым в мире полноразмерным серийным человекоподобным роботом, которому…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152863/kitayskiy-robot-engineai-t800-vpervie-v-mire-sdelal-troynoe-salto-s-mesta-i-dage-ne-upal"
-   }
-  ],
-  "tartu": [
-   {
-    "title": "Tartu Ülikool ja Bigbank/Kalev võtsid kindlad võidud",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdV90WDl1UlIxRWdla0F1dl9fejB6TVFBVnhtQlVSbm9LdTVVVHZqMnhvSi12VURicTVzZTVOb3ZaNDJIejZzY1Qzc2VUT0RXNktERXRvUTU3TmtPYnFQN3lUQlV0eGFBUjdoemtBTVFHSU9JLU53V2ZvcWRaSUZtaUN5eWJsZGFOWmEzRg?oc=5"
-   },
-   {
-    "title": "TIPPHETKED | Tartu Ülikool Maks & Moorits alistas kodus Liepaja ning kirjutas tabelisse kümnenda võidu",
-    "text": "",
-    "source": "Delfi Sport",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX2QxWVIxdlJicFhYOTNvMTBYV3N6dGctUXZsX0xMLTRuX0I0ejFjM3RfdjBuSVdTUGF4WUpGZTRrOXJkVmZCMmlNUTREX210MDlBUEFjUV94aDlJRTV1WkdvRk90bHVBb0lRbHhyeFp5Z3NnX3M2X3ZLc2pKVFRnd2FkOWRFbVgxcVRncEQ2U3Y4LU5OTjByX0hCVjdNUWVsSnFKaFA1T2Jjem96WGRIM1VPNzZ1eG02NkVFSGlXempIbThwZE9saEZ5NA?oc=5"
-   },
-   {
-    "title": "ВИДЕООБЗОР | „Тартуский университет“ продлил свою победную серию в Эстоно-латвийской баскетбольной лиге, разгромив „Лиепая“",
-    "text": "",
-    "source": "Delfi RUS",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9weVpFREJGZF9LTzZpZXJRZmJUTkx5dVRHM2lqQ2Q4QmdpVFc4OExlOEQ2Z0JuY2NnbllqUFdFRVRBcGczbklv?oc=5"
-   },
-   {
-    "title": "Erik Abner: teadlaste järelkasvu ei taga üksnes doktorantide koolitamine",
-    "text": "Lõppev aasta tõi Eesti teadusmaastikust vastakaid uudiseid. Kuigi doktoriõpe on muutumas populaarsemaks, valmistab ülikoolidele tõsist muret teadlaste ja õppejõudude järelkasv. Tartu Ülikooli molekulaargenoomika kaasprofessor…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610228659/erik-abner-teadlaste-jarelkasvu-ei-taga-uksnes-doktorantide-koolitamine"
-   },
-   {
-    "title": "Uudised - Saku I liiga: Tartu ülikoolide derbi võitis EMÜ, Los Toros üllatas Rae Kossu",
-    "text": "",
-    "source": "Basket.ee",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PSmV0aHkyamFLZDdxc21YNDlZcjdTSTBHNkM4bVFGVXJRQVRiYjRqak9pUlNma3pHZTV3U0FIQ3pTaUUzbEhOUmJuV0xyb3R3TmpJelNJY2ZjZw?oc=5"
-   }
-  ],
-  "brawl": [
-   {
-    "title": "Премьера Brawl Talk состоится в начале января. Как вы уже могли заметить, план обновлений Brawl Stars в этом году заметно... 2026 …",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Hem9rcWREMUZDQjIzeGFENjFWUXdtcnhCR1NqT0JDS1ZIVUR5ZlA5U3JHVHZqOFdLbUd3YlR1U0JGVVZ5ME5UMnVoSQ?oc=5"
-   },
-   {
-    "title": "NAVI попрощались со своим ростером по Brawl Stars",
-    "text": "",
-    "source": "Tribuna.com",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWc3TE14emJhTFZqMzl3S0VXbjJyMENuM1EwMWdNRktfcXFHTWl4RVozVXZBXzRlbjFJRGVINFlKTzVHdVhnMnRSN2lwbTZqb01NVTFZVFU1bDljZVBFT0N0bWc3M1M3RXdUTkgzUDd3TWN0dUY2ck9IMzFXclJGR0dwUnpua3VqZnRLdGdfYk1RUjVrT056SUgwRzc1UWFPVzFCMW9B0gGrAUFVX3lxTFBEb1E2RWZ2Q2ZXV3RNQklvblhwaWNFWVBDTWZidUh5bWtKYng2cGg3UkxVNkxzUjViUkV5YTZ6ZzJGVEdwYnlWQTlQRHd1Z1FDTllrMUItdlotTjZTYXZoMHlrUDQ5SFA0YnJGRk56SE5YRlpYRUN5eHFiVXpIUlotS25mT2U3eGxuWW5pVmJTUFJVY0s2Wk5fNWxqaGhvdWUzUUNSOFVMVGM3OA?oc=5"
-   },
-   {
-    "title": "BrawlStars#Arts@brawlmommy#StarrNova@brawlmommyАвтор: kaloksketch 2026 | я у мамы бравлер | brawl stars",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yUEwyQjBvS3JUaV82alZPQUhJeVhBN1Yxbk50SXlISGxNcUk5ZnZvNW9lc0tFdXRkYVZqdW4td2lTaTRYdDdEZHNzcw?oc=5"
-   },
-   {
-    "title": "Почему Brawl Stars полтора года не пускали в мировой релиз",
-    "text": "",
-    "source": "MySlo",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lzZVJHX1htYVBFSFJ4bXEwdVRoZlY1UUQxQ3lxakpNNGt6TE9ROHpUV1ZjNHYtbUhWVWVHRldyTVNNTXJaUElzX09KS0F0aVRqTXF2RU96ZkQ3QVJhalhkbnVSRnozM1paLXItWkJwTTBxNVNVRWlTdnA0TS05ampRbkI1bV9tcnpiaDJxbTBNSGfSAZgBQVVfeXFMTmZoS2swc185WkdPbGlzUG9LOTg5NTdXNDZ3RXpfbU5COG1fQnBOLW51Z0FpQm5lQ2pXa1BpdkhVLXVpb1BKQVk5aWlsOVFNMXpZUnNkQlg4RVNKa0tIeXRSQWpDVHNBdE9sdmdZRDFSeXhHeE5zR05Cck10VnppOVMzX0pGQXdNZnBtczNQdWpjdWQtSnZUWlM?oc=5"
-   },
-   {
-    "title": "💎 СКОЛЬКО ГЕМОВ СТОИТ ОТКРЫТЬ ВСЕХ БОЙЦОВ В БРАВЛ СТАРС | КЛЕО BRAWL STARS",
-    "text": "",
-    "source": "YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ydi1mSWdNeWQ5ODRJRXprcTRQbjdoUDgyYzhxRGJxdUxkMHBwOTJTeDlBMExpdk5tMEREeC1XTEFkdw?oc=5"
-   }
-  ]
- }
+  "updatedAt": "2026-12-20T08:14:36+02:00",
+  "edition": "Утренняя сводка",
+  "urgent": null,
+  "sections": {
+    "estonia": [
+      {"title": "Россиянам и белорусам запретят покупать недвижимость в Эстонии", "text": "Президент Мадизе подписала закон: с 1 января 2027 года граждане России и Беларуси без долгосрочного ВНЖ или права на постоянное проживание, а также их фирмы не смогут покупать недвижимость. Аренда и лизинг останутся доступны, обратной силы закон не имеет.", "source": "Postimees", "url": "https://rus.postimees.ee/8604752/reshenie-prinyato-estoniya-zapretila-pokupku-nedvizhimosti-grazhdanami-rossii-i-belarusi", "hot": true},
+      {"title": "Заявки на соцуслуги упростят, родительское пособие уточнят", "text": "Мадизе провозгласила ещё ряд законов: оформление услуг специального попечения переведут в регистр STAR, а в законе о семейных пособиях уточнили расчёт родительского возмещения и сроки давности по алиментам.", "source": "Postimees", "url": "https://rus.postimees.ee/8604630/yulle-madize-provozglasila-shest-vazhnyh-zakonov"},
+      {"title": "Никотиновые подушечки предлагают сделать вчетверо слабее", "text": "Палата по снижению вреда от табака и алкоголя хочет снизить предел в поправках к закону о табаке с 16,6 до 4 мг никотина на грамм. В качестве компромисса она готова на 9 мг.", "source": "Postimees", "url": "https://rus.postimees.ee/8604692/v-estonii-predlagayut-ogranichit-krepost-nikotinovyh-podushechek-v-chetyre-raza"},
+      {"title": "Elron снова ищет поезда для Rail Baltic", "text": "Вместе с латвийским Vivi и литовским LTG Link объявлен новый тендер на 20 региональных поездов после провала прежнего в сентябре. Первые предложения ждут до 18 января.", "source": "ERR", "url": "https://rus.err.ee/1610229044/elron-objavil-novyj-tender-na-pokupku-poezdov-dlja-rail-baltic"},
+      {"title": "Рождество будет тёплым и дождливым", "text": "В сочельник и 25 декабря ожидаются дожди и от 0 до +6 градусов. По словам синоптика, настоящая зима вероятнее всего придёт только в феврале.", "source": "Postimees", "url": "https://rus.postimees.ee/8604510/rozhdestvo-bez-snega-sinoptik-rasskazal-kogda-zhdat-nastoyashchih-morozov"}
+    ],
+    "world": [
+      {"title": "Сербия позовёт иностранцев расследовать взрывы в Бариче", "text": "Взрывы на заводе «Прва Искра» 12 декабря унесли 16 жизней. По данным NYT, разведка США подозревает причастность России, Москва это отрицает.", "source": "РБК", "url": "https://www.rbc.ru/politics/19/12/2026/6b26e281c06bb0b1efb07f6a"},
+      {"title": "Украинские дроны атаковали вертолётный завод в Ростове", "text": "На территории «Роствертола» возникли пожары, сообщалось и о пожаре на Ильском НПЗ. Российские удары по Украине за сутки унесли жизни восьми человек.", "source": "ERR", "url": "https://rus.err.ee/1610229646/1760-j-den-vojny-ukraina-atakovala-vertoletnyj-zavod-v-rostove"},
+      {"title": "Атаки на суда у Румынии: ЕС и Эстония осудили Россию", "text": "Дроны поразили три торговых судна у Сулины, капитан одного пропал. Каллас заявила, что Москва не хочет мира, глава МИД Эстонии поддержал Румынию.", "source": "ERR", "url": "https://rus.err.ee/1610229715/kallas-ataki-rf-na-suda-v-chernom-more-dokazyvajut-chto-moskva-ne-hochet-mira"},
+      {"title": "Трамп пригрозил вывести войска из Южной Кореи", "text": "На встрече с президентом Ли Чжэ Мёном он потребовал от Сеула платить больше за содержание войск. Трамп также намекнул на «драматичные перемены» на Кубе в ближайшие два года.", "source": "ERR", "url": "https://rus.err.ee/1610229784/tramp-prigrozil-vyvesti-vojska-iz-juzhnoj-korei-i-zajavil-o-vozmozhnyh-peremenah-na-kube"},
+      {"title": "Число погибших на шахте в Индии достигло 50", "text": "Спасатели нашли под водой ещё восемь тел на угольной шахте возле Асансола. Поиски восьми пропавших продолжаются.", "source": "Reuters / ThePrint", "url": "https://theprint.in/world/india-coal-mine-death-toll-rises-to-50-eight-still-missing/3131389/"}
+    ],
+    "tech": [
+      {"title": "Новый Claude Opus не будет помогать с предобучением LLM", "text": "Anthropic объявила, что следующая модель Opus откажется помогать в исследованиях данных, токенизаторов, архитектур и масштабирования языковых моделей. Решение вызвало споры о закрытости науки.", "source": "Anthropic", "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"},
+      {"title": "Кражи криптовалют за год достигли рекорда в $10 млрд", "text": "По данным Chainalysis, почти $8 млрд украли хакеры, связанные с КНДР. Главный удар пришёлся на взлом Binance на $6,4 млрд в октябре.", "source": "Cointelegraph", "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis"},
+      {"title": "Valve не пустит в Steam замену отменённому Next Fest", "text": "Сторонние фестивали демоверсий в феврале одобрять не будут из-за очереди на проверку билдов. Теперь у таких событий должна быть узкая тема, жанр или аудитория.", "source": "Inven Global", "url": "https://www.invenglobal.com/articles/30233/valve-will-not-approve-third-party-steam-demo-events-to-replace-cancelled-next-fest"}
+    ],
+    "tartu": [
+      {"title": "Медь бьёт по бактериям сразу с нескольких сторон", "text": "Учёные ТУ показали, что медь нарушает сразу несколько жизненно важных процессов у кишечной палочки и включает около 486 генов. Это объясняет, почему она убивает и устойчивые к антибиотикам бактерии.", "source": "Novaator", "url": "https://novaator.err.ee/1610228836/vask-lulitab-bakterites-toole-mitmekihilise-hadakaitse"},
+      {"title": "Тартуский университет получил гранты ERC почти на 5 млн евро", "text": "Гранты достались Кауру Аласоо и Олле Ярву, который создаст в Тарту первую глобальную базу данных приграничных зон.", "source": "Novaator", "url": "https://novaator.err.ee/1610220502/eesti-teadlased-toid-tartu-ulikooli-ligi-viie-miljoni-euro-eest-erc-grante"}
+    ],
+    "brawl": [
+      {"title": "Адвент-календарь Brawlidays идёт до 24 декабря", "text": "Ежедневные задания дают награды, среди них бесплатный выбор нового бойца Рей или Руби, а финальный приз это скин Пэм. Сам сезон Brawlidays продлится до 7 января.", "source": "Esports.gg", "url": "https://esports.gg/guides/mobile/brawl-stars-brawlidays-2026-skins-events/"},
+      {"title": "Киберсезон 2027 стартует 16–17 января", "text": "Региональные квалификации пройдут в Токио, Франкфурте, Сан-Паулу и Далласе. Brawl Cup примет Южная Корея, а финал чемпионата мира пройдёт в Париже.", "source": "Esports.gg", "url": "https://esports.gg/guides/mobile/brawl-stars-season-2027-format-locations/"}
+    ]
+  }
 }
