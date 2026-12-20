@@ -1,15 +1,70 @@
 {
- "updatedAt": "2026-12-20T22:01:04+02:00",
+ "updatedAt": "2026-12-21T01:27:26+02:00",
  "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
-  "estonia": [],
+  "estonia": [
+   {
+    "title": "В понедельник облачная погода, во многих местах пройдут дожди, +3...+7",
+    "text": "",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230234/v-ponedelnik-oblachnaja-pogoda-vo-mnogih-mestah-projdut-dozhdi-3-7"
+   },
+   {
+    "title": "ЧЭ по плаванию: по две золотые медали завоевали Маари Рандвяли и Алекс Ахтиайнен",
+    "text": "В Кохтла-Ярве завершился чемпионат Эстонии по плаванию на короткой воде.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230225/chje-po-plavaniju-po-dve-zolotye-medali-zavoevali-maari-randvjali-i-aleks-ahtiajnen"
+   },
+   {
+    "title": "Департамент статистики: что изменилось к лучшему за последние 10 лет",
+    "text": "В конце уходящего года года принято подводить итоги. Департамент статистики собрал некоторые данные о том, что изменилось к лучшему в жизни Эстонии за последние десять лет.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230150/departament-statistiki-chto-izmenilos-k-luchshemu-za-poslednie-10-let"
+   },
+   {
+    "title": "Таллинн становится все популярнее и у зимних круизных судов",
+    "text": "Круизные суда все чаще заходят в Таллиннский порт не только летом, но и зимой. Для любителей арктических путешествий Таллинн зачастую - лишь остановка на пути на север.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230165/tallinn-stanovitsja-vse-populjarnee-i-u-zimnih-kruiznyh-sudov"
+   },
+   {
+    "title": "\"АК+\": как сегодня составляются прогнозы погоды, насколько точны они в долгосрочной перспективе",
+    "text": "Снежная сказка, наступившая было на этой неделе, оказалась недолгой: на смену морозам вновь пришла оттепель, которая, по прогнозам синоптиков, продержится практически до конца года. Между тем возможности эстонских метеорологов…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230132/ak-kak-segodnja-sostavljajutsja-prognozy-pogody-naskolko-tochny-oni-v-dolgosrochnoj-perspektive"
+   },
+   {
+    "title": "Киберугрозы нового поколения: искусственный интеллект делает атаки в сети все более опасными",
+    "text": "За пять лет число серьёзных киберинцидентов в Эстонии выросло в четыре раза. А искусственный интеллект помогает злоумышленникам проводить атаки быстрее и эффективнее. Насколько мы готовы к новым цифровым угрозам и как защитить не…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230117/kiberugrozy-novogo-pokolenija-iskusstvennyj-intellekt-delaet-ataki-v-seti-vse-bolee-opasnymi"
+   },
+   {
+    "title": "\"Актуальная камера +\" 20.12.2026 (20:00)",
+    "text": "",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230237/aktualnaja-kamera-20-12-2026-20-00"
+   },
+   {
+    "title": "Эрик Гамзеев: Ида-Вирумаа десятилетиями слышит одни и те же обещания",
+    "text": "Главный редактор газеты \"Северное побережье\" Эрик Гамзеев считает, что за последние годы Ида-Вирумаа изменился, однако многие ключевые проблемы региона остаются нерешенными. Среди повторяющихся предвыборных обещаний - возвращение…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610229532/jerik-gamzeev-ida-virumaa-desjatiletijami-slyshit-odni-i-te-zhe-obewanija"
+   }
+  ],
   "world": [
    {
-    "title": "Война в Украине: Генштаб ВСУ заявляет, что новые удары по Крымскому мосту сделали его полностью нефункциональным",
+    "title": "Война в Украине: Россия продолжает удары по Запорожью — за сутки пятеро погибших; движение поездов по Крымскому мосту закрыто после атак ВСУ",
     "text": "Последние новости, комментарии и видео о войне России против Украины.",
     "source": "BBC",
     "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "«Непригоден для перевозок». Что известно о последних атаках на Крымский мост?",
+    "text": "Силы обороны Украины в ночь на воскресенье вновь атаковали Крымский мост, соединяющий аннексированный Россией полуостров с Краснодарским краем. По утверждению Генштаба ВСУ, железнодорожная часть моста теперь «непригодна для…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cm3rrd9d3n8qo?at_medium=RSS&at_campaign=rss"
    },
    {
     "title": "Принц Уильям и принцесса Уэльская Кэтрин опубликовали серию семейных фотографий к Рождеству",
@@ -18,43 +73,55 @@
     "url": "https://www.bbc.com/russian/articles/crx22n68d4e6o?at_medium=RSS&at_campaign=rss"
    },
    {
+    "title": "В Иране запретили компьютерную игру GTA VI",
+    "text": "Власти Ирана запретили продажу и распространение в стране игры GTA VI, сообщает \"Медуза\" со ссылкой на AFP.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230231/v-irane-zapretili-kompjuternuju-igru-gta-vi"
+   },
+   {
     "title": "Десятки тысяч сторонников «Хезболлы» вышли на акцию протеста в центре Бейрута",
     "text": "«Хезболла» добивается отмены направленных против нее решений правительства. Власти, в свою очередь, намерены разоружить группировку.",
     "source": "BBC",
     "url": "https://www.bbc.com/russian/articles/ck98854p46l1o?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "Правые демонстрации в Тель-Авиве, поддержанные Нетаньяху, обернулись насилием",
-    "text": "Израильская полиция в воскресенье утром объявила, что в Тель-Авиве в столкновениях с демонстрантами получили травмы 43 ее сотрудника, 13 из них были госпитализированы.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cq2d9dkxz13yo?at_medium=RSS&at_campaign=rss"
+    "title": "В США провалился закон о крупнейшем в истории оборонном бюджете",
+    "text": "Закон о национальной обороне, предполагавший выделение на нее 1,15 трлн долларов, не получил необходимое большинство в 60 голосов в Сенате Конгресса США. Законопроект продлевался ежегодно с 1961 года.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230168/v-ssha-provalilsja-zakon-o-krupnejshem-v-istorii-oboronnom-bjudzhete"
    },
    {
-    "title": "Рождественское обращение короля Карла III впервые прозвучит из его поместья Хайгроув",
-    "text": "Поместье стало для короля местом, где он может укрыться от тягот общественной жизни, и он часто проводит там время в преддверии Рождества.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c6x22xdppqx9o?at_medium=RSS&at_campaign=rss"
+    "title": "Перемирие в Рождество: папа Лев XIV призвал к прочному миру в Украине",
+    "text": "В своем обращении папа римский Лев XIV выразил надежду на прочный мир между Россией и Украиной, путь к которому проложит краткосрочное перемирие на Рождество и Новый год. В Ватикан неожиданно прибыл посланник Путина.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230156/peremirie-v-rozhdestvo-papa-lev-xiv-prizval-k-prochnomu-miru-v-ukraine"
    },
    {
-    "title": "Выступление Вэнса на консервативной конференции встретили недовольными выкриками",
-    "text": "Вэнс считается одним из главных претендентов на выдвижение от Республиканской партии на президентских выборах 2028 года. Однако во время выступления на конференции консерваторов в Аризоне в субботу его Вэнса неоднократно…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cmewwl1j85xvo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Я попыталась снизить биологический возраст на 10 лет за 10 недель. Вот что у меня получилось",
-    "text": "Можно ли обмануть старение? Попыталась выяснить корреспондентка BBC.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c65y1143vvxzo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "«Мы думали, что она умирает»: как крошечные донорские легкие спасли жизнь младенцу",
-    "text": "В Испании жизнь маленькой девочки спасла пересадка обоих легких, донором которых стал трехдневный младенец — предположительно, один из самых юных доноров легких в мире.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cre3ddjnkvzxo?at_medium=RSS&at_campaign=rss"
+    "title": "СМИ: европейцы не делятся с США планами Украины по нанесению ударов по РФ, опасаясь утечек",
+    "text": "Некоторые европейские разведывательные службы начали скрывать разведывательные данные о планах ударов Украины по территории России от американских коллег, опасаясь, что те попытаются их сорвать или передать Москве, пишет…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230147/smi-evropejcy-ne-deljatsja-s-ssha-planami-ukrainy-po-naneseniju-udarov-po-rf-opasajas-utechek"
    }
   ],
   "tech": [
+   {
+    "title": "Что-то пошло не так — 16-й полёт Starship сорвался из-за утечки топлива",
+    "text": "Компания SpaceX отменила 16-й испытательный полёт сверхтяжёлой ракеты Starship из-за утечки в наземной системе заправки. В ходе этой миссии компания Илона Маска (Elon Musk) рассчитывает впервые в истории космонавтики вернуть на…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152892/utechka-topliva-sorvala-16y-zapusk-starship-za-schitanie-minuti-do-starta"
+   },
+   {
+    "title": "Новая статья: ИИ без бюджета: подборка бесплатных онлайн-курсов по нейросетям",
+    "text": "Искусственный интеллект перестал быть экзотикой: он помогает творить, исследовать, получать новые знания и решать повседневные задачи. Научиться пользоваться им может любой без финансовых трат, главное — выбрать подходящую…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152265/free-online-ai-courses"
+   },
+   {
+    "title": "Память дорожает — Windows 11 худеет: Microsoft обещает новую волну оптимизаций ОС уже в январе",
+    "text": "Microsoft подтвердила, что работа по снижению потребления оперативной памяти в Windows 11 продолжится и в 2027 году. В планах у компании — целая серия соответствующих обновлений, первое из которых станет доступно участникам…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152891/pamyat-dorogaet-windows-11-hudeet-microsoft-obeshchaet-novuyu-volnu-optimizatsiy-os-uge-v-yanvare"
+   },
    {
     "title": "От чипов Nvidia до литографов ASML — скандал с Хуангом заставляет США радикально ужесточить экспортный контроль",
     "text": "Американские законодатели неожиданно приблизились к принятию самого масштабного за последние годы пакета ограничений на экспорт передовых полупроводниковых технологий. Ранним утром в воскресенье, 20 декабря, Сенат США единогласно…",
@@ -84,27 +151,71 @@
     "text": "Китай доминирует на мировом рынке человекоподобных роботов, а США лидируют в разработке передовых моделей искусственного интеллекта. До недавнего времени это были две относительно независимые технологические гонки, но теперь…",
     "source": "3DNews",
     "url": "https://3dnews.ru/1152882/sila-est-uma-ne-nado-amerikanskiy-ii-sposoben-lishit-kitay-liderstva-v-robototehnike"
-   },
-   {
-    "title": "Маск ставит выпуск Grok на конвейер — на подходе три нейросети с 1,7, 1,8 и 3,6 трлн параметров",
-    "text": "Илон Маск (Elon Musk) раскрыл планы по выпуску сразу трёх новых моделей искусственного интеллекта семейства Grok. Ближайшая из них, Grok 4.8 с 1,7 трлн параметров, выйдет уже на следующей неделе, с 21 по 27 декабря. По словам…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152881/mask-stavit-vipusk-grok-na-konveyer-na-podhode-tri-neyroseti-s-17-18-i-36-trln-parametrov"
-   },
-   {
-    "title": "Kioxia выкупит у Toshiba завод по сборке SSD, а та удвоит производство жёстких дисков — всё ради ИИ",
-    "text": "Японская Kioxia договорилась о покупке у своей бывшей материнской компании Toshiba филиппинского производства твердотельных накопителей. Сейчас на этом предприятии по заказу Kioxia собирают SSD корпоративного класса и накопители…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152880/kioxia-vikupit-u-toshiba-zavod-po-sborke-ssd-a-ta-udvoit-proizvodstvo-gyostkih-diskov-vsyo-radi-ii"
-   },
-   {
-    "title": "Они что-то знают — специалисты по безопасности ИИ эвакуируются из Google, OpenAI и Anthropic",
-    "text": "С июня компании OpenAI, Anthropic и Google потеряли как минимум 24 специалиста, занимавшихся вопросами безопасности и этики искусственного интеллекта, подсчитало издание Axios. Многие из них опасаются, что возможности нейросетей…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152876/oni-chtoto-znayut-spetsialisti-po-bezopasnosti-ii-evakuiruyutsya-iz-google-openai-i-anthropic"
    }
   ],
-  "tartu": [],
-  "brawl": []
+  "tartu": [
+   {
+    "title": "TÄISPIKKUSES | Vaata uuesti Tartu Ülikool Maks & Moorits - BK Liepaja kohtumist!",
+    "text": "",
+    "source": "Delfi Sport",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlV6VEtJLVNBaXNuV19OMkp2WmRrb2ttNjNqQ0hkRWpoNUpFR0hQYVV6dlJQNkxGclg2RUNiampFSTdxUDFkSFVaSWN2SUdsdExDa0gyZVk0VVlONm4wcEJoQTdLVHpyV1lkbXh0c1RDVWZUYmdiczNocEtsdXF1UnBCRHdLWjJLV05TR3BoSzRFc2dENGoxc3ZxOUdGTVJvX1dUOWVHNktUNDZjcjdPQ3hB?oc=5"
+   },
+   {
+    "title": "Tartu Ülikool ja Bigbank/Kalev võtsid kindlad võidud",
+    "text": "",
+    "source": "sport | ERR",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdV90WDl1UlIxRWdla0F1dl9fejB6TVFBVnhtQlVSbm9LdTVVVHZqMnhvSi12VURicTVzZTVOb3ZaNDJIejZzY1Qzc2VUT0RXNktERXRvUTU3TmtPYnFQN3lUQlV0eGFBUjdoemtBTVFHSU9JLU53V2ZvcWRaSUZtaUN5eWJsZGFOWmEzRg?oc=5"
+   },
+   {
+    "title": "ПРЯМОЙ ЭФИР НА DELFI | Продлит ли „Тартуский университет“ свою победную серию в Эстоно-латвийской баскетбольной лиге?",
+    "text": "",
+    "source": "Delfi",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EOE54RGJmZmY1MVRwWUdwN2lkdkZXYTJBUUhIdlUtakZfM1VSaFNITlVVbDRsaUlKbnVJdm0zXzVXMUxMRWhfSmh3UnVmYWRjd1QzN2lpWnNPOWFMMUU3bzQ3YUhEaFZ0QnFrQ0Y3SUtuNHl6Wl9KbzdRbmxhZw?oc=5"
+   },
+   {
+    "title": "OTSE DELFI TV-s | Tartu Ülikool Maks & Moorits lasi kolmandal veerandil Liepajal visata vaid kolm punkti",
+    "text": "",
+    "source": "Delfi Sport",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBydnNTYWJHZms3eDBZRVA4bzh4YV9BZ0NZYTFwQlAzMUxCNVNVZl9QRm1iQXM2N3dHLXFRQldXQS1pS2ZpX0JUR2lB?oc=5"
+   },
+   {
+    "title": "Erik Abner: teadlaste järelkasvu ei taga üksnes doktorantide koolitamine",
+    "text": "Lõppev aasta tõi Eesti teadusmaastikust vastakaid uudiseid. Kuigi doktoriõpe on muutumas populaarsemaks, valmistab ülikoolidele tõsist muret teadlaste ja õppejõudude järelkasv. Tartu Ülikooli molekulaargenoomika kaasprofessor…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610228659/erik-abner-teadlaste-jarelkasvu-ei-taga-uksnes-doktorantide-koolitamine"
+   }
+  ],
+  "brawl": [
+   {
+    "title": "Премьера Brawl Talk состоится в начале января. Как вы уже могли заметить, план обновлений Brawl Stars в этом году заметно... 2026 …",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Hem9rcWREMUZDQjIzeGFENjFWUXdtcnhCR1NqT0JDS1ZIVUR5ZlA5U3JHVHZqOFdLbUd3YlR1U0JGVVZ5ME5UMnVoSQ?oc=5"
+   },
+   {
+    "title": "Почему Brawl Stars полтора года не пускали в мировой релиз",
+    "text": "",
+    "source": "MySlo",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lzZVJHX1htYVBFSFJ4bXEwdVRoZlY1UUQxQ3lxakpNNGt6TE9ROHpUV1ZjNHYtbUhWVWVHRldyTVNNTXJaUElzX09KS0F0aVRqTXF2RU96ZkQ3QVJhalhkbnVSRnozM1paLXItWkJwTTBxNVNVRWlTdnA0TS05ampRbkI1bV9tcnpiaDJxbTBNSGfSAZgBQVVfeXFMTmZoS2swc185WkdPbGlzUG9LOTg5NTdXNDZ3RXpfbU5COG1fQnBOLW51Z0FpQm5lQ2pXa1BpdkhVLXVpb1BKQVk5aWlsOVFNMXpZUnNkQlg4RVNKa0tIeXRSQWpDVHNBdE9sdmdZRDFSeXhHeE5zR05Cck10VnppOVMzX0pGQXdNZnBtczNQdWpjdWQtSnZUWlM?oc=5"
+   },
+   {
+    "title": "NAVI попрощались со своим ростером по Brawl Stars",
+    "text": "",
+    "source": "Tribuna.com",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWc3TE14emJhTFZqMzl3S0VXbjJyMENuM1EwMWdNRktfcXFHTWl4RVozVXZBXzRlbjFJRGVINFlKTzVHdVhnMnRSN2lwbTZqb01NVTFZVFU1bDljZVBFT0N0bWc3M1M3RXdUTkgzUDd3TWN0dUY2ck9IMzFXclJGR0dwUnpua3VqZnRLdGdfYk1RUjVrT056SUgwRzc1UWFPVzFCMW9B0gGrAUFVX3lxTFBEb1E2RWZ2Q2ZXV3RNQklvblhwaWNFWVBDTWZidUh5bWtKYng2cGg3UkxVNkxzUjViUkV5YTZ6ZzJGVEdwYnlWQTlQRHd1Z1FDTllrMUItdlotTjZTYXZoMHlrUDQ5SFA0YnJGRk56SE5YRlpYRUN5eHFiVXpIUlotS25mT2U3eGxuWW5pVmJTUFJVY0s2Wk5fNWxqaGhvdWUzUUNSOFVMVGM3OA?oc=5"
+   },
+   {
+    "title": "BrawlStars#Arts@brawlmommy#StarrNova@brawlmommyАвтор: kaloksketch 2026 | я у мамы бравлер | brawl stars",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yUEwyQjBvS3JUaV82alZPQUhJeVhBN1Yxbk50SXlISGxNcUk5ZnZvNW9lc0tFdXRkYVZqdW4td2lTaTRYdDdEZHNzcw?oc=5"
+   },
+   {
+    "title": "💎 СКОЛЬКО ГЕМОВ СТОИТ ОТКРЫТЬ ВСЕХ БОЙЦОВ В БРАВЛ СТАРС | КЛЕО BRAWL STARS",
+    "text": "",
+    "source": "YouTube",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ydi1mSWdNeWQ5ODRJRXprcTRQbjdoUDgyYzhxRGJxdUxkMHBwOTJTeDlBMExpdk5tMEREeC1XTEFkdw?oc=5"
+   }
+  ]
  }
 }
