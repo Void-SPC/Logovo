@@ -1,228 +1,40 @@
 {
- "updatedAt": "2026-12-20T18:05:32+02:00",
- "edition": "Лента обновлена",
- "urgent": {
-  "title": "В Турции произошло землетрясение магнитудой 5,7: есть пострадавшие",
-  "text": "Пятеро человек получили травмы в результате землетрясения магнитудой 5,7, произошедшего в ночь на воскресенье в турецкой провинции Ван.",
-  "source": "ERR",
-  "url": "https://rus.err.ee/1610230084/v-turcii-proizoshlo-zemletrjasenie-magnitudoj-5-7-est-postradavshie",
-  "hot": true,
-  "at": "2026-12-20T12:08:00+02:00"
- },
- "sections": {
-  "estonia": [
-   {
-    "title": "На ежегодной художественной выставке в Тарту представлены работы разных поколений художников",
-    "text": "В Тартуском доме искусств открылась ежегодная художественная выставка, объединившая работы разных поколений художников. В этом году экспозиция отличается яркими красками и разнообразием тем.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610229124/na-ezhegodnoj-hudozhestvennoj-vystavke-v-tartu-predstavleny-raboty-raznyh-pokolenij-hudozhnikov"
-   },
-   {
-    "title": "\"Горизонт\": устали ли нарвитяне быть в центре внимания иностранных СМИ",
-    "text": "Никогда за свою историю Нарва не становилась объектом внимания такого большого количества мировых СМИ. Поводом для интереса со стороны иностранных журналистов стало закрытие границы с Россией. \"Горизонт\" выяснял, не устали ли…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610224141/gorizont-ustali-li-narvitjane-byt-v-centre-vnimanija-inostrannyh-smi"
-   },
-   {
-    "title": "Видео: Рейго Тамм и Мария Листра выступили на праздничном вечере в честь 100-летия радиовещания",
-    "text": "18 декабря на праздничном вечере в честь 100-летия радиовещания, прошедшем в концертном зале \"Эстония\", вместе со смешанным хором ERR выступили и оперные певцы Рейго Тамм и Мария Листра.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610230144/video-rejgo-tamm-i-marija-listra-vystupili-na-prazdnichnom-vechere-v-chest-100-letija-radiovewanija"
-   },
-   {
-    "title": "Эстонские свиноводы рассматривают возможность прекращения деятельности",
-    "text": "Закупочные цены на свинину упали настолько, что больше не покрывают расходы на ее производство. В следующем году это может привести к росту цен на прилавках магазинов.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610230135/jestonskie-svinovody-rassmatrivajut-vozmozhnost-prekrawenija-dejatelnosti"
-   },
-   {
-    "title": "Лосось без рыбы: эстонские ученые придумали продукт для любителей суши",
-    "text": "Ученые кафедры инженерии биосистем Эстонского университета естественных наук (Maaülikool) разработали концепцию нового продукта ZenShimi – лосося на основе микроводорослей. С этой идеей эстонская команда победила недавно на…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610224891/losos-bez-ryby-jestonskie-uchenye-pridumali-produkt-dlja-ljubitelej-sushi"
-   },
-   {
-    "title": "IIHF отклонила апелляцию РФ по участию в молодежном ЧМ-2027 в Канаде",
-    "text": "Дисциплинарный комитет Международной федерации хоккея (IIHF) отклонил апелляцию Федерации хоккея России (ФХР) на решение о проведении молодежного чемпионата мира 2027 года в Канаде без участия российской сборной. Об этом IIHF…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610230114/iihf-otklonila-apelljaciju-rf-po-uchastiju-v-molodezhnom-chm-2027-v-kanade"
-   },
-   {
-    "title": "В зданиях завода Norma прошли соревнования по ориентированию",
-    "text": "Если обычно соревнования по ориентированию проходят в лесу, то в субботу участники состязались на заводе. По словам опытных любителей этого вида спорта, ориентирование в зданиях требует совершенно иных навыков, чем на природе.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610230102/v-zdanijah-zavoda-norma-proshli-sorevnovanija-po-orientirovaniju"
-   },
-   {
-    "title": "Яак Вило, Меэлис Кулл и Свен Лаур: ты агент или человек?",
-    "text": "\"Ты призрак или человек?\" – спрашивали в фильме \"Последняя реликвия\". Следующий большой вопрос цифрового государства звучит почти так же: ты агент или человек? Яак Вило, Меэлис Кулл и Свен Лаур пишут, что, поскольку у нас уже…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610226196/jaak-vilo-mejelis-kull-i-sven-laur-ty-agent-ili-chelovek"
-   }
-  ],
-  "world": [
-   {
-    "title": "Война в Украине: Генштаб ВСУ заявляет, что новые удары по Крымскому мосту сделали его полностью нефункциональным",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "В США провалился закон о крупнейшем в истории оборонном бюджете",
-    "text": "Закон о национальной обороне, предполагавший выделение на нее 1,15 трлн долларов, не получил необходимое большинство в 60 голосов в Сенате Конгресса США. Законопроект продлевался ежегодно с 1961 года.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610230168/v-ssha-provalilsja-zakon-o-krupnejshem-v-istorii-oboronnom-bjudzhete"
-   },
-   {
-    "title": "Перемирие в Рождество: папа Лев XIV призвал к прочному миру в Украине",
-    "text": "В своем обращении папа римский Лев XIV выразил надежду на прочный мир между Россией и Украиной, путь к которому проложит краткосрочное перемирие на Рождество и Новый год. В Ватикан неожиданно прибыл посланник Путина.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610230156/peremirie-v-rozhdestvo-papa-lev-xiv-prizval-k-prochnomu-miru-v-ukraine"
-   },
-   {
-    "title": "СМИ: европейцы не делятся с США планами Украины по нанесению ударов по РФ, опасаясь утечек",
-    "text": "Некоторые европейские разведывательные службы начали скрывать разведывательные данные о планах ударов Украины по территории России от американских коллег, опасаясь, что те попытаются их сорвать или передать Москве, пишет…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610230147/smi-evropejcy-ne-deljatsja-s-ssha-planami-ukrainy-po-naneseniju-udarov-po-rf-opasajas-utechek"
-   },
-   {
-    "title": "СМИ: Залужный интересовался должностью посла в США, но Зеленский отказал",
-    "text": "Посол Украины в Великобритании Валерий Залужный, об отставке которого стало известно в пятницу, 18 декабря, проявлял интерес к должности посла в США.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610230141/smi-zaluzhnyj-interesovalsja-dolzhnostju-posla-v-ssha-no-zelenskij-otkazal"
-   },
-   {
-    "title": "Правые демонстрации в Тель-Авиве, поддержанные Нетаньяху, обернулись насилием",
-    "text": "Израильская полиция в воскресенье утром объявила, что в Тель-Авиве в столкновениях с демонстрантами получили травмы 43 ее сотрудника, 13 из них были госпитализированы.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cq2d9dkxz13yo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Гутерриш: срок моих полномочий истекает 31 декабря, но у Устава ООН нет срока действия",
-    "text": "Выступая перед журналистами в Нью-Йорке, Антониу Гутерриш, покидающий пост Генерального секретаря ООН после десяти лет службы, назвал минувшие годы \"десятилетием крайностей\". Он предупредил, что в следующем десятилетии события…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610230120/guterrish-srok-moih-polnomochij-istekaet-31-dekabrja-no-u-ustava-oon-net-sroka-dejstvija"
-   },
-   {
-    "title": "Рождественское обращение короля Карла III впервые прозвучит из его поместья Хайгроув",
-    "text": "Поместье стало для короля местом, где он может укрыться от тягот общественной жизни, и он часто проводит там время в преддверии Рождества.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c6x22xdppqx9o?at_medium=RSS&at_campaign=rss"
-   }
-  ],
-  "tech": [
-   {
-    "title": "ИИ, похоже, решил третью задачу тысячелетия за три месяца — за предыдущие 25 лет люди осилили лишь одну",
-    "text": "За четверть века существования премии за решение семи математических задач тысячелетия официального признания удостоилось лишь одно решение — доказательство гипотезы Пуанкаре российским математиком Григорием Перельманом. Теперь…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152883/ii-pohoge-reshil-tretyu-zadachu-tisyacheletiya-za-tri-mesyatsa-za-predidushchie-25-let-lyudi-osilili-lish-odnu"
-   },
-   {
-    "title": "Сила есть, ума не надо? Американский ИИ способен лишить Китай лидерства в робототехнике",
-    "text": "Китай доминирует на мировом рынке человекоподобных роботов, а США лидируют в разработке передовых моделей искусственного интеллекта. До недавнего времени это были две относительно независимые технологические гонки, но теперь…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152882/sila-est-uma-ne-nado-amerikanskiy-ii-sposoben-lishit-kitay-liderstva-v-robototehnike"
-   },
-   {
-    "title": "Маск ставит выпуск Grok на конвейер — на подходе три нейросети с 1,7, 1,8 и 3,6 трлн параметров",
-    "text": "Илон Маск (Elon Musk) раскрыл планы по выпуску сразу трёх новых моделей искусственного интеллекта семейства Grok. Ближайшая из них, Grok 4.8 с 1,7 трлн параметров, выйдет уже на следующей неделе, с 21 по 27 декабря. По словам…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152881/mask-stavit-vipusk-grok-na-konveyer-na-podhode-tri-neyroseti-s-17-18-i-36-trln-parametrov"
-   },
-   {
-    "title": "Kioxia выкупит у Toshiba завод по сборке SSD, а та удвоит производство жёстких дисков — всё ради ИИ",
-    "text": "Японская Kioxia договорилась о покупке у своей бывшей материнской компании Toshiba филиппинского производства твердотельных накопителей. Сейчас на этом предприятии по заказу Kioxia собирают SSD корпоративного класса и накопители…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152880/kioxia-vikupit-u-toshiba-zavod-po-sborke-ssd-a-ta-udvoit-proizvodstvo-gyostkih-diskov-vsyo-radi-ii"
-   },
-   {
-    "title": "Они что-то знают — специалисты по безопасности ИИ эвакуируются из Google, OpenAI и Anthropic",
-    "text": "С июня компании OpenAI, Anthropic и Google потеряли как минимум 24 специалиста, занимавшихся вопросами безопасности и этики искусственного интеллекта, подсчитало издание Axios. Многие из них опасаются, что возможности нейросетей…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152876/oni-chtoto-znayut-spetsialisti-po-bezopasnosti-ii-evakuiruyutsya-iz-google-openai-i-anthropic"
-   },
-   {
-    "title": "Новая статья: Gamesblender № 807: дух RDR 2 в The Witcher 4, превью Atomic Heart: The Cube и релиз Nvidia Reflex 2",
-    "text": "Добро пожаловать в новый выпуск GamesBlender! Четвертый «Ведьмак» собрал более двух миллионов вишлистов, а разработчики рассказали о влиянии Red Dead Redemption 2 на открытый мир игры. Atomic Heart получила сетевое ответвление…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152878/gamesblender-807-duh-rdr-2-v-the-witcher-4-prevyu-atomic-heart-the-cube-i-reliz-nvidia-reflex-2"
-   },
-   {
-    "title": "До Оруэлла недалеко — новые ограничения в Claude возмутили ИИ-индустрию и даже Илона Маска",
-    "text": "Решение Anthropic ограничить возможности Claude по разработке новых ИИ-моделей, сохранив их для собственных исследователей, вызвало волну критики в технологическом сообществе. Компанию обвинили в попытке сосредоточить передовые…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152875/do-oruella-nedaleko-novie-ogranicheniya-v-claude-vozmutili-iiindustriyu-i-dage-ilona-maska"
-   },
-   {
-    "title": "Складной смартфон Motorola Razr Flex 27 засветился на живых фото со всех сторон",
-    "text": "В преддверии официальной презентации складного смартфона Motorola Razr Flex 27, которая состоится 6 января, пользователь китайской соцсети Weibo опубликовал серию живых фотографий устройства. Снимки позволяют подробно рассмотреть…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152873/skladnoy-smartfon-motorola-razr-flex-27-zasvetilsya-na-givih-foto-so-vseh-storon"
-   }
-  ],
-  "tartu": [
-   {
-    "title": "TÄISPIKKUSES | Vaata uuesti Tartu Ülikool Maks & Moorits - BK Liepaja kohtumist!",
-    "text": "",
-    "source": "Delfi Sport",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlV6VEtJLVNBaXNuV19OMkp2WmRrb2ttNjNqQ0hkRWpoNUpFR0hQYVV6dlJQNkxGclg2RUNiampFSTdxUDFkSFVaSWN2SUdsdExDa0gyZVk0VVlONm4wcEJoQTdLVHpyV1lkbXh0c1RDVWZUYmdiczNocEtsdXF1UnBCRHdLWjJLV05TR3BoSzRFc2dENGoxc3ZxOUdGTVJvX1dUOWVHNktUNDZjcjdPQ3hB?oc=5"
-   },
-   {
-    "title": "Tartu Ülikool ja Bigbank/Kalev võtsid kindlad võidud",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdV90WDl1UlIxRWdla0F1dl9fejB6TVFBVnhtQlVSbm9LdTVVVHZqMnhvSi12VURicTVzZTVOb3ZaNDJIejZzY1Qzc2VUT0RXNktERXRvUTU3TmtPYnFQN3lUQlV0eGFBUjdoemtBTVFHSU9JLU53V2ZvcWRaSUZtaUN5eWJsZGFOWmEzRg?oc=5"
-   },
-   {
-    "title": "ПРЯМОЙ ЭФИР НА DELFI | Продлит ли „Тартуский университет“ свою победную серию в Эстоно-латвийской баскетбольной лиге?",
-    "text": "",
-    "source": "Delfi",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EOE54RGJmZmY1MVRwWUdwN2lkdkZXYTJBUUhIdlUtakZfM1VSaFNITlVVbDRsaUlKbnVJdm0zXzVXMUxMRWhfSmh3UnVmYWRjd1QzN2lpWnNPOWFMMUU3bzQ3YUhEaFZ0QnFrQ0Y3SUtuNHl6Wl9KbzdRbmxhZw?oc=5"
-   },
-   {
-    "title": "OTSE DELFI TV-s | Tartu Ülikool Maks & Moorits lasi kolmandal veerandil Liepajal visata vaid kolm punkti",
-    "text": "",
-    "source": "Delfi Sport",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBydnNTYWJHZms3eDBZRVA4bzh4YV9BZ0NZYTFwQlAzMUxCNVNVZl9QRm1iQXM2N3dHLXFRQldXQS1pS2ZpX0JUR2lB?oc=5"
-   },
-   {
-    "title": "Erik Abner: teadlaste järelkasvu ei taga üksnes doktorantide koolitamine",
-    "text": "Lõppev aasta tõi Eesti teadusmaastikust vastakaid uudiseid. Kuigi doktoriõpe on muutumas populaarsemaks, valmistab ülikoolidele tõsist muret teadlaste ja õppejõudude järelkasv. Tartu Ülikooli molekulaargenoomika kaasprofessor…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610228659/erik-abner-teadlaste-jarelkasvu-ei-taga-uksnes-doktorantide-koolitamine"
-   }
-  ],
-  "brawl": [
-   {
-    "title": "Премьера Brawl Talk состоится в начале января. Как вы уже могли заметить, план обновлений Brawl Stars в этом году заметно... 2026 …",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Hem9rcWREMUZDQjIzeGFENjFWUXdtcnhCR1NqT0JDS1ZIVUR5ZlA5U3JHVHZqOFdLbUd3YlR1U0JGVVZ5ME5UMnVoSQ?oc=5"
-   },
-   {
-    "title": "Почему Brawl Stars полтора года не пускали в мировой релиз",
-    "text": "",
-    "source": "MySlo",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lzZVJHX1htYVBFSFJ4bXEwdVRoZlY1UUQxQ3lxakpNNGt6TE9ROHpUV1ZjNHYtbUhWVWVHRldyTVNNTXJaUElzX09KS0F0aVRqTXF2RU96ZkQ3QVJhalhkbnVSRnozM1paLXItWkJwTTBxNVNVRWlTdnA0TS05ampRbkI1bV9tcnpiaDJxbTBNSGfSAZgBQVVfeXFMTmZoS2swc185WkdPbGlzUG9LOTg5NTdXNDZ3RXpfbU5COG1fQnBOLW51Z0FpQm5lQ2pXa1BpdkhVLXVpb1BKQVk5aWlsOVFNMXpZUnNkQlg4RVNKa0tIeXRSQWpDVHNBdE9sdmdZRDFSeXhHeE5zR05Cck10VnppOVMzX0pGQXdNZnBtczNQdWpjdWQtSnZUWlM?oc=5"
-   },
-   {
-    "title": "NAVI попрощались со своим ростером по Brawl Stars",
-    "text": "",
-    "source": "Tribuna.com",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWc3TE14emJhTFZqMzl3S0VXbjJyMENuM1EwMWdNRktfcXFHTWl4RVozVXZBXzRlbjFJRGVINFlKTzVHdVhnMnRSN2lwbTZqb01NVTFZVFU1bDljZVBFT0N0bWc3M1M3RXdUTkgzUDd3TWN0dUY2ck9IMzFXclJGR0dwUnpua3VqZnRLdGdfYk1RUjVrT056SUgwRzc1UWFPVzFCMW9B0gGrAUFVX3lxTFBEb1E2RWZ2Q2ZXV3RNQklvblhwaWNFWVBDTWZidUh5bWtKYng2cGg3UkxVNkxzUjViUkV5YTZ6ZzJGVEdwYnlWQTlQRHd1Z1FDTllrMUItdlotTjZTYXZoMHlrUDQ5SFA0YnJGRk56SE5YRlpYRUN5eHFiVXpIUlotS25mT2U3eGxuWW5pVmJTUFJVY0s2Wk5fNWxqaGhvdWUzUUNSOFVMVGM3OA?oc=5"
-   },
-   {
-    "title": "BrawlStars#Arts@brawlmommy#StarrNova@brawlmommyАвтор: kaloksketch 2026 | я у мамы бравлер | brawl stars",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yUEwyQjBvS3JUaV82alZPQUhJeVhBN1Yxbk50SXlISGxNcUk5ZnZvNW9lc0tFdXRkYVZqdW4td2lTaTRYdDdEZHNzcw?oc=5"
-   },
-   {
-    "title": "💎 СКОЛЬКО ГЕМОВ СТОИТ ОТКРЫТЬ ВСЕХ БОЙЦОВ В БРАВЛ СТАРС | КЛЕО BRAWL STARS",
-    "text": "",
-    "source": "YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ydi1mSWdNeWQ5ODRJRXprcTRQbjdoUDgyYzhxRGJxdUxkMHBwOTJTeDlBMExpdk5tMEREeC1XTEFkdw?oc=5"
-   }
-  ]
- }
+  "updatedAt": "2026-12-20T19:58:00+02:00",
+  "edition": "Вечерняя сводка",
+  "urgent": null,
+  "sections": {
+    "estonia": [
+      {"title": "Херем: Россия агрессивнее, но прямой военной угрозы нет", "text": "Министр обороны считает, что в долгосрочной перспективе угрозы для НАТО растут. При этом обстановка у границ Эстонии за полгода не изменилась.", "source": "ERR", "url": "https://rus.err.ee/1610230189/herem-o-bolee-shirokoj-ocenke-ugroz-v-dolgosrochnoj-perspektive-nichego-ne-uluchshitsja", "hot": true},
+      {"title": "Таллинн с 1 января меняет правила парковок у жилых домов", "text": "Квартирные товарищества, чьи парковки стоят на городской земле, смогут обустраивать их за свой счёт. Для части жителей парковка станет платной.", "source": "ERR", "url": "https://rus.err.ee/1610230009/parkovka-u-zhilyh-domov-dlja-kogo-stanet-platnoj-i-chto-izmenitsja", "hot": true},
+      {"title": "Минимальная зарплата в 2027 году составит 997 евро", "text": "Правительство утвердило повышение с 1 января: почасовая ставка вырастет до 5,93 евро.", "source": "ERR News", "url": "https://news.err.ee/1610228728/government-approves-raising-minimum-wage-to-997-in-2027"},
+      {"title": "Свиноводы на грани закрытия, свинина может подорожать", "text": "Закупочные цены упали ниже себестоимости, а корма дорожают. В следующем году это может отразиться на ценах в магазинах.", "source": "ERR", "url": "https://rus.err.ee/1610230135/jestonskie-svinovody-rassmatrivajut-vozmozhnost-prekrawenija-dejatelnosti"},
+      {"title": "Таможня перехватила почти 1500 запрещённых петард", "text": "Перед Новым годом выросло число курьерских посылок с нелегальной пиротехникой, в основном из Латвии.", "source": "ERR News", "url": "https://news.err.ee/1610229995/shipments-of-illegal-pyrotechnics-to-estonia-increase-ahead-of-new-year-s-eve"},
+      {"title": "В понедельник дожди и усиление ветра на побережье", "text": "Циклон с запада принесёт пасмурную погоду и дождь во многих районах. На островах и побережье ветер усилится.", "source": "Postimees", "url": "https://rus.postimees.ee/8604907/ponedelnik-budet-dozhdlivym-i-vetrenym"}
+    ],
+    "world": [
+      {"title": "Новые удары по Крымскому мосту остановили движение поездов", "text": "Генштаб ВСУ заявляет, что железнодорожная часть моста после ночных атак непригодна для использования. Движение по мосту приостанавливали.", "source": "BBC", "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo", "hot": true},
+      {"title": "Сенат США провалил оборонный бюджет на 1,15 трлн долларов", "text": "Закон не набрал нужных 60 голосов. Его принимали ежегодно с 1961 года.", "source": "ERR", "url": "https://rus.err.ee/1610230168/v-ssha-provalilsja-zakon-o-krupnejshem-v-istorii-oboronnom-bjudzhete"},
+      {"title": "Румыния обвинила Россию в атаках на три судна в своих водах", "text": "Инцидент в водах страны НАТО усилил тревогу в Европе из-за действий России против сторонников Украины.", "source": "BBC", "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"},
+      {"title": "Латвия намерена отказаться от завода Rheinmetall", "text": "Стороны не договорились об инвестициях, объёмах выпуска снарядов и обязательных госзакупках.", "source": "Postimees", "url": "https://rus.postimees.ee/8604887/latviya-namerena-otkazatsya-ot-stroitelstva-zavoda-rheinmetall"},
+      {"title": "В Израиле протесты сторонников Нетаньяху переросли в беспорядки", "text": "Тысячи людей вышли на улицы Тель-Авива и Иерусалима. Премьер Айзенкот заявил, что правительство не уступит.", "source": "BBC", "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"},
+      {"title": "Десятки тысяч сторонников «Хезболлы» вышли на протест в Бейруте", "text": "Это самое серьёзное противостояние группировки с ливанскими властями почти за 20 лет.", "source": "BBC", "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"}
+    ],
+    "tech": [
+      {"title": "OpenAI заявила о решении ещё одной задачи тысячелетия", "text": "Компания утверждает, что её ИИ справился с одной из самых известных открытых проблем математики. Результат ещё предстоит проверить.", "source": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem", "hot": true},
+      {"title": "Сенат США одобрил пакет законов об экспорте ИИ-чипов", "text": "Меры по контролю за экспортом чипов, застрявшие в оборонном законе, приняли отдельно. Палата представителей проголосует в понедельник.", "source": "Yahoo Finance", "url": "https://www.techmeme.com/261220/p14"},
+      {"title": "Учителя в Эстонии могут готовить уроки по госпрограмме в ChatGPT", "text": "Национальная учебная программа встроена в ChatGPT для создания уроков и тестов. Критики опасаются за самостоятельность учителей.", "source": "ERR News", "url": "https://news.err.ee/1610229625/estonia-s-national-school-curriculum-now-integrated-into-chatgpt"},
+      {"title": "Иран запретил продажу GTA 6", "text": "Игровой регулятор страны сослался на насилие, обнажёнку и сцены, неподходящие для детей.", "source": "BBC", "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o"},
+      {"title": "Утечка в Quest Diagnostics затронула 2,45 млн человек", "text": "Взлом обнаружили в октябре: могли утечь номера соцстрахования, результаты анализов и данные страховок.", "source": "BleepingComputer", "url": "https://www.techmeme.com/261220/p12"},
+      {"title": "Волна кибератак в Австралии задела МВД страны", "text": "За последние недели от серии атак пострадали несколько организаций, теперь и Департамент внутренних дел.", "source": "BBC", "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o"}
+    ],
+    "tartu": [
+      {"title": "Медь бьёт по бактериям сразу с нескольких сторон", "text": "Учёные Тартуского университета выяснили, что медь нарушает сразу несколько жизненно важных процессов бактерий, а не действует одним способом.", "source": "Novaator", "url": "https://novaator.err.ee/1610228836/vask-lulitab-bakterites-toole-mitmekihilise-hadakaitse"},
+      {"title": "Грант ERC: в Тарту создадут мировую базу приграничных регионов", "text": "Олле Ярв получил престижный грант ERC и построит в Тартуском университете первую глобальную базу данных трансграничных зон.", "source": "Тартуский университет", "url": "https://ut.ee/en/news/olle-jarv-received-prestigious-erc-grant-global-research-cross-border-regions"},
+      {"title": "Импорт экотехнологий повышает производительность фирм на 17%", "text": "Магистерская работа в Тартуском университете показала эффект за пять лет после первой закупки таких технологий эстонскими компаниями.", "source": "Novaator", "url": "https://novaator.err.ee/1610228566/keskkonnatehnoloogiate-import-suurendab-ettevotete-tootlikkust"}
+    ],
+    "brawl": [
+      {"title": "Адвент-календарь Brawlidays: финал 24 декабря", "text": "С 17 по 23 декабря в каждой ячейке гарантированный приз плюс случайный. Последняя награда 24 декабря: скин Пэм Brawlidays.", "source": "TheClick.gg", "url": "https://www.theclick.gg/brawl-stars-brawlidays-advent-calendar-2026/"},
+      {"title": "Киберсезон 2027 стартует 16–17 января", "text": "Региональные квалификации пройдут в Токио, Франкфурте, Сан-Паулу и Далласе. Brawl Cup примет Южная Корея, а финал чемпионата мира пройдёт в Париже.", "source": "Esports.gg", "url": "https://esports.gg/guides/mobile/brawl-stars-season-2027-format-locations/"}
+    ]
+  }
 }
