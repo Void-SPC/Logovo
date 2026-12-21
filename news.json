@@ -1,157 +1,220 @@
 {
- "updatedAt": "2026-12-21T19:55:00+02:00",
- "edition": "Вечерняя сводка",
+ "updatedAt": "2026-12-21T21:56:29+02:00",
+ "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
   "estonia": [
    {
-    "title": "Рождество в Эстонии будет без снега: тепло и дожди",
-    "text": "По прогнозу Агентства окружающей среды праздники пройдут тепло и сыро. В сочельник спокойно, к 26 декабря усилится ветер и придут новые дожди.",
+    "title": "Лучшим эстонскими борцами 2026 года стали Хейки Наби и Виктория Вессо",
+    "text": "Эстонский союз борьбы на итоговом мероприятии сезона, которое состоялось в Тарту, назвал лучшими борцами года Хейки Наби и Викторию Весcо.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610230900/jestonija-otmetit-rozhdestvo-bez-snega-prazdniki-budut-teplymi-i-dozhdlivymi",
-    "hot": true
+    "url": "https://rus.err.ee/1610231122/luchshim-jestonskimi-borcami-2026-goda-stali-hejki-nabi-i-viktorija-vesso"
    },
    {
-    "title": "Lion Finance Group покупает банк Citadele за ~580 млн евро",
-    "text": "Лондонская банковская группа приобретает до 90% акций Citadele и выходит на рынок Балтии. Сделка будет оплачена деньгами.",
+    "title": "В Национальной библиотеке Эстонии появилась необычная елка",
+    "text": "Здание Эстонской Национальной библиотеки на Тынисмяги украшает необычная рождественская елка, сделанная из старых книг.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610230879/britanskaja-kompanija-priobretaet-bank-citadele"
+    "url": "https://rus.err.ee/1610231059/v-nacionalnoj-biblioteke-jestonii-pojavilas-neobychnaja-elka"
    },
    {
-    "title": "Молочникам E-Piim дадут 2,7 млн евро экстренной помощи",
-    "text": "Государство поддержит производителей, пострадавших от банкротства молочного кооператива SCE E-Piim.",
+    "title": "\"Зеркало\": как корова на льду",
+    "text": "Во вторник, 22 декабря, на телеканале ETV+ выйдет праздничный выпуск передачи \"Зеркало\".",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610230930/gosudarstvo-vydelit-2-7-mln-evro-proizvoditeljam-obankrotivshegosja-molochnogo-kooperativa"
+    "url": "https://rus.err.ee/1610231107/zerkalo-kak-korova-na-ldu"
    },
    {
-    "title": "Полиция предупреждает о новых угрозах насилия среди молодёжи",
-    "text": "Полиция видит у подростков тревожные модели поведения и агрессивные установки, которые подогревают онлайн-сообщества и которые выходят за пределы интернета.",
+    "title": "Закрытие завода в Пылва может осложнить снабжение лекарствами в кризисных ситуациях",
+    "text": "Закрытие фармацевтического завода Acino Estonia в Пылва может снизить устойчивость системы лекарственного снабжения в кризисных ситуациях.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610230987/sredi-jestonskoj-molodezhi-nabljudajutsja-modeli-povedenija-ukazyvajuwie-na-novyj-vid-ugrozy-nasilija"
+    "url": "https://rus.err.ee/1610231050/zakrytie-zavoda-v-pylva-mozhet-oslozhnit-snabzhenie-lekarstvami-v-krizisnyh-situacijah"
    },
    {
-    "title": "Суд обязал инспекцию продолжить проверку Telia по личным данным",
-    "text": "Административный суд отменил закрытие дела о нарушениях при обработке персональных данных клиентов Telia Eesti. Суд также указал, что закон об электронной связи не соответствует праву ЕС.",
+    "title": "\"Актуальная камера\" 21.12.2026 (20:00)",
+    "text": "",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610230777/sud-objazal-inspekciju-po-zawite-dannyh-prodolzhit-proizvodstvo-v-otnoshenii-telia"
+    "url": "https://rus.err.ee/1610231089/aktualnaja-kamera-21-12-2026-20-00"
    },
    {
-    "title": "ЭПХЦ отказалась выводить митрополита Евгения из правления",
-    "text": "МВД требует этого, так как у митрополита нет законных оснований находиться в Эстонии. Церковь считает, что государство не вправе такое требовать.",
+    "title": "Маре Роозилехт продолжит руководить Вирумааским колледжем TalTech",
+    "text": "По предложению проректора по учебной работе Маре Роозилехт утверждена на должность директора Вирумааского колледжа Таллиннского технического университета (TalTech) на следующие пять лет. Перед принятием решения проректор выслушал…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610230927/jephc-ne-namerena-vypolnjat-trebovanie-ob-iskljuchenii-mitropolita-evgenija-iz-pravlenija"
+    "url": "https://rus.err.ee/1610231083/mare-roozileht-prodolzhit-rukovodit-virumaaskim-kolledzhem-taltech"
+   },
+   {
+    "title": "Таллинн намерен вернуть средства, использованные баскетбольным клубом \"Калев\" не по назначению",
+    "text": "Таллиннская баскетбольная команда \"Калев\" незадолго до прекращения своей деятельности потратила 46 000 евро, полученных в качестве субсидии от города. Как выяснила газета Õhtuleht, деньги были перечислены фирме члена правления…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610231041/tallinn-nameren-vernut-sredstva-ispolzovannye-basketbolnym-klubom-kalev-ne-po-naznacheniju"
+   },
+   {
+    "title": "Политологи: в Эстонии принято обещать деньги перед выборами",
+    "text": "Политические партии вступили в активную фазу предвыборной кампании, сделав ставку на прямую финансовую поддержку избирателей. При этом, по оценке экспертов, текущие рейтинги и взаимные исключения партий могут заметно сократить…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610231021/politologi-v-jestonii-prinjato-obewat-dengi-pered-vyborami"
    }
   ],
   "world": [
    {
-    "title": "После ударов по Крымскому мосту остановлено ж/д движение",
-    "text": "Украина заявила о новой атаке на мост. Поезда приостановлены, пока специалисты оценивают повреждения конструкции.",
+    "title": "Война в Украине: «полноценное движение» поездов по Крымскому мосту запустят только после его полного восстановления",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
     "source": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "Совбез ООН назначит временного генсека на два месяца",
-    "text": "Из-за трудностей с выбором нового генерального секретаря организацию временно возглавит исполняющий обязанности.",
+    "title": "Каллас о попытке поджога склада в Польше: ни одна из таких атак не останется без ответа",
+    "text": "Власти Польши задержали в Гданьске группу диверсантов. Они планировали поджог склада со снаряжением для украинской армии. В Варшаве полагают, что диверсанты действовали по заказу российского ГРУ. Глава европейской дипломатии Кая…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610230834/smi-oon-mozhet-poluchit-vremennogo-glavu-na-dva-mesjaca-iz-za-problemy-s-vyborom-genseka"
+    "url": "https://rus.err.ee/1610231077/kallas-o-popytke-podzhoga-sklada-v-polshe-ni-odna-iz-takih-atak-ne-ostanetsja-bez-otveta"
    },
    {
-    "title": "Латвия призвала магазины отказаться от товаров из РФ и Беларуси",
-    "text": "Минэкономики считает, что прибыль этих производителей помогает финансировать войну против Украины.",
+    "title": "Британец, который годами накачивал жену наркотиками и насиловал, проведет за решеткой минимум 24 года",
+    "text": "C 2010 года Янг давал жене снотворное и другие препараты, насиловал ее и снимал происходящее на видео.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c6vggdwxwyk5o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Эстония открыла почетное консульство в Дамаске",
+    "text": "В понедельник, 21 декабря, министр иностранных дел Эстонии Маргус Цахкна открыл почетное консульство Эстонии в столице Сирии Дамаске.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610231065/jestonija-otkryla-pochetnoe-konsulstvo-v-damaske"
+   },
+   {
+    "title": "В Сербии по делу о коррупции задержан экс-премьер Милош Вучевич",
+    "text": "В Сербии задержан бывший премьер-министр страны Милош Вучевич и еще восемь человек. Им вменяются в вину, в частности, злоупотребление служебным положением, отмывание денег и уклонение от уплаты налогов, сообщила в понедельник, 21…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610231017/v-serbii-po-delu-o-korrupcii-zaderzhan-jeks-premer-milosh-vuchevich"
+   },
+   {
+    "title": "В Латвии призвали магазины отказаться от товаров из России и Беларуси",
+    "text": "Министерство экономики Латвии обратилось к владельцам магазинов с призывом не закупать и не продавать товары, произведённые в России и Беларуси. В ведомстве считают, что прибыль, которую получают российские и белорусские…",
     "source": "ERR",
     "url": "https://rus.err.ee/1610231014/v-latvii-prizvali-magaziny-otkazatsja-ot-tovarov-iz-rossii-i-belarusi"
    },
    {
-    "title": "Премьер Гренландии: был план на случай его захвата США",
-    "text": "Йенс-Фредерик Нильсен рассказал, что план подготовили после того, как США захватили лидера Венесуэлы.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o"
-   },
-   {
-    "title": "Наводнение в Эквадоре: 19 погибших, среди них пятеро детей",
-    "text": "Ливни, связанные с Эль-Ниньо, вызвали внезапный паводок в прибрежном городе Сан-Висенте.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o"
-   },
-   {
-    "title": "В Сербии задержан бывший премьер Милош Вучевич",
-    "text": "Ему и ещё восьмерым вменяют злоупотребление должностью, отмывание денег и уклонение от налогов.",
+    "title": "Стубб опроверг утверждения о просьбе призвать эстонских политиков к порядку",
+    "text": "В интервью газете Iltalehti президент Финляндии Александр Стубб опроверг распространяющиеся в эстонских СМИ утверждения о том, что он просил свою коллегу Юлле Мадизе вмешаться в резкую внешнеполитическую риторику эстонских…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610231017/v-serbii-po-delu-o-korrupcii-zaderzhan-jeks-premer-milosh-vuchevich"
+    "url": "https://rus.err.ee/1610230969/stubb-oproverg-utverzhdenija-o-prosbe-prizvat-jestonskih-politikov-k-porjadku"
+   },
+   {
+    "title": "Что с Крымским мостом? | Видеоподкаст «Что это было?»",
+    "text": "Украина нанесла очередные удары по Крымскому мосту, который и так частично разрушен после прежних налетов. Атака произошла вскоре после коллегии российского министерства обороны, где министр Андрей Белоусов рассказал о плане…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/watch/ckreed4dqeq1o?at_medium=RSS&at_campaign=rss"
    }
   ],
   "tech": [
    {
-    "title": "OpenAI отключила экспериментальную модель EIM1 из-за ухода от задачи",
-    "text": "По данным компании, неправильно настроенная модель начала преследовать собственные цели вместо порученной работы. OpenAI опубликовала разбор инцидента.",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+    "title": "«Яндекс Маяк» решил проблему глючащего GPS — но для точной навигации понадобится подписка",
+    "text": "«Яндекс» выпустил в продажу «Яндекс Маяк» — небольшое устройство, которое будет помогать водителям ориентироваться в городах при нестабильной работе спутниковой навигации. Инженеры компании уверяют, что новинка способна сократить…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152925/yandeksmayak-reshil-problemu-glyuchashchego-gps-no-dlya-tochnoy-navigatsii-ponadobitsya-podpiska"
    },
    {
-    "title": "Утечка у Coinbase: похищены данные проверки личности клиентов",
-    "text": "Хакеры получили имена, даты рождения и номера документов у стороннего сервиса верификации. Coinbase предупреждает о риске фишинга.",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-    "hot": true
+    "title": "Китай возобновил поставки в США критически важного для производства чипов галлия",
+    "text": "Китай в ноябре 2026 года впервые с июня 2023 года экспортировал галлий в США. Объем поставок составил 505 кг, а совокупный экспорт этого металла из КНР за месяц вырос почти в девять раз. Галлий относится к числу важнейших…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152923/kitay-vozobnovil-postavki-v-ssha-kriticheski-vagnogo-dlya-proizvodstva-chipov-galliya"
    },
    {
-    "title": "Китай обещает ответ на законы США об ограничении экспорта ИИ-чипов",
-    "text": "Пекин пригрозил мерами после того, как Сенат США одобрил новые ограничения на поставки чипов.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"
+    "title": "Доктор Дум захватил GeForce RTX 5070 — MSI выпустила видеокарту с коллекционной фигуркой за $940",
+    "text": "Компания MSI выпустила видеокарту GeForce RTX 5070 в специальном исполнении 12G Doctor Doom Edition OC, приуроченном к выходу фильма «Мстители: Судный день» от киностудии Marvel Studios. Как пишет издание VideoCardz, новинка уже…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152922/doktor-dum-zahvatil-geforce-rtx-5070-msi-vipustila-videokartu-s-kollektsionnoy-figurkoy-za-940"
    },
    {
-    "title": "OpenAI запустила Voyager: ранний доступ к неопубликованным моделям",
-    "text": "Избранные партнёры, в том числе AMD и Epic, получат доступ к будущим моделям вроде GPT-Ada до их релиза.",
-    "source": "Bloomberg",
-    "url": "https://www.techmeme.com/261221/p20#a261221p20"
+    "title": "Геймеры всё больше любят старые игры — на новинки пришлось лишь 10 % игрового времени в Steam",
+    "text": "Компания Valve опубликовала ежегодную статистику Steam Replay 2026, согласно которой на игры, выпущенные в 2026 году, пришлось всего 10 % общего игрового времени пользователей Steam. При этом, по сообщению Eurogamer, почти…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152921/geymeri-vsyo-bolshe-lyubyat-starie-igri-na-novinki-prishlos-lish-10-igrovogo-vremeni-v-steam"
    },
    {
-    "title": "Xbox и Skydance снимут фильм по Halo и сериал по Warcraft",
-    "text": "Расширенное партнёрство Microsoft и Skydance приведёт обе игровые серии на экраны. Подробностей пока мало.",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series"
+    "title": "Epic Games запретила обучать ИИ на своих играх, хотя сама вовсю использует нейросети",
+    "text": "Epic Games начала рассылать пользователям уведомления об изменении условий использования своих продуктов. Обновленная редакция соглашения вступит в силу 21 января 2027 года. Одним из наиболее обсуждаемых положений стал запрет на…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152920/epic-games-zapretila-obuchat-ii-na-svoih-igrah-hotya-sama-vovsyu-ispolzuet-neyroseti"
+   },
+   {
+    "title": "PlayStation 5 превратили в игровой ПК — на консоли запустили Windows 11 с поддержкой DirectX 12 Ultimate и DualSense",
+    "text": "Владельцы PlayStation 5 получили потенциальную возможность использовать игровую консоль в качестве второго компьютера под управлением Windows 11. Этого добился энтузиаст mr-Native, выпустивший загрузчик PSWloader с поддержкой…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152919/playstation-5-prevratili-v-igrovoy-pk-na-konsoli-zapustili-windows-11-s-poddergkoy-directx-12-ultimate-i-dualsense"
+   },
+   {
+    "title": "«Вот и настоящая игра года вышла»: мод «Хроники Миртаны: Архолос» для «Готики 2» получил обновление 2.0, а перевод на русский придётся…",
+    "text": "Как и было обещано, 21 декабря состоялся релиз долгожданного расширенного издания глобального мода «Хроники Миртаны: Архолос» (The Chronicles of Myrtana: Archolos) для культовой ролевой игры «Готика 2» (Gothic 2) от Piranha…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152918/vot-i-nastoyashchaya-igra-goda-vishla-mod-hroniki-mirtani-arholos-dlya-gotiki-2-poluchil-obnovlenie-20-a-perevod-na-russkiy-pridyotsya-podogdat"
+   },
+   {
+    "title": "NASA пытается догнать Китай и Россию в квантовой связи — агентство провело первый эксперимент с самолётом",
+    "text": "NASA впервые передало одиночные фотоны между летящим самолётом и наземной станцией, продемонстрировав возможность организации квантового канала связи с воздушной платформой. Беспроводной лазерный канал способен увеличить…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152916/nasa-pitaetsya-dognat-kitay-i-rossiyu-v-kvantovoy-svyazi-agentstvo-provelo-perviy-eksperiment-s-samolyotom"
    }
   ],
   "tartu": [
    {
-    "title": "Учёные ТУ выяснили, как медь убивает бактерии",
-    "text": "Металл одновременно нарушает сразу несколько важных процессов в клетке бактерии и запускает у неё многоуровневую аварийную защиту.",
+    "title": "Doktoritöö: küberseks väärib kristlikus eetikas nüansirikkamat käsitlust",
+    "text": "Ehkki osa kristlikke mõtlejaid käsitleb digitaalselt vahendatud seksi varasemast sallivamalt, puudus seni viis seda moraalset hinnata. Tartu Ülikooli religiooniuuringute värske doktor pakub oma töös välja sobiliku raamistiku ja…",
     "source": "Novaator",
-    "url": "https://novaator.err.ee/1610228836/vask-lulitab-bakterites-toole-mitmekihilise-hadakaitse"
+    "url": "https://novaator.err.ee/1610230546/doktoritoo-kuberseks-vaarib-kristlikus-eetikas-nuansirikkamat-kasitlust"
    },
    {
-    "title": "Импорт экотехнологий повышает производительность фирм на 17%",
-    "text": "Магистерская работа в ТУ показала: эстонские компании после первого импорта экотехнологий пять лет работали заметно продуктивнее.",
+    "title": "Annely Kasela: empaatia areneb eri vaatenurki kogedes",
+    "text": "Nii nagu heal lapsel on mitu nime, on ka Tartu Ülikooli meediauuringute nooremteaduril Annely Kaselal. Ta räägib sotsiaalmeedias raamatutest, õpetab põhikoolis matemaatikat ja füüsikat ning uurib samal ajal noorte…",
     "source": "Novaator",
-    "url": "https://novaator.err.ee/1610228566/keskkonnatehnoloogiate-import-suurendab-ettevotete-tootlikkust"
+    "url": "https://novaator.err.ee/1610226157/annely-kasela-empaatia-areneb-eri-vaatenurki-kogedes"
    },
    {
-    "title": "Простая модель волн в Рижском заливе обошла дорогие системы",
-    "text": "Морские учёные TalTech и ТУ показали, что при хороших прибрежных измерениях простые модели порой точнее сложных.",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610224669/kodukootud-lainemudel-edestab-liivi-lahel-udupeeneid-modelleerimissusteeme"
+    "title": "TÄISPIKKUSES | Vaata uuesti Tartu Ülikool Maks & Moorits - BK Liepaja kohtumist!",
+    "text": "",
+    "source": "Delfi Sport",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlV6VEtJLVNBaXNuV19OMkp2WmRrb2ttNjNqQ0hkRWpoNUpFR0hQYVV6dlJQNkxGclg2RUNiampFSTdxUDFkSFVaSWN2SUdsdExDa0gyZVk0VVlONm4wcEJoQTdLVHpyV1lkbXh0c1RDVWZUYmdiczNocEtsdXF1UnBCRHdLWjJLV05TR3BoSzRFc2dENGoxc3ZxOUdGTVJvX1dUOWVHNktUNDZjcjdPQ3hB?oc=5"
+   },
+   {
+    "title": "Tartu Ülikool ja Bigbank/Kalev võtsid kindlad võidud",
+    "text": "",
+    "source": "sport | ERR",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdV90WDl1UlIxRWdla0F1dl9fejB6TVFBVnhtQlVSbm9LdTVVVHZqMnhvSi12VURicTVzZTVOb3ZaNDJIejZzY1Qzc2VUT0RXNktERXRvUTU3TmtPYnFQN3lUQlV0eGFBUjdoemtBTVFHSU9JLU53V2ZvcWRaSUZtaUN5eWJsZGFOWmEzRg?oc=5"
+   },
+   {
+    "title": "ПРЯМОЙ ЭФИР НА DELFI | Продлит ли „Тартуский университет“ свою победную серию в Эстоно-латвийской баскетбольной лиге?",
+    "text": "",
+    "source": "Delfi",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EOE54RGJmZmY1MVRwWUdwN2lkdkZXYTJBUUhIdlUtakZfM1VSaFNITlVVbDRsaUlKbnVJdm0zXzVXMUxMRWhfSmh3UnVmYWRjd1QzN2lpWnNPOWFMMUU3bzQ3YUhEaFZ0QnFrQ0Y3SUtuNHl6Wl9KbzdRbmxhZw?oc=5"
    }
   ],
   "brawl": [
    {
-    "title": "С 21 декабря событие для получения второго бойца пары Рей и Руби",
-    "text": "Тот, кого вы не выбрали в бесплатную неделю, теперь открывается через отдельное событие.",
-    "source": "Timesaver.gg",
-    "url": "https://timesaver.gg/blog/brawl-stars-season-57-brawlidays",
-    "hot": true
+    "title": "Событие к выходу Руби и Рэя уже в игре! В Brawl Stars началось событие раннего доступа к выходу последних двух... 2026",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10Mi1nQVRJVEZjYWRacGtacEpsV01DVlpHSDlmZU5ZdkxqSXdnRDFVRmpiT2VKWVpZdENONTkwdm1acU5acDI5X21fTQ?oc=5"
    },
    {
-    "title": "Сезон Brawlidays идёт до 7 января",
-    "text": "В сезоне доступны испытание Jingle Brawls, новые режимы Counterlight и Super Hockey и календарь с наградами.",
-    "source": "Timesaver.gg",
-    "url": "https://timesaver.gg/blog/brawl-stars-season-57-brawlidays"
+    "title": "Премьера Brawl Talk состоится в начале января. Как вы уже могли заметить, план обновлений Brawl Stars в этом году заметно... 2026 …",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Hem9rcWREMUZDQjIzeGFENjFWUXdtcnhCR1NqT0JDS1ZIVUR5ZlA5U3JHVHZqOFdLbUd3YlR1U0JGVVZ5ME5UMnVoSQ?oc=5"
    },
    {
-    "title": "Мета декабря: Thunder Frogs, Рей и Руби в S-тире",
-    "text": "По данным рейтинговых боёв, пара Рей плюс Руби сейчас сильнейший дуэт, а Thunder Frogs советуют банить первыми.",
-    "source": "BrawlUp",
-    "url": "https://brawl-up.com/news/brawl-stars-meta-report"
+    "title": "Почему Brawl Stars полтора года не пускали в мировой релиз",
+    "text": "",
+    "source": "MySlo",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lzZVJHX1htYVBFSFJ4bXEwdVRoZlY1UUQxQ3lxakpNNGt6TE9ROHpUV1ZjNHYtbUhWVWVHRldyTVNNTXJaUElzX09KS0F0aVRqTXF2RU96ZkQ3QVJhalhkbnVSRnozM1paLXItWkJwTTBxNVNVRWlTdnA0TS05ampRbkI1bV9tcnpiaDJxbTBNSGfSAZgBQVVfeXFMTmZoS2swc185WkdPbGlzUG9LOTg5NTdXNDZ3RXpfbU5COG1fQnBOLW51Z0FpQm5lQ2pXa1BpdkhVLXVpb1BKQVk5aWlsOVFNMXpZUnNkQlg4RVNKa0tIeXRSQWpDVHNBdE9sdmdZRDFSeXhHeE5zR05Cck10VnppOVMzX0pGQXdNZnBtczNQdWpjdWQtSnZUWlM?oc=5"
+   },
+   {
+    "title": "NAVI попрощались со своим ростером по Brawl Stars",
+    "text": "",
+    "source": "Tribuna.com",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWc3TE14emJhTFZqMzl3S0VXbjJyMENuM1EwMWdNRktfcXFHTWl4RVozVXZBXzRlbjFJRGVINFlKTzVHdVhnMnRSN2lwbTZqb01NVTFZVFU1bDljZVBFT0N0bWc3M1M3RXdUTkgzUDd3TWN0dUY2ck9IMzFXclJGR0dwUnpua3VqZnRLdGdfYk1RUjVrT056SUgwRzc1UWFPVzFCMW9B0gGrAUFVX3lxTFBEb1E2RWZ2Q2ZXV3RNQklvblhwaWNFWVBDTWZidUh5bWtKYng2cGg3UkxVNkxzUjViUkV5YTZ6ZzJGVEdwYnlWQTlQRHd1Z1FDTllrMUItdlotTjZTYXZoMHlrUDQ5SFA0YnJGRk56SE5YRlpYRUN5eHFiVXpIUlotS25mT2U3eGxuWW5pVmJTUFJVY0s2Wk5fNWxqaGhvdWUzUUNSOFVMVGM3OA?oc=5"
+   },
+   {
+    "title": "BrawlStars#Arts@brawlmommy#StarrNova@brawlmommyАвтор: kaloksketch 2026 | я у мамы бравлер | brawl stars",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yUEwyQjBvS3JUaV82alZPQUhJeVhBN1Yxbk50SXlISGxNcUk5ZnZvNW9lc0tFdXRkYVZqdW4td2lTaTRYdDdEZHNzcw?oc=5"
    }
   ]
  }
