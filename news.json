@@ -1,34 +1,221 @@
 {
-  "updatedAt": "2026-12-21T08:13:01+02:00",
-  "edition": "Утренняя сводка",
-  "urgent": null,
-  "sections": {
-    "estonia": [
-      {"title": "Парковка у домов в Таллинне: что изменится с 1 января", "text": "Квартирные товарищества смогут за свой счёт строить парковки на городской земле, первые 15 лет бесплатно. Закреплённые за жильцами места позже будут стоить около 5 евро в месяц, обычная парковка останется бесплатной.", "source": "ERR", "url": "https://rus.err.ee/1610230009/parkovka-u-zhilyh-domov-dlja-kogo-stanet-platnoj-i-chto-izmenitsja", "hot": true},
-      {"title": "PERH с 1 января отменяет суточные смены медсестёр", "text": "Больница объясняет решение безопасностью пациентов, часть сотрудников уже уволилась или сократила ставку. Западно-Таллиннская больница смягчила аналогичный запрет.", "source": "ERR News", "url": "https://news.err.ee/1610230082/north-estonia-medical-center-stands-by-decision-to-end-24-hour-shifts", "hot": true},
-      {"title": "Перед Новым годом растёт ввоз запрещённой пиротехники", "text": "Таможня изъяла почти 1500 запрещённых петард и дымовых шашек в посылках из Латвии. Такие изделия продаются без инструкций на эстонском и опасны.", "source": "ERR News", "url": "https://news.err.ee/1610229995/shipments-of-illegal-pyrotechnics-to-estonia-increase-ahead-of-new-year-s-eve"},
-      {"title": "Свиноводы Эстонии думают о закрытии ферм", "text": "Закупочные цены на свинину упали ниже себестоимости. В отрасли предупреждают, что в следующем году свинина в магазинах может подорожать.", "source": "ERR", "url": "https://rus.err.ee/1610230135/jestonskie-svinovody-rassmatrivajut-vozmozhnost-prekrawenija-dejatelnosti"},
-      {"title": "Молодёжь едет в города, семьи с детьми в сельскую местность", "text": "Департамент статистики описал, как меняется внутренняя миграция в Эстонии.", "source": "ERR", "url": "https://rus.err.ee/1610230081/molodezh-pereezzhaet-v-goroda-a-semi-s-detmi-vse-chawe-v-selskuju-mestnost"}
-    ],
-    "world": [
-      {"title": "Полковник Мярк: ВСУ в 2026 году стабилизировали фронт", "text": "По оценке эстонского офицера, Россия за год заняла около 1700 км² против 5–6 тысяч годом ранее. Праздничное перемирие он не считает шагом к серьёзным переговорам.", "source": "ERR", "url": "https://rus.err.ee/1610230418/mjark-vsu-udalos-stabilizirovat-front"},
-      {"title": "Удары по Крымскому мосту снова остановили движение", "text": "Мост атакуют уже не первый раз за последние недели, по данным Киева, транспорт по нему полностью остановлен.", "source": "Al Jazeera", "url": "https://aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"},
-      {"title": "В Израиле протесты против правительства Айзенкота переросли в беспорядки", "text": "Сторонники Нетаньяху вышли на улицы Тель-Авива и Иерусалима, пострадали 29 полицейских, 20 человек задержаны.", "source": "ERR", "url": "https://rus.err.ee/1610229991/antipravitelstvennye-protesty-v-izraile-pererosli-v-besporjadki"},
-      {"title": "Хакеры украли 220 млн евро у французского банка", "text": "Атака на Crédit Mutuel Arkéa в ноябре прошла через уязвимость у IT-поставщика. В Париже обвинения предъявлены девяти людям.", "source": "ERR", "url": "https://rus.err.ee/1610230415/pri-kiberatake-na-francuzskij-bank-bylo-pohiweno-220-mln-evro"}
-    ],
-    "tech": [
-      {"title": "Сенат США принял пакет мер по экспорту ИИ-чипов", "text": "Ужесточение контроля приняли на фоне скандала вокруг Nvidia, теперь законопроекты переходят в Палату представителей.", "source": "Reuters", "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/", "hot": true},
-      {"title": "Anthropic запретит использовать Claude для обучения новых ИИ-моделей", "text": "Ограничение на исследования по предобучению начнёт действовать со следующей модели Opus. Решение раскритиковали Nvidia и Маск.", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"},
-      {"title": "Утечка в Quest Diagnostics затронула 2,45 млн пациентов", "text": "Злоумышленники получили доступ к медицинским данным клиентов одной из крупнейших лабораторий США.", "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"},
-      {"title": "Школьную программу Эстонии встроили в ChatGPT", "text": "Государственная учебная программа теперь доступна ИИ-ассистенту, чтобы его ответы школьникам и учителям опирались на неё.", "source": "ERR News", "url": "https://news.err.ee/1610229625/estonia-s-national-school-curriculum-now-integrated-into-chatgpt"},
-      {"title": "Кредиторы выдвигают OpenAI более жёсткие требования", "text": "По данным Financial Times, банки ужесточают условия финансирования компании.", "source": "Reuters", "url": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/"}
-    ],
-    "tartu": [
-      {"title": "Два учёных Тартуского университета получили гранты ERC", "text": "Каур Аласоо создаст ИИ-инструмент для оценки влияния генетических вариантов на болезни (около 2 млн евро), Олле Ярв изучит приграничные регионы (около 3 млн евро).", "source": "ETAG", "url": "https://etag.ee/en/news/two-erc-grants-support-university-of-tartu-research-into-gene-disease-associations-and-into-functional-cross-border-regions/"}
-    ],
-    "brawl": [
-      {"title": "Сегодня стартует событие с выходом второго бойца: Рей или Руби", "text": "Тот, кого игроки не выбрали в адвент-календаре, становится доступен через отдельное событие с 21 декабря.", "source": "Timesaver.gg", "url": "https://timesaver.gg/blog/brawl-stars-season-57-brawlidays", "hot": true},
-      {"title": "Brawlidays идут до 7 января", "text": "В сезоне режимы Jingle Brawls и CounterLight, адвент-календарь с 24 заданиями и бесплатным скином Пэм в конце.", "source": "Esports.gg", "url": "https://esports.gg/guides/mobile/brawl-stars-brawlidays-2026-skins-events/"}
-    ]
-  }
+ "updatedAt": "2026-12-21T12:25:11+02:00",
+ "edition": "Лента обновлена",
+ "urgent": null,
+ "sections": {
+  "estonia": [
+   {
+    "title": "Департамент: потребители имеют право не платить долги с истекшим сроком давности",
+    "text": "В Эстонии инкассо-фирмы все чаще требуют от потребителей погасить задолженности многолетней давности, однако срок исковой давности по договорным обязательствам, как правило, составляет три года. Департамент защиты прав…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230666/departament-potrebiteli-imejut-pravo-ne-platit-dolgi-s-istekshim-srokom-davnosti"
+   },
+   {
+    "title": "В этом году ущерб от столкновений с дикими животными превысит 7 млн евро",
+    "text": "В последнее время в Эстонии ежегодно происходит более 3000 ДТП с участием диких животных. Чаще всего автомобили сбивают косуль. В некоторых уездах косулей гибнет под колесами автомобилей в несколько раз больше, чем добывается в…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230679/v-jetom-godu-uwerb-ot-stolknovenij-s-dikimi-zhivotnymi-prevysit-7-mln-evro"
+   },
+   {
+    "title": "PTA: треть проверенных детских пищевых добавок не соответствует требованиям",
+    "text": "Департамент сельского хозяйства и продовольствия Эстонии (PTA) проверил состав и маркировку 15 детских пищевых добавок и выявил несоответствия в пяти продуктах. Фактическое содержание витаминов и минералов отличалось от…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230654/pta-tret-proverennyh-detskih-piwevyh-dobavok-ne-sootvetstvuet-trebovanijam"
+   },
+   {
+    "title": "Сийри Сисаск на концерте в честь 100-летия эстонского радиовещания исполнила \"Meri on meri\"",
+    "text": "В пятницу, 18 декабря, в концертном зале \"Эстония\" в Таллинне отметили 100-летие эстонского радиовещания. Праздник включал большой концерт и вечернюю программу.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230714/sijri-sisask-na-koncerte-v-chest-100-letija-jestonskogo-radiovewanija-ispolnila-meri-on-meri"
+   },
+   {
+    "title": "Суд признал присяжного адвоката Урмаса Симона виновным в нарушении санкций",
+    "text": "В понедельник, 21 декабря, Харьюский уездный суд признал присяжного адвоката Урмаса Симона виновным в нарушении международных санкций и представлении недостоверных данных в годовом отчете за 2023 год о хозяйственной деятельности…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230678/sud-priznal-prisjazhnogo-advokata-urmasa-simona-vinovnym-v-narushenii-sankcij"
+   },
+   {
+    "title": "Ушел из жизни американский актер Лэнс Хенриксен",
+    "text": "17 декабря в возрасте 86 лет скончался американский актер Лэнс Хенриксен, наиболее известный по роли андроида Бишопа во франшизе Джеймса Кэмерона \"Чужие\", а также по роли специального агента ФБР Фрэнка Блэка в телесериале…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230648/ushel-iz-zhizni-amerikanskij-akter-ljens-henriksen"
+   },
+   {
+    "title": "Кафе душевного здоровья Peaasi.ee впервые пройдет в онлайн-формате",
+    "text": "В субботу, 26 декабря, НКО Peaasi впервые проведет кафе душевного здоровья в онлайн-формате. Организация решила опробовать дистанционный формат, чтобы сделать психологическую поддержку доступнее для жителей разных уголков страны…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230501/kafe-dushevnogo-zdorovja-peaasi-ee-vpervye-projdet-v-onlajn-formate"
+   },
+   {
+    "title": "Силовые ведомства сохранят доступ к медицинским данным без согласия человека",
+    "text": "Министерство социальных дел предложило комиссии Рийгикогу по социальным вопросам разрешить органам безопасности и Департаменту полиции безопасности (КаПо) получать данные из инфосистемы здравоохранения без согласия людей. По…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230496/silovye-vedomstva-sohranjat-dostup-k-medicinskim-dannym-bez-soglasija-cheloveka"
+   }
+  ],
+  "world": [
+   {
+    "title": "Война в Украине: «полноценное движение» поездов по Крымскому мосту запустят только после его полного восстановления",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Польская спецслужба предотвратила поджог склада с шинами для украинской армии",
+    "text": "Агенты службы внутренней безопасности Польши (ABW) предотвратили попытку поджога склада в Гданьске, которая, возможно, была организована российским ГРУ.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230732/polskaja-specsluzhba-predotvratila-podzhog-sklada-s-shinami-dlja-ukrainskoj-armii"
+   },
+   {
+    "title": "Европейские следователи прибывают в Сербию, чтобы помочь установить причину взрыва на военном заводе в Бариче",
+    "text": "В Сербии с понедельника будет находиться группа европейских следователей и прокуроров, они должны помочь установить причины взрыва на заводе по производству взрывчатки в городе Бариче под Белградом. В последние дни несколько СМИ…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cwkgg2lnp9m4o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Сакс: Европа должна начать оперативно отвечать на гибридные атаки России",
+    "text": "Европа должна начать оперативно реагировать на гибридные атаки России против стран НАТО, иначе эти атаки будут продолжаться, заявил эстонский эксперт по безопасности Райнер Сакс.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230622/saks-evropa-dolzhna-nachat-operativno-otvechat-na-gibridnye-ataki-rossii"
+   },
+   {
+    "title": "Умер музыкант Фрэнки Валли, исполнитель песни «Canʼt Take My Eyes Off You»",
+    "text": "Солист группы The Four Seasons, звезда шестидесятых и исполнитель хитов Sherry и Rag Doll, скончался в воскресенье в возрасте 92 лет, сообщила его семья.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/ckjrrdqyw7y2o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Эстония рассматривает возможность присоединения к британской программе оборонных закупок",
+    "text": "Эстония наряду с несколькими другими европейскими странами ведет переговоры с Великобританией о присоединении к возглавляемой Лондоном международной программе оборонных закупок, сообщает издание Politico.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230585/jestonija-rassmatrivaet-vozmozhnost-prisoedinenija-k-britanskoj-programme-oboronnyh-zakupok"
+   },
+   {
+    "title": "1762-й день войны | WSJ: разведывательные службы ЕС скрывают от США планы украинских ударов",
+    "text": "Некоторые европейские разведывательные службы начали ограничивать обмен информацией с американскими коллегами, в частности, скрывать данные о подготовке Украиной ударов по территории России, сообщает The Wall Street Journal (WSJ)…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230507/1762-j-den-vojny-wsj-razvedyvatelnye-sluzhby-es-skryvajut-ot-ssha-plany-ukrainskih-udarov"
+   },
+   {
+    "title": "Более 2000 домов пострадали в результате взрывов на заводе в Сербии",
+    "text": "Глава Сектора по чрезвычайным ситуациям Министерства внутренних дел Сербии Лука Чаушич сообщил, сколько домов было повреждено или разрушено в результате взрывов на оборонном заводе в Бариче.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230468/bolee-2000-domov-postradali-v-rezultate-vzryvov-na-zavode-v-serbii"
+   }
+  ],
+  "tech": [
+   {
+    "title": "Деньги на ИИ больше не дают без разбора — кредиторы всё жёстче оценивают риски OpenAI",
+    "text": "По данным источников, кредиторы OpenAI стали предъявлять компании всё более жёсткие требования при обсуждении дальнейшего финансирования. Проблемы начались не вчера: OpenAI уже около года остаётся в «красной зоне» — области…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152905/dengi-na-ii-bolshe-ne-dayut-bez-razbora-kreditori-vsyo-gyostche-otsenivayut-riski-openai"
+   },
+   {
+    "title": "«Сбылась моя мечта»: классическая стратегия Dune 2 спустя 34 года после релиза получила амбициозный ремейк «от фанатов для фанатов»",
+    "text": "Разработанная Westwood Studios знаковая научно-фантастическая стратегия Dune 2: The Building of a Dynasty по мотивам цикла романов «Дюна» спустя 34 года после релиза удостоилась ремейка. Правда, пока лишь неофициального. Источник…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152906/sbilas-moya-mechta-klassicheskaya-strategiya-dune-2-spustya-34-goda-posle-reliza-poluchila-ambitsiozniy-remeyk-ot-fanatov-dlya-fanatov"
+   },
+   {
+    "title": "Выбираем электронику от партнёров 3DNews в подарок к Новому году. Часть 2",
+    "text": "Подготовленная 3DNews совместно с партнёрами-производителями электроники небольшая подборка устройств поможет выбрать подходящий подарок к Новому году своим друзьям и близким",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152651/vibiraem-elektroniku-ot-partnyorov-3dnews-v-podarok-k-novomu-godu-chast-2"
+   },
+   {
+    "title": "Разработчики The Witcher 4 встали на защиту ведьмачьих школ, которые Анджей Сапковский назвал «недостойными развития»",
+    "text": "Недовольство создателя «Ведьмака» Анджея Сапковского (Andrzej Sapkowski) идеей ведьмачьих школ не отвернуло от концепции разработчиков ролевого боевика с открытым миром The Witcher 4 из польской студии CD Projekt Red. Источник…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152901/razrabotchiki-the-witcher-4-vstali-na-zashchitu-vedmachih-shkol-kotorie-andgey-sapkovskiy-nazval-nedostoynimi-razvitiya"
+   },
+   {
+    "title": "3G уходит в прошлое — его доля в мобильном трафике в России сжалась до 10–13 %",
+    "text": "У российских сотовых операторов за этот год заметно сократился трафик в сетях 3G. На него сейчас приходится не больше 10–13 % от общего объёма, сообщил Forbes со ссылкой на данные телеком-компаний. Операторы перераспределяют…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152902/3g-uhodit-v-proshloe-ego-dolya-v-mobilnom-trafike-v-rossii-sgalas-do-1013-"
+   },
+   {
+    "title": "Гаджеты к Новому году: Ноутбук DIGMA Ascend с Intel Core i5-1235U — для работы, учёбы и развлечений",
+    "text": "Ноутбук DIGMA Ascend DN15P5-ADXW07 представляет собой универсальное решение, которое подойдёт как для работы, так и для учёбы и развлечений. Производительную работу устройства обеспечивает 10-ядерный процессор Intel Core i5-1235U…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152658/gadgeti-k-novomu-godunoutbuk-digma-ascend-s-intel-core-i51235u-dlya-raboti-uchyobi-i-razvlecheniy"
+   },
+   {
+    "title": "SNIA и JEDEC готовят экономичную и быструю память LPDDR-PMEM — с побайтовой адресацией и сохранением данных при отключении питания",
+    "text": "Международная некоммерческая ассоциация SNIA (Storage Networking Industry Association) и Комитет стандартизации полупроводниковой продукции (JEDEC) объявили о расширении существующего соглашения о сотрудничестве с целью…",
+    "source": "3DNews",
+    "url": "https://servernews.ru/1152872"
+   },
+   {
+    "title": "Хакер voices38 под прицелом Denuvo взломал защиту нашумевшего авиационного боевика Ace Combat 8: Wings of Theve — пираты ликуют",
+    "text": "Нашумевший авиационный боевик Ace Combat 8: Wings of Theve от Bandai Namco и Bandai Namco Aces на прошлой неделе получил не только запоздалое демо, но и полноценную пиратскую версию. Источник изображений: Bandai Namco",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152898/haker-voices38-pod-pritselom-denuvo-vzlomal-zashchitu-nashumevshego-aviatsionnogo-boevika-ace-combat-8-wings-of-theve-pirati-likuyut"
+   }
+  ],
+  "tartu": [
+   {
+    "title": "Doktoritöö: küberseks väärib kristlikus eetikas nüansirikkamat käsitlust",
+    "text": "Ehkki osa kristlikke mõtlejaid käsitleb digitaalselt vahendatud seksi varasemast sallivamalt, puudus seni viis seda moraalset hinnata. Tartu Ülikooli religiooniuuringute värske doktor pakub oma töös välja sobiliku raamistiku ja…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610230546/doktoritoo-kuberseks-vaarib-kristlikus-eetikas-nuansirikkamat-kasitlust"
+   },
+   {
+    "title": "Annely Kasela: empaatia areneb eri vaatenurki kogedes",
+    "text": "Nii nagu heal lapsel on mitu nime, on ka Tartu Ülikooli meediauuringute nooremteaduril Annely Kaselal. Ta räägib sotsiaalmeedias raamatutest, õpetab põhikoolis matemaatikat ja füüsikat ning uurib samal ajal noorte…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610226157/annely-kasela-empaatia-areneb-eri-vaatenurki-kogedes"
+   },
+   {
+    "title": "TÄISPIKKUSES | Vaata uuesti Tartu Ülikool Maks & Moorits - BK Liepaja kohtumist!",
+    "text": "",
+    "source": "Delfi Sport",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlV6VEtJLVNBaXNuV19OMkp2WmRrb2ttNjNqQ0hkRWpoNUpFR0hQYVV6dlJQNkxGclg2RUNiampFSTdxUDFkSFVaSWN2SUdsdExDa0gyZVk0VVlONm4wcEJoQTdLVHpyV1lkbXh0c1RDVWZUYmdiczNocEtsdXF1UnBCRHdLWjJLV05TR3BoSzRFc2dENGoxc3ZxOUdGTVJvX1dUOWVHNktUNDZjcjdPQ3hB?oc=5"
+   },
+   {
+    "title": "Tartu Ülikool ja Bigbank/Kalev võtsid kindlad võidud",
+    "text": "",
+    "source": "sport | ERR",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdV90WDl1UlIxRWdla0F1dl9fejB6TVFBVnhtQlVSbm9LdTVVVHZqMnhvSi12VURicTVzZTVOb3ZaNDJIejZzY1Qzc2VUT0RXNktERXRvUTU3TmtPYnFQN3lUQlV0eGFBUjdoemtBTVFHSU9JLU53V2ZvcWRaSUZtaUN5eWJsZGFOWmEzRg?oc=5"
+   },
+   {
+    "title": "ПРЯМОЙ ЭФИР НА DELFI | Продлит ли „Тартуский университет“ свою победную серию в Эстоно-латвийской баскетбольной лиге?",
+    "text": "",
+    "source": "Delfi",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EOE54RGJmZmY1MVRwWUdwN2lkdkZXYTJBUUhIdlUtakZfM1VSaFNITlVVbDRsaUlKbnVJdm0zXzVXMUxMRWhfSmh3UnVmYWRjd1QzN2lpWnNPOWFMMUU3bzQ3YUhEaFZ0QnFrQ0Y3SUtuNHl6Wl9KbzdRbmxhZw?oc=5"
+   }
+  ],
+  "brawl": [
+   {
+    "title": "Премьера Brawl Talk состоится в начале января. Как вы уже могли заметить, план обновлений Brawl Stars в этом году заметно... 2026 …",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Hem9rcWREMUZDQjIzeGFENjFWUXdtcnhCR1NqT0JDS1ZIVUR5ZlA5U3JHVHZqOFdLbUd3YlR1U0JGVVZ5ME5UMnVoSQ?oc=5"
+   },
+   {
+    "title": "Почему Brawl Stars полтора года не пускали в мировой релиз",
+    "text": "",
+    "source": "MySlo",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lzZVJHX1htYVBFSFJ4bXEwdVRoZlY1UUQxQ3lxakpNNGt6TE9ROHpUV1ZjNHYtbUhWVWVHRldyTVNNTXJaUElzX09KS0F0aVRqTXF2RU96ZkQ3QVJhalhkbnVSRnozM1paLXItWkJwTTBxNVNVRWlTdnA0TS05ampRbkI1bV9tcnpiaDJxbTBNSGfSAZgBQVVfeXFMTmZoS2swc185WkdPbGlzUG9LOTg5NTdXNDZ3RXpfbU5COG1fQnBOLW51Z0FpQm5lQ2pXa1BpdkhVLXVpb1BKQVk5aWlsOVFNMXpZUnNkQlg4RVNKa0tIeXRSQWpDVHNBdE9sdmdZRDFSeXhHeE5zR05Cck10VnppOVMzX0pGQXdNZnBtczNQdWpjdWQtSnZUWlM?oc=5"
+   },
+   {
+    "title": "NAVI попрощались со своим ростером по Brawl Stars",
+    "text": "",
+    "source": "Tribuna.com",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWc3TE14emJhTFZqMzl3S0VXbjJyMENuM1EwMWdNRktfcXFHTWl4RVozVXZBXzRlbjFJRGVINFlKTzVHdVhnMnRSN2lwbTZqb01NVTFZVFU1bDljZVBFT0N0bWc3M1M3RXdUTkgzUDd3TWN0dUY2ck9IMzFXclJGR0dwUnpua3VqZnRLdGdfYk1RUjVrT056SUgwRzc1UWFPVzFCMW9B0gGrAUFVX3lxTFBEb1E2RWZ2Q2ZXV3RNQklvblhwaWNFWVBDTWZidUh5bWtKYng2cGg3UkxVNkxzUjViUkV5YTZ6ZzJGVEdwYnlWQTlQRHd1Z1FDTllrMUItdlotTjZTYXZoMHlrUDQ5SFA0YnJGRk56SE5YRlpYRUN5eHFiVXpIUlotS25mT2U3eGxuWW5pVmJTUFJVY0s2Wk5fNWxqaGhvdWUzUUNSOFVMVGM3OA?oc=5"
+   },
+   {
+    "title": "BrawlStars#Arts@brawlmommy#StarrNova@brawlmommyАвтор: kaloksketch 2026 | я у мамы бравлер | brawl stars",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yUEwyQjBvS3JUaV82alZPQUhJeVhBN1Yxbk50SXlISGxNcUk5ZnZvNW9lc0tFdXRkYVZqdW4td2lTaTRYdDdEZHNzcw?oc=5"
+   },
+   {
+    "title": "💎 СКОЛЬКО ГЕМОВ СТОИТ ОТКРЫТЬ ВСЕХ БОЙЦОВ В БРАВЛ СТАРС | КЛЕО BRAWL STARS",
+    "text": "",
+    "source": "YouTube",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ydi1mSWdNeWQ5ODRJRXprcTRQbjdoUDgyYzhxRGJxdUxkMHBwOTJTeDlBMExpdk5tMEREeC1XTEFkdw?oc=5"
+   }
+  ]
+ }
 }
