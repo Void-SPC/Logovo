@@ -1,9 +1,15 @@
 {
- "updatedAt": "2026-12-21T21:56:29+02:00",
+ "updatedAt": "2026-12-22T04:05:07+02:00",
  "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
   "estonia": [
+   {
+    "title": "Во вторник облачная погода, местами дожди, +2...+6",
+    "text": "",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610231062/vo-vtornik-oblachnaja-pogoda-mestami-dozhdi-2-6"
+   },
    {
     "title": "Лучшим эстонскими борцами 2026 года стали Хейки Наби и Виктория Вессо",
     "text": "Эстонский союз борьбы на итоговом мероприятии сезона, которое состоялось в Тарту, назвал лучшими борцами года Хейки Наби и Викторию Весcо.",
@@ -45,12 +51,6 @@
     "text": "Таллиннская баскетбольная команда \"Калев\" незадолго до прекращения своей деятельности потратила 46 000 евро, полученных в качестве субсидии от города. Как выяснила газета Õhtuleht, деньги были перечислены фирме члена правления…",
     "source": "ERR",
     "url": "https://rus.err.ee/1610231041/tallinn-nameren-vernut-sredstva-ispolzovannye-basketbolnym-klubom-kalev-ne-po-naznacheniju"
-   },
-   {
-    "title": "Политологи: в Эстонии принято обещать деньги перед выборами",
-    "text": "Политические партии вступили в активную фазу предвыборной кампании, сделав ставку на прямую финансовую поддержку избирателей. При этом, по оценке экспертов, текущие рейтинги и взаимные исключения партий могут заметно сократить…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610231021/politologi-v-jestonii-prinjato-obewat-dengi-pered-vyborami"
    }
   ],
   "world": [
@@ -59,6 +59,24 @@
     "text": "Последние новости, комментарии и видео о войне России против Украины.",
     "source": "BBC",
     "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Как изменилась жизнь Запорожья из-за российских ударов по городу",
+    "text": "В декабре российские удары по Запорожью усилились. Главной целью российских военных стали мосты через Днепр, соединяющие две части города.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cm4ggqg2njnzo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "У Гренландии был план на случай захвата острова американскими войсками, заявил премьер-министр Нильсен",
+    "text": "Власти опасались «венесуэльского сценария»",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c5y44lj038g9o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "В Египте обнаружили гробницу, связанную с семьей фараона Рамсеса II",
+    "text": "Власти Египта продолжают раскопки, пытаясь найти гробницу царицы Нефертити.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c9333nxx44r4o?at_medium=RSS&at_campaign=rss"
    },
    {
     "title": "Каллас о попытке поджога склада в Польше: ни одна из таких атак не останется без ответа",
@@ -83,74 +101,56 @@
     "text": "В Сербии задержан бывший премьер-министр страны Милош Вучевич и еще восемь человек. Им вменяются в вину, в частности, злоупотребление служебным положением, отмывание денег и уклонение от уплаты налогов, сообщила в понедельник, 21…",
     "source": "ERR",
     "url": "https://rus.err.ee/1610231017/v-serbii-po-delu-o-korrupcii-zaderzhan-jeks-premer-milosh-vuchevich"
-   },
-   {
-    "title": "В Латвии призвали магазины отказаться от товаров из России и Беларуси",
-    "text": "Министерство экономики Латвии обратилось к владельцам магазинов с призывом не закупать и не продавать товары, произведённые в России и Беларуси. В ведомстве считают, что прибыль, которую получают российские и белорусские…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610231014/v-latvii-prizvali-magaziny-otkazatsja-ot-tovarov-iz-rossii-i-belarusi"
-   },
-   {
-    "title": "Стубб опроверг утверждения о просьбе призвать эстонских политиков к порядку",
-    "text": "В интервью газете Iltalehti президент Финляндии Александр Стубб опроверг распространяющиеся в эстонских СМИ утверждения о том, что он просил свою коллегу Юлле Мадизе вмешаться в резкую внешнеполитическую риторику эстонских…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610230969/stubb-oproverg-utverzhdenija-o-prosbe-prizvat-jestonskih-politikov-k-porjadku"
-   },
-   {
-    "title": "Что с Крымским мостом? | Видеоподкаст «Что это было?»",
-    "text": "Украина нанесла очередные удары по Крымскому мосту, который и так частично разрушен после прежних налетов. Атака произошла вскоре после коллегии российского министерства обороны, где министр Андрей Белоусов рассказал о плане…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/watch/ckreed4dqeq1o?at_medium=RSS&at_campaign=rss"
    }
   ],
   "tech": [
    {
-    "title": "«Яндекс Маяк» решил проблему глючащего GPS — но для точной навигации понадобится подписка",
-    "text": "«Яндекс» выпустил в продажу «Яндекс Маяк» — небольшое устройство, которое будет помогать водителям ориентироваться в городах при нестабильной работе спутниковой навигации. Инженеры компании уверяют, что новинка способна сократить…",
+    "title": "Миллиарды на ветер — в США частично обрушился строящийся ИИ ЦОД для Microsoft и Anthropic",
+    "text": "Незадолго до объявления о приостановке работ на флагманском объекте британского провайдера Nscale — кампусе Monarch Compute в Западной Вирджинии (США) — произошло частичное обрушение конструкций. На кадрах с дрона, оказавшихся в…",
     "source": "3DNews",
-    "url": "https://3dnews.ru/1152925/yandeksmayak-reshil-problemu-glyuchashchego-gps-no-dlya-tochnoy-navigatsii-ponadobitsya-podpiska"
+    "url": "https://servernews.ru/1152933"
    },
    {
-    "title": "Китай возобновил поставки в США критически важного для производства чипов галлия",
-    "text": "Китай в ноябре 2026 года впервые с июня 2023 года экспортировал галлий в США. Объем поставок составил 505 кг, а совокупный экспорт этого металла из КНР за месяц вырос почти в девять раз. Галлий относится к числу важнейших…",
+    "title": "OpenAI рассекретила GPT-Ada — исключительно опасную ИИ-модель, доступ к которой дадут только избранным",
+    "text": "OpenAI раскрыла подробности о GPT-Ada — новой ИИ-модель, которая достигла критического уровня возможностей в области кибербезопасности. По словам самой компании, GPT-Ada способна выполнять задачи, связанные с поиском и…",
     "source": "3DNews",
-    "url": "https://3dnews.ru/1152923/kitay-vozobnovil-postavki-v-ssha-kriticheski-vagnogo-dlya-proizvodstva-chipov-galliya"
+    "url": "https://3dnews.ru/1152932/openai-rassekretila-gptada-isklyuchitelno-opasnuyu-iimodel-dostup-k-kotoroy-dadut-tolko-izbrannim"
    },
    {
-    "title": "Доктор Дум захватил GeForce RTX 5070 — MSI выпустила видеокарту с коллекционной фигуркой за $940",
-    "text": "Компания MSI выпустила видеокарту GeForce RTX 5070 в специальном исполнении 12G Doctor Doom Edition OC, приуроченном к выходу фильма «Мстители: Судный день» от киностудии Marvel Studios. Как пишет издание VideoCardz, новинка уже…",
+    "title": "DeepSeek поставит пользователей на счётчик — стартап введёт плату за общение с ИИ, но не по подписке",
+    "text": "Китайский стартап в сфере искусственного интеллекта DeepSeek планирует впервые ввести плату для пользователей своего веб-чат-бота и мобильного приложения. Этот шаг связывают с подготовкой компании к первичному размещению акций…",
     "source": "3DNews",
-    "url": "https://3dnews.ru/1152922/doktor-dum-zahvatil-geforce-rtx-5070-msi-vipustila-videokartu-s-kollektsionnoy-figurkoy-za-940"
+    "url": "https://3dnews.ru/1152930/deepseek-postavit-polzovateley-na-schyotchik-startap-vvedyot-platu-za-obshchenie-s-ii-no-ne-po-podpiske"
    },
    {
-    "title": "Геймеры всё больше любят старые игры — на новинки пришлось лишь 10 % игрового времени в Steam",
-    "text": "Компания Valve опубликовала ежегодную статистику Steam Replay 2026, согласно которой на игры, выпущенные в 2026 году, пришлось всего 10 % общего игрового времени пользователей Steam. При этом, по сообщению Eurogamer, почти…",
+    "title": "Не ждёт, но готовится: Сэм Альтман, похоже, строит ядерный бункер на своём ранчо",
+    "text": "Глава OpenAI Сэм Альтман (Sam Altman) потратил не менее $30 млн на приобретение, модернизацию и укрепление собственного загородного поместья Green Valley Ranch. Значительная часть последних строительных проектов на территории…",
     "source": "3DNews",
-    "url": "https://3dnews.ru/1152921/geymeri-vsyo-bolshe-lyubyat-starie-igri-na-novinki-prishlos-lish-10-igrovogo-vremeni-v-steam"
+    "url": "https://3dnews.ru/1152931/ne-gdyot-no-gotovitsya-sem-altman-pohoge-stroit-yaderniy-bunker-na-svoyom-rancho"
    },
    {
-    "title": "Epic Games запретила обучать ИИ на своих играх, хотя сама вовсю использует нейросети",
-    "text": "Epic Games начала рассылать пользователям уведомления об изменении условий использования своих продуктов. Обновленная редакция соглашения вступит в силу 21 января 2027 года. Одним из наиболее обсуждаемых положений стал запрет на…",
+    "title": "Чипы Nvidia текли в Китай рекой и без связей с Хуангом — хватало лазеек в системе контроля",
+    "text": "Хотя в центре скандала в сфере национальной безопасности США оказалась связь гендиректора Nvidia Дженсена Хуанга (Jensen Huang) с Элис Хуан (Alice Huang), которую подозревают в шпионаже в пользу КНР, а её бывшую фирму — в…",
     "source": "3DNews",
-    "url": "https://3dnews.ru/1152920/epic-games-zapretila-obuchat-ii-na-svoih-igrah-hotya-sama-vovsyu-ispolzuet-neyroseti"
+    "url": "https://3dnews.ru/1152928/chipi-nvidia-tekli-v-kitay-rekoy-i-bez-svyazey-s-huangom-hvatalo-lazeek-v-sisteme-kontrolya"
    },
    {
-    "title": "PlayStation 5 превратили в игровой ПК — на консоли запустили Windows 11 с поддержкой DirectX 12 Ultimate и DualSense",
-    "text": "Владельцы PlayStation 5 получили потенциальную возможность использовать игровую консоль в качестве второго компьютера под управлением Windows 11. Этого добился энтузиаст mr-Native, выпустивший загрузчик PSWloader с поддержкой…",
+    "title": "«Я вас подвёл»: глава Nvidia извинился перед сотрудниками после скандала",
+    "text": "Генеральный директор Nvidia Дженсен Хуанг (Jensen Huang) в предновогоднем обращении к сотрудникам компании признал свои ошибки и пообещал усилить контроль за соблюдением корпоративных требований. Одновременно он призвал коллектив…",
     "source": "3DNews",
-    "url": "https://3dnews.ru/1152919/playstation-5-prevratili-v-igrovoy-pk-na-konsoli-zapustili-windows-11-s-poddergkoy-directx-12-ultimate-i-dualsense"
+    "url": "https://3dnews.ru/1152927/ya-vas-podvyol-glava-nvidia-izvinilsya-pered-sotrudnikami-posle-skandala"
    },
    {
-    "title": "«Вот и настоящая игра года вышла»: мод «Хроники Миртаны: Архолос» для «Готики 2» получил обновление 2.0, а перевод на русский придётся…",
-    "text": "Как и было обещано, 21 декабря состоялся релиз долгожданного расширенного издания глобального мода «Хроники Миртаны: Архолос» (The Chronicles of Myrtana: Archolos) для культовой ролевой игры «Готика 2» (Gothic 2) от Piranha…",
+    "title": "Новая статья: Обзор нового сезона Warface «Ледяной рубеж»: брутальный праздник",
+    "text": "Новый год уже на носу, и Warface подготовила сюрпризы для игроков — новый сезон, киберпанк-антураж и сюжетную операцию «Ледяной бункер». И, конечно же, море подарков! Мы с головой окунулись в этот брутальный праздник и спешим…",
     "source": "3DNews",
-    "url": "https://3dnews.ru/1152918/vot-i-nastoyashchaya-igra-goda-vishla-mod-hroniki-mirtani-arholos-dlya-gotiki-2-poluchil-obnovlenie-20-a-perevod-na-russkiy-pridyotsya-podogdat"
+    "url": "https://3dnews.ru/1152796/obzor-novogo-sezona-warface-ledyanoy-rubeg-brutalniy-prazdnik"
    },
    {
-    "title": "NASA пытается догнать Китай и Россию в квантовой связи — агентство провело первый эксперимент с самолётом",
-    "text": "NASA впервые передало одиночные фотоны между летящим самолётом и наземной станцией, продемонстрировав возможность организации квантового канала связи с воздушной платформой. Беспроводной лазерный канал способен увеличить…",
+    "title": "Бывший работник Electronic Arts показал, как выглядел прототип геймплея отменённой Mass Effect: Universe",
+    "text": "«Слитый» вскоре после закрытия BioWare внутренний трейлер продемонстрировал целевой уровень графики отменённой ролевой игры Mass Effect: Universe, а новая утечка показала, как несостоявшаяся RPG могла играться. Источник…",
     "source": "3DNews",
-    "url": "https://3dnews.ru/1152916/nasa-pitaetsya-dognat-kitay-i-rossiyu-v-kvantovoy-svyazi-agentstvo-provelo-perviy-eksperiment-s-samolyotom"
+    "url": "https://3dnews.ru/1152929/bivshiy-rabotnik-electronic-arts-pokazal-kak-viglyadel-prototip-geympleya-otmenyonnoy-mass-effect-universe"
    }
   ],
   "tartu": [
@@ -211,10 +211,10 @@
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWc3TE14emJhTFZqMzl3S0VXbjJyMENuM1EwMWdNRktfcXFHTWl4RVozVXZBXzRlbjFJRGVINFlKTzVHdVhnMnRSN2lwbTZqb01NVTFZVFU1bDljZVBFT0N0bWc3M1M3RXdUTkgzUDd3TWN0dUY2ck9IMzFXclJGR0dwUnpua3VqZnRLdGdfYk1RUjVrT056SUgwRzc1UWFPVzFCMW9B0gGrAUFVX3lxTFBEb1E2RWZ2Q2ZXV3RNQklvblhwaWNFWVBDTWZidUh5bWtKYng2cGg3UkxVNkxzUjViUkV5YTZ6ZzJGVEdwYnlWQTlQRHd1Z1FDTllrMUItdlotTjZTYXZoMHlrUDQ5SFA0YnJGRk56SE5YRlpYRUN5eHFiVXpIUlotS25mT2U3eGxuWW5pVmJTUFJVY0s2Wk5fNWxqaGhvdWUzUUNSOFVMVGM3OA?oc=5"
    },
    {
-    "title": "BrawlStars#Arts@brawlmommy#StarrNova@brawlmommyАвтор: kaloksketch 2026 | я у мамы бравлер | brawl stars",
+    "title": "NAVI заработали почти $5,6 млн на главных турнирах 2026-го. Какие из них принесли наибольший доход",
     "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yUEwyQjBvS3JUaV82alZPQUhJeVhBN1Yxbk50SXlISGxNcUk5ZnZvNW9lc0tFdXRkYVZqdW4td2lTaTRYdDdEZHNzcw?oc=5"
+    "source": "LIGA.net",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUHRnSTBvYVRYeXpmaC1zMnJZWnFReWNVaURiTEhZVDAwRmZEeGdnVTMzZGNjZ25Jc0hiM3Q1V0xXeHRoVnk5NjRwb0ZTdlQyTnNOVjVfNGNDemNPa0xHeE8tTHVDb0dRQmg0aXBCWXJqVkdLTmswOFRIM2wtZkZrZFVrSDJxMXMwMUZwUFc3WDdsS2haSHZYMmRZUnBEeFI4VWxHa3ZRbnVmZnJjbWZlT1NibXpKVTQtQzhCTGctTUhCM0RlekxGYlNISW5PRVFxTHNlc1Myd3kwU01yR3fSAeMBQVVfeXFMT3c5cGZ0Sm82RzVvb3lmOWZsRklSVnB6Sld3RENNcXJlem5GcmFWcktjV0JTVS11Z3dfemVkT1hrVkFKallYMjFBZ096WXFUbGpaazJRME9PUDEtQlFmMW9lcldseHNDZXFkRWxEWjFnemE3OVh3T3ZHWmVYNGZXbjdfSVhjMGVFLXNzQWo5VkxfUFpUUVJLSjRlWmxDSm1vd1poZGNTVjlsalV4SnBaZ3RDRlJFdERsbmhtMGxMOFBneVFSSlZXZXplcU44OHlFd3JlWjk0TDFjZWFMVzY5d2pXN2M?oc=5"
    }
   ]
  }
