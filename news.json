@@ -1,220 +1,153 @@
 {
- "updatedAt": "2026-12-22T18:40:30+02:00",
- "edition": "Лента обновлена",
+ "updatedAt": "2026-12-22T20:08:51+02:00",
+ "edition": "Вечерняя сводка",
  "urgent": null,
  "sections": {
   "estonia": [
    {
-    "title": "На шоссе Тарту-Выру погиб сбитый автомобилем пешеход",
-    "text": "Автомобиль насмерть сбил во вторник утром пешехода на шоссе Тарту-Выру.",
+    "title": "С 1 января подорожают алкоголь и табак, в мае топливо",
+    "text": "Акцизы на алкоголь и табак вырастут на 5%, минимальная база соцналога поднимется до 946 евро. С 1 мая акциз на бензин и дизель вырастет, у колонки это примерно плюс 8 центов за литр.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610231819/na-shosse-tartu-vyru-pogib-sbityj-avtomobilem-peshehod"
+    "url": "https://rus.err.ee/1610231548/minfin-v-2027-godu-v-jestonii-vyrastut-akcizy-i-izmenjatsja-pravila-nalogooblozhenija",
+    "hot": true
    },
    {
-    "title": "Михал: Паэт более эмпатичен, чем я",
-    "text": "Премьер-министр и председатель Партии реформ Кристен Михал заявил в передаче Vikerraadio \"Stuudios on peaminister\" (\"В студии премьер-министр\"), что не устал и не собирается никуда уходить. По его словам, честно было сказать, что…",
+    "title": "Мошенники за сутки выманили у жителей Эстонии около 190 000 евро",
+    "text": "В понедельник полиция получила 25 заявлений о мошенничестве. В одном случае аферисты от имени Swedbank в WhatsApp уговорили таллиннку отдать курьеру карту и PIN-коды.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610231833/mihal-pajet-bolee-jempatichen-chem-ja"
+    "url": "https://rus.err.ee/1610231899/uwerb-ot-dejstvij-moshennikov-za-poslednie-sutki-sostavil-pochti-200-000-evro",
+    "hot": true
    },
    {
-    "title": "Латвия предложит Эстонии и Литве партнерство в AirBaltic после стабилизации финансов",
-    "text": "По словам министра иностранных дел Латвии Гиртса Яунземса, после стабилизации финансового положения национальной авиакомпании AirBaltic Рига предложит Вильнюсу и Таллинну сотрудничество.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610231812/latvija-predlozhit-jestonii-i-litve-partnerstvo-v-airbaltic-posle-stabilizacii-finansov"
+    "title": "С 2027 года гражданам России и Беларуси запретят покупать жильё",
+    "text": "Запрет вступает в силу 1 января и касается тех, у кого нет долгосрочного вида на жительство. Уже купленную недвижимость отбирать не будут, аренда остаётся разрешённой.",
+    "source": "Postimees",
+    "url": "https://rus.postimees.ee/8604752/reshenie-prinyato-estoniya-zapretila-pokupku-nedvizhimosti-grazhdanami-rossii-i-belarusi"
    },
    {
-    "title": "Каллас: для ЭР самая большая опасность – дискуссия об изменении архитектуры безопасности Европы",
-    "text": "Одной из крупнейших внешнеполитических угроз для Эстонии в наступающем году станет дискуссия об изменении архитектуры европейской безопасности, заявила верховный представитель Европейского союза по иностранным делам и политике…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610231788/kallas-dlja-jer-samaja-bolshaja-opasnost-diskussija-ob-izmenenii-arhitektury-bezopasnosti-evropy"
+    "title": "Omniva: посылок перед Рождеством вдвое больше обычного",
+    "text": "Почта предупреждает, что время на отправку подарков к празднику почти вышло. Лучше не откладывать отправку на последние дни.",
+    "source": "ERR News",
+    "url": "https://news.err.ee/1610231533/omniva-package-volumes-double-as-final-christmas-delivery-window-narrows"
    },
    {
-    "title": "Департамент разрешил возобновить работу мясному предприятию Oskar LT",
-    "text": "Департамент сельского хозяйства и продовольствия (PTA) разрешил компании Oskar LT возобновить производство мясной продукции, а также вывести на рынок часть товаров, изготовленных до приостановки производства. Решение было принято…",
+    "title": "Регистрированная безработица в Эстонии выросла до 5,6%",
+    "text": "Доля зарегистрированных безработных снова подросла, в декабре сразу несколько крупных компаний объявили о сокращениях.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610231770/departament-razreshil-vozobnovit-rabotu-mjasnomu-predprijatiju-oskar-lt"
+    "url": "https://rus.err.ee/1610231293/uroven-zaregistrirovannoj-bezraboticy-v-jestonii-vyros-do-5-6"
    },
    {
-    "title": "Названы первые участники 10-го фестиваля Station Narva: среди них Night Tapes, säm и Yeboyah",
-    "text": "Фестиваль музыки и городской культуры Station Narva, который со 2 по 5 сентября 2027 года пройдет в Нарве в 10-й раз, объявил первых участников музыкальной программы. На юбилейном фестивале выступят эстонско-британская группа…",
+    "title": "Жильё в Эстонии за год подорожало на 6,7%",
+    "text": "Такой рост цен на жилую недвижимость Департамент статистики зафиксировал в третьем квартале по сравнению с прошлым годом.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610231773/nazvany-pervye-uchastniki-10-go-festivalja-station-narva-sredi-nih-night-tapes-sam-i-yeboyah"
-   },
-   {
-    "title": "Силы обороны Эстонии отметят 107-ю годовщину перемирия в Освободительной войне парадом в Нарве",
-    "text": "Третьего января по всей Эстонии пройдут мероприятия, посвященные памяти павших в Освободительной войне. В Нарве на Петровской площади состоится торжественное построение военнослужащих. Затем пройдет парад, будет и выставка…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610231746/sily-oborony-jestonii-otmetjat-107-ju-godovwinu-peremirija-v-osvoboditelnoj-vojne-paradom-v-narve"
-   },
-   {
-    "title": "Улица Аптеэги в Старом Таллинне открыта после реконструкции",
-    "text": "В ходе работ на улице Аптеэги, соединяющей Ратушную площадь и улицу Вене, были обновлены дорожное покрытие и подземные инженерные сети, а также создано целостное уличное пространство.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610231731/ulica-aptejegi-v-starom-tallinne-otkryta-posle-rekonstrukcii"
+    "url": "https://rus.err.ee/1610231305/ceny-na-zhile-v-jestonii-v-tretem-kvartale-vyrosli-na-6-7-v-godovom-ischislenii"
    }
   ],
   "world": [
    {
-    "title": "Война в Украине: ВСУ атаковали мост в Геническе, Россия вывела из строя два из трех ключевых мостов Запорожья",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "title": "Кушнер: сначала сделка Европы с Россией, потом гарантии Украине",
+    "text": "По данным Politico, спецпосланник США требует от Европы договориться с Москвой о новом порядке безопасности. Эстонские политики называют такие идеи опасными для региона.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610231285/politico-kushner-predjavil-evrope-ultimatum",
+    "hot": true
+   },
+   {
+    "title": "КСИР заявил об ударе по американским Patriot в Кувейте",
+    "text": "Кувейт сообщил об отражении угроз дронов и ракет. Перед этим удар беспилотника в Ираке убил нескольких иранцев, Тегеран обвинил США и пообещал ответить.",
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/kuwaits-army-says-it-is-responding-hostile-drone-missile-threats-2026-12-21/"
+   },
+   {
+    "title": "Удары по Запорожью: шесть погибших, повреждён мост",
+    "text": "Россия также атаковала грузовые суда в порту Черноморска. Движение по Крымскому мосту возобновили после выходных атак украинских дронов.",
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/russia-hits-bridge-ukraines-zaporizhzhia-cargo-ships-defence-ministry-says-2026-12-22/"
+   },
+   {
+    "title": "Взрыв на оружейном заводе в Сербии: ЕС прислал экспертов",
+    "text": "Погибли не менее 20 человек, около 1800 пострадали. По данным NYT, разведка США подозревает причастность российских спецслужб, Москва это отрицает.",
+    "source": "Havana Times / Democracy Now",
+    "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/"
+   },
+   {
+    "title": "Совбез ООН предложил временного генсека",
+    "text": "Срок Гутерриша истекает 31 декабря. Совет Безопасности рекомендовал на временный пост Кэтрин Поллард из Гайаны, решение за Генассамблеей.",
     "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+    "url": "https://www.bbc.co.uk/news/articles/cq62282nr221o"
    },
    {
-    "title": "Предрождественский шторм в США: сотни авиарейсов задержаны, тысячи человек остались без электричества",
-    "text": "Из-за сильного шторма десятки тысяч человек остались без электричества на западном побережье США — в штатах Вашингтон, Калифорния и Орегон. В самый загруженный для аэропортов период — дни перед Рождеством — сотни рейсов отменены…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cm0ee1py05pgo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "В Финляндии снизят цены на оформление паспортов и ID-карт",
-    "text": "В Финляндии с 2027 года снизят размер госпошлины за оформление паспорта и удостоверения личности.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610231816/v-finljandii-snizjat-ceny-na-oformlenie-pasportov-i-id-kart"
-   },
-   {
-    "title": "Юри Луйк: заявление Кушнера следует воспринимать всерьез",
-    "text": "По мнению бывшего постоянного представителя Эстонии при НАТО Юри Луйка, поскольку специальный представитель президента США Джаред Кушнер находится в очень близких отношениях с Дональдом Трампом, к его заявлениям об архитектуре…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610231783/juri-lujk-zajavlenie-kushnera-sleduet-vosprinimat-vserez"
-   },
-   {
-    "title": "Ильвес: тезисы Кушнера об архитектуре безопасности невежественны",
-    "text": "По словам экс-президента Тоомаса Хендрика Ильвеса, заявления специального представителя президента США Джареда Кушнера по поводу архитектуры безопасности в Европе свидетельствуют о его невежестве, поскольку у Европы уже есть своя…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610231750/ilves-tezisy-kushnera-ob-arhitekture-bezopasnosti-nevezhestvenny"
-   },
-   {
-    "title": "ЕС в 2026 году не выплатит Украине часть средств из-за невыполненных реформ",
-    "text": "Из 45 млрд евро, предусмотренных для Украины на 2026 год в рамках 90-миллиардного кредита ЕС, Украина недополучила 256 млн евро из-за несвоевременного выполнения восьми реформ в рамках программы Ukraine Facility.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610231755/es-v-2026-godu-ne-vyplatit-ukraine-chast-sredstv-iz-za-nevypolnennyh-reform"
-   },
-   {
-    "title": "Зеленский назначил новым послом Украины в США Алексея Гавриша",
-    "text": "Президент Украины Владимир Зеленский назначил во вторник посла Украины в Норвегии Алексея Гавриша новым послом в США на фоне сохраняющейся напряженности в отношениях Киева и Вашингтона и усиления давления на Киев со стороны…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610231705/zelenskij-naznachil-novym-poslom-ukrainy-v-ssha-alekseja-gavrisha"
-   },
-   {
-    "title": "Цахкна: решение о том, где находится НАТО, принимает само НАТО, а не Путин",
-    "text": "Комментируя заявления Джареда Кушнера об архитектуре европейской безопасности, министр иностранных дел Эстонии Маргус Цахкна сказал, что не видел никаких выдвинутых Кушнером ультиматумов, а также подчеркнул, что решение о том…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610231644/cahkna-reshenie-o-tom-gde-nahoditsja-nato-prinimaet-samo-nato-a-ne-putin"
+    "title": "В Газе от холода умирают младенцы",
+    "text": "Минздрав Газы сообщает минимум о пяти младенцах, погибших от переохлаждения этой зимой. Израильские удары за сутки унесли жизни не менее 11 человек.",
+    "source": "Havana Times / Democracy Now",
+    "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/"
    }
   ],
   "tech": [
    {
-    "title": "«Выглядит, будто выпал из 2003 года»: первый трейлер фильма по The Legend of Zelda разделил фанатов на два лагеря",
-    "text": "Горячо ожидаемый фильм Nintendo, Sony Pictures Entertainment, Columbia Pictures и A2 Productions по мотивам серии приключенческих фэнтезийных экшенов The Legend of Zelda спустя три года после анонса удостоился дебютного трейлера.…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152974/viglyadit-budto-vipal-iz-2003-goda-perviy-treyler-filma-po-the-legend-of-zelda-razdelil-fanatov-na-dva-lagerya"
+    "title": "Конгресс США единогласно ужесточил экспорт ИИ-чипов",
+    "text": "Палата представителей приняла пакет 331 голосом против 0, он запрещает продажу Nvidia Blackwell в Китай. Подпишет ли его Трамп, неясно, ASML и Нидерланды недовольны.",
+    "source": "Quartz",
+    "url": "https://qz.com/house-passes-ai-chip-export-controls-bill-trump-122126",
+    "hot": true
    },
    {
-    "title": "«Вы их просто готовить не умеете…» — Apple объяснила, как правильно пользоваться и ухаживать за iPhone Duo",
-    "text": "Apple опубликовала документ с рекомендациями по уходу за iPhone Duo — похоже, в компании пришли к выводу, что владельцам устройств не помешают чёткие рекомендации по уходу за складным смартфоном. Приводятся подробные инструкции…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152973/vi-ih-prosto-gotovit-ne-umeete-apple-obyasnila-kak-pravilno-uhagivat-za-iphone-duo"
+    "title": "Браузер Arc сегодня перестал работать",
+    "text": "Аккаунты отключены, личные данные удалят в течение 30 дней. Закладки, пароли и вкладки можно перенести в браузер Dia от тех же разработчиков.",
+    "source": "MLQ.ai",
+    "url": "https://mlq.ai/news/arc-browser-for-mac-and-windows-shuts-down-today-as-the-browser-company-shifts-to-dia/"
    },
    {
-    "title": "Google признала, что ИИ-поиск убивает посещаемость сайтов, но быстро взяла свои слова обратно",
-    "text": "Компания Google признала, что функции поиска на базе ИИ заметно сокращают трафик, поступающий на сайты, информация которых используется для формирования ответов. В публикации в блоге Google Cloud, которая к настоящему моменту…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152970/google-priznala-chto-iipoisk-ubivaet-poseshchaemost-saytov-no-potom-vzyala-svoi-slova-obratno"
+    "title": "Anthropic подвела итоги двухнедельной паузы для новой модели",
+    "text": "Внутреннюю модель Model 8 запретили использовать для создания более мощного ИИ, доля такой работы упала примерно на 98%. Критики в отрасли называют паузу формальной.",
+    "source": "Interesting Engineering",
+    "url": "https://interestingengineering.com/ai-robotics/anthropic-two-week-pause-model-self-improvement"
    },
    {
-    "title": "Украсть, подделать, обмануть — мошенники открыли чёрный рынок почти халявного доступа к ИИ-моделям",
-    "text": "Новым направлением деятельности мошенников в интернете стала кража или подделка учётных данных доступа к платным ИИ-моделям. Вычислительные ресурсы ИИ или токены стали предметом всех возможных схем жульничества с ними — от…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152969/ukrast-poddelat-obmanut-moshenniki-otkrili-chyorniy-rinok-pochti-halyavnogo-dostupa-k-iimodelyam"
+    "title": "Google признала, что ИИ-поиск отнимает трафик у сайтов",
+    "text": "Компания допустила, что из-за ИИ-ответов гораздо меньше людей переходят по ссылкам. Параллельно Google тестирует изменения в ИИ-ответах, чтобы чаще кликали по рекламе.",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
    },
    {
-    "title": "Основа Galaxy S27: Samsung представила флагманский процессор Exynos 2700 с новой компоновкой против перегрева",
-    "text": "Samsung официально анонсировала Exynos 2700 — флагманский мобильный чип, который, в частности, будет использоваться в некоторых смартфонах Galaxy S27. Серийное производство мощного процессора уже стартовало, сообщил корейский…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152967/osnova-galaxy-s27-samsung-predstavila-flagmanskiy-protsessor-exynos-2700-s-novoy-komponovkoy-protiv-peregreva"
+    "title": "Уязвимость GPUScope следит за вкладками через видеокарту",
+    "text": "Исследователи показали, как JavaScript по активности GPU определяет открытые сайты и даже ролики YouTube в Chrome и Firefox с точностью до 90%.",
+    "source": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning"
    },
    {
-    "title": "На PlayStation 4 впервые запустили Windows напрямую — уже можно поиграть в GTA IV и Minecraft",
-    "text": "У владельцев PlayStation 4 появилась возможность превратить свою консоль в полноценный ПК под управлением Windows 10 или Windows 11. Новый пакет прошивок и драйверов PS4-EDK2 с открытым исходным кодом, а также вышедший на днях…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152966/na-playstation-4-vpervie-zapustili-windows-napryamuyu-uge-mogno-poigrat-v-gta-iv-i-minecraft"
-   },
-   {
-    "title": "Вопреки надеждам Xbox, амбициозная ролевая игра The Elder Scrolls VI: Sentinel выйдет не раньше 2029 года",
-    "text": "Затянутость разработки горячо ожидаемой фэнтезийной ролевой игры The Elder Scrolls VI: Sentinel от Bethesda Game Studios уже давно стала притчей во языцех, и в ближайшие два года ситуация, похоже, не изменится. Источник…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152968/vopreki-nadegdam-xbox-ambitsioznaya-rolevaya-igra-the-elder-scrolls-vi-sentinel-viydet-ne-ranshe-2029-goda"
-   },
-   {
-    "title": "Марсианский спутник Mars Odyssey напоследок показал кратер, который исследует марсоход Curiosity",
-    "text": "Проведя 25 лет на орбите Красной планеты и сделав более 1,5 млн снимков его поверхности и атмосферы, 7 декабря аппарат Mars Odyssey завершил свою миссию. NASA опубликовало последние полученные с его помощью изображения. Источник…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152965/marsianskiy-sputnik-mars-odyssey-naposledok-pokazal-krater-kotoriy-issleduet-marsohod-curiosity"
+    "title": "Xbox Live восстановили после сбоя входа",
+    "text": "Microsoft сообщила, что большинство игроков снова могут войти в аккаунт после масштабного сбоя.",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
    }
   ],
   "tartu": [
    {
-    "title": "Hannes Jaakson: kas sinu telefon teab, et oled purjus?",
-    "text": "Nutitelefon kogub juba praegu palju erinevaid andmeid inimese liigutuste, ekraanil toksimise ja kõne kohta. Kõik need aga muutuvad, kui inimene on purjus. Neid muutusi mõõtes saaks hinnata inimese tegevusvõimet ning seeläbi…",
+    "title": "Биоинформатик ТУ получил грант ERC почти на 2 млн евро",
+    "text": "Каур Алазоо будет с помощью ИИ изучать, как крупные перестройки ДНК связаны с риском болезней, на данных Эстонского биобанка.",
     "source": "Novaator",
-    "url": "https://novaator.err.ee/1610231515/hannes-jaakson-kas-sinu-telefon-teab-et-oled-purjus"
-   },
-   {
-    "title": "Vaimse tervise raskustega inimeste hääl avab kogukonna nähtamatu poole",
-    "text": "Vaimse tervise raskustega inimeste jaoks on kuuluvustunde tekkimiseks olulised paigad, kus saab küll viibida koos teistega, kuid pole suhtlemissurvet. Sellised kohad on näiteks kirikud, raamatukogud ja pargid, rääkis Tartu…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610231386/vaimse-tervise-raskustega-inimeste-haal-avab-kogukonna-nahtamatu-poole"
-   },
-   {
-    "title": "Ülikool soovib kaunist pühadeaega",
-    "text": "",
-    "source": "Tartu Ülikool",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wd1JFZ0hEX3BSTFEyNlpFcDNqNXJBMEQ2R21FdzZmMmtQVnIyTm52Nk5xc3lfempUbjBUWjRmSGp5M3ZyZXNyWW9vUk5oUU9SQVJWNzRTcnlnbTIxSVpaeDFRRUg2ZXc?oc=5"
-   },
-   {
-    "title": "Liikumiseeskujude videosari Tartu Ülikooli YouTube’i kanalil",
-    "text": "",
-    "source": "Tartu Ülikool",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUjRJQUlnck00aDJzby1qNDQwbVRsdTBHZmNVZVltOHplZzcyMXM0M1dXX3hjYWlycnJ0QnFBRWVTaEM2SjBCMTI3UUFEd09hSnBXakxJcGlJMDRVS19fTUhZal95eEVvdWpNazU0cW9TOFNhdzM0XzJpaUU0bTZoOGpEVUZCYkI5VVE?oc=5"
-   },
-   {
-    "title": "TÄNA DELFI TV-s | Tartu Ülikool Maks & Moorits tõmbab eurosarjale joone alla Saksamaa klubi vastu",
-    "text": "",
-    "source": "Delfi Sport",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWpQRVhDN3RWVC13VnlaOXg5V2pfZHFLYldpWFFCN1ktdWNjWnp1UnVMZV9mcjJ3ellTa0NsbS1zdFAzNFhrNUotQkhmRldkTlM5bFJBWkJfNWpfb013U3RJeUNOdkFvSXdaa3BTN3AzQWxpYmtkWjFxRkJ5c1lOd3NBZFMxVXhzdjVFSEFYN3hwdWlQT3Bmb2g5ZHdZSXhBSjBuUHVmOGpTcDdvUHV4ZkV1OHdMWjJ4aTB2YTM2QWNlck4tWGdORW12TC0?oc=5"
+    "url": "https://novaator.err.ee/1610220502/eesti-teadlased-toid-tartu-ulikooli-ligi-viie-miljoni-euro-eest-erc-grante"
    }
   ],
   "brawl": [
    {
-    "title": "Событие к выходу Руби и Рэя уже в игре! В Brawl Stars началось событие раннего доступа к выходу последних двух... 2026",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10Mi1nQVRJVEZjYWRacGtacEpsV01DVlpHSDlmZU5ZdkxqSXdnRDFVRmpiT2VKWVpZdENONTkwdm1acU5acDI5X21fTQ?oc=5"
+    "title": "Событие выхода Руби и Рэя: второго бойца можно получить бесплатно",
+    "text": "Нужно открыть 14 ящиков, каждый за 2 победы. Сначала забери бесплатного бойца из 12-го окошка адвент-календаря, если ещё не сделал.",
+    "source": "Timesaver",
+    "url": "https://timesaver.gg/blog/brawl-stars-rey-and-ruby",
+    "hot": true
    },
    {
-    "title": "Премьера Brawl Talk состоится в начале января. Как вы уже могли заметить, план обновлений Brawl Stars в этом году заметно... 2026 …",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Hem9rcWREMUZDQjIzeGFENjFWUXdtcnhCR1NqT0JDS1ZIVUR5ZlA5U3JHVHZqOFdLbUd3YlR1U0JGVVZ5ME5UMnVoSQ?oc=5"
+    "title": "Руби и Рэй: мифические бойцы с общей чертой",
+    "text": "Рэй снайпер, Руби наносит урон. Вместе в команде они лечат друг друга атаками и ускоряются навстречу.",
+    "source": "BrawlUp",
+    "url": "https://brawl-up.com/news/rey-and-ruby-brawl-stars"
    },
    {
-    "title": "Почему Brawl Stars полтора года не пускали в мировой релиз",
-    "text": "",
-    "source": "MySlo",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lzZVJHX1htYVBFSFJ4bXEwdVRoZlY1UUQxQ3lxakpNNGt6TE9ROHpUV1ZjNHYtbUhWVWVHRldyTVNNTXJaUElzX09KS0F0aVRqTXF2RU96ZkQ3QVJhalhkbnVSRnozM1paLXItWkJwTTBxNVNVRWlTdnA0TS05ampRbkI1bV9tcnpiaDJxbTBNSGfSAZgBQVVfeXFMTmZoS2swc185WkdPbGlzUG9LOTg5NTdXNDZ3RXpfbU5COG1fQnBOLW51Z0FpQm5lQ2pXa1BpdkhVLXVpb1BKQVk5aWlsOVFNMXpZUnNkQlg4RVNKa0tIeXRSQWpDVHNBdE9sdmdZRDFSeXhHeE5zR05Cck10VnppOVMzX0pGQXdNZnBtczNQdWpjdWQtSnZUWlM?oc=5"
-   },
-   {
-    "title": "NAVI попрощались со своим ростером по Brawl Stars",
-    "text": "",
-    "source": "Tribuna.com",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWc3TE14emJhTFZqMzl3S0VXbjJyMENuM1EwMWdNRktfcXFHTWl4RVozVXZBXzRlbjFJRGVINFlKTzVHdVhnMnRSN2lwbTZqb01NVTFZVFU1bDljZVBFT0N0bWc3M1M3RXdUTkgzUDd3TWN0dUY2ck9IMzFXclJGR0dwUnpua3VqZnRLdGdfYk1RUjVrT056SUgwRzc1UWFPVzFCMW9B0gGrAUFVX3lxTFBEb1E2RWZ2Q2ZXV3RNQklvblhwaWNFWVBDTWZidUh5bWtKYng2cGg3UkxVNkxzUjViUkV5YTZ6ZzJGVEdwYnlWQTlQRHd1Z1FDTllrMUItdlotTjZTYXZoMHlrUDQ5SFA0YnJGRk56SE5YRlpYRUN5eHFiVXpIUlotS25mT2U3eGxuWW5pVmJTUFJVY0s2Wk5fNWxqaGhvdWUzUUNSOFVMVGM3OA?oc=5"
-   },
-   {
-    "title": "BrawlStars#Arts@brawlmommy#StarrNova@brawlmommyАвтор: kaloksketch 2026 | я у мамы бравлер | brawl stars",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yUEwyQjBvS3JUaV82alZPQUhJeVhBN1Yxbk50SXlISGxNcUk5ZnZvNW9lc0tFdXRkYVZqdW4td2lTaTRYdDdEZHNzcw?oc=5"
+    "title": "Сезон Brawlidays идёт до 7 января",
+    "text": "В игре адвент-календарь, режим CounterLight с захватом ёлок и праздничные скины, в финале календаря скин Пэм.",
+    "source": "Esports.gg",
+    "url": "https://esports.gg/guides/mobile/brawl-stars-brawlidays-2026-skins-events/"
    }
   ]
  }
