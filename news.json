@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T23:54:38+02:00",
+ "updatedAt": "2026-12-23T04:14:14+02:00",
  "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
@@ -61,6 +61,18 @@
     "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
    },
    {
+    "title": "Умер символ Голливуда Клинт Иствуд. Ему было 96 лет",
+    "text": "Клинт Иствуд был актером, режиссером, продюсером, а иногда даже композитором. С его именем связано около 40 фильмов.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cm4gg57kp7xlo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "New York Times пишет, что завод взрывчатки в Сербии, вероятно, подорвали дроны ГРУ. Число жертв выросло до 20",
+    "text": "Западные источники издания отмечают, что деталь, связанная с дронами, пока не подтверждена окончательно, а многие обстоятельства взрывов по-прежнему не установлены, в частности, кто управлял дронами, атаковавшими склады с…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c52eek1l8vjvo?at_medium=RSS&at_campaign=rss"
+   },
+   {
     "title": "Двойной захват. SpaceX впервые «поймала» на Земле обе части ракеты Starship",
     "text": "Орбитальная часть Starship, высотой с 17-этажный дом вошла в атмосферу Земли после 22-часового полета, пролетела над южным побережьем Техаса у Мексиканского залива, в воздухе приняла вертикальное положение и, ненадолго зависнув…",
     "source": "BBC",
@@ -89,26 +101,32 @@
     "text": "Российский миллиардер Джамалдин Пашаев использовал свои суда, чтобы помогать Москве получать оружие и технологии из-за рубежа, обеспечивая жизненно важные поставки для войны против Украины.",
     "source": "ERR",
     "url": "https://rus.err.ee/1610231872/smi-rossijskij-milliarder-postavljal-na-svoih-sudah-v-rf-oruzhie-iz-irana"
-   },
-   {
-    "title": "Предрождественский шторм в США: сотни авиарейсов задержаны, тысячи человек остались без электричества",
-    "text": "Из-за сильного шторма десятки тысяч человек остались без электричества на западном побережье США — в штатах Вашингтон, Калифорния и Орегон. В самый загруженный для аэропортов период — дни перед Рождеством — сотни рейсов отменены…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cm0ee1py05pgo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "В Финляндии снизят цены на оформление паспортов и ID-карт",
-    "text": "В Финляндии с 2027 года снизят размер госпошлины за оформление паспорта и удостоверения личности.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610231816/v-finljandii-snizjat-ceny-na-oformlenie-pasportov-i-id-kart"
    }
   ],
   "tech": [
+   {
+    "title": "Китай, Европа и Япония раскритиковали новые ограничения США на поставки чипов",
+    "text": "Во вторник Китай, Европейский союз и Япония выступили единым фронтом против американского законопроекта, ограничивающего экспорт полупроводников. Его принятие грозит серьёзным противостоянием, в котором Вашингтон оказывается в…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152993/kitay-evropa-i-yaponiya-raskritikovali-novie-ogranicheniya-ssha-na-postavki-chipov"
+   },
+   {
+    "title": "Не нужны ни куки, ни история: сайты научились подсматривать за соседними вкладками через дыру в GPU",
+    "text": "Специалисты из Рурского университета в Бохуме (Ruhr University Bochum) и Института безопасности и конфиденциальности Общества Макса Планка (Max Planck Institute for Security and Privacy) продемонстрировали новый метод слежки в…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152992/ne-nugni-ni-kuki-ni-istoriya-sayti-nauchilis-podsmatrivat-za-sosednimi-vkladkami-cherez-diru-v-gpu"
+   },
    {
     "title": "«Всё уже украдено до нас» — контрабандисты придумали, как списать ИИ-серверы Nvidia после пожара и отправить их в Китай",
     "text": "По мере расследования путей контрабанды ускорителей Nvidia в Китай американские следователи словно знакомятся с цитатами из комедий Гайдая от «не виноватая я, он сам пришёл» до «всё уже украдено до нас». Любовницы, переклеенные…",
     "source": "3DNews",
     "url": "https://3dnews.ru/1152991/operatsiya-i-i-drugie-priklyucheniya-kontrabandistov-kak-chipi-nvidia-taykom-vivozyat-v-kitay"
+   },
+   {
+    "title": "Новая статья: Обзор и тест системы жидкостного охлаждения PCCooler GT360 ARGB Digital",
+    "text": "Большие системы жидкостного охлаждения с 360-мм радиаторами уже мало кого пугают, в том числе и в бюджетном классе, где производители готовы предоставить пользователям такую же функциональность и, что самое интересное…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152696/obzor-pccooler-gt360-argb-digital"
    },
    {
     "title": "Новая статья: Обзор ИБП Powercom Raptor Plus LCD (RPT2200EULCD)",
@@ -133,24 +151,6 @@
     "text": "Руководители технологических компаний Кремниевой долины всё чаще обращаются за советами к ведьмам, астрологам и экстрасенсам. Как пишет Business Insider, на фоне обострения конкуренции в области искусственного интеллекта…",
     "source": "3DNews",
     "url": "https://3dnews.ru/1152986/kremnievaya-dolina-podklyuchila-magiyu-k-gonke-ii-itkompanii-massovo-prizivayut-astrologov-i-vedm"
-   },
-   {
-    "title": "Браузер Arc окончательно закрылся — но его идеи продолжат жить в конкурентах",
-    "text": "Компания The Browser Company прекратила работу браузера Arc для Windows и macOS. Проект так и не смог завоевать массовую аудиторию, однако ряд реализованных в нем решений получил распространение в конкурирующих браузерах, включая…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152985/brauzer-arc-okonchatelno-zakrilsya-no-ego-idei-prodolgat-git-v-konkurentah"
-   },
-   {
-    "title": "ИИ научили беречь доверенное ему оборудование как родное — эффективность производства водорода взлетела",
-    "text": "Инженеры Массачусетского технологического института (MIT) разработали ИИ-систему управления добычей водорода методом электролиза, которая позволяет снизить деградацию рабочих элементов от нестабильной нагрузки. Это самое больное…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152984/ii-nauchili-berech-doverennoe-emu-oborudovanie-kak-rodnoe-effektivnost-proizvodstva-vodoroda-vzletela"
-   },
-   {
-    "title": "ИИ прописали американским больницам от кадрового кризиса — но он сделал только хуже",
-    "text": "ИИ пришёл в американские больницы, чтобы разгрузить медсестёр и навести порядок в рабочих процессах, но, похоже, получилось ровно наоборот. Алгоритмы составляют графики с изнурительными сменами, усугубляют нехватку персонала и…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152983/ii-propisali-amerikanskim-bolnitsam-ot-kadrovogo-krizisa-no-on-sdelal-tolko-huge"
    }
   ],
   "tartu": [
@@ -187,6 +187,12 @@
   ],
   "brawl": [
    {
+    "title": "Как задонатить в Brawl Stars в России и не переплатить",
+    "text": "",
+    "source": "Хабр",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45Q1B2OFYtTVVja2lVVjRaRWhwazZidlhleVpqU1dzeU1ROWlWNWNvMDFIbU9BcUkwa3hHSk1reDA4elcxOVc0cG04NjRLZldMZDh6cHBJeUJmQ1I0WDV4OUFGbWhfMHJXSi02ckdsbTRUQlXSAVhBVV95cUxPZmE3UXNQZU1iTDgzTmhBYVNaZmdSamhPclp6UVJ5TkpyQ2lxdXhxdUluSEpNWndjbFk1cVpKakhROE5fTGN0TUdmRGItV3NsWlg1RDRSTmln?oc=5"
+   },
+   {
     "title": "Событие к выходу Руби и Рэя уже в игре! В Brawl Stars началось событие раннего доступа к выходу последних двух... 2026",
     "text": "",
     "source": "ВКонтакте",
@@ -209,12 +215,6 @@
     "text": "",
     "source": "Tribuna.com",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWc3TE14emJhTFZqMzl3S0VXbjJyMENuM1EwMWdNRktfcXFHTWl4RVozVXZBXzRlbjFJRGVINFlKTzVHdVhnMnRSN2lwbTZqb01NVTFZVFU1bDljZVBFT0N0bWc3M1M3RXdUTkgzUDd3TWN0dUY2ck9IMzFXclJGR0dwUnpua3VqZnRLdGdfYk1RUjVrT056SUgwRzc1UWFPVzFCMW9B0gGrAUFVX3lxTFBEb1E2RWZ2Q2ZXV3RNQklvblhwaWNFWVBDTWZidUh5bWtKYng2cGg3UkxVNkxzUjViUkV5YTZ6ZzJGVEdwYnlWQTlQRHd1Z1FDTllrMUItdlotTjZTYXZoMHlrUDQ5SFA0YnJGRk56SE5YRlpYRUN5eHFiVXpIUlotS25mT2U3eGxuWW5pVmJTUFJVY0s2Wk5fNWxqaGhvdWUzUUNSOFVMVGM3OA?oc=5"
-   },
-   {
-    "title": "BrawlStars#Arts@brawlmommy#StarrNova@brawlmommyАвтор: kaloksketch 2026 | я у мамы бравлер | brawl stars",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yUEwyQjBvS3JUaV82alZPQUhJeVhBN1Yxbk50SXlISGxNcUk5ZnZvNW9lc0tFdXRkYVZqdW4td2lTaTRYdDdEZHNzcw?oc=5"
    }
   ]
  }
