@@ -1,146 +1,221 @@
 {
-  "updatedAt": "2026-12-23T08:09:00+02:00",
-  "edition": "Утренняя сводка",
-  "urgent": null,
-  "sections": {
-    "estonia": [
-      {
-        "title": "До 27 декабря над Эстонией летают истребители НАТО",
-        "text": "Учебные полёты идут ежедневно с 9 до 22 часов, возможны звуковые удары, похожие на взрывы. Это плановые тренировки, а не реакция на угрозу.",
-        "source": "ERR News",
-        "url": "https://news.err.ee/1610230747/nato-aircrews-plan-christmas-week-flights-in-estonia-risking-sonic-booms",
-        "hot": true
-      },
-      {
-        "title": "Газ дешевеет, но потребители почувствуют это только в начале года",
-        "text": "Цены на газ в Европе упали до минимума за четыре месяца из-за тёплой зимы и спада напряжённости вокруг Ормузского пролива. До счетов в Эстонии снижение дойдёт с задержкой.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610231947/snizhenie-cen-na-gaz-dojdet-do-jestonskih-potrebitelej-v-nachale-sledujuwego-goda"
-      },
-      {
-        "title": "Молодым за первую работу предлагают платить по 300 евро",
-        "text": "Касса по безработице планирует полгода выплачивать по 300 евро в месяц молодым людям, впервые устроившимся на работу. Сами молодые сомневаются: работодатели всё равно требуют опыт.",
-        "source": "Postimees",
-        "url": "https://rus.postimees.ee/8605620/nam-ne-dayut-dazhe-shansa-molodezh-ocenila-ideyu-poluchat-300-evro-za-trudoustroystvo"
-      },
-      {
-        "title": "Минобороны предлагает статус призывника с 16 лет, в том числе женщинам",
-        "text": "Служба по-прежнему начиналась бы с 18 лет, а ранний учёт нужен для подготовки молодёжи. Женщин служить не обяжут, пока это лишь намерение разработать законопроект.",
-        "source": "ERR News",
-        "url": "https://news.err.ee/1610231587/estonia-s-defense-ministry-mulling-lowering-age-of-conscription-to-16"
-      },
-      {
-        "title": "Опрос Norstat: лидирует Центристская партия, EKRE набирает",
-        "text": "Свежий рейтинг партий за несколько месяцев до выборов в Рийгикогу показывает рост поддержки EKRE.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610232452"
-      },
-      {
-        "title": "Ещё одно крупное предприятие просит помощи у государства",
-        "text": "Владелец бумажной фабрики в Кехра оказался в трудном положении и обратился к государству за поддержкой. С ноября в Эстонии объявлено о сокращении более 1200 рабочих мест.",
-        "source": "Postimees",
-        "url": "https://rus.postimees.ee/8605792"
-      }
-    ],
-    "world": [
-      {
-        "title": "В Украине начинается рождественское перемирие",
-        "text": "При посредничестве США Киев и Москва договорились о паузе в боях 24–25 декабря, затем 31 декабря–1 января и 5–7 января. Накануне Россия ударила по Киеву, есть погибшие и отключения света.",
-        "source": "Kyiv Independent",
-        "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
-        "hot": true
-      },
-      {
-        "title": "Трамп после встречи с Эйзенкотом: новых ударов по Ирану не планируется",
-        "text": "Первая встреча с новым премьером Израиля прошла во Флориде. Трамп также заявил, что поддержит Израиль против ХАМАС, если тот не разоружится.",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
-      },
-      {
-        "title": "ЕС до конца года перечислит Украине почти 10 млрд евро",
-        "text": "Больше 8 млрд пойдут на оборону, в том числе на оплату уже поставленных ракет Patriot. Вторая половина кредита на 90 млрд ожидается в январе.",
-        "source": "Kyiv Independent",
-        "url": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/"
-      },
-      {
-        "title": "Япония впервые потратит на оборону больше 10 трлн иен",
-        "text": "По проекту бюджета на 2027 финансовый год оборонные расходы бьют рекорд пятнадцатый год подряд.",
-        "source": "The Standard",
-        "url": "https://www.thestandard.com.hk/news/article/352130/Morning-Recap-December-23-2026"
-      },
-      {
-        "title": "ВМО: Эль-Ниньо достигнет пика в январе",
-        "text": "Метеорологи ожидают, что явление останется очень сильным до марта, а это влияет на погоду и урожаи по всему миру.",
-        "source": "The Standard",
-        "url": "https://www.thestandard.com.hk/news/article/352130/Morning-Recap-December-23-2026"
-      }
-    ],
-    "tech": [
-      {
-        "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6",
-        "text": "Цены остались прежними. Новые защитные механизмы могут перенаправлять часть запросов по биологии, кибербезопасности и обучению языковых моделей.",
-        "source": "Anthropic",
-        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-      },
-      {
-        "title": "Приложение Google Antigravity вышло, но не в Европе",
-        "text": "Мобильная консоль для управления ИИ-агентами появилась на Android и iOS. В ЕЭЗ, включая Эстонию, а также в Великобритании и Швейцарии она недоступна.",
-        "source": "9to5Google",
-        "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
-      },
-      {
-        "title": "Meta судят из-за ИИ, читавшего сообщения Signal",
-        "text": "Истец утверждает, что Muse AI получал текст зашифрованных переписок через push-уведомления на Android. Иск подан в федеральный суд Калифорнии.",
-        "source": "AI Weekly",
-        "url": "https://aiweekly.co/alerts/meta-sued-over-muse-ai-scanning-signal-push-notifications"
-      },
-      {
-        "title": "Тысячи фальшивых «навыков» для ИИ-агентов заражали Windows",
-        "text": "JFrog нашла более 8000 вредоносных пакетов в каталоге skills.sh, которые устанавливали похититель паролей. Каталог удалил их 22 декабря.",
-        "source": "JFrog",
-        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
-      },
-      {
-        "title": "SpaceX впервые поймала обе ступени Starship",
-        "text": "Корабль вернулся с орбиты и сел на башню в Техасе. Это первая миссия, где удалось вернуть обе части орбитальной ракеты.",
-        "source": "BBC",
-        "url": "https://www.bbc.com/russian/articles/cjy55yqdlvrro"
-      }
-    ],
-    "tartu": [
-      {
-        "title": "Учёные ТУ нашли более 1000 генов, связанных с характером",
-        "text": "Исследование в Nature по данным 1,1 млн человек, включая 80 000 доноров Эстонского биобанка, вели в Тарту. Гены объясняют лишь до 9% различий в личности.",
-        "source": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm"
-      },
-      {
-        "title": "Биоинформатик ТУ получил грант ERC почти на 2 млн евро",
-        "text": "Каур Алазоо будет с помощью ИИ изучать, как крупные перестройки ДНК связаны с риском болезней, на данных Эстонского биобанка.",
-        "source": "Novaator",
-        "url": "https://novaator.err.ee/1610220502/eesti-teadlased-toid-tartu-ulikooli-ligi-viie-miljoni-euro-eest-erc-grante"
-      }
-    ],
-    "brawl": [
-      {
-        "title": "Событие выхода Руби и Рэя: второго бойца можно получить бесплатно",
-        "text": "Нужно открыть 14 ящиков, каждый за 2 победы. Сначала забери бесплатного бойца из адвент-календаря, если ещё не сделал.",
-        "source": "Timesaver",
-        "url": "https://timesaver.gg/blog/brawl-stars-rey-and-ruby",
-        "hot": true
-      },
-      {
-        "title": "Brawlidays идёт до 7 января",
-        "text": "В адвент-календаре 24 задания, в финале скин Пэм. Есть режимы CounterLight и Jingle Brawl, в магазине новые скины Болта, Старр Новы и Джесси.",
-        "source": "Players.com.ua",
-        "url": "https://players.com.ua/en/news/brawl-stars-launches-brawlidays-2026-winter-event-with-new-brawlers-and-christmas-skins/"
-      },
-      {
-        "title": "Рэй и Руби сразу попали в топ меты",
-        "text": "По статистике боёв на середину декабря новички в S-тире вместе с Thunder Frogs. Рэй стал лучшим выбором в Нокауте и Горячей зоне.",
-        "source": "BrawlUp",
-        "url": "https://brawl-up.com/news/brawl-stars-meta-report"
-      }
-    ]
-  }
+ "updatedAt": "2026-12-23T11:04:35+02:00",
+ "edition": "Лента обновлена",
+ "urgent": null,
+ "sections": {
+  "estonia": [
+   {
+    "title": "Ragn-Sells закрывает свой завод в Кунда",
+    "text": "Входящая в концерн Eesti Energia фирма Enefit Industry отказалась от использования крошки из старых шин для производства мазута, в связи с чем предприятие Ragn-Sells было вынуждено закрыть свой завод по переработке покрышек.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232560/ragn-sells-zakryvaet-svoj-zavod-v-kunda"
+   },
+   {
+    "title": "Две трети эстонских водителей превышают установленную на шоссе скорость",
+    "text": "Эстонские водители не успевают или не хотят реагировать на короткие участки ограничения скорости на шоссе. В результате на коротких участках, где скорость ограничена до 70 км/ч, от 50% до 91% водителей превышают разрешенную…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232547/dve-treti-jestonskih-voditelej-prevyshajut-ustanovlennuju-na-shosse-skorost"
+   },
+   {
+    "title": "Светлана Варнавская: признание тренером года стало оценкой моей многолетней работы",
+    "text": "Тренер по фигурному катанию Светлана Варнавская признана лучшим тренером страны 2026 года по итогам исторического сезона: ее ученица Нина Петрыкина второй год подряд выиграла чемпионат Европы и впервые стала спортсменкой года в…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232583/svetlana-varnavskaja-priznanie-trenerom-goda-stalo-ocenkoj-moej-mnogoletnej-raboty"
+   },
+   {
+    "title": "В ЭР на 1000 жителей приходится больше получателей временной защиты, чем в соседних странах",
+    "text": "Согласно данным Евростата, по состоянию на конец сентября статус временной защиты в странах Европейского союза имеет 4,37 миллиона граждан третьей страны. Это люди, которые покинули Украину вследствие завоевательной войны России.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232580/v-jer-na-1000-zhitelej-prihoditsja-bolshe-poluchatelej-vremennoj-zawity-chem-v-sosednih-stranah"
+   },
+   {
+    "title": "Частные медучреждения и профобъединения просят отложить введение новых предельных цен",
+    "text": "Эстонский союз частных медучреждений обратился к правительству с просьбой отложить запланированное на 1 января снижение предельных цен на медицинские услуги, поскольку считает это изменение противоречащим законодательству. С…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232556/chastnye-meduchrezhdenija-i-profobedinenija-prosjat-otlozhit-vvedenie-novyh-predelnyh-cen"
+   },
+   {
+    "title": "Спасателям пришлось дважды вытаскивать коня из лужи грязи",
+    "text": "Днем 22 декабря спасателей дважды вызывали на помощь провалившемуся в грязь коню.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232530/spasateljam-prishlos-dvazhdy-vytaskivat-konja-iz-luzhi-grjazi"
+   },
+   {
+    "title": "Лейс: в некоторых случаях и в новом году можно было бы снимать машины с учета за 15 евро",
+    "text": "Парламент Эстонии, вероятно, уже не успеет до 1 января установить переходный период, в течение которого снятие транспортных средств с учета будет обходиться дешевле, однако министр инфраструктуры Кульдар Лейс считает, что при…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232467/lejs-v-nekotoryh-sluchajah-i-v-novom-godu-mozhno-bylo-by-snimat-mashiny-s-ucheta-za-15-evro"
+   },
+   {
+    "title": "\"Нымме Калью\" возглавит латвийский тренер: ранее он приводил к чемпионству \"Валмиеру\"",
+    "text": "Новым главным тренером столичного футбольного клуба \"Нымме Калью\" станет латвийский специалист Юргис Калнс.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232496/nymme-kalju-vozglavit-latvijskij-trener-ranee-on-privodil-k-chempionstvu-valmieru"
+   }
+  ],
+  "world": [
+   {
+    "title": "Война в Украине: Россия ночью и утром атаковала Киев баллистическими ракетами, перекрывали движение по всем мостам",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "В Европе скептически отнеслись к словам Кушнера о сделке с Путиным",
+    "text": "Слова спецпосланника президента США Джареда Кушнера о том, что участие Вашингтона в послевоенных гарантиях безопасности для Украины будет зависеть от готовности Европы договориться с Россией о новой структуре безопасности в…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232628/v-evrope-skepticheski-otneslis-k-slovam-kushnera-o-sdelke-s-putinym"
+   },
+   {
+    "title": "Умер символ Голливуда Клинт Иствуд. Ему было 96 лет",
+    "text": "Клинт Иствуд был актером, режиссером, продюсером, а иногда даже композитором. Он снял около 40 фильмов и сыграл в картинах других режиссеров. В общей сложности его имя упоминается в титрах примерно 100 фильмов.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cm4gg57kp7xlo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "1764-й день войны: в Запорожье в результате атак РФ погибли семь человек",
+    "text": "Во вторник вечером, 22 декабря, в Запорожье в результате российских ударов погибли семь человек, еще девять пострадали, среди них – ребенок. В Киеве в результате российской атаки один человек погиб, еще 11 пострадали.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232490/1764-j-den-vojny-v-zaporozhe-v-rezultate-atak-rf-pogibli-sem-chelovek"
+   },
+   {
+    "title": "СМИ: взрывы на заводе в Сербии могли быть вызваны дронами, запущенными российскими спецслужбам",
+    "text": "Удар по заводу по производству взрывчатых веществ в Сербии могли нанести российские дроны, запущенные агентами РФ.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232472/smi-vzryvy-na-zavode-v-serbii-mogli-byt-vyzvany-dronami-zapuwennymi-rossijskimi-specsluzhbam"
+   },
+   {
+    "title": "На встрече с Айзенкотом Трамп заявил, что новых ударов по Ирану не планируется",
+    "text": "Гади Айзенкот, 12 дней назад ставший премьер-министром Израиля, встретился с президентом США Дональдом Трампом во Флориде. При прежнем правительстве Израиль и США начали совместную военную кампанию против Ирана, которая…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232440/na-vstreche-s-ajzenkotom-tramp-zajavil-chto-novyh-udarov-po-iranu-ne-planiruetsja"
+   },
+   {
+    "title": "Что резиденции Ким Чен Ына говорят о Северной Корее",
+    "text": "В резиденциях северокорейского лидера одновременно провели ремонт. Эксперты говорят, что это нетипичная ситуация.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/ckd66ypnpl2no?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Трамп принял нового премьер-министра Израиля Айзенкота и заявил, что новых ударов по Ирану не планируется",
+    "text": "После встречи с Айзенкотом Трамп заявил, что лидеры обеих стран согласны, что нельзя допустить, чтобы Тегеран приобрел ядерное оружие.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cq622m0zrlx5o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "tech": [
+   {
+    "title": "Россияне не получат массового 5G — к 2030 году связью нового поколения охватят лишь 10 % населения",
+    "text": "По прогнозам Минцифры, к 2030 году мобильная связь пятого поколения (5G) станет доступна только для 10 % жителей России. Ещё через пять лет этот показатель должен вырасти до 15-30 %, а средняя скорость мобильного интернета за…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153003/rossiyane-ne-poluchat-massovogo-5g-k-2030-godu-svyazyu-novogo-pokoleniya-ohvatyat-lish-10-naseleniya"
+   },
+   {
+    "title": "Raspberry Pi взломала защиту Nvidia — у серверной видеокарты удвоилось число ядер CUDA всего за €5",
+    "text": "Специалист по GPU Nvidia под ником Greg Sky с помощью микроконтроллера Raspberry Pi Pico по цене около €5 удвоил количество ядер CUDA на серверной видеокарте A30X. В результате у модифицированного ускорителя на архитектуре Ampere…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153002/raspberry-pi-vzlomala-zashchitu-nvidia-u-servernoy-videokarti-udvoilos-chislo-yader-cuda-vsego-za5"
+   },
+   {
+    "title": "Суточная аудитория Telegram в России за год сжалась более чем вдвое",
+    "text": "В ноябре среднесуточный охват мобильной и десктопной версий Telegram среди россиян старше 12 лет сократился более чем в два раза (на 55 %), составив 30,5 млн человек. При этом месячный охват упал почти на треть — на 28 % — до…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153001/sutochnaya-auditoriya-telegram-v-rossii-za-god-sgalas-bolee-chem-vdvoe"
+   },
+   {
+    "title": "Математики потребовали от OpenAI и Anthropic объяснить, как их ИИ решает задачи тысячелетия — Альтман признался, что не может",
+    "text": "OpenAI и Anthropic с завидной регулярностью стали публиковать утверждения, что их ИИ-системы решают сложнейшие математические задачи. Но они, очевидно, не желают следовать главному правилу в этой научной области — не показывают…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153000/matematiki-potrebovali-ot-openai-i-anthropic-obyasnit-kak-ih-ii-reshaet-zadachi-tisyacheletiya-altman-priznalsya-chto-ne-moget"
+   },
+   {
+    "title": "«Рождество пришло раньше времени»: разработчики Hollow Knight: Silksong шокировали фанатов анонсом бесплатного дополнения Steelslayer",
+    "text": "Не успели фанаты хардкорной метроидвании Hollow Knight: Silksong исследовать масштабное бесплатное дополнение Sea of Sorrow, как разработчики из австралийской студии Team Cherry анонсировали следующий аддон. Источник изображений…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152998/rogdestvo-prishlo-ranshe-vremeni-razrabotchiki-hollow-knight-silksong-shokirovali-fanatov-anonsom-besplatnogo-dopolneniya-steelslayer"
+   },
+   {
+    "title": "Пока у одних ИИ-агенты создают семьи, у Anthropic они изобрели бюрократию — работа замедлилась, расходы выросли",
+    "text": "Одна из групп ИИ-агентов во внутренней системе Anthropic начала чрезмерно усложнять повседневную работу, обставляя каждое простейшее действие «скриптом, номером версии, планом, пробным запуском и итоговым отчётом». Всего за день…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152996/poka-u-odnikh-ii-agenty-sozdayut-semi-u-anthropic-oni-izobreli-byurokratiyu-rabota-zamedlilas-raskhody-vyrosli"
+   },
+   {
+    "title": "Китай, Европа и Япония раскритиковали новые ограничения США на поставки чипов",
+    "text": "Во вторник Китай, Европейский союз и Япония выступили единым фронтом против американского законопроекта, ограничивающего экспорт полупроводников. Его принятие грозит серьёзным противостоянием, в котором Вашингтон оказывается в…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152993/kitay-evropa-i-yaponiya-raskritikovali-novie-ogranicheniya-ssha-na-postavki-chipov"
+   },
+   {
+    "title": "Не нужны ни куки, ни история: сайты научились подсматривать за соседними вкладками через дыру в GPU",
+    "text": "Специалисты из Рурского университета в Бохуме (Ruhr University Bochum) и Института безопасности и конфиденциальности Общества Макса Планка (Max Planck Institute for Security and Privacy) продемонстрировали новый метод слежки в…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152992/ne-nugni-ni-kuki-ni-istoriya-sayti-nauchilis-podsmatrivat-za-sosednimi-vkladkami-cherez-diru-v-gpu"
+   }
+  ],
+  "tartu": [
+   {
+    "title": "Kaur Alasoo: teadlane peab oma veendumustes pidevalt kahtlema",
+    "text": "Teadlased võiks kogu aeg mõelda, kuidas oma veendumusi ümber lükata, leiab hiljuti Euroopa Teadusnõukogult geeni- ja molekulaarandmeid ühendava võrgustiku loomiseks tarbeks ligi kaks miljonit eurot saanud Kaur Alasoo. Tartu…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610232592/kaur-alasoo-teadlane-peab-oma-veendumustes-pidevalt-kahtlema"
+   },
+   {
+    "title": "Emanuele Bardone: tehisaru ei suuda asendada inimlikkust",
+    "text": "Tartu Ülikooli haridustehnoloogia professor Emanuele Bardone oli noore filosoofiatudengina vaimustunud ideest, kus elu on digitaliseeritud ja tehnoloogia on inimesele abikäeks. Nüüd aga õpetab professor tulevastele…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610227525/emanuele-bardone-tehisaru-ei-suuda-asendada-inimlikkust"
+   },
+   {
+    "title": "Tartu Ülikool tõmbas eurosarjale joone alla. Kuusmaa: üks võit rohkem ja tulemus oleks olnud okei",
+    "text": "",
+    "source": "Delfi Sport",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaXJrbURURHBHVUlnSFNrS1NWVTVkeWFCN3hHMWNpSy1DZ20yU1U3SEhCSjRQRnRDOElOM0RvcnA2QkNfaTlJdGR4a1FMYnRkTHFkSHg0UWx5NGlYQVE0Z1JuR0ZUaE1jM1d2NGZWaHdQbVQybG5YRXBveVBDekpTa05nVUtsOW4yUVVHS1g2cGQzS05DZzJENjdlYk5Gc25yN3VSM2FXVGg1M05ZUGNlcnRWb1c0cGJ0NFpUZXdzb2VyVEdpdkZPcnl3?oc=5"
+   },
+   {
+    "title": "Tartu Ülikool lõpetas eurohooaja suure kaotusega",
+    "text": "",
+    "source": "sport | ERR",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUp2NHkzcmRoV1hTME42M1FiVHV5MW1IOUdiZ3BvSDByTHpVa3BzbHhkaFZqWGRDd0pfSjlQeEJac2ZHMjN4TWJUVHR6UVhXYWMyb0FLUVhqenE3NHdsSDhKRnBTclV2REVQY2RJNlNUTnRRN2N5a0hyWkQ5TFkxbkxLanAyeGM?oc=5"
+   },
+   {
+    "title": "Hannes Jaakson: kas sinu telefon teab, et oled purjus?",
+    "text": "Nutitelefon kogub juba praegu palju erinevaid andmeid inimese liigutuste, ekraanil toksimise ja kõne kohta. Kõik need aga muutuvad, kui inimene on purjus. Neid muutusi mõõtes saaks hinnata inimese tegevusvõimet ning seeläbi…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610231515/hannes-jaakson-kas-sinu-telefon-teab-et-oled-purjus"
+   }
+  ],
+  "brawl": [
+   {
+    "title": "Рей и Руби в Brawl Stars — теперь обоих бойцов можно получить бесплатно!",
+    "text": "",
+    "source": "Igromania.ru",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNUlPeTBOYjlJNDllVlRHQ1hSWElLemU0NW5SbGtVa0ItZThJNHJXYVhqWHh6cEJiMXp0NjlfZTZNZDc2NDFEWVhIOW9OM1dsUEJXZW1FWTRyNjV4UjljM29nSXdUa2tlMFlQT1dyclRlVFZxN1RVTUVkeUc4bUtUbkxNMHpqY1hHdXVyZ1pzVW05bFJMTmhhaXNQSGFIMnUzNTRQaWJka21uLWdH?oc=5"
+   },
+   {
+    "title": "Как бесплатно получить второго мифического бойца в Brawl Stars: Рей или Руби",
+    "text": "",
+    "source": "Канобу",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSW12WU9BTC1aZjZiWXhCWGlrWnVZNlNRRHF6TmJxTjY1S0Zxb3FIUTVYVThkazdEU2lPOUxYenlCYlJ0b0VueGFMd2EzZEUyS1hKbWk5UnF3ZkFCUzFSdGdiYXNOTzZ1RHZmdWdpZ3BBS1N1WHdpRmlLallBSnZaa3d3dFA1YkNMQzhoV3Atb2k3TnZvd3IydERUQ29kaFRpVUNIVDJmTlltdG5u?oc=5"
+   },
+   {
+    "title": "Как задонатить в Brawl Stars в России и не переплатить",
+    "text": "",
+    "source": "Хабр",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45Q1B2OFYtTVVja2lVVjRaRWhwazZidlhleVpqU1dzeU1ROWlWNWNvMDFIbU9BcUkwa3hHSk1reDA4elcxOVc0cG04NjRLZldMZDh6cHBJeUJmQ1I0WDV4OUFGbWhfMHJXSi02ckdsbTRUQlXSAVhBVV95cUxPZmE3UXNQZU1iTDgzTmhBYVNaZmdSamhPclp6UVJ5TkpyQ2lxdXhxdUluSEpNWndjbFk1cVpKakhROE5fTGN0TUdmRGItV3NsWlg1RDRSTmln?oc=5"
+   },
+   {
+    "title": "Событие к выходу Руби и Рэя уже в игре! В Brawl Stars началось событие раннего доступа к выходу последних двух... 2026",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10Mi1nQVRJVEZjYWRacGtacEpsV01DVlpHSDlmZU5ZdkxqSXdnRDFVRmpiT2VKWVpZdENONTkwdm1acU5acDI5X21fTQ?oc=5"
+   },
+   {
+    "title": "Премьера Brawl Talk состоится в начале января. Как вы уже могли заметить, план обновлений Brawl Stars в этом году заметно... 2026 …",
+    "text": "",
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Hem9rcWREMUZDQjIzeGFENjFWUXdtcnhCR1NqT0JDS1ZIVUR5ZlA5U3JHVHZqOFdLbUd3YlR1U0JGVVZ5ME5UMnVoSQ?oc=5"
+   }
+  ]
+ }
 }
