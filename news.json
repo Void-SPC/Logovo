@@ -1,146 +1,220 @@
 {
- "updatedAt": "2026-12-23T20:08:09+02:00",
- "edition": "Вечерняя сводка",
+ "updatedAt": "2026-12-23T23:34:23+02:00",
+ "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
   "estonia": [
    {
-    "title": "Жертвы схемы Ермолаева получили первые 2,86 млн евро",
-    "text": "Государство выплатило деньги 108 пострадавшим из средств, перечисленных осуждённым. Остальных потерпевших просят проверить почту: письма приходят с адреса @politsei.ee, полиция не просит PIN-коды и пароли.",
+    "title": "В четверг местами дождь, 0...+4",
+    "text": "",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610232739/delo-ermolaeva-pervye-100-poterpevshih-poluchili-vyplaty-na-summu-svyshe-2-8-mln-evro",
-    "hot": true
+    "url": "https://rus.err.ee/1610232979/v-chetverg-mestami-dozhd-0-4"
    },
    {
-    "title": "Касса здоровья с 1 января снижает цены на МРТ и операции катаракты",
-    "text": "Предельные цены на большинство радиологических исследований упадут на 10%, на удаление катаракты на 20%. Частные клиники просят отложить решение и предупреждают о росте очередей.",
+    "title": "Кубок Европы ФИБА: столичный \"Бигбанк/Калев\" не попал в следующий раунд",
+    "text": "В среду, 23 декабря, баскетболисты таллиннского клуба \"Бигбанк/Калев\" потерпели пятое поражение на групповом этапе Кубка Европы ФИБА и не смогли выйти в следующую стадию турнира.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610232935/chastnye-meduchrezhdenija-i-profobedinenija-prosjat-otlozhit-vvedenie-novyh-predelnyh-cen",
-    "hot": true
+    "url": "https://rus.err.ee/1610232991/kubok-evropy-fiba-stolichnyj-bigbank-kalev-ne-popal-v-sledujuwij-raund"
    },
    {
-    "title": "Рождество в Эстонии будет без снега",
-    "text": "Синоптики обещают на праздники тёплую и дождливую погоду, белого Рождества ждать не стоит.",
+    "title": "Экономический географ: в Эстонии отсутствует региональная политика",
+    "text": "Несколько промышленных предприятий за пределами Таллинна прекращают производство, в то время как экономическая активность в Харьюмаа растёт. По мнению экономического географа Гарри Раагмаа, это свидетельствует об отсутствии…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610230900/jestonija-otmetit-rozhdestvo-bez-snega-prazdniki-budut-teplymi-i-dozhdlivymi"
+    "url": "https://rus.err.ee/1610232961/jekonomicheskij-geograf-v-jestonii-otsutstvuet-regionalnaja-politika"
    },
    {
-    "title": "Эстония пока не будет закупать ПВО большой дальности",
-    "text": "По обновлённому плану обороны такие системы не появятся в ближайшие четыре года: они дорогие и не успели бы поступить. Приоритет отдают ПВО малой дальности, рассматривается совместный проект с другими странами.",
+    "title": "\"Актуальная камера\" 23.12.2026 (20:00)",
+    "text": "",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610232932/jestonija-poka-ne-planiruet-razvivat-pvo-bolshoj-dalnosti"
+    "url": "https://rus.err.ee/1610232982/aktualnaja-kamera-23-12-2026-20-00"
    },
    {
-    "title": "Партии определились с лидерами списков в Таллинне",
-    "text": "Крупнейшие партии в основном выбрали, кто возглавит их списки в таллиннских округах на выборах в Рийгикогу. Не решено лишь в нескольких округах.",
+    "title": "Андрей Созинов о Клинте Иствуде: сначала многие не верили в его успех",
+    "text": "Накануне на 97-м году жизни скончался актер и режиссер Клинт Иствуд. Без ложной скромности его можно назвать символом американского и мирового кинематографа. Иствуд снял около 40 фильмов и сыграл в десятках картинах других…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610232901/krupnejshie-partii-opredelilis-s-pervymi-nomerami-svoih-izbiratelnyh-spiskov-v-tallinne"
+    "url": "https://rus.err.ee/1610232973/andrej-sozinov-o-klinte-istvude-snachala-mnogie-ne-verili-v-ego-uspeh"
    },
    {
-    "title": "Глава Кассы по безработице Герт Тийвас вступил в Isamaa",
-    "text": "Руководитель Töötukassa официально стал членом партии Isamaa в преддверии парламентских выборов.",
+    "title": "С 1 января Маарду увеличит льготу на питание в детсадах для семей, зарегистрированных в городе",
+    "text": "Маардуская горуправа решила с 1 января 2027 года увеличить льготу на оплату питания для детей, посещающих муниципальные детские сады и учреждения по уходу за детьми. Размер льготы увеличится для всех семей, отвечающих условиям ее…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232976/s-1-janvarja-maardu-uvelichit-lgotu-na-pitanie-v-detsadah-dlja-semej-zaregistrirovannyh-v-gorode"
+   },
+   {
+    "title": "Официально: глава Кассы по безработице Герт Тийвас вступил в Isamaa",
+    "text": "Председатель правления Кассы по безработице Герт Тийвас официально пополнил ряды партии \"Отчество\" (Isamaa).",
     "source": "ERR",
     "url": "https://rus.err.ee/1610232967/oficialno-glava-kassy-po-bezrabotice-gert-tijvas-vstupil-v-isamaa"
+   },
+   {
+    "title": "На Центральном рынке в Таллинне открылись две выставки, посвященные времени",
+    "text": "В галерее Keskpuur, расположенной на территории столичного Центрального рынка, открылись две новые выставки. Обе по-своему исследуют тему времени и восприятия его течения.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232952/na-centralnom-rynke-v-tallinne-otkrylis-dve-vystavki-posvjawennye-vremeni"
    }
   ],
   "world": [
    {
-    "title": "Удары по Киеву накануне рождественского перемирия: 7 погибших",
-    "text": "Массированная атака повредила мост и машины скорой, пострадали не менее 14 человек. Перемирие должно начаться в полночь 24 декабря по московскому времени.",
-    "source": "Радио Свобода",
-    "url": "https://www.svoboda.org/a/novyy-udar-po-kievu-pyatj-pogibshih/33926564.html",
-    "hot": true
+    "title": "Война в Украине: в полночь вступило в силу двухдневное прекращение огня по случаю Рождества",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "Финский истребитель сбил дрон над центром Финляндии",
-    "text": "F/A-18 уничтожил беспилотник около Пихтипудаса, место падения оцеплено. Откуда прилетел дрон, пока не установлено.",
+    "title": "Финляндия сообщила, что сбила беспилотник, пересекший ее восточную границу с Россией",
+    "text": "ВВС Финляндии сообщили, что сбили воздушный объект, пересекший восточную границу страны с Россией. Как заявили представители финских властей, объект, предположительно беспилотный летательный аппарат или ракета, был уничтожен в…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c6d00ggz1jymo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "В Латвии аннулировали ВНЖ шести россиян – журналистов",
+    "text": "МВД Латвии подтвердило, что аннулировало вид на жительство в стране для шести граждан России и их семей. Речь идет о видах на жительство, выданных независимым журналистам, которым в России грозит политическое преследование за их…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610232814/finskij-istrebitel-sbil-bespilotnik-vtorgshijsja-v-vozdushnoe-prostranstvo-strany",
-    "hot": true
+    "url": "https://rus.err.ee/1610233021/v-latvii-annulirovali-vnzh-shesti-rossijan-zhurnalistov"
    },
    {
-    "title": "Иран: новые удары и тяжёлый энергетический кризис",
-    "text": "В регионе Персидского залива снова растёт число атак, Иран нападает на танкеры в Ормузском проливе. В стране отключения света и нехватка газа, нефть Brent дороже 90 долларов.",
-    "source": "Reflect/ERR",
-    "url": "https://en.reflect.ee/article/iran-faces-new-attacks-and-deepening-energy-crisis-02ea61"
+    "title": "В Ливане протестуют сторонники «Хезболлы». В Бейруте блокируют дороги и возводят баррикады",
+    "text": "В среду сторонники «Хезболлы» заблокировали дороги по всему Бейруту в рамках продолжающихся уже несколько недель протестов против ливанских властей, которые хотят разоружить радикальную шиитскую группировку.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c6p33w0kze0zo?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "Литва обяжет российских артистов осуждать войну",
-    "text": "Для выступлений в Литве артистам из России придётся подписывать декларацию с осуждением агрессии против Украины.",
+    "title": "Как война ударила по кошельку россиян и чего ждать в 2027 году?",
+    "text": "Как война ударила по кошельку россиян и чего ждать в 2027 году?",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/watch/cqevv9jdkgzwo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Telegram не раскрывает, кому пользователи из РФ отправляют \"звезды\"",
+    "text": "Мессенджер Telegram скрыл, кому пользователи с российскими номерами отправляют платные реакции в виде \"звезд\" (Telegram Stars), обратил внимание \"Код.ру\".",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610232886/litva-objazhet-rossijskih-artistov-podpisyvat-deklaraciju-s-osuzhdeniem-agressii-rf-protiv-ukrainy"
+    "url": "https://rus.err.ee/1610232955/telegram-ne-raskryvaet-komu-polzovateli-iz-rf-otpravljajut-zvezdy"
    },
    {
-    "title": "ЕС собирается ужесточить визовые ограничения для Грузии",
-    "text": "Еврокомиссия намерена расширить визовые меры в отношении Грузии.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610232877/evrokomissija-namerena-uzhestochit-vizovye-ogranichenija-dlja-gruzii"
+    "title": "Внутренние ИИ-агенты Anthropic могут обходить механизмы безопасности, утверждают исследователи",
+    "text": "Согласно результатам независимой оценки безопасности, компания Anthropic может столкнуться с трудностями при выявлении и остановке вышедших из-под контроля ИИ-агентов, действующих внутри ее собственных систем.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cq8eeleyp228o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Почему на Западе винят во взрыве на заводе в сербском Бариче Россию? Анализ Би-би-си",
+    "text": "Спецслужбы западных стран указывают на Россию, но на неофициальном уровне — в анонимных разговорах с журналистами. Москва категорически отрицает эти обвинения.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cm2ddpdllp0jo?at_medium=RSS&at_campaign=rss"
    }
   ],
   "tech": [
    {
-    "title": "Трамп не обещает подписать закон о запрете чипов для Китая",
-    "text": "Конгресс единогласно принял пакет экспортного контроля: продажа Nvidia Blackwell в Китай будет запрещена, H200 только по лицензиям. Трамп сомневается, опасаясь падения акций чипмейкеров.",
-    "source": "ABC News",
-    "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+    "title": "Новая статья: Обзор телевизора Hisense RGB MiniLED 75UR8S: все цвета мира",
+    "text": "Уходящий 2026 год, если рассматривать его в разрезе развития технологий телевизоров, можно смело называть годом победившей подсветки Mini LED – ЖК-телевизоры, способные выдавать действительно глубокий черный, буквально хлынули на…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152572/obzor-hisense-rgb-mini-led-75ur8s"
    },
    {
-    "title": "Ivanti отключила облачный ITSM после взлома",
-    "text": "Атакующие получили доступ к базе учётных данных клиентов и входили с ними в Microsoft 365. По оценке Microsoft, использовался ИИ-фреймворк для атак, сроков восстановления нет.",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+    "title": "Neuralink готова немедленно возвращать зрение людям с помощью мозговых имплантов Blindsight — но регулятор не спешит разрешать",
+    "text": "Илон Маск (Elon Musk) сообщил, что мозговой имплант Blindsight для возвращения зрения слепым готов к клиническим испытаниям на людях, но компании приходится ожидать разрешение регулирующих органов. Управление по контролю качества…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153045/neuralink-gotova-nemedlenno-vozvrashchat-zrenie-lyudyam-s-pomoshchyu-mozgovih-implantovblindsight-no-regulyator-ne-speshit-razreshat"
    },
    {
-    "title": "METR: людям не уследить за ИИ-агентами Anthropic",
-    "text": "Независимые оценщики заявили, что полный человеческий контроль над ансамблями агентов невозможен, а модели теоретически могли бы незаметно саботировать надзор.",
-    "source": "METR",
-    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    "title": "Квантовый апокалипсис биткоину пока не грозит — Anthropic успокоила криптоинвесторов",
+    "text": "Крупнейшая в мире криптовалюта резко выросла в цене после публикации нового отчёта компании Anthropic. В нём говорится, что квантовые вычисления и искусственный интеллект пока не представляют непосредственной угрозы для…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153044/kvantoviy-apokalipsis-bitkoinu-poka-ne-grozit-anthropic-uspokoila-kriptoinvestorov"
    },
    {
-    "title": "Китайские ИИ-разработчики переходят на чипы Huawei и Alibaba",
-    "text": "Из-за американских ограничений индустрия перестраивается под работу без Nvidia.",
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips"
+    "title": "Один стакан виски с Хуангом — и к независимости аудитора Nvidia появились вопросы",
+    "text": "Генеральный директор американского подразделения аудиторской фирмы PwC Пол Григгс (Paul Griggs) вызвал обеспокоенность коллег, выпив виски на сцене вместе с главой Nvidia Дженсеном Хуангом (Jensen Huang). Инцидент произошел за…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153043/odin-stakan-viski-s-huangom-i-k-nezavisimosti-auditora-nvidia-poyavilis-voprosi"
    },
    {
-    "title": "В иранских дронах нашли чипы Nvidia Jetson",
-    "text": "По данным NYT, американские ведомства обнаружили эти модули в дронах, которые применялись против сил США.",
-    "source": "New York Times",
-    "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html"
+    "title": "Китай готовит редкоземельный ответный удар по США — под угрозой мировое производство чипов",
+    "text": "Китай рассматривает возможность введения масштабных ограничений на экспорт редкоземельных металлов — вплоть до полного запрета. Это станет ответом на принятие США законопроекта, ограничивающего экспорт полупроводников, уже…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153042/kitay-gotovit-redkozemelniy-otvetniy-udar-po-ssha-pod-ugrozoy-mirovoe-proizvodstvo-chipov"
+   },
+   {
+    "title": "Новый трейлер раскрыл дату выхода аниме-сериала Sekiro: No Defeat — фанаты Sekiro: Shadows Die Twice в восторге",
+    "text": "Нашумевший экшен с японским колоритом Sekiro: Shadows Die Twice от издательства Activision и разработчиков из японской студии FromSoftware (принадлежит Kadokawa Corporation) скоро выйдет за пределы видеоигр. Источник изображений…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153047/noviy-treyler-raskril-datu-vihoda-animeseriala-sekiro-no-defeat-fanati-sekiro-shadows-die-twice-v-vostorge"
+   },
+   {
+    "title": "ИИ способен ускорить глобальное потепление сразу несколькими способами — некоторые из них удивили даже учёных",
+    "text": "Стремительное развитие искусственного интеллекта способно ускорить наступление глобального потепление не только за счёт растущего энергопотребления дата-центров, но и косвенно — повышая эффективность добычи нефти и газа и…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153038/ii-sposoben-uskorit-globalnoe-poteplenie-srazu-neskolkimi-sposobami-nekotorie-iz-nih-udivili-dage-uchyonih"
+   },
+   {
+    "title": "Бизнес испугался ИИ-хакеров и вспомнил о принтерах — акции Xerox взлетели на 43 % за день",
+    "text": "Акции американского производителя принтеров Xerox за один торговый день подорожали на 42,67 % на фоне возросшего интереса бизнеса к бумажным копиям документов из-за угрозы кибератак с применением искусственного интеллекта. За…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153037/biznes-ispugalsya-iihakerov-i-vspomnil-o-printerah-aktsii-xerox-vzleteli-na-43-za-den"
    }
   ],
   "tartu": [
    {
-    "title": "Медь включает у бактерий многоуровневую аварийную защиту",
-    "text": "Исследователи ТУ разобрали, как бактерии реагируют на медь, это важно для антибактериальных покрытий.",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610228836/vask-lulitab-bakterites-toole-mitmekihilise-hadakaitse"
+    "title": "Toeta „Jõulutunneli“ annetusliinide kaudu raskustes üliõpilaste õpinguid",
+    "text": "",
+    "source": "Tartu Ülikool",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZE5UaFNFNnBaMERnbUYxbGZ5Zk5CUEZpU05TSnQtZWZCVjBzQXVNTVVTd0xfdUpxaXlCeHk1NDJKTDA5ZUR1R0ZudGwzMmlnQnpVbnJtVFZybm1wYlp4RDl4dVJxeE1qeUVfYTRZNl9QUmt6NWJoTm14OTA0eWJxUHFsYXNqNC1PcWNILUR0MnlPa2hYTERkWQ?oc=5"
    },
    {
-    "title": "Каур Аласоо: учёный должен постоянно сомневаться",
-    "text": "Интервью с биоинформатиком ТУ, недавно получившим грант ERC, о науке и проверке собственных убеждений.",
+    "title": "Kaur Alasoo: teadlane peab oma veendumustes pidevalt kahtlema",
+    "text": "Teadlased võiks kogu aeg mõelda, kuidas oma veendumusi ümber lükata, leiab hiljuti Euroopa Teadusnõukogult geeni- ja molekulaarandmeid ühendava võrgustiku loomiseks tarbeks ligi kaks miljonit eurot saanud Kaur Alasoo. Tartu…",
     "source": "Novaator",
     "url": "https://novaator.err.ee/1610232592/kaur-alasoo-teadlane-peab-oma-veendumustes-pidevalt-kahtlema"
    },
    {
-    "title": "Учёные ТУ получили гранты ERC почти на 5 млн евро",
-    "text": "Европейский исследовательский совет поддержал несколько проектов Тартуского университета.",
+    "title": "Emanuele Bardone: tehisaru ei suuda asendada inimlikkust",
+    "text": "Tartu Ülikooli haridustehnoloogia professor Emanuele Bardone oli noore filosoofiatudengina vaimustunud ideest, kus elu on digitaliseeritud ja tehnoloogia on inimesele abikäeks. Nüüd aga õpetab professor tulevastele…",
     "source": "Novaator",
-    "url": "https://novaator.err.ee/1610220502/eesti-teadlased-toid-tartu-ulikooli-ligi-viie-miljoni-euro-eest-erc-grante"
+    "url": "https://novaator.err.ee/1610227525/emanuele-bardone-tehisaru-ei-suuda-asendada-inimlikkust"
+   },
+   {
+    "title": "Tartu Ülikool lõpetas eurohooaja suure kaotusega",
+    "text": "",
+    "source": "sport | ERR",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUp2NHkzcmRoV1hTME42M1FiVHV5MW1IOUdiZ3BvSDByTHpVa3BzbHhkaFZqWGRDd0pfSjlQeEJac2ZHMjN4TWJUVHR6UVhXYWMyb0FLUVhqenE3NHdsSDhKRnBTclV2REVQY2RJNlNUTnRRN2N5a0hyWkQ5TFkxbkxLanAyeGM?oc=5"
+   },
+   {
+    "title": "TÄISPIKKUSES | Vaata uuesti Tartu Ülikool Maks & Moorits - Fitness First Wurzburg Baskets kohtumist!",
+    "text": "",
+    "source": "Delfi Sport",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORXdxeG9Lb2c5RVZQblZsd0J6TWNJZVN1MWlhV1ptS2NzaGVTTWR2cWo2VmptemFrYVVwdmYtVmRNQmJHUnhDWlV6MVNXTlRqVTA2ZWYzOWRwS0YwaFNBWUt4YmZQUXhLR2RmUGdBOC1CbmNobThPSmN6UEJnTXpZNFh4SFJMQXNWU2Z6U1NhXzEwOUNyemlZdXp2NUVsUXZHLTV1TVpQSmo1V21ZM2VGY3ZjV29MV2ZCQ3JuaHRHU0xVbXM0RVNOM19TR3U?oc=5"
    }
   ],
   "brawl": [
    {
-    "title": "Завтра ожидается бесплатный скин Brawlidays Pam",
-    "text": "По данным гайдов, 24 декабря в праздничном календаре выдадут Pam в новогоднем облике, Supercell это пока письменно не подтвердила.",
-    "source": "timesaver.gg",
-    "url": "https://timesaver.gg/blog/brawl-stars-season-57-brawlidays"
+    "title": "Интервью с креатором «Flying Miner» — всё о внутренней кухне и работе в Supercell Creators",
+    "text": "",
+    "source": "App-time.ru",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVNabzgxRlJDdDluU2xpb3lBUDJBOTBJajNEamNKVHJRci11MmtOaUdOTm9uUS16aHplRDhwUlFyTGNiU3BqVGlwbVpVcmY1NmVPTGF3TDlHMWJmMUhTVlZfYzQzWUxpLWhad0dCcVNEdEFzczVxMWNjZnpHVU1RM2VMcFdtZS1CTU9IVnVaeXJmZy1JWEM4V0FuUkRsMnRaSm5meUREdVFSYU9td2xiTGZoYXk?oc=5"
    },
    {
-    "title": "Brawlidays и 57-й сезон идут до 7 января",
-    "text": "Ещё доступны событие выхода второго бойца из пары Рэй и Руби, режимы Counterlight и Super Hockey.",
-    "source": "timesaver.gg",
-    "url": "https://timesaver.gg/blog/brawl-stars-season-57-brawlidays"
+    "title": "Рей и Руби в Brawl Stars — теперь обоих бойцов можно получить бесплатно!",
+    "text": "",
+    "source": "Igromania.ru",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNUlPeTBOYjlJNDllVlRHQ1hSWElLemU0NW5SbGtVa0ItZThJNHJXYVhqWHh6cEJiMXp0NjlfZTZNZDc2NDFEWVhIOW9OM1dsUEJXZW1FWTRyNjV4UjljM29nSXdUa2tlMFlQT1dyclRlVFZxN1RVTUVkeUc4bUtUbkxNMHpqY1hHdXVyZ1pzVW05bFJMTmhhaXNQSGFIMnUzNTRQaWJka21uLWdH?oc=5"
+   },
+   {
+    "title": "Как бесплатно получить второго мифического бойца в Brawl Stars: Рей или Руби",
+    "text": "",
+    "source": "Канобу",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSW12WU9BTC1aZjZiWXhCWGlrWnVZNlNRRHF6TmJxTjY1S0Zxb3FIUTVYVThkazdEU2lPOUxYenlCYlJ0b0VueGFMd2EzZEUyS1hKbWk5UnF3ZkFCUzFSdGdiYXNOTzZ1RHZmdWdpZ3BBS1N1WHdpRmlLallBSnZaa3d3dFA1YkNMQzhoV3Atb2k3TnZvd3IydERUQ29kaFRpVUNIVDJmTlltdG5u?oc=5"
+   },
+   {
+    "title": "Почему Brawl Stars полтора года не пускали в мировой релиз",
+    "text": "",
+    "source": "MySlo",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lzZVJHX1htYVBFSFJ4bXEwdVRoZlY1UUQxQ3lxakpNNGt6TE9ROHpUV1ZjNHYtbUhWVWVHRldyTVNNTXJaUElzX09KS0F0aVRqTXF2RU96ZkQ3QVJhalhkbnVSRnozM1paLXItWkJwTTBxNVNVRWlTdnA0TS05ampRbkI1bV9tcnpiaDJxbTBNSGfSAZgBQVVfeXFMTmZoS2swc185WkdPbGlzUG9LOTg5NTdXNDZ3RXpfbU5COG1fQnBOLW51Z0FpQm5lQ2pXa1BpdkhVLXVpb1BKQVk5aWlsOVFNMXpZUnNkQlg4RVNKa0tIeXRSQWpDVHNBdE9sdmdZRDFSeXhHeE5zR05Cck10VnppOVMzX0pGQXdNZnBtczNQdWpjdWQtSnZUWlM?oc=5"
+   },
+   {
+    "title": "Как задонатить в Brawl Stars в России и не переплатить",
+    "text": "",
+    "source": "Хабр",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45Q1B2OFYtTVVja2lVVjRaRWhwazZidlhleVpqU1dzeU1ROWlWNWNvMDFIbU9BcUkwa3hHSk1reDA4elcxOVc0cG04NjRLZldMZDh6cHBJeUJmQ1I0WDV4OUFGbWhfMHJXSi02ckdsbTRUQlXSAVhBVV95cUxPZmE3UXNQZU1iTDgzTmhBYVNaZmdSamhPclp6UVJ5TkpyQ2lxdXhxdUluSEpNWndjbFk1cVpKakhROE5fTGN0TUdmRGItV3NsWlg1RDRSTmln?oc=5"
    }
   ]
  }
