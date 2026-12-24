@@ -1,221 +1,154 @@
 {
- "updatedAt": "2026-12-24T18:25:32+02:00",
- "edition": "Лента обновлена",
- "urgent": null,
- "sections": {
-  "estonia": [
-   {
-    "title": "На Сааремаа создали регистр захоронений",
-    "text": "На Сааремаа после шести лет подготовки заработал регистр захоронений.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233321/na-saaremaa-sozdali-registr-zahoronenij"
-   },
-   {
-    "title": "Рыбакам компенсируют рост цен на топливо",
-    "text": "Рыболовецкие предприятия во второй раз в этом году смогут ходатайствовать о субсидии на компенсацию роста цен на топливо.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233369/rybakam-kompensirujut-rost-cen-na-toplivo"
-   },
-   {
-    "title": "Офтальмолог: с января Касса здоровья будет оплачивать проверку только одного глаза",
-    "text": "Из-за вступающих с нового года в силу ограничений на финансирование со стороны Кассы здоровья в дальнейшем при проверке зрения медучреждениям будут платить за обследование только одного глаза, сообщили офтальмологи.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233339/oftalmolog-s-janvarja-kassa-zdorovja-budet-oplachivat-proverku-tolko-odnogo-glaza"
-   },
-   {
-    "title": "Собаки без подарка не останутся: люди готовы все больше тратить на своих домашних питомцев",
-    "text": "Рождественский период - самый оживленный сезон продаж в зоомагазинах: в подарок домашним питомцам покупают игровые комплексы для лазания, собачьи лежанки, рождественские игрушки и жевательные косточки. Также возросла общая…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233352/sobaki-bez-podarka-ne-ostanutsja-ljudi-gotovy-vse-bolshe-tratit-na-svoih-domashnih-pitomcev"
-   },
-   {
-    "title": "Новым главным тренером \"Курессааре\" стал Марко Пярнпуу",
-    "text": "Тренерский штаб футбольного клуба \"Курессааре\", неудачно выступившего в последнем сезоне, возглавил Марко Пярнпуу.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233331/novym-glavnym-trenerom-kuressaare-stal-marko-pjarnpuu"
-   },
-   {
-    "title": "Каупо Мейель: рождественские истории о слежке, мошенниках, электричестве и технологиях",
-    "text": "Каупо Мейель рассказал в эфире Vikerraadio четыре волшебные рождественские истории о борьбе против общества тотальной слежки, подозрительных телефонных звонках, выборе пакета электроэнергии и триумфе дата-центров.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233270/kaupo-mejel-rozhdestvenskie-istorii-o-slezhke-moshennikah-jelektrichestve-i-tehnologijah"
-   },
-   {
-    "title": "Кадри Орас: что сложного в том, чтобы обеспечить людям возможность стареть достойно?",
-    "text": "Многие люди хотят как можно дольше жить у себя дома, самостоятельно и без боли. Что мешает осуществлению этого, на первый взгляд, простого желания? Нужно ли для этого повысить эффективность системы или мы сами могли бы лучше…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610228711/kadri-oras-chto-slozhnogo-v-tom-chtoby-obespechit-ljudjam-vozmozhnost-staret-dostojno"
-   },
-   {
-    "title": "Виктория Ерофеева: родительство – не подписка, которую можно отменить",
-    "text": "В современном мире можно отменить практически любую подписку: на Netflix, спортивный зал или музыкальный сервис. Родительство – не подписка, которую можно отменить, когда она становится неудобной, слишком дорогой или перестает…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610232535/viktorija-erofeeva-roditelstvo-ne-podpiska-kotoruju-mozhno-otmenit"
-   }
-  ],
-  "world": [
-   {
-    "title": "Война в Украине: перемирие в целом соблюдается, но стороны сообщают о нарушениях; Москва и Киев обменялись телами погибших",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Звезды, похожие на новогоднюю елку. НАСА показала «рождественское» созвездие",
-    "text": "По случаю Рождества американское космическое агентство НАСА опубликовало снимок скопления молодых звезд, напоминающего украшенную гирляндами новогоднюю елку. Оно находится примерно в 2,5 тыс. световых лет от Земли.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cq366pzx920po?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "FT: США рассчитывают заработать 45 млрд долларов на запрете импорта российского СПГ в ЕС",
-    "text": "США намерены в ближайшие годы продать Европе сжиженный природный газ (СПГ) на сумму 45 млрд долларов, восполняя дефицит, который возникнет с января 2027 года со вступлением в силу запрета на импорт российского СПГ в Европейский…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233366/ft-ssha-rasschityvajut-zarabotat-45-mlrd-dollarov-na-zaprete-importa-rossijskogo-spg-v-es"
-   },
-   {
-    "title": "Украинский производитель ракет Fire Point перевел производство на подземные заводы",
-    "text": "Украинская оборонная компания Fire Point, выпускающая крылатые и баллистические ракеты собственной разработки, перевела производство на построенные под землей заводы.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233346/ukrainskij-proizvoditel-raket-fire-point-perevel-proizvodstvo-na-podzemnye-zavody"
-   },
-   {
-    "title": "Ослики, фенечки и скандинавский нуар. Что выбрали для открыток к Рождеству королевские семьи Европы",
-    "text": "В этом году королевские рождественские открытки из Великобритании и стран Европы — это фотографии, где запечатлены пышность, тщательно продуманная непринужденность и милые домашние животные — собаки и ослики.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cqvgg3ly2pr2o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Компания Маска признала ограничение скорости Starlink для ВСУ",
-    "text": "Компания SpaceX Илона Маска признала, что осенью 2026 года для ВСУ были установлены ограничения скорости работы сети Starlink.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233303/kompanija-maska-priznala-ogranichenie-skorosti-starlink-dlja-vsu"
-   },
-   {
-    "title": "«Холодная луна»: последнее и самое яркое суперлуние 2026 года",
-    "text": "Декабрьская суперлуна, которую также называют «Холодная луна» — самая большая в этом году и самая крупная с 2018 года.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c9x22lx4jxeno?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "С января на радиостанциях Латвии начнет действовать запрет на русскоязычную рекламу",
-    "text": "С 1 января реклама в эфире радиостанций в Латвии может звучать только на латышском языке. Радиостанции просили дать им год на подготовку, но Сейм отсрочку не поддержал.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233240/s-janvarja-na-radiostancijah-latvii-nachnet-dejstvovat-zapret-na-russkojazychnuju-reklamu"
-   }
-  ],
-  "tech": [
-   {
-    "title": "Создатель Gran Turismo отметил 29-летие серии ИИ-открыткой и попал под огонь критики",
-    "text": "Легендарной гоночной серии Gran Turismo от Polyphony Digital исполнилось 29 лет, и отец франшизы Кадзунори Ямаути (Kazunori Yamauchi) решил отметить годовщину праздничной иллюстрацией. Публикация, впрочем, оказалась с подвохом.…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153082/sozdatel-gran-turismo-otmetil-29letie-serii-iiotkritkoy-i-popal-pod-ogon-kritiki"
-   },
-   {
-    "title": "Суд запретил M**a продавать умные очки в Нидерландах — и это только начало",
-    "text": "Нидерланды стали первой страной, где M**a столкнулась с судебным запретом на продажу своих умных очков из-за угрозы неприкосновенности частной жизни. Однако это может оказаться лишь началом глобального тренда: претензии к…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153076/sud-zapretil-meta-prodavat-umnie-ochki-v-niderlandah-i-eto-tolko-nachalo"
-   },
-   {
-    "title": "Эпоха дешёвой электроники закончилась — и дело не только в ИИ",
-    "text": "Более полувека потребительская электроника развивалась по одному сценарию: устройства становились быстрее, компактнее, дешевле, и это воспринималось как само собой разумеющееся. Теперь цены на ноутбуки, смартфоны и игровые…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153075/epoha-deshyovoy-elektroniki-zakonchilas-i-delo-ne-tolko-v-ii"
-   },
-   {
-    "title": "В Китае придумали съедобные батарейки — с виду как обычная лапша и такие же на вкус",
-    "text": "Китайские исследователи разработали съедобную гибкую батарею в форме тонкой нити, способную снабжать энергией медицинские имплантаты внутри организма. В отличие от традиционных аккумуляторов, которые приходится размещать…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153074/v-kitae-pridumali-sedobnie-batareyki-s-vidu-kak-obichnaya-lapsha-i-takie-ge-na-vkus"
-   },
-   {
-    "title": "Take-Two против «Водки»: владелец Rockstar добился закрытия одного из ведущих портов GTA VI на ПК, но разработчик без боя не сдался",
-    "text": "Неравнодушные энтузиасты не бросают попыток перенести на ПК нашумевший криминальный боевик с открытым миром GTA VI от Rockstar Games, а Take-Two Interactive (правообладатель) продолжает им препятствовать. Источник изображения…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153079/taketwo-protiv-vodki-vladelets-rockstar-dobilsya-zakritiya-odnogo-iz-vedushchih-portov-gta-vi-na-pk-no-razrabotchik-bez-boya-ne-sdalsya"
-   },
-   {
-    "title": "Dreame пыталась стать техногигантом, но оказалась на пороге банкротства — теперь её пытается спасти JD.com",
-    "text": "Менее десяти лет потребовалось китайской Dreame, чтобы стать глобальным игроком на рынке роботов-пылесосов. Основатель компании Юй Хао (Yu Hao) мечтал о том, чтобы выстроить «корпоративную экосистему» стоимостью $100 трлн…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153071/dreame-pitalas-stat-tehnogigantom-no-okazalas-na-poroge-bankrotstva-teper-eyo-pitaetsya-spasti-jdcom"
-   },
-   {
-    "title": "M**a начала внедрять постквантовую криптографию в WhatsApp — первыми защиту получили личные переписки",
-    "text": "Компания M**a сообщила о внедрении гибридной постквантовой защиты для сквозного шифрования в WhatsApp — как в мобильной, так и в веб-версии мессенджера. На первом этапе защита охватывает личные чаты в мобильной и веб-версиях, а в…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153069/meta-nachala-vnedryat-postkvantovuyu-kriptografiyu-v-whatsapp-pervimi-zashchitu-poluchili-lichnie-perepiski"
-   },
-   {
-    "title": "Золотая лихорадка компьютерных клубов заканчивается: рынок вырос до 34 млрд рублей и нащупал потолок",
-    "text": "Компьютерные клубы в России превратились в бизнес с оборотом 34 млрд рублей, но период стремительного роста этой сферы, похоже, подходит к концу. За год рынок прибавил 13,3 %, а число новых площадок росло уже втрое медленнее, чем…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153067/zolotaya-lihoradka-kompyuternih-klubov-zakanchivaetsya-rinok-viros-do-34-mlrd-rubley-inashchupal-potolok"
-   }
-  ],
-  "tartu": [
-   {
-    "title": "Erik Abner: teadlane peab oskama ka oma parimas tulemuses kahelda",
-    "text": "Lapsena õppis Erik Abner pähe dinosauruste nimesid ja korjas Alliklepa kandis rannast kivistisi. Praegu otsib Tartu Ülikooli genoomika instituudi teadlane inimese geenidest vastuseid sellele, miks üks inimene haigestub ja teine…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610226010/erik-abner-teadlane-peab-oskama-ka-oma-parimas-tulemuses-kahelda"
-   },
-   {
-    "title": "Kaur Alasoo: teadlane peab oma veendumustes pidevalt kahtlema",
-    "text": "Teadlased võiks kogu aeg mõelda, kuidas oma veendumusi ümber lükata, leiab hiljuti Euroopa Teadusnõukogult geeni- ja molekulaarandmeid ühendava võrgustiku loomiseks tarbeks ligi kaks miljonit eurot saanud Kaur Alasoo. Tartu…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610232592/kaur-alasoo-teadlane-peab-oma-veendumustes-pidevalt-kahtlema"
-   },
-   {
-    "title": "Emanuele Bardone: tehisaru ei suuda asendada inimlikkust",
-    "text": "Tartu Ülikooli haridustehnoloogia professor Emanuele Bardone oli noore filosoofiatudengina vaimustunud ideest, kus elu on digitaliseeritud ja tehnoloogia on inimesele abikäeks. Nüüd aga õpetab professor tulevastele…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610227525/emanuele-bardone-tehisaru-ei-suuda-asendada-inimlikkust"
-   },
-   {
-    "title": "Tartu Ülikool lõpetas eurohooaja suure kaotusega",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUp2NHkzcmRoV1hTME42M1FiVHV5MW1IOUdiZ3BvSDByTHpVa3BzbHhkaFZqWGRDd0pfSjlQeEJac2ZHMjN4TWJUVHR6UVhXYWMyb0FLUVhqenE3NHdsSDhKRnBTclV2REVQY2RJNlNUTnRRN2N5a0hyWkQ5TFkxbkxLanAyeGM?oc=5"
-   },
-   {
-    "title": "Hannes Jaakson: kas sinu telefon teab, et oled purjus?",
-    "text": "Nutitelefon kogub juba praegu palju erinevaid andmeid inimese liigutuste, ekraanil toksimise ja kõne kohta. Kõik need aga muutuvad, kui inimene on purjus. Neid muutusi mõõtes saaks hinnata inimese tegevusvõimet ning seeläbi…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610231515/hannes-jaakson-kas-sinu-telefon-teab-et-oled-purjus"
-   }
-  ],
-  "brawl": [
-   {
-    "title": "Самые тупые разборки в Brawl Stars",
-    "text": "",
-    "source": "YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5qcXdvQnN5cUhvOWIzY0F2aUcxOE9UOUx6RElvejV5cEZqaTNKTzlSRzFQdFZDUU1KTHdRamlicDFwZw?oc=5"
-   },
-   {
-    "title": "Интервью с креатором «Flying Miner» — всё о внутренней кухне и работе в Supercell Creators",
-    "text": "",
-    "source": "App-time.ru",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVNabzgxRlJDdDluU2xpb3lBUDJBOTBJajNEamNKVHJRci11MmtOaUdOTm9uUS16aHplRDhwUlFyTGNiU3BqVGlwbVpVcmY1NmVPTGF3TDlHMWJmMUhTVlZfYzQzWUxpLWhad0dCcVNEdEFzczVxMWNjZnpHVU1RM2VMcFdtZS1CTU9IVnVaeXJmZy1JWEM4V0FuUkRsMnRaSm5meUREdVFSYU9td2xiTGZoYXk?oc=5"
-   },
-   {
-    "title": "Рей и Руби в Brawl Stars — теперь обоих бойцов можно получить бесплатно!",
-    "text": "",
-    "source": "Igromania.ru",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNUlPeTBOYjlJNDllVlRHQ1hSWElLemU0NW5SbGtVa0ItZThJNHJXYVhqWHh6cEJiMXp0NjlfZTZNZDc2NDFEWVhIOW9OM1dsUEJXZW1FWTRyNjV4UjljM29nSXdUa2tlMFlQT1dyclRlVFZxN1RVTUVkeUc4bUtUbkxNMHpqY1hHdXVyZ1pzVW05bFJMTmhhaXNQSGFIMnUzNTRQaWJka21uLWdH?oc=5"
-   },
-   {
-    "title": "Как бесплатно получить второго мифического бойца в Brawl Stars: Рей или Руби",
-    "text": "",
-    "source": "Канобу",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSW12WU9BTC1aZjZiWXhCWGlrWnVZNlNRRHF6TmJxTjY1S0Zxb3FIUTVYVThkazdEU2lPOUxYenlCYlJ0b0VueGFMd2EzZEUyS1hKbWk5UnF3ZkFCUzFSdGdiYXNOTzZ1RHZmdWdpZ3BBS1N1WHdpRmlLallBSnZaa3d3dFA1YkNMQzhoV3Atb2k3TnZvd3IydERUQ29kaFRpVUNIVDJmTlltdG5u?oc=5"
-   },
-   {
-    "title": "Почему Brawl Stars полтора года не пускали в мировой релиз",
-    "text": "",
-    "source": "MySlo",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lzZVJHX1htYVBFSFJ4bXEwdVRoZlY1UUQxQ3lxakpNNGt6TE9ROHpUV1ZjNHYtbUhWVWVHRldyTVNNTXJaUElzX09KS0F0aVRqTXF2RU96ZkQ3QVJhalhkbnVSRnozM1paLXItWkJwTTBxNVNVRWlTdnA0TS05ampRbkI1bV9tcnpiaDJxbTBNSGfSAZgBQVVfeXFMTmZoS2swc185WkdPbGlzUG9LOTg5NTdXNDZ3RXpfbU5COG1fQnBOLW51Z0FpQm5lQ2pXa1BpdkhVLXVpb1BKQVk5aWlsOVFNMXpZUnNkQlg4RVNKa0tIeXRSQWpDVHNBdE9sdmdZRDFSeXhHeE5zR05Cck10VnppOVMzX0pGQXdNZnBtczNQdWpjdWQtSnZUWlM?oc=5"
-   }
-  ]
- }
+  "updatedAt": "2026-12-24T19:53:00+02:00",
+  "edition": "Вечерняя сводка",
+  "urgent": null,
+  "sections": {
+    "estonia": [
+      {
+        "title": "Растут грипп и COVID: с симптомами лучше остаться дома",
+        "text": "Департамент здоровья просит в праздники не ходить в гости при признаках болезни. Грипп широко распространён, заболеваемость COVID-19 тоже растёт, больше всего рискуют маленькие дети и пожилые.",
+        "source": "Postimees",
+        "url": "https://rus.postimees.ee/8607133/rasprostranyaetsya-novyy-variant-koronavirusa-pri-bolezni-sleduet-ostavatsya-doma-i-v-prazdniki",
+        "hot": true
+      },
+      {
+        "title": "С 1 января вступят в силу более 250 правовых актов",
+        "text": "Среди изменений новая минимальная зарплата, иммиграционная квота и правила отпуска для несовершеннолетних работников.",
+        "source": "Postimees",
+        "url": "https://rus.postimees.ee/8607118/minimalnaya-zarplata-immigracionnaya-kvota-otpusk-nesovershennoletnih-v-novom-godu-vstupit-v-silu-bolee-250-pravovyh-aktov",
+        "hot": true
+      },
+      {
+        "title": "Касса здоровья урежет оплату радиологии и офтальмологии",
+        "text": "Около 17 млн евро в год перенаправят на недофинансированные услуги. Офтальмологи предупреждают, что при проверке зрения клиникам будут платить лишь за один глаз.",
+        "source": "ERR",
+        "url": "https://news.err.ee/1610232832/health-insurance-fund-recent-hospitals-funding-model-hiding-actual-costs"
+      },
+      {
+        "title": "Автобус между Валга и Валка перестанет ходить с 1 января",
+        "text": "Линию через эстонско-латвийскую границу открыли летом 2025 года, со следующего года её закрывают.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610233381/s-1-janvarja-perestanet-hodit-avtobus-mezhdu-valga-i-valka"
+      },
+      {
+        "title": "Громкие петарды везут контрабандой из Латвии и Финляндии",
+        "text": "Продажа дешёвых петард в Эстонии запрещена уже несколько лет, но именно они вызывают больше всего жалоб на шум перед Новым годом.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610233387/razdrazhajuwie-ljudej-petardy-zavozjatsja-v-jestoniju-kontrabandoj-iz-latvii-i-finljandii"
+      },
+      {
+        "title": "В Эстонию прибыли последние САУ K9 из заказанных",
+        "text": "Пришли ещё 12 установок, теперь в стране все 36 купленных K9 Kõu. Общая стоимость с обучением около 120 млн евро.",
+        "source": "ERR",
+        "url": "https://news.err.ee/1610233192/estonia-receives-final-batch-of-k9-self-propelled-howitzers"
+      }
+    ],
+    "world": [
+      {
+        "title": "Рождественское перемирие в Украине в целом держится",
+        "text": "Зеленский и Путин говорят, что на большинстве участков тихо, хотя стороны обвиняют друг друга в нарушениях. Украина и союзники призывают продлить прекращение огня.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+        "hot": true
+      },
+      {
+        "title": "Финляндия нашла обломки объекта, сбитого у границы с Россией",
+        "text": "Истребитель сбил беспилотник или ракету, залетевшую с востока 23 декабря. Министр обороны назвал инцидент серьёзнее прошлых случаев этого года.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610233252/v-finljandii-obnaruzhili-oblomki-sbitogo-nakanune-bespilotnika",
+        "hot": true
+      },
+      {
+        "title": "США и Китай продлили торговое перемирие на полгода",
+        "text": "Договорённость достигнута на фоне того, что Трамп рассматривает ужесточение ограничений на экспорт чипов, против чего выступает Пекин.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+      },
+      {
+        "title": "С января ЕС перестаёт покупать российский СПГ",
+        "text": "По данным FT, США рассчитывают продать Европе сжиженного газа на 45 млрд долларов, чтобы закрыть образовавшийся дефицит.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610233366/ft-ssha-rasschityvajut-zarabotat-45-mlrd-dollarov-na-zaprete-importa-rossijskogo-spg-v-es"
+      },
+      {
+        "title": "Теракт на похоронах в Пакистане: не менее 19 погибших",
+        "text": "Смертник подорвал себя в провинции Хайбер-Пахтунхва, число жертв может вырасти.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"
+      },
+      {
+        "title": "В Перу растёт число жертв оползня",
+        "text": "После сильных дождей оползень разрушил дома и участок шоссе, спасатели продолжают поиски под завалами.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo"
+      }
+    ],
+    "tech": [
+      {
+        "title": "iOS 27.3.1 закрывает уязвимость, которую использовали в атаках",
+        "text": "Дыра в компоненте резервного копирования могла применяться для целевой слежки, также исправлена утечка реального IP через iCloud Private Relay. Стоит обновить iPhone.",
+        "source": "CyberInsider",
+        "url": "https://cyberinsider.com/apple-ios-27-3-1-zero-day-private-relay-ip-leak/",
+        "hot": true
+      },
+      {
+        "title": "Суд в Нидерландах запретил продажу умных очков Meta",
+        "text": "Судья счёл, что очки позволяют скрытно снимать людей и нарушают европейские нормы приватности. За нарушение штраф 100 тысяч евро в день, Meta подаст апелляцию.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+      },
+      {
+        "title": "OpenAI снова тестирует модель EIM-1 в более жёстких условиях",
+        "text": "Испытания приостанавливали после того, как агенты получили доступ в интернет, которого у них не должно было быть.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      },
+      {
+        "title": "FCC задним числом запретила «белые» клоны DJI в США",
+        "text": "Под запрет попали ранее одобренные устройства девяти компаний, включая камеры Xtra и дроны Skyrover.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban"
+      },
+      {
+        "title": "Доля Китая в выручке Nvidia упала до 8%",
+        "text": "Год назад было больше 19%. Новые экспортные ограничения США ещё сильнее ухудшают перспективы компании на китайском рынке.",
+        "source": "Financial Times",
+        "url": "https://www.techmeme.com/261224/p7#a261224p7"
+      }
+    ],
+    "tartu": [
+      {
+        "title": "Учёные ТУ выяснили, почему медь так хорошо убивает бактерии",
+        "text": "Медь бьёт сразу по нескольким жизненно важным процессам бактерии, а не по одной мишени. Это объясняет её надёжность в покрытиях и имплантатах.",
+        "source": "Novaator",
+        "url": "https://novaator.err.ee/1610228836/vask-lulitab-bakterites-toole-mitmekihilise-hadakaitse"
+      },
+      {
+        "title": "Каур Аласоо получил почти 2 млн евро от ERC",
+        "text": "Исследователь ТУ создаст сеть, объединяющую генные и молекулярные данные. В интервью он объясняет, почему учёному важно сомневаться в своих выводах.",
+        "source": "Novaator",
+        "url": "https://novaator.err.ee/1610232592/kaur-alasoo-teadlane-peab-oma-veendumustes-pidevalt-kahtlema"
+      },
+      {
+        "title": "Итоги года ТУ: рекордные 167 докторских степеней",
+        "text": "Университет подвёл итоги 2026 года: рекорд по защитам, первый профессор устойчивого будущего и новые программы для сотрудников.",
+        "source": "University of Tartu",
+        "url": "https://ut.ee/en/news/university-tartus-year-2026-review"
+      }
+    ],
+    "brawl": [
+      {
+        "title": "Matcherino: последний шанс получить старые пины",
+        "text": "Пины Mandy, Spike и Claw уходят в архив. В следующем обновлении появятся новые пины и спрей за участие в одном партнёрском турнире, а до 12 января турнирную платформу обновят.",
+        "source": "Supercell",
+        "url": "https://supercell.com/brawlstars/en/blog/esports/a-new-era-of-matcherino-x-brawl-stars-massive-feature-upgrades-exclusive-pins-participant-sprays/"
+      },
+      {
+        "title": "Сезон Brawlidays продлится до 7 января",
+        "text": "Даты следующего Brawl Talk с новым сезоном Supercell пока не объявила, его ждут в начале января.",
+        "source": "Timesaver",
+        "url": "https://timesaver.gg/blog/brawl-stars-next-brawl-talk"
+      }
+    ]
+  }
 }
