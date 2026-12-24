@@ -1,58 +1,9 @@
 {
- "updatedAt": "2026-12-23T23:34:23+02:00",
+ "updatedAt": "2026-12-24T03:53:52+02:00",
  "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
-  "estonia": [
-   {
-    "title": "В четверг местами дождь, 0...+4",
-    "text": "",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610232979/v-chetverg-mestami-dozhd-0-4"
-   },
-   {
-    "title": "Кубок Европы ФИБА: столичный \"Бигбанк/Калев\" не попал в следующий раунд",
-    "text": "В среду, 23 декабря, баскетболисты таллиннского клуба \"Бигбанк/Калев\" потерпели пятое поражение на групповом этапе Кубка Европы ФИБА и не смогли выйти в следующую стадию турнира.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610232991/kubok-evropy-fiba-stolichnyj-bigbank-kalev-ne-popal-v-sledujuwij-raund"
-   },
-   {
-    "title": "Экономический географ: в Эстонии отсутствует региональная политика",
-    "text": "Несколько промышленных предприятий за пределами Таллинна прекращают производство, в то время как экономическая активность в Харьюмаа растёт. По мнению экономического географа Гарри Раагмаа, это свидетельствует об отсутствии…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610232961/jekonomicheskij-geograf-v-jestonii-otsutstvuet-regionalnaja-politika"
-   },
-   {
-    "title": "\"Актуальная камера\" 23.12.2026 (20:00)",
-    "text": "",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610232982/aktualnaja-kamera-23-12-2026-20-00"
-   },
-   {
-    "title": "Андрей Созинов о Клинте Иствуде: сначала многие не верили в его успех",
-    "text": "Накануне на 97-м году жизни скончался актер и режиссер Клинт Иствуд. Без ложной скромности его можно назвать символом американского и мирового кинематографа. Иствуд снял около 40 фильмов и сыграл в десятках картинах других…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610232973/andrej-sozinov-o-klinte-istvude-snachala-mnogie-ne-verili-v-ego-uspeh"
-   },
-   {
-    "title": "С 1 января Маарду увеличит льготу на питание в детсадах для семей, зарегистрированных в городе",
-    "text": "Маардуская горуправа решила с 1 января 2027 года увеличить льготу на оплату питания для детей, посещающих муниципальные детские сады и учреждения по уходу за детьми. Размер льготы увеличится для всех семей, отвечающих условиям ее…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610232976/s-1-janvarja-maardu-uvelichit-lgotu-na-pitanie-v-detsadah-dlja-semej-zaregistrirovannyh-v-gorode"
-   },
-   {
-    "title": "Официально: глава Кассы по безработице Герт Тийвас вступил в Isamaa",
-    "text": "Председатель правления Кассы по безработице Герт Тийвас официально пополнил ряды партии \"Отчество\" (Isamaa).",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610232967/oficialno-glava-kassy-po-bezrabotice-gert-tijvas-vstupil-v-isamaa"
-   },
-   {
-    "title": "На Центральном рынке в Таллинне открылись две выставки, посвященные времени",
-    "text": "В галерее Keskpuur, расположенной на территории столичного Центрального рынка, открылись две новые выставки. Обе по-своему исследуют тему времени и восприятия его течения.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610232952/na-centralnom-rynke-v-tallinne-otkrylis-dve-vystavki-posvjawennye-vremeni"
-   }
-  ],
+  "estonia": [],
   "world": [
    {
     "title": "Война в Украине: в полночь вступило в силу двухдневное прекращение огня по случаю Рождества",
@@ -67,12 +18,6 @@
     "url": "https://www.bbc.com/russian/articles/c6d00ggz1jymo?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "В Латвии аннулировали ВНЖ шести россиян – журналистов",
-    "text": "МВД Латвии подтвердило, что аннулировало вид на жительство в стране для шести граждан России и их семей. Речь идет о видах на жительство, выданных независимым журналистам, которым в России грозит политическое преследование за их…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233021/v-latvii-annulirovali-vnzh-shesti-rossijan-zhurnalistov"
-   },
-   {
     "title": "В Ливане протестуют сторонники «Хезболлы». В Бейруте блокируют дороги и возводят баррикады",
     "text": "В среду сторонники «Хезболлы» заблокировали дороги по всему Бейруту в рамках продолжающихся уже несколько недель протестов против ливанских властей, которые хотят разоружить радикальную шиитскую группировку.",
     "source": "BBC",
@@ -85,12 +30,6 @@
     "url": "https://www.bbc.com/russian/watch/cqevv9jdkgzwo?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "Telegram не раскрывает, кому пользователи из РФ отправляют \"звезды\"",
-    "text": "Мессенджер Telegram скрыл, кому пользователи с российскими номерами отправляют платные реакции в виде \"звезд\" (Telegram Stars), обратил внимание \"Код.ру\".",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610232955/telegram-ne-raskryvaet-komu-polzovateli-iz-rf-otpravljajut-zvezdy"
-   },
-   {
     "title": "Внутренние ИИ-агенты Anthropic могут обходить механизмы безопасности, утверждают исследователи",
     "text": "Согласно результатам независимой оценки безопасности, компания Anthropic может столкнуться с трудностями при выявлении и остановке вышедших из-под контроля ИИ-агентов, действующих внутри ее собственных систем.",
     "source": "BBC",
@@ -101,6 +40,18 @@
     "text": "Спецслужбы западных стран указывают на Россию, но на неофициальном уровне — в анонимных разговорах с журналистами. Москва категорически отрицает эти обвинения.",
     "source": "BBC",
     "url": "https://www.bbc.com/russian/articles/cm2ddpdllp0jo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Накануне рождественского перемирия Россия усилила удары по Украине. В Киеве погибли по меньшей мере шесть человек",
+    "text": "С позднего вечера вторника Украина пережила шесть волн российских ракетных атак, заявил президент страны Владимир Зеленский. В Киеве в результате ночных и дневных ударов погибли по меньшей мере шесть человек. Среди целей…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c6lyy7kky028o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Умер символ Голливуда Клинт Иствуд. Ему было 96 лет",
+    "text": "Клинт Иствуд был актером, режиссером, продюсером, а иногда даже композитором. Он снял около 40 фильмов и сыграл в картинах других режиссеров. В общей сложности его имя упоминается в титрах примерно 100 фильмов.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cm4gg57kp7xlo?at_medium=RSS&at_campaign=rss"
    }
   ],
   "tech": [
@@ -161,18 +112,6 @@
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZE5UaFNFNnBaMERnbUYxbGZ5Zk5CUEZpU05TSnQtZWZCVjBzQXVNTVVTd0xfdUpxaXlCeHk1NDJKTDA5ZUR1R0ZudGwzMmlnQnpVbnJtVFZybm1wYlp4RDl4dVJxeE1qeUVfYTRZNl9QUmt6NWJoTm14OTA0eWJxUHFsYXNqNC1PcWNILUR0MnlPa2hYTERkWQ?oc=5"
    },
    {
-    "title": "Kaur Alasoo: teadlane peab oma veendumustes pidevalt kahtlema",
-    "text": "Teadlased võiks kogu aeg mõelda, kuidas oma veendumusi ümber lükata, leiab hiljuti Euroopa Teadusnõukogult geeni- ja molekulaarandmeid ühendava võrgustiku loomiseks tarbeks ligi kaks miljonit eurot saanud Kaur Alasoo. Tartu…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610232592/kaur-alasoo-teadlane-peab-oma-veendumustes-pidevalt-kahtlema"
-   },
-   {
-    "title": "Emanuele Bardone: tehisaru ei suuda asendada inimlikkust",
-    "text": "Tartu Ülikooli haridustehnoloogia professor Emanuele Bardone oli noore filosoofiatudengina vaimustunud ideest, kus elu on digitaliseeritud ja tehnoloogia on inimesele abikäeks. Nüüd aga õpetab professor tulevastele…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610227525/emanuele-bardone-tehisaru-ei-suuda-asendada-inimlikkust"
-   },
-   {
     "title": "Tartu Ülikool lõpetas eurohooaja suure kaotusega",
     "text": "",
     "source": "sport | ERR",
@@ -183,6 +122,18 @@
     "text": "",
     "source": "Delfi Sport",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORXdxeG9Lb2c5RVZQblZsd0J6TWNJZVN1MWlhV1ptS2NzaGVTTWR2cWo2VmptemFrYVVwdmYtVmRNQmJHUnhDWlV6MVNXTlRqVTA2ZWYzOWRwS0YwaFNBWUt4YmZQUXhLR2RmUGdBOC1CbmNobThPSmN6UEJnTXpZNFh4SFJMQXNWU2Z6U1NhXzEwOUNyemlZdXp2NUVsUXZHLTV1TVpQSmo1V21ZM2VGY3ZjV29MV2ZCQ3JuaHRHU0xVbXM0RVNOM19TR3U?oc=5"
+   },
+   {
+    "title": "Ülikool soovib kaunist pühadeaega",
+    "text": "",
+    "source": "Tartu Ülikool",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wd1JFZ0hEX3BSTFEyNlpFcDNqNXJBMEQ2R21FdzZmMmtQVnIyTm52Nk5xc3lfempUbjBUWjRmSGp5M3ZyZXNyWW9vUk5oUU9SQVJWNzRTcnlnbTIxSVpaeDFRRUg2ZXc?oc=5"
+   },
+   {
+    "title": "Anh Dao Hoang kaitseb doktoritööd „Orofacial myofunctional disorders and their associations with sleep-disordered breathing symptoms and…",
+    "text": "",
+    "source": "Tartu Ülikool",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYk9Wam1WYk1lVFZZSXpIYW1wMU1NWWhtLU5HVC0xU1hiYV9VYWJUdnNjWmRuOFRORXA4czRiSkdMMC00c1J2RUR5bnBVX1ZXY0JXQ0tlakxWelE4aHIxOXJ5SWljX0xTSkNRMVNWck5ycDVTNTFVa2I3S1BJV1RfdUhUNnVRcUkzbmpTYmptaXZ6MVBBRjNIWVRaSHhmVllCNDduc1pQSWRMd1lpdkFKZzk4eU4?oc=5"
    }
   ],
   "brawl": [
