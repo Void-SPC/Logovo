@@ -1,139 +1,221 @@
 {
-  "updatedAt": "2026-12-24T08:10:00+02:00",
-  "edition": "Утренняя сводка",
-  "urgent": null,
-  "sections": {
-    "estonia": [
-      {
-        "title": "С 1 января снятие авто с учёта без справки подорожает до 800 евро",
-        "text": "Сейчас пошлина 15 евро. Министр Кулдар Лейс пообещал, что заявления, поданные до конца года, оформят по старой цене, даже если обработка затянется до 2027 года.",
-        "source": "ERR News",
-        "url": "https://news.err.ee/1610232529/minister-cheaper-vehicle-deregistration-fee-can-still-apply-in-2027-in-some-cases",
-        "hot": true
-      },
-      {
-        "title": "Мясокомбинату Oskar разрешили возобновить производство",
-        "text": "Департамент сельского хозяйства и продовольствия снял запрет, введённый 10 декабря из-за нарушений гигиены. Часть продукции, включая нарезку Pepperoni TSV, пока продавать нельзя.",
-        "source": "ERR News",
-        "url": "https://news.err.ee/1610231779/watchdog-allows-estonian-meat-processor-to-resume-activities-after-shutdown"
-      },
-      {
-        "title": "Две трети водителей превышают скорость в зонах 70 км/ч на трассах",
-        "text": "Исследование TalTech по данным о 350 тысячах машин показало: чем короче зона ограничения, тем выше скорость. Некоторые такие участки в Эстонии короче 100 метров.",
-        "source": "ERR News",
-        "url": "https://news.err.ee/1610232571/study-2-3-of-estonian-drivers-break-the-speed-limit-on-extra-urban-roads"
-      },
-      {
-        "title": "Бумажная фабрика в Кехра просит государство о помощи",
-        "text": "Владелец предприятия, где работают более 300 человек, написал министрам экономики и энергетики. Главная проблема энергоёмкого производства в дорогом электричестве.",
-        "source": "Rus.Postimees",
-        "url": "https://rus.postimees.ee/8605792/ocherednoe-krupnoe-estonskoe-predpriyatie-popalo-v-bedu-i-prosit-pomoshchi-u-gosudarstva"
-      },
-      {
-        "title": "Партия Koos пойдёт на выборы в Рийгикогу без банковского счёта",
-        "text": "Партия хочет выставить кандидатов во всех 12 округах, но банки отказываются открыть ей счёт. Из-за этого рекламы почти не будет.",
-        "source": "ERR News",
-        "url": "https://news.err.ee/1610232703/koos-party-plans-riigikogu-election-campaign-despite-lack-of-bank-account"
-      }
-    ],
-    "world": [
-      {
-        "title": "В Украине началось рождественское перемирие",
-        "text": "Первая пауза действует с полуночи 24 декабря по Москве до 26 декабря, следующие запланированы на Новый год и православное Рождество. Накануне удары России унесли жизни не менее 12 человек.",
-        "source": "LBC",
-        "url": "https://www.lbc.co.uk/article/russia-ukraine-christmas-ceasefire-5HjdprP_2/",
-        "hot": true
-      },
-      {
-        "title": "Эксперт ERR: Путин публично обещал, поэтому перемирие скорее удержится",
-        "text": "Райнер Сакс считает, что Россия использует паузу для ротации и снабжения войск, а Украине перемирие даёт мало реального облегчения.",
-        "source": "ERR News",
-        "url": "https://news.err.ee/1610232808/expert-putin-s-public-ceasefire-promise-likely-means-it-will-be-observed"
-      },
-      {
-        "title": "Кушнер: гарантии США для Украины только после сделки Европы с Россией",
-        "text": "Спецпосланник Трампа связал гарантии безопасности с новой системой безопасности в Европе. Часть европейских правительств отказывается обсуждать её до окончания войны.",
-        "source": "The Moscow Times",
-        "url": "https://ru.themoscowtimes.com/2026/12/22/specposlannik-trampa-potreboval-ot-evropy-zaklyuchit-sdelku-s-putinym-dlya-a814775"
-      },
-      {
-        "title": "КНДР пригрозила Японии из-за наращивания вооружений",
-        "text": "МИД Северной Кореи назвал новую оборонную стратегию Токио безрассудной и заявил, что целью может стать весь архипелаг.",
-        "source": "Free Malaysia Today",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/23/north-korea-threatens-to-target-japan-over-military-buildup"
-      },
-      {
-        "title": "ООН: к марту в трёх округах Южного Судана ожидается голод",
-        "text": "Под угрозой оппозиционные районы штата Джонглей. Всего в стране сильный голод грозит 7,3 млн человек, из-за боёв без крова остались около 465 тысяч.",
-        "source": "Al Jazeera",
-        "url": "https://aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn"
-      }
-    ],
-    "tech": [
-      {
-        "title": "SpaceX впервые вернула на площадку обе ступени Starship",
-        "text": "В 16-м полёте ускоритель Super Heavy поймали 21 декабря, а корабль вернулся с орбиты на Starbase на следующий день. Это первая полностью возвращённая орбитальная ракета.",
-        "source": "TeslaNorth",
-        "url": "https://teslanorth.com/2026/12/22/spacex-starship-flight-16-first-double-catch/"
-      },
-      {
-        "title": "Tesla передала первый Cybercab частному владельцу",
-        "text": "Двухместный роботакси за 29 990 долларов получил покупатель из Остина. Tesla утверждает, что машина сама приехала к нему домой, но скептики называют это постановкой.",
-        "source": "Electrek",
-        "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/"
-      },
-      {
-        "title": "FTC подала в суд на Roblox из-за безопасности детей",
-        "text": "Регулятор США и два штата утверждают, что платформа не защищала детей от злоумышленников и вводила родителей в заблуждение. Roblox обвинения отвергает.",
-        "source": "NBC New York",
-        "url": "https://www.nbcnewyork.com/news/national-international/ftc-states-lawsuit-roblox-child-safety-concerns/6587447/"
-      },
-      {
-        "title": "Австралию накрыла волна кибератак",
-        "text": "Пострадали МВД страны, сеть Aldi, ритейлеры Kmart и Officeworks, а также AMP Bank. Атаки связывают с бесплатным ИИ-инструментом для взлома.",
-        "source": "Information Age",
-        "url": "https://ia.acs.org.au/article/2026/latest-attacks--home-affairs--kmart--officeworks--aldi--amp-bank.html"
-      },
-      {
-        "title": "Италия расследует ограничения облачного гейминга в Xbox Game Pass",
-        "text": "Антимонопольный регулятор проверяет, как Microsoft ограничивает облачную игру для подписчиков.",
-        "source": "PocketGamer.biz",
-        "url": "https://www.pocketgamer.biz/italy-investigates-microsoft-over-xbox-game-pass-cloud-gaming-limits/"
-      }
-    ],
-    "tartu": [
-      {
-        "title": "Импорт экотехнологий повышает производительность фирм на 17%",
-        "text": "Магистерская работа в Тартуском университете показала эффект за пять лет. Клиентам таких фирм внедрение поначалу вредит.",
-        "source": "ERR News",
-        "url": "https://news.err.ee/1610228674/study-environmental-technology-imports-boost-estonian-firms-productivity"
-      },
-      {
-        "title": "Каур Аласоо: учёный должен постоянно сомневаться",
-        "text": "Исследователь ТУ рассказал Novaator, почему сомнение в собственных убеждениях важно для науки.",
-        "source": "Novaator",
-        "url": "https://novaator.err.ee/1610232592/kaur-alasoo-teadlane-peab-oma-veendumustes-pidevalt-kahtlema"
-      },
-      {
-        "title": "Диссертация в ТУ: детские игры после войны отражали депортации",
-        "text": "Астрид Туйск изучила игры детей в Эстонии 1940–50-х годов. Она советует не запрещать детям военные игры, а позволять осмыслить тему через игру.",
-        "source": "ERR News",
-        "url": "https://news.err.ee/1610223835/study-memories-of-childhood-games-reflect-the-harsh-realities-of-life-after-wwii"
-      }
-    ],
-    "brawl": [
-      {
-        "title": "Сегодня последний день адвент-календаря Brawlidays",
-        "text": "Финальная награда календаря ожидается в виде скина Brawlidays Pam. Заберите задания до истечения таймера.",
-        "source": "Timesaver.gg",
-        "url": "https://timesaver.gg/blog/brawl-stars-season-57-brawlidays"
-      },
-      {
-        "title": "Сезон Brawlidays идёт до 7 января, даты Brawl Talk пока нет",
-        "text": "Supercell ещё не анонсировала следующий Brawl Talk с 58-м сезоном. Фанаты ждут его в начале января.",
-        "source": "Timesaver.gg",
-        "url": "https://timesaver.gg/blog/brawl-stars-next-brawl-talk"
-      }
-    ]
-  }
+ "updatedAt": "2026-12-24T10:45:02+02:00",
+ "edition": "Лента обновлена",
+ "urgent": null,
+ "sections": {
+  "estonia": [
+   {
+    "title": "Банк Эстонии приостанавливает выпуск монет из драгоценных металлов",
+    "text": "В 2028 году Банк Эстонии не будет выпускать памятные монеты из драгоценных металлов – преимущественно серебра и золота.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610233205/bank-jestonii-priostanavlivaet-vypusk-monet-iz-dragocennyh-metallov"
+   },
+   {
+    "title": "В Таллинне неосторожные маневры привели к цепной аварии",
+    "text": "Днем 23 декабря в Таллинне пострадала 31-летняя женщина.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610233193/v-tallinne-neostorozhnye-manevry-priveli-k-cepnoj-avarii"
+   },
+   {
+    "title": "В Ласнамяэ пропала Хатуна",
+    "text": "Полиция просит помощи в установлении местонахождения 24-летней Хатуны.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610233190/v-lasnamjaje-propala-hatuna"
+   },
+   {
+    "title": "В четверг местами дождь, 0...+4",
+    "text": "",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232979/v-chetverg-mestami-dozhd-0-4"
+   },
+   {
+    "title": "Кубок Европы ФИБА: столичный \"Бигбанк/Калев\" не попал в следующий раунд",
+    "text": "В среду, 23 декабря, баскетболисты таллиннского клуба \"Бигбанк/Калев\" потерпели пятое поражение на групповом этапе Кубка Европы ФИБА и не смогли выйти в следующую стадию турнира.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232991/kubok-evropy-fiba-stolichnyj-bigbank-kalev-ne-popal-v-sledujuwij-raund"
+   },
+   {
+    "title": "Экономический географ: в Эстонии отсутствует региональная политика",
+    "text": "Несколько промышленных предприятий за пределами Таллинна прекращают производство, в то время как экономическая активность в Харьюмаа растёт. По мнению экономического географа Гарри Раагмаа, это свидетельствует об отсутствии…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232961/jekonomicheskij-geograf-v-jestonii-otsutstvuet-regionalnaja-politika"
+   },
+   {
+    "title": "\"Актуальная камера\" 23.12.2026 (20:00)",
+    "text": "",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232982/aktualnaja-kamera-23-12-2026-20-00"
+   },
+   {
+    "title": "Андрей Созинов о Клинте Иствуде: сначала многие не верили в его успех",
+    "text": "Накануне на 97-м году жизни скончался актер и режиссер Клинт Иствуд. Без ложной скромности его можно назвать символом американского и мирового кинематографа. Иствуд снял около 40 фильмов и сыграл в десятках картинах других…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610232973/andrej-sozinov-o-klinte-istvude-snachala-mnogie-ne-verili-v-ego-uspeh"
+   }
+  ],
+  "world": [
+   {
+    "title": "Война в Украине: в полночь вступило в силу двухдневное прекращение огня по случаю Рождества",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "В Финляндии обнаружили обломки сбитого накануне беспилотника",
+    "text": "Истребитель ВВС Финляндии 23 декабря сбил летательный аппарат в районе озера Пюхяярви, в Северной Похьянмаа. Обломки сбитого объекта были обнаружены 24 декабря.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610233252/v-finljandii-obnaruzhili-oblomki-sbitogo-nakanune-bespilotnika"
+   },
+   {
+    "title": "1765-й день войны | Зеленский: Киев предложил США продлить перемирие с РФ и после праздников",
+    "text": "В 0:00 по московскому времени и в 23:00 по киевскому начался первый из трех этапов праздничного перемирия между Россией и Украиной. Первый этап продлится 48 часов.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610233208/1765-j-den-vojny-zelenskij-kiev-predlozhil-ssha-prodlit-peremirie-s-rf-i-posle-prazdnikov"
+   },
+   {
+    "title": "SpaceX признала, что замедляла работу Starlink в Украине. Почему?",
+    "text": "Компания SpaceX Илона Маска впервые признала, что установила ограничения скорости Starlink в Украине осенью 2026 года. До сих пор Маск и представители администрации Трампа делали взаимоисключающие заявления о том, кто принял это…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cqkggv7dv8mjo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "На пост премьер-министра Сербии выдвинут Деян Шошкич",
+    "text": "Бывший управляющий Национальным банком Сербии Деян Шошкич получил мандат на формирование нового правительства от исполняющего обязанности президента, председателя Народной скупщины Александра Чупича.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610233199/na-post-premer-ministra-serbii-vydvinut-dejan-shoshkich"
+   },
+   {
+    "title": "Почему Россия и Украина стали чаще и точнее бить по мостам",
+    "text": "Конец 2026 года ознаменовался «войной мостов» между Россией и Украиной – удары по ним стали настолько чувствительными, что затрагивают уже миллионы людей по обе стороны военного противостояния. Почему именно сейчас удары по…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cw622r26mpy8o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Финляндия сообщила, что сбила беспилотник, пересекший ее восточную границу с Россией",
+    "text": "ВВС Финляндии сообщили, что сбили воздушный объект, пересекший восточную границу страны с Россией. Как заявили представители финских властей, объект, предположительно беспилотный летательный аппарат или ракета, был уничтожен в…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c6d00ggz1jymo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "В Латвии аннулировали ВНЖ шести россиян – журналистов",
+    "text": "МВД Латвии подтвердило, что аннулировало вид на жительство в стране для шести граждан России и их семей. Речь идет о видах на жительство, выданных независимым журналистам, которым в России грозит политическое преследование за их…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610233021/v-latvii-annulirovali-vnzh-shesti-rossijan-zhurnalistov"
+   }
+  ],
+  "tech": [
+   {
+    "title": "Внезапная реинкарнация YotaPhone: представлен двухэкранный планшет Jolla smartPad",
+    "text": "Финская Jolla открыла приём предзаказов на smartPad — 8,4-дюймовый планшет под управлением ОС Sailfish вместо Android. Примечательная особенность устройства — дополнительная задняя панель с дисплеем на электронных чернилах.…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153055/vnezapnaya-reinkarnatsiya-yotaphone-predstavlen-dvuhekranniy-planshet-jolla-smartpad"
+   },
+   {
+    "title": "Владимир Путин получил рубильник от интернета и IT — теперь он сможет менять правила для этих сфер одним указом",
+    "text": "Принятые Госдумой поправки к закону о контрсанкциях наделяют Владимира Путина особыми полномочиями в сферах связи и IT. Глава государства получил право определять условия использования иностранных IT-сервисов, облачных платформ…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153052/vladimir-putin-poluchil-rubilnik-ot-interneta-i-it-teper-on-smoget-menyat-pravila-dlya-etih-sfer-odnim-ukazom"
+   },
+   {
+    "title": "Трамп выступил против технологической блокады Китая — новые ограничения на чипы грозят США торговой войной",
+    "text": "Президент США Дональд Трамп раскритиковал единогласно принятый Конгрессом законопроект об ужесточении экспортного контроля за передовыми микрочипами и оборудованием для их производства, предупредив, что документ может…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153049/tramp-vistupil-protiv-tehnologicheskoy-blokadi-kitaya-novie-ogranicheniya-na-chipi-grozyat-ssha-torgovoy-voynoy"
+   },
+   {
+    "title": "Capcom раскрыла новые подробности и цену сюжетного дополнения Echoes of Spencer к Resident Evil Requiem",
+    "text": "Грядущее сюжетное дополнение Echoes of Spencer («Эхо Спенсера») к нашумевшему экшен-хоррору Resident Evil Requiem от японского издателя и разработчика Capcom получило новые официальные подробности. Источник изображений: Capcom",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153053/capcom-raskrila-novie-podrobnosti-i-tsenu-syugetnogo-dopolneniya-echoes-of-spencer-k-resident-evil-requiem"
+   },
+   {
+    "title": "«Должен поразить людей»: глава Saber объяснил, куда пропал амбициозный боевик Jurassic Park: Survival по мотивам «Парка Юрского периода»",
+    "text": "Горячо ожидаемый приключенческий экшен от первого лица Jurassic Park: Survival, разрабатываемый американской студией с российскими корнями Saber Interactive, не спешит выходить из тени, но с игрой всё хорошо. Источник…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153050/dolgen-porazit-lyudey-glava-saber-obyasnil-kuda-propal-ambitsiozniy-boevik-jurassic-park-survival-po-motivam-parka-yurskogo-perioda"
+   },
+   {
+    "title": "Новая статья: Обзор телевизора Hisense RGB MiniLED 75UR8S: все цвета мира",
+    "text": "Уходящий 2026 год, если рассматривать его в разрезе развития технологий телевизоров, можно смело называть годом победившей подсветки Mini LED – ЖК-телевизоры, способные выдавать действительно глубокий черный, буквально хлынули на…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152572/obzor-hisense-rgb-mini-led-75ur8s"
+   },
+   {
+    "title": "Neuralink готова немедленно возвращать зрение людям с помощью мозговых имплантов Blindsight — но регулятор не спешит разрешать",
+    "text": "Илон Маск (Elon Musk) сообщил, что мозговой имплант Blindsight для возвращения зрения слепым готов к клиническим испытаниям на людях, но компании приходится ожидать разрешение регулирующих органов. Управление по контролю качества…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153045/neuralink-gotova-nemedlenno-vozvrashchat-zrenie-lyudyam-s-pomoshchyu-mozgovih-implantovblindsight-no-regulyator-ne-speshit-razreshat"
+   },
+   {
+    "title": "Квантовый апокалипсис биткоину пока не грозит — Anthropic успокоила криптоинвесторов",
+    "text": "Крупнейшая в мире криптовалюта резко выросла в цене после публикации нового отчёта компании Anthropic. В нём говорится, что квантовые вычисления и искусственный интеллект пока не представляют непосредственной угрозы для…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153044/kvantoviy-apokalipsis-bitkoinu-poka-ne-grozit-anthropic-uspokoila-kriptoinvestorov"
+   }
+  ],
+  "tartu": [
+   {
+    "title": "Erik Abner: teadlane peab oskama ka oma parimas tulemuses kahelda",
+    "text": "Lapsena õppis Erik Abner pähe dinosauruste nimesid ja korjas Alliklepa kandis rannast kivistisi. Praegu otsib Tartu Ülikooli genoomika instituudi teadlane inimese geenidest vastuseid sellele, miks üks inimene haigestub ja teine…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610226010/erik-abner-teadlane-peab-oskama-ka-oma-parimas-tulemuses-kahelda"
+   },
+   {
+    "title": "Kaur Alasoo: teadlane peab oma veendumustes pidevalt kahtlema",
+    "text": "Teadlased võiks kogu aeg mõelda, kuidas oma veendumusi ümber lükata, leiab hiljuti Euroopa Teadusnõukogult geeni- ja molekulaarandmeid ühendava võrgustiku loomiseks tarbeks ligi kaks miljonit eurot saanud Kaur Alasoo. Tartu…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610232592/kaur-alasoo-teadlane-peab-oma-veendumustes-pidevalt-kahtlema"
+   },
+   {
+    "title": "Emanuele Bardone: tehisaru ei suuda asendada inimlikkust",
+    "text": "Tartu Ülikooli haridustehnoloogia professor Emanuele Bardone oli noore filosoofiatudengina vaimustunud ideest, kus elu on digitaliseeritud ja tehnoloogia on inimesele abikäeks. Nüüd aga õpetab professor tulevastele…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610227525/emanuele-bardone-tehisaru-ei-suuda-asendada-inimlikkust"
+   },
+   {
+    "title": "Tartu Ülikool lõpetas eurohooaja suure kaotusega",
+    "text": "",
+    "source": "sport | ERR",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUp2NHkzcmRoV1hTME42M1FiVHV5MW1IOUdiZ3BvSDByTHpVa3BzbHhkaFZqWGRDd0pfSjlQeEJac2ZHMjN4TWJUVHR6UVhXYWMyb0FLUVhqenE3NHdsSDhKRnBTclV2REVQY2RJNlNUTnRRN2N5a0hyWkQ5TFkxbkxLanAyeGM?oc=5"
+   },
+   {
+    "title": "Hannes Jaakson: kas sinu telefon teab, et oled purjus?",
+    "text": "Nutitelefon kogub juba praegu palju erinevaid andmeid inimese liigutuste, ekraanil toksimise ja kõne kohta. Kõik need aga muutuvad, kui inimene on purjus. Neid muutusi mõõtes saaks hinnata inimese tegevusvõimet ning seeläbi…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610231515/hannes-jaakson-kas-sinu-telefon-teab-et-oled-purjus"
+   }
+  ],
+  "brawl": [
+   {
+    "title": "Интервью с креатором «Flying Miner» — всё о внутренней кухне и работе в Supercell Creators",
+    "text": "",
+    "source": "App-time.ru",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVNabzgxRlJDdDluU2xpb3lBUDJBOTBJajNEamNKVHJRci11MmtOaUdOTm9uUS16aHplRDhwUlFyTGNiU3BqVGlwbVpVcmY1NmVPTGF3TDlHMWJmMUhTVlZfYzQzWUxpLWhad0dCcVNEdEFzczVxMWNjZnpHVU1RM2VMcFdtZS1CTU9IVnVaeXJmZy1JWEM4V0FuUkRsMnRaSm5meUREdVFSYU9td2xiTGZoYXk?oc=5"
+   },
+   {
+    "title": "Рей и Руби в Brawl Stars — теперь обоих бойцов можно получить бесплатно!",
+    "text": "",
+    "source": "Igromania.ru",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNUlPeTBOYjlJNDllVlRHQ1hSWElLemU0NW5SbGtVa0ItZThJNHJXYVhqWHh6cEJiMXp0NjlfZTZNZDc2NDFEWVhIOW9OM1dsUEJXZW1FWTRyNjV4UjljM29nSXdUa2tlMFlQT1dyclRlVFZxN1RVTUVkeUc4bUtUbkxNMHpqY1hHdXVyZ1pzVW05bFJMTmhhaXNQSGFIMnUzNTRQaWJka21uLWdH?oc=5"
+   },
+   {
+    "title": "Как бесплатно получить второго мифического бойца в Brawl Stars: Рей или Руби",
+    "text": "",
+    "source": "Канобу",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSW12WU9BTC1aZjZiWXhCWGlrWnVZNlNRRHF6TmJxTjY1S0Zxb3FIUTVYVThkazdEU2lPOUxYenlCYlJ0b0VueGFMd2EzZEUyS1hKbWk5UnF3ZkFCUzFSdGdiYXNOTzZ1RHZmdWdpZ3BBS1N1WHdpRmlLallBSnZaa3d3dFA1YkNMQzhoV3Atb2k3TnZvd3IydERUQ29kaFRpVUNIVDJmTlltdG5u?oc=5"
+   },
+   {
+    "title": "Почему Brawl Stars полтора года не пускали в мировой релиз",
+    "text": "",
+    "source": "MySlo",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lzZVJHX1htYVBFSFJ4bXEwdVRoZlY1UUQxQ3lxakpNNGt6TE9ROHpUV1ZjNHYtbUhWVWVHRldyTVNNTXJaUElzX09KS0F0aVRqTXF2RU96ZkQ3QVJhalhkbnVSRnozM1paLXItWkJwTTBxNVNVRWlTdnA0TS05ampRbkI1bV9tcnpiaDJxbTBNSGfSAZgBQVVfeXFMTmZoS2swc185WkdPbGlzUG9LOTg5NTdXNDZ3RXpfbU5COG1fQnBOLW51Z0FpQm5lQ2pXa1BpdkhVLXVpb1BKQVk5aWlsOVFNMXpZUnNkQlg4RVNKa0tIeXRSQWpDVHNBdE9sdmdZRDFSeXhHeE5zR05Cck10VnppOVMzX0pGQXdNZnBtczNQdWpjdWQtSnZUWlM?oc=5"
+   },
+   {
+    "title": "Как задонатить в Brawl Stars в России и не переплатить",
+    "text": "",
+    "source": "Хабр",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45Q1B2OFYtTVVja2lVVjRaRWhwazZidlhleVpqU1dzeU1ROWlWNWNvMDFIbU9BcUkwa3hHSk1reDA4elcxOVc0cG04NjRLZldMZDh6cHBJeUJmQ1I0WDV4OUFGbWhfMHJXSi02ckdsbTRUQlXSAVhBVV95cUxPZmE3UXNQZU1iTDgzTmhBYVNaZmdSamhPclp6UVJ5TkpyQ2lxdXhxdUluSEpNWndjbFk1cVpKakhROE5fTGN0TUdmRGItV3NsWlg1RDRSTmln?oc=5"
+   }
+  ]
+ }
 }
