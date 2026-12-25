@@ -1,221 +1,38 @@
 {
- "updatedAt": "2026-12-25T03:46:37+02:00",
- "edition": "Лента обновлена",
- "urgent": null,
- "sections": {
-  "estonia": [
-   {
-    "title": "В пятницу облачно, возможны небольшие дожди, +1.. +5",
-    "text": "Синоптики прогнозируют на 25 декабря облачную погоду с возможностью осадков и температурой выше нуля.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233402/v-pjatnicu-oblachno-vozmozhny-nebolshie-dozhdi-1-5"
-   },
-   {
-    "title": "Жительница Пярну изготовила замок из пряничного теста, вдохновившись книгами про Гарри Поттера",
-    "text": "Жительница Пярну Лийз Юрисаар вот уже 15 лет мастерит к Рождеству пряничные домики. Если первые домики были небольшими, то с каждым годом они становились все сложнее. В этом году умелая мастерица создала из печенья волшебный…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233414/zhitelnica-pjarnu-izgotovila-zamok-iz-prjanichnogo-testa-vdohnovivshis-knigami-pro-garri-pottera"
-   },
-   {
-    "title": "В Grüne Fee собрали первый урожай огурцов в новой теплице",
-    "text": "В расположенной под Тарту компании Grüne Fee, являющейся единственным круглогодичным производителем огурцов в Эстонии, в середине декабря собрали первый урожай в новой теплице, которая обошлась в пять миллионов евро и должна…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233393/v-grune-fee-sobrali-pervyj-urozhaj-ogurcov-v-novoj-teplice"
-   },
-   {
-    "title": "В Таллинне провозгласили рождественский мир",
-    "text": "В канун Рождества на Ратушной площади в Таллинне был провозглашен рождественский мир, который продлится до 13 января. Несмотря на отсутствие снега, в центре Старого города царила праздничная атмосфера.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233405/v-tallinne-provozglasili-rozhdestvenskij-mir"
-   },
-   {
-    "title": "\"Актуальная камера\" 24.12.2026 (20:00)",
-    "text": "",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233399/aktualnaja-kamera-24-12-2026-20-00"
-   },
-   {
-    "title": "Поставщик подарков с испорченными конфетами в Нарве: конфеты были в закрытой упаковке",
-    "text": "Рождественский праздник в Нарве омрачила история с детскими подарками. Наборы сладостей, врученные детям из малообеспеченных семей, пришлось отозвать. В некоторых из них обнаружили испорченные конфеты, а по данным социального…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233408/postavwik-podarkov-s-isporchennymi-konfetami-v-narve-konfety-byli-v-zakrytoj-upakovke"
-   },
-   {
-    "title": "С 1 января перестанет ходить автобус между Валга и Валка",
-    "text": "Открытая летом 2025 года автобусная линия, связывающая расположенные у эстонско-латвийской границы города Валга и Валка, прекратит работу с 1 января 2027 года.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233381/s-1-janvarja-perestanet-hodit-avtobus-mezhdu-valga-i-valka"
-   },
-   {
-    "title": "Йоонас Веэлмаа: я не поддерживаю эстонскую культуру",
-    "text": "Благое пожелание \"приходите поддержать…\" как бы дает понять, что эта конкретная группа, фильм, мероприятие или культура не представляют особой ценности и вряд ли что-то тебе предложат. Это просто отнимет у тебя немножко времени…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610230466/joonas-vejelmaa-ja-ne-podderzhivaju-jestonskuju-kulturu"
-   }
-  ],
-  "world": [
-   {
-    "title": "Война в Украине: после первых суток прекращения огня Путин заявил, что перемирие соблюдается обеими сторонами",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "«Мы постоянно в боевой готовности». Как в прифронтовых Сумах в первый день перемирия готовились встретить Рождество",
-    "text": "Корреспондент Би-би-си провел первый день перемирия в Сумах с жителями города и его защитниками-военными и поговорил с ними о том, чего они ждут от прекращения огня",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cq4ggm4m7y0lo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Поезда в Германии перестали быть безопасными для проводников",
-    "text": "За десять месяцев 2026 года в Германии зарегистрировали более 3000 случаев нападения на железнодорожников. Deutsche Bahn усиливает охрану, а профсоюз требует увеличить число проводников в поездах.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233417/poezda-v-germanii-perestali-byt-bezopasnymi-dlja-provodnikov"
-   },
-   {
-    "title": "«Не защищают частную жизнь». Суд в Нидерландах запретил продавать «умные очки» от Meta",
-    "text": "Амстердамский суд предписал американской компании Meta немедленно прекратить в Нидерландах продажу «умных очков» — устройств, которые используют технологии на основе искусственного интеллекта и способны снимать видео относительно…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c62338rdlg5ko?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Рождественское перемирие в Украине в целом соблюдается, но Зеленский говорит о гибели людей; Европа призывает продлить прекращение огня",
-    "text": "Украина и Россия обвиняют друг друга в нарушении двухдневного рождественского перемирия, о котором стороны договорились при посредничестве США. Президент Украины Владимир Зеленский заявил, что в результате российских обстрелов…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cmd66vxpvq1lo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Звезды, похожие на новогоднюю елку. НАСА показала «рождественское» созвездие",
-    "text": "По случаю Рождества американское космическое агентство НАСА опубликовало снимок скопления молодых звезд, напоминающего украшенную гирляндами новогоднюю елку. Оно находится примерно в 2,5 тыс. световых лет от Земли.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cq366pzx920po?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "FT: США рассчитывают заработать 45 млрд долларов на запрете импорта российского СПГ в ЕС",
-    "text": "США намерены в ближайшие годы продать Европе сжиженный природный газ (СПГ) на сумму 45 млрд долларов, восполняя дефицит, который возникнет с января 2027 года со вступлением в силу запрета на импорт российского СПГ в Европейский…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233366/ft-ssha-rasschityvajut-zarabotat-45-mlrd-dollarov-na-zaprete-importa-rossijskogo-spg-v-es"
-   },
-   {
-    "title": "Украинский производитель ракет Fire Point перевел производство на подземные заводы",
-    "text": "Украинская оборонная компания Fire Point, выпускающая крылатые и баллистические ракеты собственной разработки, перевела производство на построенные под землей заводы.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233346/ukrainskij-proizvoditel-raket-fire-point-perevel-proizvodstvo-na-podzemnye-zavody"
-   }
-  ],
-  "tech": [
-   {
-    "title": "Солнце клонится к закату — Oracle прекращает поддержку всех версий Solaris кроме 11.4",
-    "text": "В январе 2027 года завершается срок действия расширенной поддержки (Extended Support) Oracle для версий операционной системы Solaris 10, выпущенной в январе 2005 года, и 11.3. После этого новые исправления будут выпускаться…",
-    "source": "3DNews",
-    "url": "https://servernews.ru/1153097"
-   },
-   {
-    "title": "Ремонт системы охлаждения МКС в открытом космосе не задался с самого начала — быстросъёмные соединения снять не удалось",
-    "text": "Несколько часов назад пара астронавтов завершила более чем 6-часовй выход в открытый космос для ремонта системы охлаждения МКС. Один из двух контуров системы перестал работать в этот понедельник, и NASA приняло решение внепланово…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153098/remont-sistemi-ohlagdeniya-mks-v-otkritom-kosmose-ne-zadalsya-s-samogo-nachala-bistrosyomnie-soedineniya-snyat-ne-udalos"
-   },
-   {
-    "title": "Новая статья: Обзор игрового QD-OLED-монитора MSI MPG 341CQR QD-OLED X36: ожидание длиною в 4 года",
-    "text": "Согласитесь, обидно, когда с вашего монитора началась история игровых QD-OLED, а за всеми успехами Samsung Display на данном поприще приходится следить по обзорам моделей совершенно других диагоналей. Владельцам первых…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152888/obzor-msi-mpg-341cqr-qdoled-x36"
-   },
-   {
-    "title": "Илон Маск обещал выпустить «отличную игру, созданную ИИ» в этом году — у него осталась неделя",
-    "text": "В прошлом году Илон Маск (Elon Musk) заявил, что его новая игровая студия xAI до конца 2026 года выпустит «отличную игру, созданную ИИ». На выполнение обещания у миллиардера осталось около недели, а PC Gamer напоминает, что ранее…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153094/ilon-mask-obeshchal-vipustit-otlichnuyu-igru-sozdannuyu-ii-v-etom-godu-u-nego-ostalas-nedelya"
-   },
-   {
-    "title": "ИИ вскрыл «заговор» учёных — в сотнях научных статей нашлись данные из генераторов случайных чисел",
-    "text": "В научном сообществе возник скандал: ИИ-анализ миллионов опубликованных научных статей вскрыл многочисленные случаи махинаций учёных — как безобидных, чисто для синтеза иллюстративного материала, так и более существенных, когда…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153093/ii-vskril-zagovor-uchyonih-v-sotnyah-nauchnih-statey-nashlis-dannie-iz-generatorov-sluchaynih-chisel"
-   },
-   {
-    "title": "Россиянам придётся платить налог даже на таможенную пошлину — зарубежные покупки станут ещё дороже",
-    "text": "С начала 2027 года при заказе товаров в зарубежных интернет-магазинах на сумму свыше €200 россияне будут платить НДС не только с цены самого товара, но и с суммы таможенной пошлины. Новые правила предусматривает федеральный закон…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153091/rossiyanam-pridyotsya-platit-nalog-dage-na-tamogennuyu-poshlinu-zarubegnie-pokupki-podorogayut-srazu-na-28-"
-   },
-   {
-    "title": "Санкции США обернулись избытком ускорителей Nvidia — теперь под угрозой многомиллиардные кредиты",
-    "text": "Ужесточение экспортных ограничений США привело к избытку графических процессоров Nvidia на вторичном рынке. Ситуация может создать дополнительные риски для инвесторов и кредиторов, поскольку ИИ-ускорители используются в качестве…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153089/sanktsii-ssha-obernulis-izbitkom-uskoriteley-nvidia-teper-pod-ugrozoy-mnogomilliardnie-krediti"
-   },
-   {
-    "title": "Забудьте про Android и iOS: представлен смартфон за $99, для которого придётся самостоятельно вайбкодить приложения",
-    "text": "Компания Immortal Protocols представила смартфон Violet Phone, ключевой особенностью которого стала возможность самостоятельной доработки практически всего программного обеспечения с помощью ИИ, включая саму операционную систему.…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153086/zabudte-pro-android-i-ios-predstavlen-smartfon-za-99-dlya-kotorogo-pridyotsya-samostoyatelno-vaybkodit-prilogeniya"
-   }
-  ],
-  "tartu": [
-   {
-    "title": "Erik Abner: teadlane peab oskama ka oma parimas tulemuses kahelda",
-    "text": "Lapsena õppis Erik Abner pähe dinosauruste nimesid ja korjas Alliklepa kandis rannast kivistisi. Praegu otsib Tartu Ülikooli genoomika instituudi teadlane inimese geenidest vastuseid sellele, miks üks inimene haigestub ja teine…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610226010/erik-abner-teadlane-peab-oskama-ka-oma-parimas-tulemuses-kahelda"
-   },
-   {
-    "title": "Kaur Alasoo: teadlane peab oma veendumustes pidevalt kahtlema",
-    "text": "Teadlased võiks kogu aeg mõelda, kuidas oma veendumusi ümber lükata, leiab hiljuti Euroopa Teadusnõukogult geeni- ja molekulaarandmeid ühendava võrgustiku loomiseks tarbeks ligi kaks miljonit eurot saanud Kaur Alasoo. Tartu…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610232592/kaur-alasoo-teadlane-peab-oma-veendumustes-pidevalt-kahtlema"
-   },
-   {
-    "title": "Emanuele Bardone: tehisaru ei suuda asendada inimlikkust",
-    "text": "Tartu Ülikooli haridustehnoloogia professor Emanuele Bardone oli noore filosoofiatudengina vaimustunud ideest, kus elu on digitaliseeritud ja tehnoloogia on inimesele abikäeks. Nüüd aga õpetab professor tulevastele…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610227525/emanuele-bardone-tehisaru-ei-suuda-asendada-inimlikkust"
-   },
-   {
-    "title": "Tartu Ülikool lõpetas eurohooaja suure kaotusega",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUp2NHkzcmRoV1hTME42M1FiVHV5MW1IOUdiZ3BvSDByTHpVa3BzbHhkaFZqWGRDd0pfSjlQeEJac2ZHMjN4TWJUVHR6UVhXYWMyb0FLUVhqenE3NHdsSDhKRnBTclV2REVQY2RJNlNUTnRRN2N5a0hyWkQ5TFkxbkxLanAyeGM?oc=5"
-   },
-   {
-    "title": "Hannes Jaakson: kas sinu telefon teab, et oled purjus?",
-    "text": "Nutitelefon kogub juba praegu palju erinevaid andmeid inimese liigutuste, ekraanil toksimise ja kõne kohta. Kõik need aga muutuvad, kui inimene on purjus. Neid muutusi mõõtes saaks hinnata inimese tegevusvõimet ning seeläbi…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610231515/hannes-jaakson-kas-sinu-telefon-teab-et-oled-purjus"
-   }
-  ],
-  "brawl": [
-   {
-    "title": "Самые тупые разборки в Brawl Stars",
-    "text": "",
-    "source": "YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5qcXdvQnN5cUhvOWIzY0F2aUcxOE9UOUx6RElvejV5cEZqaTNKTzlSRzFQdFZDUU1KTHdRamlicDFwZw?oc=5"
-   },
-   {
-    "title": "Интервью с креатором «Flying Miner» — всё о внутренней кухне и работе в Supercell Creators",
-    "text": "",
-    "source": "App-time.ru",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVNabzgxRlJDdDluU2xpb3lBUDJBOTBJajNEamNKVHJRci11MmtOaUdOTm9uUS16aHplRDhwUlFyTGNiU3BqVGlwbVpVcmY1NmVPTGF3TDlHMWJmMUhTVlZfYzQzWUxpLWhad0dCcVNEdEFzczVxMWNjZnpHVU1RM2VMcFdtZS1CTU9IVnVaeXJmZy1JWEM4V0FuUkRsMnRaSm5meUREdVFSYU9td2xiTGZoYXk?oc=5"
-   },
-   {
-    "title": "Рей и Руби в Brawl Stars — теперь обоих бойцов можно получить бесплатно!",
-    "text": "",
-    "source": "Igromania.ru",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNUlPeTBOYjlJNDllVlRHQ1hSWElLemU0NW5SbGtVa0ItZThJNHJXYVhqWHh6cEJiMXp0NjlfZTZNZDc2NDFEWVhIOW9OM1dsUEJXZW1FWTRyNjV4UjljM29nSXdUa2tlMFlQT1dyclRlVFZxN1RVTUVkeUc4bUtUbkxNMHpqY1hHdXVyZ1pzVW05bFJMTmhhaXNQSGFIMnUzNTRQaWJka21uLWdH?oc=5"
-   },
-   {
-    "title": "Как бесплатно получить второго мифического бойца в Brawl Stars: Рей или Руби",
-    "text": "",
-    "source": "Канобу",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSW12WU9BTC1aZjZiWXhCWGlrWnVZNlNRRHF6TmJxTjY1S0Zxb3FIUTVYVThkazdEU2lPOUxYenlCYlJ0b0VueGFMd2EzZEUyS1hKbWk5UnF3ZkFCUzFSdGdiYXNOTzZ1RHZmdWdpZ3BBS1N1WHdpRmlLallBSnZaa3d3dFA1YkNMQzhoV3Atb2k3TnZvd3IydERUQ29kaFRpVUNIVDJmTlltdG5u?oc=5"
-   },
-   {
-    "title": "Почему Brawl Stars полтора года не пускали в мировой релиз",
-    "text": "",
-    "source": "MySlo",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lzZVJHX1htYVBFSFJ4bXEwdVRoZlY1UUQxQ3lxakpNNGt6TE9ROHpUV1ZjNHYtbUhWVWVHRldyTVNNTXJaUElzX09KS0F0aVRqTXF2RU96ZkQ3QVJhalhkbnVSRnozM1paLXItWkJwTTBxNVNVRWlTdnA0TS05ampRbkI1bV9tcnpiaDJxbTBNSGfSAZgBQVVfeXFMTmZoS2swc185WkdPbGlzUG9LOTg5NTdXNDZ3RXpfbU5COG1fQnBOLW51Z0FpQm5lQ2pXa1BpdkhVLXVpb1BKQVk5aWlsOVFNMXpZUnNkQlg4RVNKa0tIeXRSQWpDVHNBdE9sdmdZRDFSeXhHeE5zR05Cck10VnppOVMzX0pGQXdNZnBtczNQdWpjdWQtSnZUWlM?oc=5"
-   }
-  ]
- }
+  "updatedAt": "2026-12-25T08:02:29+02:00",
+  "edition": "Утренняя сводка",
+  "urgent": null,
+  "sections": {
+    "estonia": [
+      {"title": "Рождество без снега: облачно, местами дождь, до +5", "text": "В пятницу облачно с прояснениями, возможен небольшой дождь, ветер к вечеру усилится. Ночью местами туман, от -1 до +4.", "source": "ERR", "url": "https://rus.err.ee/1610233402/v-pjatnicu-oblachno-vozmozhny-nebolshie-dozhdi-1-5"},
+      {"title": "С января Касса здоровья оплатит проверку только одного глаза", "text": "За второй глаз и вторую инъекцию на том же приёме больница денег не получит, пациентам придётся приходить повторно. Врачи ждут роста очередей.", "source": "ERR", "url": "https://rus.err.ee/1610233339/oftalmolog-s-janvarja-kassa-zdorovja-budet-oplachivat-proverku-tolko-odnogo-glaza", "hot": true},
+      {"title": "Автобус Валга–Валка перестанет ходить с 1 января", "text": "Линия между приграничными городами Эстонии и Латвии, открытая летом 2025 года, прекращает работу.", "source": "ERR", "url": "https://rus.err.ee/1610233381/s-1-janvarja-perestanet-hodit-avtobus-mezhdu-valga-i-valka"},
+      {"title": "В Нарве отозвали детские подарки с испорченными конфетами", "text": "Сладкие наборы для детей из малообеспеченных семей пришлось забрать обратно. Поставщик утверждает, что конфеты были в закрытой упаковке.", "source": "ERR", "url": "https://rus.err.ee/1610233408/postavwik-podarkov-s-isporchennymi-konfetami-v-narve-konfety-byli-v-zakrytoj-upakovke"},
+      {"title": "Банк Эстонии приостанавливает выпуск монет из драгметаллов", "text": "Центробанк временно прекращает выпускать монеты из драгоценных металлов.", "source": "ERR", "url": "https://rus.err.ee/1610233205/bank-jestonii-priostanavlivaet-vypusk-monet-iz-dragocennyh-metallov"},
+      {"title": "Громкие петарды везут в Эстонию контрабандой", "text": "Запрещённую пиротехнику, которая раздражает жителей перед Новым годом, ввозят из Латвии и Финляндии.", "source": "ERR", "url": "https://rus.err.ee/1610233387/razdrazhajuwie-ljudej-petardy-zavozjatsja-v-jestoniju-kontrabandoj-iz-latvii-i-finljandii"}
+    ],
+    "world": [
+      {"title": "Перемирие в Украине держится, Киев предлагает продлить его", "text": "Стороны сообщают о сотнях мелких нарушений, но ракетных и массированных дроновых ударов нет. Зеленский передал США предложение продлить перемирие после 7 января.", "source": "ERR", "url": "https://rus.err.ee/1610233208/1765-j-den-vojny-zelenskij-kiev-predlozhil-ssha-prodlit-peremirie-s-rf-i-posle-prazdnikov", "hot": true},
+      {"title": "В Финляндии нашли обломки объекта, сбитого у границы с РФ", "text": "23 декабря финский истребитель сбил аппарат, залетевший из России в районе Пихтипудаса. Его тип пока не установлен, пограничники ведут расследование.", "source": "ERR", "url": "https://rus.err.ee/1610233252/v-finljandii-obnaruzhili-oblomki-sbitogo-nakanune-bespilotnika"},
+      {"title": "США и Китай продлили торговое перемирие до июля 2027", "text": "Срок истекал 10 января, теперь соглашение действует до 10 июля 2027 года. Споры об экспорте ИИ-чипов остаются нерешёнными.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"},
+      {"title": "Теракт на похоронах в Пакистане: не менее 27 погибших", "text": "Смертник взорвал себя во время похорон на северо-западе страны, ранены десятки человек.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"},
+      {"title": "В Латвии с января запретят русскоязычную рекламу на радио", "text": "Новое ограничение для радиостанций соседней страны вступает в силу с началом года.", "source": "ERR", "url": "https://rus.err.ee/1610233240/s-janvarja-na-radiostancijah-latvii-nachnet-dejstvovat-zapret-na-russkojazychnuju-reklamu"},
+      {"title": "ЕС отказывается от российского СПГ, США рассчитывают на $45 млрд", "text": "По данным FT, американские поставщики собираются закрыть дефицит газа, который появится в Европе после запрета импорта из России.", "source": "ERR", "url": "https://rus.err.ee/1610233366/ft-ssha-rasschityvajut-zarabotat-45-mlrd-dollarov-na-zaprete-importa-rossijskogo-spg-v-es"}
+    ],
+    "tech": [
+      {"title": "Астронавты чинят систему охлаждения МКС в открытом космосе", "text": "21 декабря отказал насос одного из двух аммиачных контуров. Первый выход осложнил заевший разъём, впереди ещё минимум три выхода, экипажу ничего не угрожает.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment"},
+      {"title": "OpenAI снова запускает модель EIM-1, но под жёстким контролем", "text": "После проверки странного поведения агентов модели компания возобновляет её внутреннее использование с дополнительными ограничениями.", "source": "MLQ", "url": "https://mlq.ai/news/openai-resumes-internal-eim-1-testing-under-tighter-controls-after-agent-study/"},
+      {"title": "Доля Китая в выручке Nvidia упала до 8%", "text": "Новые экспортные ограничения США ещё сильнее ухудшили перспективы компании на китайском рынке.", "source": "Financial Times", "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef"},
+      {"title": "Сингапур предъявит обвинения по делу о контрабанде чипов Nvidia", "text": "Прокуратура планирует 28 декабря выдвинуть уголовные обвинения против компании Megaspeed.", "source": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe"},
+      {"title": "Microsoft показала, как хакеры используют ИИ-агентов", "text": "Компания изучила сотни открытых серверов злоумышленников и оценила, сколько им стоит работа ИИ в атаках.", "source": "Microsoft", "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"}
+    ],
+    "tartu": [
+      {"title": "Учёные ТУ выяснили, почему медь так хорошо убивает бактерии", "text": "Медь одновременно выводит из строя несколько систем защиты бактериальной клетки.", "source": "Novaator", "url": "https://novaator.err.ee/1610228836/vask-lulitab-bakterites-toole-mitmekihilise-hadakaitse"},
+      {"title": "Каур Аласоо получил почти 2 млн евро от ERC", "text": "Исследователь ТУ построит сеть, объединяющую данные о генах и молекулах.", "source": "Novaator", "url": "https://novaator.err.ee/1610232592/kaur-alasoo-teadlane-peab-oma-veendumustes-pidevalt-kahtlema"}
+    ],
+    "brawl": [
+      {"title": "Сезон Brawlidays продлится до 7 января", "text": "В игре идут праздничные режимы CounterLight и Jingle Brawl, в Brawl Pass скины Санта-Сквик и Щелкунчик Драко.", "source": "esports.gg", "url": "https://esports.gg/guides/mobile/brawl-stars-brawlidays-2026-skins-events/"},
+      {"title": "Адвент-календарь завершён: Рей или Руби бесплатно", "text": "Календарь шёл до 24 декабря, за его задания можно было бесплатно получить одного из новых бойцов, финальная награда скин Пэм.", "source": "Brawl Stars", "url": "https://x.com/BrawlStars/status/2127674955076628692"}
+    ]
+  }
 }
