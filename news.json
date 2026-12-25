@@ -1,15 +1,76 @@
 {
- "updatedAt": "2026-12-24T23:29:28+02:00",
+ "updatedAt": "2026-12-25T03:46:37+02:00",
  "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
-  "estonia": [],
+  "estonia": [
+   {
+    "title": "В пятницу облачно, возможны небольшие дожди, +1.. +5",
+    "text": "Синоптики прогнозируют на 25 декабря облачную погоду с возможностью осадков и температурой выше нуля.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610233402/v-pjatnicu-oblachno-vozmozhny-nebolshie-dozhdi-1-5"
+   },
+   {
+    "title": "Жительница Пярну изготовила замок из пряничного теста, вдохновившись книгами про Гарри Поттера",
+    "text": "Жительница Пярну Лийз Юрисаар вот уже 15 лет мастерит к Рождеству пряничные домики. Если первые домики были небольшими, то с каждым годом они становились все сложнее. В этом году умелая мастерица создала из печенья волшебный…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610233414/zhitelnica-pjarnu-izgotovila-zamok-iz-prjanichnogo-testa-vdohnovivshis-knigami-pro-garri-pottera"
+   },
+   {
+    "title": "В Grüne Fee собрали первый урожай огурцов в новой теплице",
+    "text": "В расположенной под Тарту компании Grüne Fee, являющейся единственным круглогодичным производителем огурцов в Эстонии, в середине декабря собрали первый урожай в новой теплице, которая обошлась в пять миллионов евро и должна…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610233393/v-grune-fee-sobrali-pervyj-urozhaj-ogurcov-v-novoj-teplice"
+   },
+   {
+    "title": "В Таллинне провозгласили рождественский мир",
+    "text": "В канун Рождества на Ратушной площади в Таллинне был провозглашен рождественский мир, который продлится до 13 января. Несмотря на отсутствие снега, в центре Старого города царила праздничная атмосфера.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610233405/v-tallinne-provozglasili-rozhdestvenskij-mir"
+   },
+   {
+    "title": "\"Актуальная камера\" 24.12.2026 (20:00)",
+    "text": "",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610233399/aktualnaja-kamera-24-12-2026-20-00"
+   },
+   {
+    "title": "Поставщик подарков с испорченными конфетами в Нарве: конфеты были в закрытой упаковке",
+    "text": "Рождественский праздник в Нарве омрачила история с детскими подарками. Наборы сладостей, врученные детям из малообеспеченных семей, пришлось отозвать. В некоторых из них обнаружили испорченные конфеты, а по данным социального…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610233408/postavwik-podarkov-s-isporchennymi-konfetami-v-narve-konfety-byli-v-zakrytoj-upakovke"
+   },
+   {
+    "title": "С 1 января перестанет ходить автобус между Валга и Валка",
+    "text": "Открытая летом 2025 года автобусная линия, связывающая расположенные у эстонско-латвийской границы города Валга и Валка, прекратит работу с 1 января 2027 года.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610233381/s-1-janvarja-perestanet-hodit-avtobus-mezhdu-valga-i-valka"
+   },
+   {
+    "title": "Йоонас Веэлмаа: я не поддерживаю эстонскую культуру",
+    "text": "Благое пожелание \"приходите поддержать…\" как бы дает понять, что эта конкретная группа, фильм, мероприятие или культура не представляют особой ценности и вряд ли что-то тебе предложат. Это просто отнимет у тебя немножко времени…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610230466/joonas-vejelmaa-ja-ne-podderzhivaju-jestonskuju-kulturu"
+   }
+  ],
   "world": [
    {
-    "title": "Война в Украине: Путин заявил, что перемирие соблюдается обеими сторонами, а Россия «хочет вечного мира с Украиной»",
+    "title": "Война в Украине: после первых суток прекращения огня Путин заявил, что перемирие соблюдается обеими сторонами",
     "text": "Последние новости, комментарии и видео о войне России против Украины.",
     "source": "BBC",
     "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "«Мы постоянно в боевой готовности». Как в прифронтовых Сумах в первый день перемирия готовились встретить Рождество",
+    "text": "Корреспондент Би-би-си провел первый день перемирия в Сумах с жителями города и его защитниками-военными и поговорил с ними о том, чего они ждут от прекращения огня",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cq4ggm4m7y0lo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Поезда в Германии перестали быть безопасными для проводников",
+    "text": "За десять месяцев 2026 года в Германии зарегистрировали более 3000 случаев нападения на железнодорожников. Deutsche Bahn усиливает охрану, а профсоюз требует увеличить число проводников в поездах.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610233417/poezda-v-germanii-perestali-byt-bezopasnymi-dlja-provodnikov"
    },
    {
     "title": "«Не защищают частную жизнь». Суд в Нидерландах запретил продавать «умные очки» от Meta",
@@ -30,31 +91,31 @@
     "url": "https://www.bbc.com/russian/articles/cq366pzx920po?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "Ослики, фенечки и скандинавский нуар. Что выбрали для открыток к Рождеству королевские семьи Европы",
-    "text": "В этом году королевские рождественские открытки из Великобритании и стран Европы — это фотографии, где запечатлены пышность, тщательно продуманная непринужденность и милые домашние животные — собаки и ослики.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cqvgg3ly2pr2o?at_medium=RSS&at_campaign=rss"
+    "title": "FT: США рассчитывают заработать 45 млрд долларов на запрете импорта российского СПГ в ЕС",
+    "text": "США намерены в ближайшие годы продать Европе сжиженный природный газ (СПГ) на сумму 45 млрд долларов, восполняя дефицит, который возникнет с января 2027 года со вступлением в силу запрета на импорт российского СПГ в Европейский…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610233366/ft-ssha-rasschityvajut-zarabotat-45-mlrd-dollarov-na-zaprete-importa-rossijskogo-spg-v-es"
    },
    {
-    "title": "«Холодная луна»: последнее и самое яркое суперлуние 2026 года",
-    "text": "Декабрьская суперлуна, которую также называют «Холодная луна» — самая большая в этом году и самая крупная с 2018 года.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c9x22lx4jxeno?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Пять главных тенденций на войне в Украине в 2026 году, которые могут стать решающими и в 2027-м. Рассылка «Контекст»",
-    "text": "В последнем в этом году выпуске рассылки «Контекст» мы рассказываем о пяти главных тенденциях на войне в Украине, приближающейся к концу своего пятого года. Событиям, о которых пойдет речь, были посвящены многие наши публикации …",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/ck055zj3yg4jo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "SpaceX признала, что замедляла работу Starlink в Украине. Почему?",
-    "text": "Компания SpaceX Илона Маска впервые признала, что установила ограничения скорости Starlink в Украине осенью 2026 года. До сих пор Маск и представители администрации Трампа делали взаимоисключающие заявления о том, кто принял это…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cqkggv7dv8mjo?at_medium=RSS&at_campaign=rss"
+    "title": "Украинский производитель ракет Fire Point перевел производство на подземные заводы",
+    "text": "Украинская оборонная компания Fire Point, выпускающая крылатые и баллистические ракеты собственной разработки, перевела производство на построенные под землей заводы.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610233346/ukrainskij-proizvoditel-raket-fire-point-perevel-proizvodstvo-na-podzemnye-zavody"
    }
   ],
   "tech": [
+   {
+    "title": "Солнце клонится к закату — Oracle прекращает поддержку всех версий Solaris кроме 11.4",
+    "text": "В январе 2027 года завершается срок действия расширенной поддержки (Extended Support) Oracle для версий операционной системы Solaris 10, выпущенной в январе 2005 года, и 11.3. После этого новые исправления будут выпускаться…",
+    "source": "3DNews",
+    "url": "https://servernews.ru/1153097"
+   },
+   {
+    "title": "Ремонт системы охлаждения МКС в открытом космосе не задался с самого начала — быстросъёмные соединения снять не удалось",
+    "text": "Несколько часов назад пара астронавтов завершила более чем 6-часовй выход в открытый космос для ремонта системы охлаждения МКС. Один из двух контуров системы перестал работать в этот понедельник, и NASA приняло решение внепланово…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153098/remont-sistemi-ohlagdeniya-mks-v-otkritom-kosmose-ne-zadalsya-s-samogo-nachala-bistrosyomnie-soedineniya-snyat-ne-udalos"
+   },
    {
     "title": "Новая статья: Обзор игрового QD-OLED-монитора MSI MPG 341CQR QD-OLED X36: ожидание длиною в 4 года",
     "text": "Согласитесь, обидно, когда с вашего монитора началась история игровых QD-OLED, а за всеми успехами Samsung Display на данном поприще приходится следить по обзорам моделей совершенно других диагоналей. Владельцам первых…",
@@ -90,21 +151,27 @@
     "text": "Компания Immortal Protocols представила смартфон Violet Phone, ключевой особенностью которого стала возможность самостоятельной доработки практически всего программного обеспечения с помощью ИИ, включая саму операционную систему.…",
     "source": "3DNews",
     "url": "https://3dnews.ru/1153086/zabudte-pro-android-i-ios-predstavlen-smartfon-za-99-dlya-kotorogo-pridyotsya-samostoyatelno-vaybkodit-prilogeniya"
-   },
-   {
-    "title": "ФСБ заинтересовалась идеей контроля видеоигр в России, потому что индустрия «перестала быть исключительно развлекательной сферой»",
-    "text": "Государственное регулирование видеоигровой индустрии в России всё ближе. Идею контроля отрасли на высшем уровне поддержали члены Общественного совета при Федеральной службе безопасности (ФСБ) РФ. Источник изображения: «Леста Игры»",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153095/fsb-zainteresovalas-ideey-kontrolya-videoigr-v-rossii-potomu-chto-industriya-perestala-bit-isklyuchitelno-razvlekatelnoy-sferoy"
-   },
-   {
-    "title": "OpenAI захотела свои Apple Store — компания собирается открыть магазины и продавать там ИИ-гаджеты",
-    "text": "OpenAI начала подготовку к розничным продажам своего первого устройства, дизайн которого разработал бывший главный дизайнер Apple Джони Айв (Jony Ive). Разработчик ChatGPT уже опубликовал две вакансии, описание которых указывает…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153083/openai-zahotela-svoi-apple-store-kompaniya-sobiraetsya-otkrit-magazini-i-prodavat-tam-iigadgeti"
    }
   ],
   "tartu": [
+   {
+    "title": "Erik Abner: teadlane peab oskama ka oma parimas tulemuses kahelda",
+    "text": "Lapsena õppis Erik Abner pähe dinosauruste nimesid ja korjas Alliklepa kandis rannast kivistisi. Praegu otsib Tartu Ülikooli genoomika instituudi teadlane inimese geenidest vastuseid sellele, miks üks inimene haigestub ja teine…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610226010/erik-abner-teadlane-peab-oskama-ka-oma-parimas-tulemuses-kahelda"
+   },
+   {
+    "title": "Kaur Alasoo: teadlane peab oma veendumustes pidevalt kahtlema",
+    "text": "Teadlased võiks kogu aeg mõelda, kuidas oma veendumusi ümber lükata, leiab hiljuti Euroopa Teadusnõukogult geeni- ja molekulaarandmeid ühendava võrgustiku loomiseks tarbeks ligi kaks miljonit eurot saanud Kaur Alasoo. Tartu…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610232592/kaur-alasoo-teadlane-peab-oma-veendumustes-pidevalt-kahtlema"
+   },
+   {
+    "title": "Emanuele Bardone: tehisaru ei suuda asendada inimlikkust",
+    "text": "Tartu Ülikooli haridustehnoloogia professor Emanuele Bardone oli noore filosoofiatudengina vaimustunud ideest, kus elu on digitaliseeritud ja tehnoloogia on inimesele abikäeks. Nüüd aga õpetab professor tulevastele…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610227525/emanuele-bardone-tehisaru-ei-suuda-asendada-inimlikkust"
+   },
    {
     "title": "Tartu Ülikool lõpetas eurohooaja suure kaotusega",
     "text": "",
@@ -112,28 +179,10 @@
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUp2NHkzcmRoV1hTME42M1FiVHV5MW1IOUdiZ3BvSDByTHpVa3BzbHhkaFZqWGRDd0pfSjlQeEJac2ZHMjN4TWJUVHR6UVhXYWMyb0FLUVhqenE3NHdsSDhKRnBTclV2REVQY2RJNlNUTnRRN2N5a0hyWkQ5TFkxbkxLanAyeGM?oc=5"
    },
    {
-    "title": "TIPPHETKED | Tartu Ülikool lõpetas eurosarja kodusaalis suure kaotusega Würzburgile",
-    "text": "",
-    "source": "Delfi Sport",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWpQRVhDN3RWVC13VnlaOXg5V2pfZHFLYldpWFFCN1ktdWNjWnp1UnVMZV9mcjJ3ellTa0NsbS1zdFAzNFhrNUotQkhmRldkTlM5bFJBWkJfNWpfb013U3RJeUNOdkFvSXdaa3BTN3AzQWxpYmtkWjFxRkJ5c1lOd3NBZFMxVXhzdjVFSEFYN3hwdWlQT3Bmb2g5ZHdZSXhBSjBuUHVmOGpTcDdvUHV4ZkV1OHdMWjJ4aTB2YTM2QWNlck4tWGdORW12TC0?oc=5"
-   },
-   {
-    "title": "Ülikool soovib kaunist pühadeaega",
-    "text": "",
-    "source": "Tartu Ülikool",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wd1JFZ0hEX3BSTFEyNlpFcDNqNXJBMEQ2R21FdzZmMmtQVnIyTm52Nk5xc3lfempUbjBUWjRmSGp5M3ZyZXNyWW9vUk5oUU9SQVJWNzRTcnlnbTIxSVpaeDFRRUg2ZXc?oc=5"
-   },
-   {
-    "title": "„Тартуский университет“ завершил выступление в Кубке Европы ФИБА крупным поражением от немецкого клуба",
-    "text": "",
-    "source": "Delfi RUS",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BSjdsdk5kTXlqZEg5SGtaSkJiZERqekE1SUFLT3FBYmhFQjY0QWVDRFRfaklTOVhKV3lMWnNhRlpyX1dTZjRj?oc=5"
-   },
-   {
-    "title": "Tartu Ülikool ja Bigbank/Kalev võtsid kindlad võidud",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdV90WDl1UlIxRWdla0F1dl9fejB6TVFBVnhtQlVSbm9LdTVVVHZqMnhvSi12VURicTVzZTVOb3ZaNDJIejZzY1Qzc2VUT0RXNktERXRvUTU3TmtPYnFQN3lUQlV0eGFBUjdoemtBTVFHSU9JLU53V2ZvcWRaSUZtaUN5eWJsZGFOWmEzRg?oc=5"
+    "title": "Hannes Jaakson: kas sinu telefon teab, et oled purjus?",
+    "text": "Nutitelefon kogub juba praegu palju erinevaid andmeid inimese liigutuste, ekraanil toksimise ja kõne kohta. Kõik need aga muutuvad, kui inimene on purjus. Neid muutusi mõõtes saaks hinnata inimese tegevusvõimet ning seeläbi…",
+    "source": "Novaator",
+    "url": "https://novaator.err.ee/1610231515/hannes-jaakson-kas-sinu-telefon-teab-et-oled-purjus"
    }
   ],
   "brawl": [
