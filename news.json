@@ -1,221 +1,40 @@
 {
- "updatedAt": "2026-12-25T18:30:20+02:00",
- "edition": "Лента обновлена",
- "urgent": null,
- "sections": {
-  "estonia": [
-   {
-    "title": "Специалист PTA: животных не следует дарить на Рождество",
-    "text": "В преддверии Рождества домашних животных часто покупают и дарят под влиянием сиюминутных эмоций. Это проблема, которая повторяется из года в год, о чем свидетельствует количество животных, попадающих в приюты каждую весну.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233720/specialist-pta-zhivotnyh-ne-sleduet-darit-na-rozhdestvo"
-   },
-   {
-    "title": "Педагог по вокалу: рождественским песням не хватает новизны",
-    "text": "По словам педагога по вокалу Аннели Пильпак, у слушателей рождественские песни связаны с личными воспоминаниями о детстве, доме и близких. Поэтому дорогими сердцу могут стать очень простые произведения.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610232763/pedagog-po-vokalu-rozhdestvenskim-pesnjam-ne-hvataet-novizny"
-   },
-   {
-    "title": "В Эстонии атеисты приходят в церковь за рождественским настроением",
-    "text": "Согласно переписи населения, опубликованной Департаментом статистики в 2022 году, 58% эстонцев считали себя неверующими. Однако Рождество – праздник, когда даже неверующие собираются в храмах, сказала настоятельница прихода…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233708/v-jestonii-ateisty-prihodjat-v-cerkov-za-rozhdestvenskim-nastroeniem"
-   },
-   {
-    "title": "В Эстонии за неделю число случаев гриппа выросло на 77%, Covid-19 - на 36%",
-    "text": "В Эстонии продолжает расти заболеваемость гриппом и коронавирусом. За неделю с 14 по 20 декабря зарегистрировали 1164 случая гриппа - на 77% больше, чем неделей ранее. Число случаев Covid-19 увеличилось на 36% - до 843.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233702/v-jestonii-za-nedelju-chislo-sluchaev-grippa-vyroslo-na-77-covid-19-na-36"
-   },
-   {
-    "title": "В Эстонии при взимании платы за языковой экзамен учтут все попытки с 2009 года",
-    "text": "С 1 января 2027 года за третью и каждую последующую попытку сдать экзамен по эстонскому языку на один и тот же уровень придется платить государственную пошлину в размере 50 евро. При подсчете попыток учтут все экзамены, начиная с…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233690/v-jestonii-pri-vzimanii-platy-za-jazykovoj-jekzamen-uchtut-vse-popytki-s-2009-goda"
-   },
-   {
-    "title": "Эксперт: в Эстонии школы обладают очень большой автономией",
-    "text": "Решить проблему нехватки учителей и их перегруженности только с помощью политики в области заработной платы невозможно, сказала профессор Таллиннского университета, специалист в области педагогических наук Эве Эйзеншмидт, недавно…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233684/jekspert-v-jestonii-shkoly-obladajut-ochen-bolshoj-avtonomiej"
-   },
-   {
-    "title": "В Нарве разрешат построить приходскую библиотеку рядом с церковью на улице Мыйза",
-    "text": "В Нарве представили детальную планировку участка на улице Мыйза, 4, которая предусматривает строительство приходской библиотеки рядом с существующим зданием церкви. Общественное обсуждение проекта пройдет с 28 декабря по 11…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233666/v-narve-razreshat-postroit-prihodskuju-biblioteku-rjadom-s-cerkovju-na-ulice-myjza"
-   },
-   {
-    "title": "В третьем квартале в Эстонии обменяли на евро почти 925 000 крон",
-    "text": "В третьем квартале Банк Эстонии обменял наличные эстонские кроны на сумму около 59 000 евро.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233627/v-tretem-kvartale-v-jestonii-obmenjali-na-evro-pochti-925-000-kron"
-   }
-  ],
-  "world": [
-   {
-    "title": "Война в Украине: Финляндия заявила, что над страной сбили российскую крылатую ракету; Россия говорит о возобновлении движения машин по…",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Папа римский Лев XIV на рождественской мессе призвал к миру",
-    "text": "Папа римский Лев XIV вечером 24 декабря провел рождественскую мессу в соборе Святого Петра в Ватикане, призвав к миру во всем мире.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233732/papa-rimskij-lev-xiv-na-rozhdestvenskoj-messe-prizval-k-miru"
-   },
-   {
-    "title": "Кая Каллас о российской ракете в Финляндии: еще одна безответственная провокация Москвы",
-    "text": "Верховный представитель ЕС по иностранным делам и политике безопасности Кая Каллас выразила солидарность с Финляндией после нарушения ее воздушного пространства 23 декабря. Как сообщалось, объект, нарушивший воздушное…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233714/kaja-kallas-o-rossijskoj-rakete-v-finljandii-ewe-odna-bezotvetstvennaja-provokacija-moskvy"
-   },
-   {
-    "title": "«По просьбе военачальников и воинов». РПЦ канонизировала Александра Суворова",
-    "text": "Русская православная церковь причислила полководца Александра Суворова к лику святых. Об этом сообщила Московская патриархия по итогам состоявшегося 25 декабря заседания Священного Синода. Накануне об этом попросил президента…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c6gmm97l3k0po?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "СМИ: Финляндия предотвратила повреждение кабеля в Балтийском море в декабре",
-    "text": "Финские власти предотвратили возможное повреждение кабеля в Балтийском море ранее в декабре, сообщает журнал Foreign Policy. По данным издания, это удалось сделать благодаря сообщению информатора. К делу предположительно было…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233696/smi-finljandija-predotvratila-povrezhdenie-kabelja-v-baltijskom-more-v-dekabre"
-   },
-   {
-    "title": "Христиане по всему миру празднуют Рождество Христово. Фото",
-    "text": "В пятницу, 25 декабря, католики, протестанты, многие православные, а также представители ряда других христианских конфессий отмечают Рождество Христово. Накануне, в рождественский сочельник, по всему миру прошли праздничные…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/ck7vve51jym6o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Мадизе и Михал выразили поддержку Финляндии после инцидента с российской ракетой",
-    "text": "Президент Эстонии Юлле Мадизе и премьер-министр Кристен Михал выразили солидарность с Финляндией после нарушения ее воздушного пространства 23 декабря. Оба эстонских руководителя поддержали действия финской стороны, которая, по…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233678/madize-i-mihal-vyrazili-podderzhku-finljandii-posle-incidenta-s-rossijskoj-raketoj"
-   },
-   {
-    "title": "В Латвии намерены увеличить число дронов в подразделениях армии",
-    "text": "Развивать Единый антидронный центр и увеличивать число автономных систем в подразделениях Национальных вооруженных сил Латвии (НВС), чтобы те могли не только тренироваться, но и выполнять задачи – это одна из приоритетных задач…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233672/v-latvii-namereny-uvelichit-chislo-dronov-v-podrazdelenijah-armii"
-   }
-  ],
-  "tech": [
-   {
-    "title": "Видео: 400 роботов учатся мыть посуду сообща — Figure AI построила фабрику коллективного интеллекта",
-    "text": "Американская компания Figure AI представила исследовательский комплекс The Loop, созданный для коллективного обучения человекоподобных роботов. В нём одновременно будут работать 400 андроидов Figure 03, сутки напролёт выполняя…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153125/video-400-robotov-uchatsya-mit-posudu-soobshcha-figure-ai-postroila-fabriku-kollektivnogo-intellekta"
-   },
-   {
-    "title": "«Это рождественское чудо»: новый амбициозный мод добавил в Dark Souls 3 поддержку трассировки пути",
-    "text": "Нашумевший хардкорный ролевой экшен Dark Souls 3 от японской студии FromSoftware спустя 10 лет после релиза получил поддержку трассировки пути, но не силами оригинальных разработчиков. Источник изображений: DS3LightingEngine",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153124/eto-rogdestvenskoe-chudo-noviy-ambitsiozniy-mod-dobavil-v-dark-souls-3-poddergku-trassirovki-puti"
-   },
-   {
-    "title": "Самая свежая прошивка PlayStation 5 взломана — моддеры показали рабочий джейлбрейк",
-    "text": "По заявлению группы разработчиков, для свежих версий прошивки игровой консоли Sony PlayStation 5 был создан работающий джейлбрейк. Начиная с обновления 13.60, моддеры безуспешно пытались найти способ обойти защиту консоли Sony и…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153123/samaya-svegaya-proshivka-playstation-5-vzlomana-modderi-pokazali-rabochiy-dgeylbreyk"
-   },
-   {
-    "title": "«Звезда смерти» отдыхает: китайцы впервые свели свыше 10 000 лазерных лучей в один согласованный луч",
-    "text": "Во вселенной Звёздных войн изделие под название «Звезда смерти» использовало согласование восьми лазерных лучей для уничтожения целых планет. Китайские учёные шагнули намного дальше — они первыми в мире показали объединение более…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153122/zvezda-smerti-otdihaet-kitaytsi-vpervie-sveli-svishe-10-000-lazernih-luchey-v-odin-soglasovanniy-luch"
-   },
-   {
-    "title": "Apple заставила покупателей полюбить складные смартфоны — iPhone Duo захватил 27 % рынка",
-    "text": "Несмотря на все усилия производителей складных Android-смартфонов по доработке устройств, совершенствованию конструкции шарниров, повышению прочности и устранению складок на месте сгиба экрана, им всё же не удалось добиться…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153121/apple-zastavila-pokupateley-polyubit-skladnie-smartfoni-iphone-duo-zahvatil-27-rinka"
-   },
-   {
-    "title": "Hisense подвела итоги 2026 года: телевизоры RGB MiniLED, лазерные проекторы и новая бытовая техника",
-    "text": "Компания Hisense подвела итоги 2026 года, отметив расширение ассортимента телевизоров и бытовой техники, развитие ИИ-технологий и укрепление спортивных партнёрств. Среди главных новинок российского рынка — телевизоры с подсветкой…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153068/hisense-podvela-itogi-2026-goda-televizori-rgb-miniled-lazernie-proektori-i-novaya-bitovaya-tehnika"
-   },
-   {
-    "title": "Смартфоны Samsung заработали в российских сетях 5G",
-    "text": "Samsung разблокировала на своих смартфонах доступ к российским сетям 5G, заявил глава Минцифры Максут Шадаев. Крупнейшие отечественные операторы договорились об этом с корейским производителем в середине декабря. Таким образом…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153120/smartfoni-samsung-zarabotali-v-rossiyskih-setyah-5g"
-   },
-   {
-    "title": "Пока бигтехи сжигают миллиарды на ИИ, Apple богатеет почти без инвестиций — журналисты раскрыли секрет",
-    "text": "Уходящий год выдался непростым для крупнейших в мире технологических компаний, но только не для Apple. Гиганты отрасли тратят триллионы долларов на развитие технологий ИИ, а Apple сводит собственные инвестиции к минимуму.…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153119/poka-bigtekhi-szhigayut-milliardy-na-ii-apple-bogateet-pochti-bez-investiczij-zhurnalisty-raskryli-sekret"
-   }
-  ],
-  "tartu": [
-   {
-    "title": "Erik Abner: teadlane peab oskama ka oma parimas tulemuses kahelda",
-    "text": "Lapsena õppis Erik Abner pähe dinosauruste nimesid ja korjas Alliklepa kandis rannast kivistisi. Praegu otsib Tartu Ülikooli genoomika instituudi teadlane inimese geenidest vastuseid sellele, miks üks inimene haigestub ja teine…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610226010/erik-abner-teadlane-peab-oskama-ka-oma-parimas-tulemuses-kahelda"
-   },
-   {
-    "title": "Kaur Alasoo: teadlane peab oma veendumustes pidevalt kahtlema",
-    "text": "Teadlased võiks kogu aeg mõelda, kuidas oma veendumusi ümber lükata, leiab hiljuti Euroopa Teadusnõukogult geeni- ja molekulaarandmeid ühendava võrgustiku loomiseks tarbeks ligi kaks miljonit eurot saanud Kaur Alasoo. Tartu…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610232592/kaur-alasoo-teadlane-peab-oma-veendumustes-pidevalt-kahtlema"
-   },
-   {
-    "title": "Emanuele Bardone: tehisaru ei suuda asendada inimlikkust",
-    "text": "Tartu Ülikooli haridustehnoloogia professor Emanuele Bardone oli noore filosoofiatudengina vaimustunud ideest, kus elu on digitaliseeritud ja tehnoloogia on inimesele abikäeks. Nüüd aga õpetab professor tulevastele…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610227525/emanuele-bardone-tehisaru-ei-suuda-asendada-inimlikkust"
-   },
-   {
-    "title": "Tartu Ülikool lõpetas eurohooaja suure kaotusega",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUp2NHkzcmRoV1hTME42M1FiVHV5MW1IOUdiZ3BvSDByTHpVa3BzbHhkaFZqWGRDd0pfSjlQeEJac2ZHMjN4TWJUVHR6UVhXYWMyb0FLUVhqenE3NHdsSDhKRnBTclV2REVQY2RJNlNUTnRRN2N5a0hyWkQ5TFkxbkxLanAyeGM?oc=5"
-   },
-   {
-    "title": "Hannes Jaakson: kas sinu telefon teab, et oled purjus?",
-    "text": "Nutitelefon kogub juba praegu palju erinevaid andmeid inimese liigutuste, ekraanil toksimise ja kõne kohta. Kõik need aga muutuvad, kui inimene on purjus. Neid muutusi mõõtes saaks hinnata inimese tegevusvõimet ning seeläbi…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610231515/hannes-jaakson-kas-sinu-telefon-teab-et-oled-purjus"
-   }
-  ],
-  "brawl": [
-   {
-    "title": "ОФИЦИАЛЬНО. NAVI продлили контракты с чемпионами мира по Brawl Stars",
-    "text": "",
-    "source": "Sport.ua",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ3pXYnBwTmxIZ0t2XzYtZEJHNHlTbzRRTTJ2bnVraW9IR3IwRGRxLWVJZlpZbkpQVGlGYnM5UWtuOUI0Uldlc1R1V3dSUWIxMkc5SDkxTlJmWkhSX0w3RW9qRkJnQjBGT0c1LXh0X29LcHd4cEN0aXBLWGRYekpxeEJkVGZiMkc0aVNMa2wzX0tZSThRU3o1eXh1c01Fd9IBowFBVV95cUxOVVNTSVllSjJJcUJ1eTEwa3BfcFpRUGFfMXVhMDJhVktwRGdOYTBBaFE3b0N4Wkh2WThWOFA0bWt3bjNwNmMwcVdnMDJBSFZfR0R1WGVISEFOQVMxcmJ3bmNZLUhCU2tCSTFEb1JVSGZVYWhHeFJrNnhOMEZGbWRxZTQzVWlrX3E1V091SDN2UmE4bFRqSWl0VTA5WWQ3b21aRFJZ?oc=5"
-   },
-   {
-    "title": "NAVI продлили контракты с чемпионским составом по Brawl Stars",
-    "text": "",
-    "source": "Natus Vincere",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zMVc1M21qdkVPM3NoaU81NFBoR1h1VmNUVmlyejQxQzZUZlY1QmxwQXVMTTBmTHlwck9mbExZS1o4MWZIcmdvOXU3dW9qc1kxM2JYTktBX1JkbENLTUR6S0pqU2hZQQ?oc=5"
-   },
-   {
-    "title": "Самые тупые разборки в Brawl Stars",
-    "text": "",
-    "source": "YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5qcXdvQnN5cUhvOWIzY0F2aUcxOE9UOUx6RElvejV5cEZqaTNKTzlSRzFQdFZDUU1KTHdRamlicDFwZw?oc=5"
-   },
-   {
-    "title": "Интервью с креатором «Flying Miner» — всё о внутренней кухне и работе в Supercell Creators",
-    "text": "",
-    "source": "App-time.ru",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVNabzgxRlJDdDluU2xpb3lBUDJBOTBJajNEamNKVHJRci11MmtOaUdOTm9uUS16aHplRDhwUlFyTGNiU3BqVGlwbVpVcmY1NmVPTGF3TDlHMWJmMUhTVlZfYzQzWUxpLWhad0dCcVNEdEFzczVxMWNjZnpHVU1RM2VMcFdtZS1CTU9IVnVaeXJmZy1JWEM4V0FuUkRsMnRaSm5meUREdVFSYU9td2xiTGZoYXk?oc=5"
-   },
-   {
-    "title": "Рей и Руби в Brawl Stars — теперь обоих бойцов можно получить бесплатно!",
-    "text": "",
-    "source": "Igromania.ru",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNUlPeTBOYjlJNDllVlRHQ1hSWElLemU0NW5SbGtVa0ItZThJNHJXYVhqWHh6cEJiMXp0NjlfZTZNZDc2NDFEWVhIOW9OM1dsUEJXZW1FWTRyNjV4UjljM29nSXdUa2tlMFlQT1dyclRlVFZxN1RVTUVkeUc4bUtUbkxNMHpqY1hHdXVyZ1pzVW05bFJMTmhhaXNQSGFIMnUzNTRQaWJka21uLWdH?oc=5"
-   }
-  ]
- }
+  "updatedAt": "2026-12-25T19:58:00+02:00",
+  "edition": "Вечерняя сводка",
+  "urgent": null,
+  "sections": {
+    "estonia": [
+      {"title": "Плата за языковой экзамен: учтут попытки с 2009 года", "text": "С 1 января за третью и последующие попытки сдать эстонский на тот же уровень нужно платить 50 евро. Министерство пояснило, что считаться будут все экзамены с 2009 года.", "source": "ERR", "url": "https://rus.err.ee/1610233690/v-jestonii-pri-vzimanii-platy-za-jazykovoj-jekzamen-uchtut-vse-popytki-s-2009-goda", "hot": true},
+      {"title": "Грипп за неделю вырос на 77%, Covid-19 на 36%", "text": "С 14 по 20 декабря зарегистрировали 1164 случая гриппа и 843 случая коронавируса. Заболеваемость продолжает расти перед праздничными встречами.", "source": "ERR", "url": "https://rus.err.ee/1610233702/v-jestonii-za-nedelju-chislo-sluchaev-grippa-vyroslo-na-77-covid-19-na-36", "hot": true},
+      {"title": "Мадизе и Михал поддержали Финляндию после инцидента с ракетой", "text": "Президент и премьер Эстонии выразили солидарность с Финляндией и одобрили действия её ВВС, сбивших объект 23 декабря.", "source": "ERR", "url": "https://rus.err.ee/1610233678/madize-i-mihal-vyrazili-podderzhku-finljandii-posle-incidenta-s-rossijskoj-raketoj"},
+      {"title": "Бензин в Эстонии в ноябре подешевел на 10% за месяц", "text": "По данным Евростата, топливо в ЕС всё ещё заметно дороже, чем год назад, но годовой рост цен замедляется.", "source": "ERR", "url": "https://rus.err.ee/1610233606/v-jestonii-v-nojabre-benzin-podeshevel-na-10-v-mesjachnom-sravnenii"},
+      {"title": "Мэр Нарвы: 2027 год может быть для города тяжелее", "text": "Яан Тоотс называет главными проблемами закрытую границу с Россией, рост безработицы и сложности с городским бюджетом.", "source": "ERR", "url": "https://rus.err.ee/1610233546/jaan-toots-2027-god-mozhet-okazatsja-dlja-narvy-tjazhelee"},
+      {"title": "Из Таллинна за два года открыли 19 новых направлений", "text": "Министр инфраструктуры Кульдар Лейс и руководство аэропорта считают, что авиастратегия Эстонии приносит результат.", "source": "ERR", "url": "https://rus.err.ee/1610233540/ministr-lejs-i-rukovodstvo-tallinnskogo-ajeroporta-aviastrategija-jestonii-rabotaet"}
+    ],
+    "world": [
+      {"title": "Стубб: над Финляндией сбили российскую ракету Х-101", "text": "Объект 23 декабря, вероятно, был крылатой ракетой со взрывчаткой. Стубб не видит признаков намеренной атаки и заявил, что военной угрозы для Финляндии нет.", "source": "ERR", "url": "https://rus.err.ee/1610233663/stubb-v-vozdushnoe-prostranstvo-finljandii-verojatno-zaletela-rossijskaja-raketa-h-101", "hot": true},
+      {"title": "Путин: о продлении перемирий с Россией не говорили", "text": "Киев и Европа предлагали объединить три праздничных перемирия в одно. Киев заявил о готовности к обмену пленными «всех на всех», а Путин увеличил план призыва до 286 тысяч.", "source": "ERR", "url": "https://rus.err.ee/1610233558/1766-j-den-vojny-rossija-utverzhdaet-chto-o-prodlenii-peremirij-s-nej-ne-govorili"},
+      {"title": "Финляндия предотвратила повреждение кабеля в Балтике", "text": "По данным Foreign Policy, в декабре финские власти помешали возможной диверсии на подводном кабеле благодаря сообщению информатора.", "source": "ERR", "url": "https://rus.err.ee/1610233696/smi-finljandija-predotvratila-povrezhdenie-kabelja-v-baltijskom-more-v-dekabre"},
+      {"title": "Взрыв в жилом доме в Саксонии: пострадали 10 человек", "text": "В канун Рождества в немецком многоквартирном доме произошёл взрыв, пострадали как минимум десять жильцов.", "source": "ERR", "url": "https://rus.err.ee/1610233747/v-germanii-v-rezultate-vzryva-v-zhilom-dome-postradali-10-chelovek"},
+      {"title": "Зимний шторм в США сорвал тысячи авиарейсов", "text": "За сутки задержали более 7400 рейсов и отменили около 750, часть домов осталась без электричества.", "source": "ERR", "url": "https://rus.err.ee/1610233636/zimnij-shtorm-v-ssha-privel-k-tysjacham-zaderzhek-aviarejsov-i-otkljuchenijam-jelektrichestva"},
+      {"title": "В воскресенье в Сербии выборы президента", "text": "Голосование 27 декабря должно завершить передачу власти после многолетнего доминирования прежнего лидера.", "source": "BBC", "url": "https://www.bbc.com/russian/articles/c68xxp52qxrwo"}
+    ],
+    "tech": [
+      {"title": "Китай пригрозил ответом на закон США о контроле чипов", "text": "Пекин обещает «решительные контрмеры», если Трамп подпишет закон. Сам Трамп риски преуменьшил.", "source": "Reuters / Techmeme", "url": "https://www.techmeme.com/261225/p8#a261225p8"},
+      {"title": "Суд запретил Meta продавать умные очки в Нидерландах", "text": "Судья решил, что Meta не защитила приватность окружающих и нарушает европейские правила.", "source": "The Verge", "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"},
+      {"title": "В Корее ИИ-атака раскрыла данные 860 тысяч путешественников", "text": "Таможенная служба Южной Кореи сообщила о взломе системы онлайн-деклараций, предположительно с помощью ИИ.", "source": "Reuters / Techmeme", "url": "https://www.techmeme.com/261225/p5#a261225p5"},
+      {"title": "Coinbase: через уязвимость украли деньги компании, не клиентов", "text": "Биржа признала, что атакующие вывели «небольшую сумму» корпоративных средств, после того как аналитик заметил выводы около 80 млн долларов.", "source": "Cointelegraph / Techmeme", "url": "https://www.techmeme.com/261225/p9#a261225p9"},
+      {"title": "FCC задним числом запретила продукты «белых клонов» DJI", "text": "Регулятор США отозвал одобрение у девяти компаний, включая бренды дронов и камер, которые считает связанными с DJI.", "source": "The Verge", "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban"},
+      {"title": "Рынок человекоподобных роботов в Китае похож на пузырь", "text": "В 2026 году ожидают поставки свыше 50 тысяч роботов, но около 30 компаний уже закрылись за два года.", "source": "FT / Techmeme", "url": "https://www.techmeme.com/261225/p11#a261225p11"}
+    ],
+    "tartu": [
+      {"title": "Итоги года ТУ: рекорд в 167 докторских степеней", "text": "Университет также запустил программу здоровья и активности, назначил первого профессора устойчивого будущего и выбрал 23 посла качества преподавания.", "source": "Тартуский университет", "url": "https://ut.ee/en/news/university-tartus-year-2026-review"},
+      {"title": "Учёные ТУ: медь бьёт по бактериям сразу с нескольких сторон", "text": "Исследование показало, что медь нарушает сразу несколько жизненно важных процессов в клетке, а не действует через один механизм.", "source": "Novaator", "url": "https://novaator.err.ee/1610228836/vask-lulitab-bakterites-toole-mitmekihilise-hadakaitse"},
+      {"title": "Грант ERC: в ТУ создадут мировую базу приграничных регионов", "text": "Географ Олле Ярв получил грант Европейского исследовательского совета, чтобы изучать, как люди живут и работают по обе стороны границ.", "source": "Novaator", "url": "https://novaator.err.ee/1610225035/olle-jarv-hargmaised-inimesed-elavad-riikide-hallis-tsoonis"}
+    ],
+    "brawl": [
+      {"title": "NAVI продлили контракты с чемпионами мира", "text": "Украинский клуб сохранил состав, который в ноябре выиграл World Finals 2026, на следующий сезон.", "source": "NAVI", "url": "https://navi.gg/en/publications/brawl-navi-champion-roster"},
+      {"title": "Праздничный сезон Brawlidays идёт до 7 января", "text": "В игре праздничные режимы CounterLight и Jingle Brawl, в Brawl Pass новогодние скины.", "source": "Esports.gg", "url": "https://esports.gg/guides/mobile/brawl-stars-brawlidays-2026-skins-events/"}
+    ]
+  }
 }
