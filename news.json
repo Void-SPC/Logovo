@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T10:34:30+02:00",
+ "updatedAt": "2026-12-26T17:15:53+02:00",
  "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
@@ -10,6 +10,18 @@
     "text": "Последние новости, комментарии и видео о войне России против Украины.",
     "source": "BBC",
     "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Армия Чада сообщила о гибели более 50 своих военных в боях с «Боко Харам»",
+    "text": "В результате нападения вооруженной группировки «Боко харам» из Нигерии погибли 56 военнослужащих Чада, еще 145 получили ранения. Это одна из самых кровопролитных трансграничных атак, совершенных за последнее время джихадистской…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cr9ddp4ppx16o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "«Друзей не убивают». Как бездомные собаки вывели на улицу тысячи грузин",
+    "text": "В Грузии продолжаются протесты против поправок в закон о животных, которые расширяют основания для эвтаназии бездомных собак и ужесточают правила для их опекунов. На фоне сообщений об участившемся отлове жители организуют ночные…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c6rmmnnk07wro?at_medium=RSS&at_campaign=rss"
    },
    {
     "title": "От «Минотавра» до «Одиссеи»: 26 лучших фильмов 2026 года от кинокритиков Би-би-си",
@@ -24,7 +36,7 @@
     "url": "https://www.bbc.com/russian/articles/c61mmrz973d5o?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "Рождественское перемирие между Россией и Украиной завершилось. Как прошел второй день?",
+    "title": "«Рождественское перемирие» между Россией и Украиной завершилось. Как прошел второй день",
     "text": "Стороны регулярно обвиняли друг друга в нарушениях, но удары вглубь территорий не наносили.",
     "source": "BBC",
     "url": "https://www.bbc.com/russian/articles/cwy88y383n8lo?at_medium=RSS&at_campaign=rss"
@@ -40,21 +52,39 @@
     "text": "В традиционном рождественском обращении король Великобритании Карл III подчеркнул, как важно помнить о том, что значит быть человеком, в мире, где технологии стремительно развиваются.",
     "source": "BBC",
     "url": "https://www.bbc.com/russian/articles/cm933gg37vdzo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Финляндия заявила, что сбила российскую крылатую ракету, запущенную с самолета",
-    "text": "Офис президента Финляндии Александра Стубба рассказал о результатах расследования инцидента 23 декабря, когда финский истребитель сбил воздушный объект, нарушивший воздушное пространство страны.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cqn77rr4l8m1o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "«По просьбе военачальников и воинов». РПЦ канонизировала Александра Суворова",
-    "text": "Русская православная церковь причислила полководца Александра Суворова к лику святых. Об этом сообщила Московская патриархия по итогам состоявшегося 25 декабря заседания Священного Синода. Накануне об этом попросил президента…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c6gmm97l3k0po?at_medium=RSS&at_campaign=rss"
    }
   ],
   "tech": [
+   {
+    "title": "Новая статья: Gamesblender 808: итоги 2026",
+    "text": "Привет, друзья! 2026-й выдался настолько безумным, что впору включать DLSS даже для воспоминаний. Нейросети, дефицит железа, массовые увольнения, закрытие студий и, конечно, GTA 6. Вспоминаем, чем игровая индустрия жила, удивляла…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153145/gamesblender-808-itogi-2026"
+   },
+   {
+    "title": "Будущее Apple творится на велосипеде: новый глава Apple рассказал, когда его посещают лучшие идеи",
+    "text": "Самые продуктивные мысли посещают главу Apple Джона Тернуса (John Ternus), когда он находится за рулём велосипеда, рассказал он в интервью OMR Podcast. Несколько дней в неделю топ-менеджер занимается в спортзале, а в остальные…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153142/budushchee-apple-tvoritsya-na-velosipede-noviy-glava-apple-rasskazal-kogda-ego-poseshchayut-luchshie-idei"
+   },
+   {
+    "title": "Маленькая плата взломала PlayStation Portal — портативная консоль получила аппаратный джейлбрейк, но пока временный",
+    "text": "Портативная консоль Sony PlayStation Portal получила джейлбрейк, реализованный на аппаратном уровне. Проект с открытым исходным кодом qLiteOut позволяет получить временный доступ root и настроить беспроводное соединение через…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153141/malenkaya-plata-vzlomala-playstation-portal-aksessuar-poluchil-apparatniy-dgeylbreyk-no-poka-vremenniy"
+   },
+   {
+    "title": "Даже Paint и «Блокнот» по подписке: Microsoft сделала платными некоторые ИИ-функции",
+    "text": "В стандартных приложениях Paint и «Блокнот» в составе Windows 11 есть кнопки для доступа к функциям ИИ. При выборе некоторых из них система требует войти в учётную запись Microsoft, а затем оформить подписку на Microsoft 365.…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153140/dage-paint-i-bloknot-po-podpiskemicrosoft-sdelala-platnimi-nekotorie-iifunktsii"
+   },
+   {
+    "title": "Китай устроит генеральную репетицию высадки на Луну в 2027 году — Пекин хочет опередить США в космической гонке",
+    "text": "В 2027 году Китай впервые проведёт репетицию высадки людей на спутник Земли: новый посадочный модуль в беспилотном режиме совершит посадку на Луну и обратный взлёт с поверхности. Пекин ускоряет подготовку к тому, чтобы отправить…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153139/kitay-ustroit-generalnuyu-repetitsiyu-visadki-na-lunu-v-2027-godu-pekin-hochet-operedit-ssha-v-kosmicheskoy-gonke"
+   },
    {
     "title": "Представлен смартфон-переросток Honor Tablet X10 Note с ёмкой батареей и 7,5-дюймовым экраном",
     "text": "Honor решила объединить смартфон и планшет в одном устройстве: Tablet X10 Note получил относительно широкий экран диагональю 7,5 дюйма, но при этом легко помещается в карман. Несмотря на компактные размеры, производитель…",
@@ -72,36 +102,6 @@
     "text": "Европейское космическое агентство (ESA) одобрило продление научной программы межпланетного зонда Hera («Гера»), который после завершения исследования двойной системы астероидов Дидим (Didymos) и Диморф (Dimorphos) отправится к…",
     "source": "3DNews",
     "url": "https://3dnews.ru/1153132/zond-esa-hera-vneplanovo-napravyat-k-neizvestnomu-asteroidu-zapas-topliva-pozvolil-rasshirit-osnovnuyu-missiyu"
-   },
-   {
-    "title": "Китай построил армию человекоподобных роботов, но не знает, чем их занять — половина производителей может обанкротиться",
-    "text": "Китай стремительно наращивает производство человекоподобных роботов, однако инвесторы начинают сомневаться в коммерческих перспективах отрасли. Менее 20 % таких машин используются для выполнения практических задач, а в 2027 году…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153131/kitay-postroil-armiyu-chelovekopodobnih-robotov-no-ne-znaet-chem-ih-zanyat-polovina-proizvoditeley-moget-obankrotitsya"
-   },
-   {
-    "title": "Новая статья: «В час ночи по московскому времени». Наивно! Супер?",
-    "text": "В эпоху засилья соулслайков, зубодробительных метроидваний, среди гигантских открытых миров, на покорение которых требуются сотни часов, хочется порой просто заглянуть в игру как к себе домой, где от тебя никто ничего не ждет…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152959/v-chas-nochi-po-moskovskomu-vremeni"
-   },
-   {
-    "title": "Epic Games Store отметил Рождество повторной раздачей боевика Deathloop от создателей Dishonored, и геймеры недовольны",
-    "text": "В сервисе цифровой дистрибуции Epic Games Store стартовала раздача уже десятой по счёту таинственной игры в рамках масштабной праздничной распродажи. Новый подарок разочаровал пользователей. Источник изображения: Steam (Darcy…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153129/epic-games-store-otmetil-rogdestvo-povtornoy-razdachey-boevika-deathloop-ot-sozdateley-dishonored-i-geymeri-nedovolni"
-   },
-   {
-    "title": "Чат-боту нужно всего пять минут, чтобы заставить человека изменить своим убеждениям — но работает это не на всех",
-    "text": "Исследователи из Университета Торонто (University of Toronto) выяснили, что всего пять минут общения с искусственным интеллектом могут заставить человека пересмотреть ошибочные с точки зрения официального мнения убеждения. При…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153128/chatbotu-nugno-vsego-pyat-minut-chtobi-zastavit-cheloveka-izmenit-svoim-ubegdeniyam-no-rabotaet-eto-ne-na-vseh"
-   },
-   {
-    "title": "OpenAI откроет свою академию для топ-менеджеров — компания хочет научить бизнес жить с ИИ",
-    "text": "Компания OpenAI начала поиск руководителя собственной академии AI Transformation Academy с зарплатой до $405 тысяч и дополнительным вознаграждением в виде доли в компании. Соответствующее объявление появилось на этой неделе среди…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153127/openai-otkroet-svoyu-akademiyu-dlya-topmenedgerov-kompaniya-hochet-nauchit-biznes-git-s-ii"
    }
   ],
   "tartu": [
@@ -133,39 +133,39 @@
     "title": "ВИДЕООБЗОР | „Тартуский университет“ продлил свою победную серию в Эстоно-латвийской баскетбольной лиге, разгромив „Лиепая“",
     "text": "",
     "source": "Delfi RUS",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9weVpFREJGZF9LTzZpZXJRZmJUTkx5dVRHM2lqQ2Q4QmdpVFc4OExlOEQ2Z0JuY2NnbllqUFdFRVRBcGczbklv?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVXJLZkRyUkduOXdtQS1vYXJjYk51aGVRU19rRWJldmtaVkMtUlY0WjJhemtaN3BaeUhPTW14SmZNX2dyOUVrMlhPRkE2WVBnVTZKcmlwX1V4aTJmNnBOWUlVWGRMdF8yWnN0NVNJMWNSVXZIUEpfckxlUE11Ui0zQjVqMG5heERHTmg0VENLbjU2OGM4THZRcThCZDlVaVpWbTRLbEpCU3dnaUtaa2J6Tm45Snl4d1Z6Ti1DZ2pZLWZvZkJQd0gzdVdGUW5TcmRlcXF4d0NWdFJYWWxfUTc2S2tsMUdoQ2E5MnFJVmMwUDhqRU1BRjln?oc=5"
    }
   ],
   "brawl": [
    {
-    "title": "NAVI представили обновленный состав по LoL и сохранили чемпионскую команду по Brawl Stars",
+    "title": "Игроки Brawl Stars могут бесплатно получить Brawl Pass Plus",
     "text": "",
-    "source": "Sportarena.ua",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0VLNmkwTG1waFdaWnRmOUs4emc5VEZmaVVnTUhLaFBVWnNBQ0RsZE9PWFBWVVQzek9IQVdEc0N4Qjl2TWEyLXZvSmRPRWRUVXRTbE1WbDYzTU9HR25Dc2JwQzExY1NjSk8zZkR2M0UxZVJlOTVOWUZTeWtoaXNhTzRwdXhkY29Bc1dNUG5iTEg3NWJqWUJkcHlvdTRHMnBkX0E?oc=5"
+    "source": "GameBox.biz",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUFJWjRLNVpuSU13OEJuQm53UlA1dTdka21qMjRQSUszOHhpYjNTa2xjdXVtNUM0NzdGb2JXM051bjZsSDl5MERfMTBjVUlXRThoc1FIVGNYZW16Qy0yTG9mMkYwMnZ1bXhTd25qbnJGaGJ0eDZfVm1vMndxUzRiOXNlaVhKNWJwQ3F1TnFUSzQ2OWRjd3Z3?oc=5"
    },
    {
-    "title": "NAVI продлили контракты с составом по Brawl Stars",
+    "title": "Brawl Stars раздаст Brawl Pass Plus за 16 млн побед: условия",
     "text": "",
-    "source": "Tribuna.com",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUWFFTkVhVFl3TWZ0S0FadjhZUjVEMHZHYXZING1mTkJOdlkwalZDa1BBa0tSZlExSjNuYWxhcVVWc3FBbXF1Z0RhV3BjLVpFanlXOVJZOXpLbWFkMTNkZEhnNTJCMkVsVFhnRTNYTEQyQ01IU1kya3ZGbVR4ZzBDR2tUZ3Vjekd3Q01Gd1JRVjExejM0X3czLU9sT0Z1M2FyV1HSAacBQVVfeXFMTWxZV2RYNHlMcHBSaWxadzlWTzZ4Rngwb1hKb0N1a0lLUDN6a1Q4a181d3ZuZUhCWUJXYzBwT1c3YURBVkh2aE9Md0JUY3FjMFdnNXJLYjRLa1Rzdjh3WHVaMVRLdW1ST19qZkpobUU1Z3FhSjhYVk5tanFlRHBNZDdCenJjVjBJN3NWMGJxT0x3aE5GelhEM3FoTUZLYVRwWW5hQVgydWM?oc=5"
+    "source": "https://digirpt.com/",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVnVIcWNvYkdVWkQxTTVxeXJmdTNOdUp3MjdqUXlDTlVGajZyTXp1Skx3YnVhZUFmcXhaeUhrbENYcnVtY1EyT2x0OGYzZjFnaXIydWNlazBBTk4zdkN6dkg2ZmFoS29TeVlfaGRtb2RxTGxVcUZfaEJmZGJkZ0RFblIta2tveGtJcHhGM1gwdmkydw?oc=5"
    },
    {
-    "title": "ОФИЦИАЛЬНО. NAVI продлили контракты с чемпионами мира по Brawl Stars",
+    "title": "16 миллионов побед за сутки: Supercell назвала условие раздачи Brawl Pass Plus",
     "text": "",
-    "source": "Sport.ua",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ3pXYnBwTmxIZ0t2XzYtZEJHNHlTbzRRTTJ2bnVraW9IR3IwRGRxLWVJZlpZbkpQVGlGYnM5UWtuOUI0Uldlc1R1V3dSUWIxMkc5SDkxTlJmWkhSX0w3RW9qRkJnQjBGT0c1LXh0X29LcHd4cEN0aXBLWGRYekpxeEJkVGZiMkc0aVNMa2wzX0tZSThRU3o1eXh1c01Fd9IBowFBVV95cUxOVVNTSVllSjJJcUJ1eTEwa3BfcFpRUGFfMXVhMDJhVktwRGdOYTBBaFE3b0N4Wkh2WThWOFA0bWt3bjNwNmMwcVdnMDJBSFZfR0R1WGVISEFOQVMxcmJ3bmNZLUhCU2tCSTFEb1JVSGZVYWhHeFJrNnhOMEZGbWRxZTQzVWlrX3E1V091SDN2UmE4bFRqSWl0VTA5WWQ3b21aRFJZ?oc=5"
+    "source": "CyberMeta",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdTE3cjZSZ2xxZzR1NEwzMUtZUWp3N21PMldqSFlMWFZ5OUJJQW9ZNlh0ZDhPNFpsci1fdW5GUEptUlBZV3FGeGpjOXpQV202VVgzWjNlM0JwTG5xaDR1c0oycHdGanVRNTlGdktRLWl2TjdXSy1OMkM1X01pc0E0SUNsYjNXYmM1S0x5YnVHYjIwTXhyNUQtTUpxVDFqNmhXNnZVZnItLXZGNEds?oc=5"
    },
    {
-    "title": "NAVI продлили контракты с чемпионским составом по Brawl Stars",
+    "title": "🔥🔥 В Brawl Stars ВСЕМ РАЗДАДУТ БЕСПЛАТНЫЙ Brawl Pass Plus — геймерам со всего мира нужно будет набрать 2 миллиона... 2026",
     "text": "",
-    "source": "Natus Vincere",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zMVc1M21qdkVPM3NoaU81NFBoR1h1VmNUVmlyejQxQzZUZlY1QmxwQXVMTTBmTHlwck9mbExZS1o4MWZIcmdvOXU3dW9qc1kxM2JYTktBX1JkbENLTUR6S0pqU2hZQQ?oc=5"
+    "source": "ВКонтакте",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ERE15clQxUkh2TFh4YWhhbm4zSkZnYWs0RUJPYXR5TzlCZzl0M3hwYUlQQzhhOUppMGl0eW4zcHdtRjFKaVRVVXZLZUU?oc=5"
    },
    {
-    "title": "Самые тупые разборки в Brawl Stars",
+    "title": "Каждый игрок в Brawl Stars сможет получить бесплатный Brawl Pass Plus, если сообщество достигнет поставленной цели",
     "text": "",
-    "source": "YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5qcXdvQnN5cUhvOWIzY0F2aUcxOE9UOUx6RElvejV5cEZqaTNKTzlSRzFQdFZDUU1KTHdRamlicDFwZw?oc=5"
+    "source": "EGW.News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVG1YU3ZGWFp3blZic2FvM2lYS1hSU1U4ODU0UE50dV83cC02WDRKU0szaHdhSHpuMlh6X1lVYkRRNF90WnBWcmpwYm9LQnA2bTR6YjRDSFBIbERzX1otbl85V05Tc0haNzhTSTRsRU5oRjBGMDFuY1VIWFJWXzVVRGZSYndXYmNmNXBPQUhnRzRUdVdJaTM5czVpVlR2dHNV?oc=5"
    }
   ]
  }
