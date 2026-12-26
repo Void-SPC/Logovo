@@ -1,172 +1,138 @@
 {
- "updatedAt": "2026-12-26T17:15:53+02:00",
- "edition": "Лента обновлена",
- "urgent": null,
- "sections": {
-  "estonia": [],
-  "world": [
-   {
-    "title": "Война в Украине: Россия нанесла удар по Киеву сразу после окончания «рождественского перемирия»",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Армия Чада сообщила о гибели более 50 своих военных в боях с «Боко Харам»",
-    "text": "В результате нападения вооруженной группировки «Боко харам» из Нигерии погибли 56 военнослужащих Чада, еще 145 получили ранения. Это одна из самых кровопролитных трансграничных атак, совершенных за последнее время джихадистской…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cr9ddp4ppx16o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "«Друзей не убивают». Как бездомные собаки вывели на улицу тысячи грузин",
-    "text": "В Грузии продолжаются протесты против поправок в закон о животных, которые расширяют основания для эвтаназии бездомных собак и ужесточают правила для их опекунов. На фоне сообщений об участившемся отлове жители организуют ночные…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c6rmmnnk07wro?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "От «Минотавра» до «Одиссеи»: 26 лучших фильмов 2026 года от кинокритиков Би-би-си",
-    "text": "Кинокритики Би-би-си Кэрин Джеймс и Николас Барбер выбрали лучшие фильмы года — от комедийной драмы с Джулианной Мур, покорившей зрителей, до испанской исторической эпопеи об однополой любви и дерзкого «документального» фильма, о…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c80449kex5zqo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "«Просто потрясающе» или «чересчур сложно»? Что думают поклонники Гарри Поттера и критики о новом сериале",
-    "text": "Вышли первые две серии нового сериала о Гарри Поттере. Поклонники поттерианы ждали его много лет. Би-би-си узнала, как встретили новую экранизацию фанаты Гарри Поттера и критики.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c61mmrz973d5o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "«Рождественское перемирие» между Россией и Украиной завершилось. Как прошел второй день",
-    "text": "Стороны регулярно обвиняли друг друга в нарушениях, но удары вглубь территорий не наносили.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cwy88y383n8lo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Песня Wham! Last Christmas возглавила рождественский хит-парад в Британии и побила несколько рекордов",
-    "text": "Композиция Last Christmas британского дуэта Wham! стала первой в истории песней, которая трижды возглавляла британский рождественский чарт.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cmy99qdrz4z0o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "«Технологии не должны затмевать свет человечности». Король Карл III выступил с рождественским обращением",
-    "text": "В традиционном рождественском обращении король Великобритании Карл III подчеркнул, как важно помнить о том, что значит быть человеком, в мире, где технологии стремительно развиваются.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cm933gg37vdzo?at_medium=RSS&at_campaign=rss"
-   }
-  ],
-  "tech": [
-   {
-    "title": "Новая статья: Gamesblender 808: итоги 2026",
-    "text": "Привет, друзья! 2026-й выдался настолько безумным, что впору включать DLSS даже для воспоминаний. Нейросети, дефицит железа, массовые увольнения, закрытие студий и, конечно, GTA 6. Вспоминаем, чем игровая индустрия жила, удивляла…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153145/gamesblender-808-itogi-2026"
-   },
-   {
-    "title": "Будущее Apple творится на велосипеде: новый глава Apple рассказал, когда его посещают лучшие идеи",
-    "text": "Самые продуктивные мысли посещают главу Apple Джона Тернуса (John Ternus), когда он находится за рулём велосипеда, рассказал он в интервью OMR Podcast. Несколько дней в неделю топ-менеджер занимается в спортзале, а в остальные…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153142/budushchee-apple-tvoritsya-na-velosipede-noviy-glava-apple-rasskazal-kogda-ego-poseshchayut-luchshie-idei"
-   },
-   {
-    "title": "Маленькая плата взломала PlayStation Portal — портативная консоль получила аппаратный джейлбрейк, но пока временный",
-    "text": "Портативная консоль Sony PlayStation Portal получила джейлбрейк, реализованный на аппаратном уровне. Проект с открытым исходным кодом qLiteOut позволяет получить временный доступ root и настроить беспроводное соединение через…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153141/malenkaya-plata-vzlomala-playstation-portal-aksessuar-poluchil-apparatniy-dgeylbreyk-no-poka-vremenniy"
-   },
-   {
-    "title": "Даже Paint и «Блокнот» по подписке: Microsoft сделала платными некоторые ИИ-функции",
-    "text": "В стандартных приложениях Paint и «Блокнот» в составе Windows 11 есть кнопки для доступа к функциям ИИ. При выборе некоторых из них система требует войти в учётную запись Microsoft, а затем оформить подписку на Microsoft 365.…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153140/dage-paint-i-bloknot-po-podpiskemicrosoft-sdelala-platnimi-nekotorie-iifunktsii"
-   },
-   {
-    "title": "Китай устроит генеральную репетицию высадки на Луну в 2027 году — Пекин хочет опередить США в космической гонке",
-    "text": "В 2027 году Китай впервые проведёт репетицию высадки людей на спутник Земли: новый посадочный модуль в беспилотном режиме совершит посадку на Луну и обратный взлёт с поверхности. Пекин ускоряет подготовку к тому, чтобы отправить…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153139/kitay-ustroit-generalnuyu-repetitsiyu-visadki-na-lunu-v-2027-godu-pekin-hochet-operedit-ssha-v-kosmicheskoy-gonke"
-   },
-   {
-    "title": "Представлен смартфон-переросток Honor Tablet X10 Note с ёмкой батареей и 7,5-дюймовым экраном",
-    "text": "Honor решила объединить смартфон и планшет в одном устройстве: Tablet X10 Note получил относительно широкий экран диагональю 7,5 дюйма, но при этом легко помещается в карман. Несмотря на компактные размеры, производитель…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153138/predstavlen-smartfonpererostok-honor-tablet-x10-note-s-yomkoy-batareey-i-75dyuymovim-ekranom"
-   },
-   {
-    "title": "Windows 11 перестанет тормозить быстрые SSD — система получит нативную поддержку NVMe",
-    "text": "Microsoft готовит масштабную модернизацию подсистемы хранения данных Windows 11. Компания намерена внедрить нативный стек NVMe, оптимизировать использование SLC-кеша твердотельных накопителей и расширить поддержку аппаратного…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153133/windows-11-perestanet-tormozit-bistrie-ssd-sistema-poluchit-nativnuyu-poddergku-nvme"
-   },
-   {
-    "title": "Зонд ESA Hera внепланово направят к неизвестному астероиду — запас топлива позволил расширить основную миссию",
-    "text": "Европейское космическое агентство (ESA) одобрило продление научной программы межпланетного зонда Hera («Гера»), который после завершения исследования двойной системы астероидов Дидим (Didymos) и Диморф (Dimorphos) отправится к…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153132/zond-esa-hera-vneplanovo-napravyat-k-neizvestnomu-asteroidu-zapas-topliva-pozvolil-rasshirit-osnovnuyu-missiyu"
-   }
-  ],
-  "tartu": [
-   {
-    "title": "Toeta „Jõulutunneli“ annetusliinide kaudu raskustes üliõpilaste õpinguid",
-    "text": "",
-    "source": "Tartu Ülikool",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZE5UaFNFNnBaMERnbUYxbGZ5Zk5CUEZpU05TSnQtZWZCVjBzQXVNTVVTd0xfdUpxaXlCeHk1NDJKTDA5ZUR1R0ZudGwzMmlnQnpVbnJtVFZybm1wYlp4RDl4dVJxeE1qeUVfYTRZNl9QUmt6NWJoTm14OTA0eWJxUHFsYXNqNC1PcWNILUR0MnlPa2hYTERkWQ?oc=5"
-   },
-   {
-    "title": "Tartu Ülikool lõpetas eurohooaja suure kaotusega",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUp2NHkzcmRoV1hTME42M1FiVHV5MW1IOUdiZ3BvSDByTHpVa3BzbHhkaFZqWGRDd0pfSjlQeEJac2ZHMjN4TWJUVHR6UVhXYWMyb0FLUVhqenE3NHdsSDhKRnBTclV2REVQY2RJNlNUTnRRN2N5a0hyWkQ5TFkxbkxLanAyeGM?oc=5"
-   },
-   {
-    "title": "TIPPHETKED | Tartu Ülikool lõpetas eurosarja kodusaalis suure kaotusega Würzburgile",
-    "text": "",
-    "source": "Delfi Sport",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWpQRVhDN3RWVC13VnlaOXg5V2pfZHFLYldpWFFCN1ktdWNjWnp1UnVMZV9mcjJ3ellTa0NsbS1zdFAzNFhrNUotQkhmRldkTlM5bFJBWkJfNWpfb013U3RJeUNOdkFvSXdaa3BTN3AzQWxpYmtkWjFxRkJ5c1lOd3NBZFMxVXhzdjVFSEFYN3hwdWlQT3Bmb2g5ZHdZSXhBSjBuUHVmOGpTcDdvUHV4ZkV1OHdMWjJ4aTB2YTM2QWNlck4tWGdORW12TC0?oc=5"
-   },
-   {
-    "title": "Tartu Ülikool ja Bigbank/Kalev võtsid kindlad võidud",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdV90WDl1UlIxRWdla0F1dl9fejB6TVFBVnhtQlVSbm9LdTVVVHZqMnhvSi12VURicTVzZTVOb3ZaNDJIejZzY1Qzc2VUT0RXNktERXRvUTU3TmtPYnFQN3lUQlV0eGFBUjdoemtBTVFHSU9JLU53V2ZvcWRaSUZtaUN5eWJsZGFOWmEzRg?oc=5"
-   },
-   {
-    "title": "ВИДЕООБЗОР | „Тартуский университет“ продлил свою победную серию в Эстоно-латвийской баскетбольной лиге, разгромив „Лиепая“",
-    "text": "",
-    "source": "Delfi RUS",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVXJLZkRyUkduOXdtQS1vYXJjYk51aGVRU19rRWJldmtaVkMtUlY0WjJhemtaN3BaeUhPTW14SmZNX2dyOUVrMlhPRkE2WVBnVTZKcmlwX1V4aTJmNnBOWUlVWGRMdF8yWnN0NVNJMWNSVXZIUEpfckxlUE11Ui0zQjVqMG5heERHTmg0VENLbjU2OGM4THZRcThCZDlVaVpWbTRLbEpCU3dnaUtaa2J6Tm45Snl4d1Z6Ti1DZ2pZLWZvZkJQd0gzdVdGUW5TcmRlcXF4d0NWdFJYWWxfUTc2S2tsMUdoQ2E5MnFJVmMwUDhqRU1BRjln?oc=5"
-   }
-  ],
-  "brawl": [
-   {
-    "title": "Игроки Brawl Stars могут бесплатно получить Brawl Pass Plus",
-    "text": "",
-    "source": "GameBox.biz",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUFJWjRLNVpuSU13OEJuQm53UlA1dTdka21qMjRQSUszOHhpYjNTa2xjdXVtNUM0NzdGb2JXM051bjZsSDl5MERfMTBjVUlXRThoc1FIVGNYZW16Qy0yTG9mMkYwMnZ1bXhTd25qbnJGaGJ0eDZfVm1vMndxUzRiOXNlaVhKNWJwQ3F1TnFUSzQ2OWRjd3Z3?oc=5"
-   },
-   {
-    "title": "Brawl Stars раздаст Brawl Pass Plus за 16 млн побед: условия",
-    "text": "",
-    "source": "https://digirpt.com/",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVnVIcWNvYkdVWkQxTTVxeXJmdTNOdUp3MjdqUXlDTlVGajZyTXp1Skx3YnVhZUFmcXhaeUhrbENYcnVtY1EyT2x0OGYzZjFnaXIydWNlazBBTk4zdkN6dkg2ZmFoS29TeVlfaGRtb2RxTGxVcUZfaEJmZGJkZ0RFblIta2tveGtJcHhGM1gwdmkydw?oc=5"
-   },
-   {
-    "title": "16 миллионов побед за сутки: Supercell назвала условие раздачи Brawl Pass Plus",
-    "text": "",
-    "source": "CyberMeta",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdTE3cjZSZ2xxZzR1NEwzMUtZUWp3N21PMldqSFlMWFZ5OUJJQW9ZNlh0ZDhPNFpsci1fdW5GUEptUlBZV3FGeGpjOXpQV202VVgzWjNlM0JwTG5xaDR1c0oycHdGanVRNTlGdktRLWl2TjdXSy1OMkM1X01pc0E0SUNsYjNXYmM1S0x5YnVHYjIwTXhyNUQtTUpxVDFqNmhXNnZVZnItLXZGNEds?oc=5"
-   },
-   {
-    "title": "🔥🔥 В Brawl Stars ВСЕМ РАЗДАДУТ БЕСПЛАТНЫЙ Brawl Pass Plus — геймерам со всего мира нужно будет набрать 2 миллиона... 2026",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ERE15clQxUkh2TFh4YWhhbm4zSkZnYWs0RUJPYXR5TzlCZzl0M3hwYUlQQzhhOUppMGl0eW4zcHdtRjFKaVRVVXZLZUU?oc=5"
-   },
-   {
-    "title": "Каждый игрок в Brawl Stars сможет получить бесплатный Brawl Pass Plus, если сообщество достигнет поставленной цели",
-    "text": "",
-    "source": "EGW.News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVG1YU3ZGWFp3blZic2FvM2lYS1hSU1U4ODU0UE50dV83cC02WDRKU0szaHdhSHpuMlh6X1lVYkRRNF90WnBWcmpwYm9LQnA2bTR6YjRDSFBIbERzX1otbl85V05Tc0haNzhTSTRsRU5oRjBGMDFuY1VIWFJWXzVVRGZSYndXYmNmNXBPQUhnRzRUdVdJaTM5czVpVlR2dHNV?oc=5"
-   }
-  ]
- }
+  "updatedAt": "2026-12-26T20:05:00+02:00",
+  "edition": "Вечерняя сводка",
+  "urgent": null,
+  "sections": {
+    "estonia": [
+      {
+        "title": "Полиция начала возвращать деньги жертвам телефонных мошенников",
+        "text": "Государство уже выплатило 2,86 млн евро 108 пострадавшим от сети Артура Ермолаева, ещё около 2,5 млн впереди. Настоящие письма приходят только с адреса @politsei.ee и никогда не просят PIN-коды или пароли от банка.",
+        "source": "ERR News",
+        "url": "https://news.err.ee/1610232772/estonia-starts-returning-sums-to-phone-scam-ringleader-s-victims",
+        "hot": true
+      },
+      {
+        "title": "Синод церкви Московского патриархата возглавил епископ Даниил",
+        "text": "Митрополита Евгения, высланного из Эстонии, сменили на посту председателя синода по требованию МВД и новой редакции закона о церквях. Изменения нужно внести в регистр до 28 декабря.",
+        "source": "ERR News",
+        "url": "https://news.err.ee/1610233981/estonian-christian-orthodox-church-replaces-metropolitan-eugene-as-synod-chair"
+      },
+      {
+        "title": "Эстония заплатила ЕС почти миллион евро штрафов",
+        "text": "Деньги ушли за опоздание с внедрением директив о защите осведомителей и о полномочиях антимонопольного ведомства. Против Эстонии сейчас открыто 53 процедуры о нарушениях.",
+        "source": "Rus.Postimees",
+        "url": "https://rus.postimees.ee/8607599/estoniya-vyplatila-pochti-million-evro-shtrafov-za-narushenie-zakonodatelstva-es"
+      },
+      {
+        "title": "Рождество у спасателей: 115 вызовов и один погибший",
+        "text": "За 24–25 декабря было 11 пожаров в зданиях и 9 возгораний машин, в Йыгеваской волости погиб пожилой мужчина. Главные причины: неисправная проводка, свечи и забытая на плите еда.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610233972/itogi-rozhdestva-ot-spasatelej-pozhary-v-domah-i-vozgoranija-legkovyh-avtomobilej"
+      },
+      {
+        "title": "Ритейлеры: рождественские покупки говорят об оживлении экономики",
+        "text": "По данным Rimi и Selver, корзины были полнее, а многие базовые продукты подешевели по сравнению с прошлым годом. В январе магазины всё же ждут спада.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610234092/nyneshnij-rozhdestvenskij-stol-svidetelstvuet-ob-ozhivlenii-jekonomiki"
+      }
+    ],
+    "world": [
+      {
+        "title": "Россия ударила по Киеву через час после конца перемирия",
+        "text": "Москва заявила, что целью была теплоэлектростанция, в городе были перебои со светом и водой. Следующие 48-часовые паузы намечены на 31 декабря и 6 января.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+      },
+      {
+        "title": "Страны NB8 возложили на Россию вину за ракету над Финляндией",
+        "text": "Лидеры Северных и Балтийских стран, включая Эстонию, поддержали Финляндию, сбившую вероятную ракету Х-101. Стубб подчеркнул, что прямой военной угрозы стране нет.",
+        "source": "ERR News",
+        "url": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down"
+      },
+      {
+        "title": "Иран: серьёзных переговоров о перемирии с США нет",
+        "text": "Глава МИД Ирана заявил, что предметных переговоров о прекращении огня не ведётся. Блокада Ормузского пролива и удары в регионе продолжаются.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+      },
+      {
+        "title": "У берегов Кубы заметили американский военный корабль",
+        "text": "Трамп обещает в ближайшие недели решить, нужна ли военная операция против Кубы. Тринидад и Тобаго уже отозвал оттуда дипломатов.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+      }
+    ],
+    "tech": [
+      {
+        "title": "США ужесточают экспорт ИИ-чипов в Китай",
+        "text": "Президент США собирается подписать закон, запрещающий поставки Nvidia Blackwell и требующий лицензий даже на старые H200. Китай грозит ответными мерами.",
+        "source": "Daily Tech News Show",
+        "url": "https://dailytechnewsshow.com/2026/12/26/amazons-leo-satellites-have-some-catching-up-to-do-dth"
+      },
+      {
+        "title": "С Coinbase увели около 80 млн долларов через баг",
+        "text": "Похищены корпоративные средства биржи, клиентские счета, по её словам, не пострадали. Уязвимость закрыта, Coinbase пытается вернуть деньги.",
+        "source": "crypto.news",
+        "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft"
+      },
+      {
+        "title": "Утечка паспортных данных 860 тыс. путешественников в Корее",
+        "text": "Таможня Южной Кореи подозревает атаку с использованием ИИ, утекли имена и паспортные данные. Расследование ведут вместе со спецслужбами.",
+        "source": "Reuters / ByteBrief",
+        "url": "https://bytebrief.ai/article/b01b0667eb0f189a4728a30961f20e5a6b7ca595fcda4c205ca17541a2887c7d"
+      },
+      {
+        "title": "Хакеры КНДР писали вирусы с помощью американских чат-ботов",
+        "text": "По данным WSJ, группа FaceStealer использовала ИИ почти на каждом этапе атак на более чем 1400 жертв. ФБР связывает её с кражами криптовалюты на 400 млн долларов.",
+        "source": "WSJ",
+        "url": "https://wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+      },
+      {
+        "title": "Спутниковый интернет Amazon Leo всё сильнее отстаёт от Starlink",
+        "text": "На орбите около 450 спутников Leo против более 11 000 у Starlink. В ноябре неудачный запуск уничтожил ещё 40 аппаратов.",
+        "source": "Daily Tech News Show",
+        "url": "https://dailytechnewsshow.com/2026/12/26/amazons-leo-satellites-have-some-catching-up-to-do-dth"
+      }
+    ],
+    "tartu": [
+      {
+        "title": "Учёные ТУ выяснили, как кишечная палочка защищается от меди",
+        "text": "Медь включила у бактерии 486 генов и бьёт сразу по нескольким процессам. Это объясняет, почему медные покрытия работают даже против устойчивых к антибиотикам микробов.",
+        "source": "Novaator",
+        "url": "https://novaator.err.ee/1610228836/vask-lulitab-bakterites-toole-mitmekihilise-hadakaitse"
+      },
+      {
+        "title": "В ТУ создали метод проверки беспилотников в симуляторе",
+        "text": "Докторант Фаузия Хан разработала способ отбирать самые важные сценарии испытаний. Тесты показали, что университетский беспилотник на скорости держит дистанцию короче безопасной.",
+        "source": "Novaator",
+        "url": "https://novaator.err.ee/1610220694/uus-tooriist-valib-isejuhtiva-auto-tarkvarale-sobivad-simulaatorikatsed"
+      },
+      {
+        "title": "Гранты ERC почти на 5 млн евро для Тартуского университета",
+        "text": "Исследователи Каур Аласоо и Олле Ярв получили престижные европейские гранты на свои проекты.",
+        "source": "Novaator",
+        "url": "https://novaator.err.ee/1610220502/eesti-teadlased-toid-tartu-ulikooli-ligi-viie-miljoni-euro-eest-erc-grante"
+      }
+    ],
+    "brawl": [
+      {
+        "title": "Brawlidays продлится до 7 января",
+        "text": "Зимнее событие с праздничными скинами и наградами ещё идёт, успей забрать подарки.",
+        "source": "Players.com.ua",
+        "url": "https://players.com.ua/en/news/brawl-stars-launches-brawlidays-2026-winter-event-with-new-brawlers-and-christmas-skins/"
+      },
+      {
+        "title": "Идёт событие с бойцом, которого не выбрали: Рэй или Руби",
+        "text": "С 21 декабря открыто событие, где можно получить второго нового бойца. Сейчас оба в топе меты.",
+        "source": "BrawlGuide",
+        "url": "https://www.brawlguide.com/guides/upcoming-events/"
+      },
+      {
+        "title": "Новый чемпионат BSC стартует 16–17 января",
+        "text": "Открывающим турниром сезона Brawl Stars Championship станет BSC Invitational, Supercell предупреждает, что даты могут сдвинуться. Сброс рейтинга ожидается 21 января.",
+        "source": "BrawlGuide",
+        "url": "https://www.brawlguide.com/guides/upcoming-events/"
+      }
+    ]
+  }
 }
