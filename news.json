@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T23:34:58+02:00",
+ "updatedAt": "2026-12-26T03:46:24+02:00",
  "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
@@ -55,7 +55,7 @@
   ],
   "world": [
    {
-    "title": "Война в Украине: завершился первый этап праздничного перемирия",
+    "title": "Война в Украине: Россия и Украина возобновили атаки вскоре после завершения перемирия, под удар попал Киев",
     "text": "Последние новости, комментарии и видео о войне России против Украины.",
     "source": "BBC",
     "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
@@ -105,6 +105,30 @@
   ],
   "tech": [
    {
+    "title": "Китай собрался опередить США в лунной гонке — в 2027 году испытает новые корабли и сверхтяжёлую ракету",
+    "text": "Управление программы пилотируемых космических полётов Китая (CMSA) представило план запусков на 2027 год, в который вошли восемь ключевых миссий. В следующем году Пекин проведёт свои первые беспилотные лётные испытания сразу трёх…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153134/kitay-sobralsya-operedit-ssha-v-lunnoy-gonke-v-2027-godu-ispitaet-novie-korabli-i-sverhtyagyoluyu-raketu"
+   },
+   {
+    "title": "Windows 11 перестанет тормозить быстрые SSD — система получит нативную поддержку NVMe",
+    "text": "Microsoft готовит масштабную модернизацию подсистемы хранения данных Windows 11. Компания намерена внедрить нативный стек NVMe, оптимизировать использование SLC-кеша твердотельных накопителей и расширить поддержку аппаратного…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153133/windows-11-perestanet-tormozit-bistrie-ssd-sistema-poluchit-nativnuyu-poddergku-nvme"
+   },
+   {
+    "title": "Зонд ESA Hera внепланово направят к неизвестному астероиду — запас топлива позволил расширить основную миссию",
+    "text": "Европейское космическое агентство (ESA) одобрило продление научной программы межпланетного зонда Hera («Гера»), который после завершения исследования двойной системы астероидов Дидим (Didymos) и Диморф (Dimorphos) отправится к…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153132/zond-esa-hera-vneplanovo-napravyat-k-neizvestnomu-asteroidu-zapas-topliva-pozvolil-rasshirit-osnovnuyu-missiyu"
+   },
+   {
+    "title": "Китай построил армию человекоподобных роботов, но не знает, чем их занять — половина производителей может обанкротиться",
+    "text": "Китай стремительно наращивает производство человекоподобных роботов, однако инвесторы начинают сомневаться в коммерческих перспективах отрасли. Менее 20 % таких машин используются для выполнения практических задач, а в 2027 году…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153131/kitay-postroil-armiyu-chelovekopodobnih-robotov-no-ne-znaet-chem-ih-zanyat-polovina-proizvoditeley-moget-obankrotitsya"
+   },
+   {
     "title": "Новая статья: «В час ночи по московскому времени». Наивно! Супер?",
     "text": "В эпоху засилья соулслайков, зубодробительных метроидваний, среди гигантских открытых миров, на покорение которых требуются сотни часов, хочется порой просто заглянуть в игру как к себе домой, где от тебя никто ничего не ждет…",
     "source": "3DNews",
@@ -127,30 +151,6 @@
     "text": "Компания OpenAI начала поиск руководителя собственной академии AI Transformation Academy с зарплатой до $405 тысяч и дополнительным вознаграждением в виде доли в компании. Соответствующее объявление появилось на этой неделе среди…",
     "source": "3DNews",
     "url": "https://3dnews.ru/1153127/openai-otkroet-svoyu-akademiyu-dlya-topmenedgerov-kompaniya-hochet-nauchit-biznes-git-s-ii"
-   },
-   {
-    "title": "Продюсер Pragmata и Dragon’s Dogma 2 раскрыл секрет успеха Capcom",
-    "text": "Уходящий год стал для Capcom ударным — Resident Evil Requiem, Pragmata, Onimusha: Way of the Sword, Monster Hunter Stories 3: Twisted Reflection. Как японскому издателю и разработчику удаётся выпускать хит за хитом? Источник…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153126/prodyuser-pragmata-i-dragons-dogma-2-raskril-sekret-uspeha-capcom"
-   },
-   {
-    "title": "Видео: 400 роботов учатся мыть посуду сообща — Figure AI построила фабрику коллективного интеллекта",
-    "text": "Американская компания Figure AI представила исследовательский комплекс The Loop, созданный для коллективного обучения человекоподобных роботов. В нём одновременно будут работать 400 андроидов Figure 03, сутки напролёт выполняя…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153125/video-400-robotov-uchatsya-mit-posudu-soobshcha-figure-ai-postroila-fabriku-kollektivnogo-intellekta"
-   },
-   {
-    "title": "«Это рождественское чудо»: новый амбициозный мод добавил в Dark Souls 3 поддержку трассировки пути",
-    "text": "Нашумевший хардкорный ролевой экшен Dark Souls 3 от японской студии FromSoftware спустя 10 лет после релиза получил поддержку трассировки пути, но не силами оригинальных разработчиков. Источник изображений: DS3LightingEngine",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153124/eto-rogdestvenskoe-chudo-noviy-ambitsiozniy-mod-dobavil-v-dark-souls-3-poddergku-trassirovki-puti"
-   },
-   {
-    "title": "Самая свежая прошивка PlayStation 5 взломана — моддеры показали рабочий джейлбрейк",
-    "text": "По заявлению группы разработчиков, для свежих версий прошивки игровой консоли Sony PlayStation 5 был создан работающий джейлбрейк. Начиная с обновления 13.60, моддеры безуспешно пытались найти способ обойти защиту консоли Sony и…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153123/samaya-svegaya-proshivka-playstation-5-vzlomana-modderi-pokazali-rabochiy-dgeylbreyk"
    }
   ],
   "tartu": [
@@ -187,6 +187,12 @@
   ],
   "brawl": [
    {
+    "title": "NAVI представили обновленный состав по LoL и сохранили чемпионскую команду по Brawl Stars",
+    "text": "",
+    "source": "Sportarena.ua",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0VLNmkwTG1waFdaWnRmOUs4emc5VEZmaVVnTUhLaFBVWnNBQ0RsZE9PWFBWVVQzek9IQVdEc0N4Qjl2TWEyLXZvSmRPRWRUVXRTbE1WbDYzTU9HR25Dc2JwQzExY1NjSk8zZkR2M0UxZVJlOTVOWUZTeWtoaXNhTzRwdXhkY29Bc1dNUG5iTEg3NWJqWUJkcHlvdTRHMnBkX0E?oc=5"
+   },
+   {
     "title": "NAVI продлили контракты с составом по Brawl Stars",
     "text": "",
     "source": "Tribuna.com",
@@ -209,12 +215,6 @@
     "text": "",
     "source": "YouTube",
     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5qcXdvQnN5cUhvOWIzY0F2aUcxOE9UOUx6RElvejV5cEZqaTNKTzlSRzFQdFZDUU1KTHdRamlicDFwZw?oc=5"
-   },
-   {
-    "title": "Интервью с креатором «Flying Miner» — всё о внутренней кухне и работе в Supercell Creators",
-    "text": "",
-    "source": "App-time.ru",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVNabzgxRlJDdDluU2xpb3lBUDJBOTBJajNEamNKVHJRci11MmtOaUdOTm9uUS16aHplRDhwUlFyTGNiU3BqVGlwbVpVcmY1NmVPTGF3TDlHMWJmMUhTVlZfYzQzWUxpLWhad0dCcVNEdEFzczVxMWNjZnpHVU1RM2VMcFdtZS1CTU9IVnVaeXJmZy1JWEM4V0FuUkRsMnRaSm5meUREdVFSYU9td2xiTGZoYXk?oc=5"
    }
   ]
  }
