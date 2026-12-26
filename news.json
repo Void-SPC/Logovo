@@ -1,221 +1,146 @@
 {
- "updatedAt": "2026-12-26T03:46:24+02:00",
- "edition": "Лента обновлена",
- "urgent": null,
- "sections": {
-  "estonia": [
-   {
-    "title": "В субботу воздух прогреется до 7 градусов",
-    "text": "Ночью облачно. Пойдет дождь, местами мокрый снег, возможен туман. Южный и юго-западный ветер 4–10, порывами до 15 м/с. Температура воздуха от 0 до 5 градусов.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233753/v-subbotu-vozduh-progreetsja-do-7-gradusov"
-   },
-   {
-    "title": "Посещаемость библиотек продолжает расти",
-    "text": "В последние годы посещаемость библиотек постоянно растет, поскольку библиотеки все чаще превращаются в общественные центры, где, помимо прочего, читателям помогают осваивать современные цифровые решения.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233795/posewaemost-bibliotek-prodolzhaet-rasti"
-   },
-   {
-    "title": "В Риге возобновится чемпионат Эстонско-латвийской баскетбольной лиги среди мужских команд",
-    "text": "Уже в субботу, 26 декабря, матчем в Риге между местным \"Зелли\" и клубом Тартуского университета возобновится регулярный чемпионат Эстонско-латвийской баскетбольной лиги среди мужских команд.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233756/v-rige-vozobnovitsja-chempionat-jestonsko-latvijskoj-basketbolnoj-ligi-sredi-muzhskih-komand"
-   },
-   {
-    "title": "\"Актуальная камера\" 25.12.2026 (20:00)",
-    "text": "",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233774/aktualnaja-kamera-25-12-2026-20-00"
-   },
-   {
-    "title": "Названы самые популярные рождественские подарки этого года",
-    "text": "Среди популярных рождественских подарков в этом году – игрушки по мотивам фильмов и интернет-трендов, электроника и книги. Жители Эстонии не отказались от покупки подарков, несмотря на более осторожный подход к расходам. Ажиотаж…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233759/nazvany-samye-populjarnye-rozhdestvenskie-podarki-jetogo-goda"
-   },
-   {
-    "title": "Эстонская апостольская православная церковь призывает РПЦ к диалогу",
-    "text": "Митрополит Эстонской апостольской православной церкви призывает Русскую православную церковь к диалогу, чтобы достичь мира и примирения. По словам епископа Филиппа Журдана, сохранение мира и чувства уверенности в завтрашнем дне…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233762/jestonskaja-apostolskaja-pravoslavnaja-cerkov-prizyvaet-rpc-k-dialogu"
-   },
-   {
-    "title": "Важный для малых производителей рождественский период продаж прошел с разными результатами",
-    "text": "В мешке Деда Мороза, помимо прочего, можно найти подарочные наборы эстонских малых производителей, которые вкладывают в их создание все больше усилий. Рождество – один из важнейших периодов продаж для таких предпринимателей. Если…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233744/vazhnyj-dlja-malyh-proizvoditelej-rozhdestvenskij-period-prodazh-proshel-s-raznymi-rezultatami"
-   },
-   {
-    "title": "Специалист PTA: животных не следует дарить на Рождество",
-    "text": "В преддверии Рождества домашних животных часто покупают и дарят под влиянием сиюминутных эмоций. Это проблема, которая повторяется из года в год, о чем свидетельствует количество животных, попадающих в приюты каждую весну.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233720/specialist-pta-zhivotnyh-ne-sleduet-darit-na-rozhdestvo"
-   }
-  ],
-  "world": [
-   {
-    "title": "Война в Украине: Россия и Украина возобновили атаки вскоре после завершения перемирия, под удар попал Киев",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Рождественское перемирие между Россией и Украиной завершилось. Как прошел второй день?",
-    "text": "Стороны регулярно обвиняли друг друга в нарушениях, но удары вглубь территорий не наносили.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cwy88y383n8lo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Песня Wham! Last Christmas возглавила рождественский хит-парад в Британии и побила несколько рекордов",
-    "text": "Композиция Last Christmas британского дуэта Wham! стала первой в истории песней, которая трижды возглавляла британский рождественский чарт.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cmy99qdrz4z0o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "В России перестали обновлять более трети показателей госстатистики",
-    "text": "Российские власти на фоне нарастающих экономических проблем и больших потерь в Украине пятый год подряд продолжают ограничивать доступ к важным статистическим сведениям.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233798/v-rossii-perestali-obnovljat-bolee-treti-pokazatelej-gosstatistiki"
-   },
-   {
-    "title": "Трамп пообещал передать Украине партию ракет для Patriot",
-    "text": "США вскоре передадут ракеты-перехватчики к ЗРК Patriot для Украины через страны Европы. Об этом заявил президент Дональд Трамп вечером в четверг, 24 декабря, при общении с журналистами в Мар-а-Лаго во Флориде.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233786/tramp-poobewal-peredat-ukraine-partiju-raket-dlja-patriot"
-   },
-   {
-    "title": "«Технологии не должны затмевать свет человечности». Король Карл III выступил с рождественским обращением",
-    "text": "В традиционном рождественском обращении король Великобритании Карл III подчеркнул, как важно помнить о том, что значит быть человеком, в мире, где технологии стремительно развиваются.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cm933gg37vdzo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "В Германии в результате взрыва в жилом доме пострадали 10 человек",
-    "text": "В канун Рождества в результате взрыва в жилом доме в немецкой Саксонии пострадали как минимум 10 жильцов.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233747/v-germanii-v-rezultate-vzryva-v-zhilom-dome-postradali-10-chelovek"
-   },
-   {
-    "title": "Финляндия заявила, что сбила российскую крылатую ракету, запущенную с самолета",
-    "text": "Офис президента Финляндии Александра Стубба рассказал о результатах расследования инцидента 23 декабря, когда финский истребитель сбил воздушный объект, нарушивший воздушное пространство страны.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cqn77rr4l8m1o?at_medium=RSS&at_campaign=rss"
-   }
-  ],
-  "tech": [
-   {
-    "title": "Китай собрался опередить США в лунной гонке — в 2027 году испытает новые корабли и сверхтяжёлую ракету",
-    "text": "Управление программы пилотируемых космических полётов Китая (CMSA) представило план запусков на 2027 год, в который вошли восемь ключевых миссий. В следующем году Пекин проведёт свои первые беспилотные лётные испытания сразу трёх…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153134/kitay-sobralsya-operedit-ssha-v-lunnoy-gonke-v-2027-godu-ispitaet-novie-korabli-i-sverhtyagyoluyu-raketu"
-   },
-   {
-    "title": "Windows 11 перестанет тормозить быстрые SSD — система получит нативную поддержку NVMe",
-    "text": "Microsoft готовит масштабную модернизацию подсистемы хранения данных Windows 11. Компания намерена внедрить нативный стек NVMe, оптимизировать использование SLC-кеша твердотельных накопителей и расширить поддержку аппаратного…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153133/windows-11-perestanet-tormozit-bistrie-ssd-sistema-poluchit-nativnuyu-poddergku-nvme"
-   },
-   {
-    "title": "Зонд ESA Hera внепланово направят к неизвестному астероиду — запас топлива позволил расширить основную миссию",
-    "text": "Европейское космическое агентство (ESA) одобрило продление научной программы межпланетного зонда Hera («Гера»), который после завершения исследования двойной системы астероидов Дидим (Didymos) и Диморф (Dimorphos) отправится к…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153132/zond-esa-hera-vneplanovo-napravyat-k-neizvestnomu-asteroidu-zapas-topliva-pozvolil-rasshirit-osnovnuyu-missiyu"
-   },
-   {
-    "title": "Китай построил армию человекоподобных роботов, но не знает, чем их занять — половина производителей может обанкротиться",
-    "text": "Китай стремительно наращивает производство человекоподобных роботов, однако инвесторы начинают сомневаться в коммерческих перспективах отрасли. Менее 20 % таких машин используются для выполнения практических задач, а в 2027 году…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153131/kitay-postroil-armiyu-chelovekopodobnih-robotov-no-ne-znaet-chem-ih-zanyat-polovina-proizvoditeley-moget-obankrotitsya"
-   },
-   {
-    "title": "Новая статья: «В час ночи по московскому времени». Наивно! Супер?",
-    "text": "В эпоху засилья соулслайков, зубодробительных метроидваний, среди гигантских открытых миров, на покорение которых требуются сотни часов, хочется порой просто заглянуть в игру как к себе домой, где от тебя никто ничего не ждет…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152959/v-chas-nochi-po-moskovskomu-vremeni"
-   },
-   {
-    "title": "Epic Games Store отметил Рождество повторной раздачей боевика Deathloop от создателей Dishonored, и геймеры недовольны",
-    "text": "В сервисе цифровой дистрибуции Epic Games Store стартовала раздача уже десятой по счёту таинственной игры в рамках масштабной праздничной распродажи. Новый подарок разочаровал пользователей. Источник изображения: Steam (Darcy…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153129/epic-games-store-otmetil-rogdestvo-povtornoy-razdachey-boevika-deathloop-ot-sozdateley-dishonored-i-geymeri-nedovolni"
-   },
-   {
-    "title": "Чат-боту нужно всего пять минут, чтобы заставить человека изменить своим убеждениям — но работает это не на всех",
-    "text": "Исследователи из Университета Торонто (University of Toronto) выяснили, что всего пять минут общения с искусственным интеллектом могут заставить человека пересмотреть ошибочные с точки зрения официального мнения убеждения. При…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153128/chatbotu-nugno-vsego-pyat-minut-chtobi-zastavit-cheloveka-izmenit-svoim-ubegdeniyam-no-rabotaet-eto-ne-na-vseh"
-   },
-   {
-    "title": "OpenAI откроет свою академию для топ-менеджеров — компания хочет научить бизнес жить с ИИ",
-    "text": "Компания OpenAI начала поиск руководителя собственной академии AI Transformation Academy с зарплатой до $405 тысяч и дополнительным вознаграждением в виде доли в компании. Соответствующее объявление появилось на этой неделе среди…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153127/openai-otkroet-svoyu-akademiyu-dlya-topmenedgerov-kompaniya-hochet-nauchit-biznes-git-s-ii"
-   }
-  ],
-  "tartu": [
-   {
-    "title": "Erik Abner: teadlane peab oskama ka oma parimas tulemuses kahelda",
-    "text": "Lapsena õppis Erik Abner pähe dinosauruste nimesid ja korjas Alliklepa kandis rannast kivistisi. Praegu otsib Tartu Ülikooli genoomika instituudi teadlane inimese geenidest vastuseid sellele, miks üks inimene haigestub ja teine…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610226010/erik-abner-teadlane-peab-oskama-ka-oma-parimas-tulemuses-kahelda"
-   },
-   {
-    "title": "Kaur Alasoo: teadlane peab oma veendumustes pidevalt kahtlema",
-    "text": "Teadlased võiks kogu aeg mõelda, kuidas oma veendumusi ümber lükata, leiab hiljuti Euroopa Teadusnõukogult geeni- ja molekulaarandmeid ühendava võrgustiku loomiseks tarbeks ligi kaks miljonit eurot saanud Kaur Alasoo. Tartu…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610232592/kaur-alasoo-teadlane-peab-oma-veendumustes-pidevalt-kahtlema"
-   },
-   {
-    "title": "Toeta „Jõulutunneli“ annetusliinide kaudu raskustes üliõpilaste õpinguid",
-    "text": "",
-    "source": "Tartu Ülikool",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZE5UaFNFNnBaMERnbUYxbGZ5Zk5CUEZpU05TSnQtZWZCVjBzQXVNTVVTd0xfdUpxaXlCeHk1NDJKTDA5ZUR1R0ZudGwzMmlnQnpVbnJtVFZybm1wYlp4RDl4dVJxeE1qeUVfYTRZNl9QUmt6NWJoTm14OTA0eWJxUHFsYXNqNC1PcWNILUR0MnlPa2hYTERkWQ?oc=5"
-   },
-   {
-    "title": "Emanuele Bardone: tehisaru ei suuda asendada inimlikkust",
-    "text": "Tartu Ülikooli haridustehnoloogia professor Emanuele Bardone oli noore filosoofiatudengina vaimustunud ideest, kus elu on digitaliseeritud ja tehnoloogia on inimesele abikäeks. Nüüd aga õpetab professor tulevastele…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610227525/emanuele-bardone-tehisaru-ei-suuda-asendada-inimlikkust"
-   },
-   {
-    "title": "Tartu Ülikool lõpetas eurohooaja suure kaotusega",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUp2NHkzcmRoV1hTME42M1FiVHV5MW1IOUdiZ3BvSDByTHpVa3BzbHhkaFZqWGRDd0pfSjlQeEJac2ZHMjN4TWJUVHR6UVhXYWMyb0FLUVhqenE3NHdsSDhKRnBTclV2REVQY2RJNlNUTnRRN2N5a0hyWkQ5TFkxbkxLanAyeGM?oc=5"
-   }
-  ],
-  "brawl": [
-   {
-    "title": "NAVI представили обновленный состав по LoL и сохранили чемпионскую команду по Brawl Stars",
-    "text": "",
-    "source": "Sportarena.ua",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0VLNmkwTG1waFdaWnRmOUs4emc5VEZmaVVnTUhLaFBVWnNBQ0RsZE9PWFBWVVQzek9IQVdEc0N4Qjl2TWEyLXZvSmRPRWRUVXRTbE1WbDYzTU9HR25Dc2JwQzExY1NjSk8zZkR2M0UxZVJlOTVOWUZTeWtoaXNhTzRwdXhkY29Bc1dNUG5iTEg3NWJqWUJkcHlvdTRHMnBkX0E?oc=5"
-   },
-   {
-    "title": "NAVI продлили контракты с составом по Brawl Stars",
-    "text": "",
-    "source": "Tribuna.com",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUWFFTkVhVFl3TWZ0S0FadjhZUjVEMHZHYXZING1mTkJOdlkwalZDa1BBa0tSZlExSjNuYWxhcVVWc3FBbXF1Z0RhV3BjLVpFanlXOVJZOXpLbWFkMTNkZEhnNTJCMkVsVFhnRTNYTEQyQ01IU1kya3ZGbVR4ZzBDR2tUZ3Vjekd3Q01Gd1JRVjExejM0X3czLU9sT0Z1M2FyV1HSAacBQVVfeXFMTWxZV2RYNHlMcHBSaWxadzlWTzZ4Rngwb1hKb0N1a0lLUDN6a1Q4a181d3ZuZUhCWUJXYzBwT1c3YURBVkh2aE9Md0JUY3FjMFdnNXJLYjRLa1Rzdjh3WHVaMVRLdW1ST19qZkpobUU1Z3FhSjhYVk5tanFlRHBNZDdCenJjVjBJN3NWMGJxT0x3aE5GelhEM3FoTUZLYVRwWW5hQVgydWM?oc=5"
-   },
-   {
-    "title": "ОФИЦИАЛЬНО. NAVI продлили контракты с чемпионами мира по Brawl Stars",
-    "text": "",
-    "source": "Sport.ua",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ3pXYnBwTmxIZ0t2XzYtZEJHNHlTbzRRTTJ2bnVraW9IR3IwRGRxLWVJZlpZbkpQVGlGYnM5UWtuOUI0Uldlc1R1V3dSUWIxMkc5SDkxTlJmWkhSX0w3RW9qRkJnQjBGT0c1LXh0X29LcHd4cEN0aXBLWGRYekpxeEJkVGZiMkc0aVNMa2wzX0tZSThRU3o1eXh1c01Fd9IBowFBVV95cUxOVVNTSVllSjJJcUJ1eTEwa3BfcFpRUGFfMXVhMDJhVktwRGdOYTBBaFE3b0N4Wkh2WThWOFA0bWt3bjNwNmMwcVdnMDJBSFZfR0R1WGVISEFOQVMxcmJ3bmNZLUhCU2tCSTFEb1JVSGZVYWhHeFJrNnhOMEZGbWRxZTQzVWlrX3E1V091SDN2UmE4bFRqSWl0VTA5WWQ3b21aRFJZ?oc=5"
-   },
-   {
-    "title": "NAVI продлили контракты с чемпионским составом по Brawl Stars",
-    "text": "",
-    "source": "Natus Vincere",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zMVc1M21qdkVPM3NoaU81NFBoR1h1VmNUVmlyejQxQzZUZlY1QmxwQXVMTTBmTHlwck9mbExZS1o4MWZIcmdvOXU3dW9qc1kxM2JYTktBX1JkbENLTUR6S0pqU2hZQQ?oc=5"
-   },
-   {
-    "title": "Самые тупые разборки в Brawl Stars",
-    "text": "",
-    "source": "YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5qcXdvQnN5cUhvOWIzY0F2aUcxOE9UOUx6RElvejV5cEZqaTNKTzlSRzFQdFZDUU1KTHdRamlicDFwZw?oc=5"
-   }
-  ]
- }
+  "updatedAt": "2026-12-26T08:13:00+02:00",
+  "edition": "Утренняя сводка",
+  "urgent": null,
+  "sections": {
+    "estonia": [
+      {
+        "title": "С 1 января третья попытка экзамена по эстонскому станет платной",
+        "text": "За третью и каждую следующую попытку сдать экзамен на тот же уровень придётся заплатить госпошлину 50 евро. При подсчёте учтут все попытки начиная с 2009 года.",
+        "source": "Postimees",
+        "url": "https://severnojepoberezhje.postimees.ee/8607438/s-novogo-goda-ekzamen-po-estonskomu-yazyku-s-tretey-popytki-stanet-platnym",
+        "hot": true
+      },
+      {
+        "title": "Таллиннский аэропорт: рекорд пассажиров и 10 новых рейсов Wizz Air",
+        "text": "За 11 месяцев 2026 года через аэропорт прошло рекордные 3,54 млн человек. Летом 2027 года Wizz Air запустит из Таллинна 10 прямых направлений.",
+        "source": "ERR News",
+        "url": "https://news.err.ee/1610233561/minister-19-new-destinations-prove-estonia-s-aviation-strategy-viable"
+      },
+      {
+        "title": "Выходные будут тёплыми, но ветреными и дождливыми",
+        "text": "В субботу облачно, дождь и местами мокрый снег, возможен туман. Порывы ветра до 15 м/с, температура до +7.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610233753/v-subbotu-vozduh-progreetsja-do-7-gradusov"
+      },
+      {
+        "title": "Эстония получила последние самоходные гаубицы K9",
+        "text": "Из Южной Кореи прибыла финальная партия, теперь у Сил обороны все 36 заказанных установок K9.",
+        "source": "ERR News",
+        "url": "https://news.err.ee/1610233192/estonia-receives-final-batch-of-k9-self-propelled-howitzers"
+      },
+      {
+        "title": "С 1 января перестанет ходить автобус Валга–Валка",
+        "text": "Автобусное сообщение между эстонской и латвийской частями города-близнеца прекращается с нового года.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610233381/s-1-janvarja-perestanet-hodit-avtobus-mezhdu-valga-i-valka"
+      }
+    ],
+    "world": [
+      {
+        "title": "Россия ударила по Киеву сразу после рождественского перемирия",
+        "text": "Баллистические ракеты прилетели примерно через час после окончания 48-часового перемирия: ранены не менее 11 человек, часть города без воды. Следующие перемирия намечены на 31 декабря–1 января и 6–7 января.",
+        "source": "Khaama Press",
+        "url": "https://www.khaama.com/russia-attacks-kyiv-after-christmas-ceasefire/"
+      },
+      {
+        "title": "Финляндия: сбита вероятно российская Х-101, новое нарушение неба",
+        "text": "Стубб считает, что сбитый объект был крылатой ракетой с боевой частью, летевшей к складу боеприпасов. Вечером 25 декабря у Порвоо зафиксировано ещё одно вероятное нарушение воздушного пространства российским самолётом.",
+        "source": "RFE/RL",
+        "url": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html",
+        "hot": true
+      },
+      {
+        "title": "Два танкера подорвались на минах у Ормузского пролива",
+        "text": "По данным ВМС Ирана, оба судна горят. В Йемене авиаудар пришёлся по судну в порту Рас-Иса, который контролируют хуситы.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+      },
+      {
+        "title": "В Нигерии давка на благотворительной раздаче унесла 19 жизней",
+        "text": "Трагедия произошла на рождественском мероприятии, где раздавали помощь.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19"
+      },
+      {
+        "title": "Штормы и наводнения сорвали рождественские поездки в США",
+        "text": "Непогода нарушила транспорт в разгар праздничного сезона.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest"
+      }
+    ],
+    "tech": [
+      {
+        "title": "Apple выпустила срочное обновление iOS 27.3.1",
+        "text": "Исправлена уязвимость в резервном копировании, которую, по словам Apple, могли использовать в целевых атаках. Касается iPhone 11 и новее, стоит обновиться.",
+        "source": "IBTimes",
+        "url": "https://www.ibtimes.co.uk/apple-ios-27-3-1-update-mobilebackup-flaw-1840381",
+        "hot": true
+      },
+      {
+        "title": "В Linux-пакете anacron нашли бэкдор, вышли исправления",
+        "text": "Закладка в версиях Debian 2.3-46…2.3-53 позволяла запускать код с правами администратора. Debian, Kali и Ubuntu 26.10 уже выпустили обновления.",
+        "source": "Runtime Wire",
+        "url": "https://runtimewire.com/article/debian-ships-anacron-backdoor-fix-for-sid"
+      },
+      {
+        "title": "Нью-Йорк принял жёсткий закон о дата-центрах",
+        "text": "Крупные центры обработки данных лишатся налоговых льгот, должны перейти на возобновляемую энергию и платить в фонд местных сообществ. Мораторий на объекты от 36 МВт продлён.",
+        "source": "Washington Times",
+        "url": "https://www.washingtontimes.com/news/2026/dec/24/new-york-enacts-data-center-law-requiring-renewable-power-community/"
+      },
+      {
+        "title": "В Канаде после предупреждения о кибератаках раскупают наличные",
+        "text": "Власти посоветовали держать запас наличных на случай сбоев сетей, и в части банкоматов закончились мелкие купюры. Банк Канады заверяет, что денег достаточно.",
+        "source": "BNN Bloomberg",
+        "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/23/warnings-of-cyber-disruptions-spur-demand-for-small-bills-at-canadian-atms/"
+      },
+      {
+        "title": "Sony запатентовала ИИ, предугадывающий нажатия кнопок",
+        "text": "Технология должна снизить задержку ввода в играх, её связывают с будущей PlayStation 6.",
+        "source": "Unboxholics",
+        "url": "https://unboxholics.com/en/stories/141281-top-news-of-the-week-dec-24-2026"
+      }
+    ],
+    "tartu": [
+      {
+        "title": "Учёные ТУ привезли в университет гранты ERC почти на 5 млн евро",
+        "text": "Каур Аласоо и Олле Ярв получили гранты Европейского исследовательского совета на свои исследования.",
+        "source": "Novaator",
+        "url": "https://novaator.err.ee/1610220502/eesti-teadlased-toid-tartu-ulikooli-ligi-viie-miljoni-euro-eest-erc-grante"
+      },
+      {
+        "title": "Эрик Абнер: учёный должен сомневаться даже в лучшем результате",
+        "text": "Исследователь молекулярной геномики ТУ о том, как проверять собственные открытия.",
+        "source": "Novaator",
+        "url": "https://novaator.err.ee/1610226010/erik-abner-teadlane-peab-oskama-ka-oma-parimas-tulemuses-kahelda"
+      },
+      {
+        "title": "Каур Аласоо: учёному нужно постоянно сомневаться в своих убеждениях",
+        "text": "Биоинформатик Тартуского университета о научном скепсисе и работе с данными.",
+        "source": "Novaator",
+        "url": "https://novaator.err.ee/1610232592/kaur-alasoo-teadlane-peab-oma-veendumustes-pidevalt-kahtlema"
+      }
+    ],
+    "brawl": [
+      {
+        "title": "Brawlidays продлится до 7 января",
+        "text": "Зимнее событие с новыми бойцами Рэй и Руби, праздничными скинами и наградами Brawl Pass идёт до 7 января 2027 года.",
+        "source": "Players.com.ua",
+        "url": "https://players.com.ua/en/news/brawl-stars-launches-brawlidays-2026-winter-event-with-new-brawlers-and-christmas-skins/"
+      },
+      {
+        "title": "Спрей за участие в турнирах Matcherino, побеждать не нужно",
+        "text": "Supercell даст спрей за участие в партнёрском турнире, а к 12 января платформа получит общие баны и новый выбор карт.",
+        "source": "Brawl Stars Wiki",
+        "url": "https://brawlstars.radio.fm/brawl-stars-matcherino-participant-spray/"
+      },
+      {
+        "title": "Мета декабря: Thunder Frogs, Рэй и Руби в топе",
+        "text": "По статистике середины декабря сильнейшие бойцы: Thunder Frogs в «Броулболе», Рэй и Руби в «Нокауте».",
+        "source": "Brawl-Up",
+        "url": "https://brawl-up.com/news/brawl-stars-meta-report"
+      }
+    ]
+  }
 }
