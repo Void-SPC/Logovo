@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T01:37:23+02:00",
+ "updatedAt": "2026-12-27T07:33:54+02:00",
  "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
@@ -61,6 +61,12 @@
     "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
    },
    {
+    "title": "В Израиле в столкновениях с демонстрантами ранены десятки полицейских",
+    "text": "В субботу в Тель-Авиве противники нового правительства снова устроили стычки с полицией, в которых пострадали более тридцати полицейских.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c8lyyewe1r2no?at_medium=RSS&at_campaign=rss"
+   },
+   {
     "title": "Напряженность вокруг Кубы: США направили в район острова самолеты-заправщики и плавучую базу",
     "text": "По данным американских СМИ, военные США направили к Кубе экспедиционную морскую базу «Hershel „Woody“ Williams», а во Флориду прибыли 19 самолетов-заправщиков. До этого Пентагон сообщил, что проводит около своей базы на острове…",
     "source": "BBC",
@@ -95,15 +101,15 @@
     "text": "Министерство обороны Финляндии подозревает российский военный самолет в нарушении воздушного пространства вечером 25 декабря над Финским заливом, недалеко от города Порвоо.",
     "source": "ERR",
     "url": "https://rus.err.ee/1610233975/finljandija-podozrevaet-voennyj-samolet-rf-v-narushenii-vozdushnogo-prostranstva"
-   },
-   {
-    "title": "В Германии изменили трудовое законодательство на случай войны",
-    "text": "Германия пересматривает меры подготовки к возможной войне – бундестаг уточнил правила привлечения граждан к работе в чрезвычайных обстоятельствах, а власти земель обсуждают создание новых убежищ.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610233933/v-germanii-izmenili-trudovoe-zakonodatelstvo-na-sluchaj-vojny"
    }
   ],
   "tech": [
+   {
+    "title": "«Хакинтош» возвращается: macOS 27 перенесли на Raspberry Pi 5 и даже заставили работать Metal",
+    "text": "Пока Apple окончательно хоронит классические «Хакинтоши», отказавшись от поддержки в своей ОС процессоров Intel, энтузиасты придумали, как перенести macOS на другую аппаратную платформу. Сразу два проекта с открытым исходным…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153152/hakintosh-giv-macos-27-zapustili-naraspberry-pi-5-i-dage-zastavili-rabotat-metal"
+   },
    {
     "title": "Китайский робот оседлал огромный шар и не упал — AgiBot показала новые возможности андроидов X2",
     "text": "Китайский производитель роботов AgiBot показал ролик с демонстрацией человекоподобного робота X2, балансирующего на большом шаре: он не только удерживает равновесие, но и катается на нем, а затем плавно с него спрыгивает и…",
@@ -145,12 +151,6 @@
     "text": "Самые продуктивные мысли посещают главу Apple Джона Тернуса (John Ternus), когда он находится за рулём велосипеда, рассказал он в интервью OMR Podcast. Несколько дней в неделю топ-менеджер занимается в спортзале, а в остальные…",
     "source": "3DNews",
     "url": "https://3dnews.ru/1153142/budushchee-apple-tvoritsya-na-velosipede-noviy-glava-apple-rasskazal-kogda-ego-poseshchayut-luchshie-idei"
-   },
-   {
-    "title": "Маленькая плата взломала PlayStation Portal — портативная консоль получила аппаратный джейлбрейк, но пока временный",
-    "text": "Портативная консоль Sony PlayStation Portal получила джейлбрейк, реализованный на аппаратном уровне. Проект с открытым исходным кодом qLiteOut позволяет получить временный доступ root и настроить беспроводное соединение через…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153141/malenkaya-plata-vzlomala-playstation-portal-aksessuar-poluchil-apparatniy-dgeylbreyk-no-poka-vremenniy"
    }
   ],
   "tartu": [
@@ -205,16 +205,16 @@
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdTE3cjZSZ2xxZzR1NEwzMUtZUWp3N21PMldqSFlMWFZ5OUJJQW9ZNlh0ZDhPNFpsci1fdW5GUEptUlBZV3FGeGpjOXpQV202VVgzWjNlM0JwTG5xaDR1c0oycHdGanVRNTlGdktRLWl2TjdXSy1OMkM1X01pc0E0SUNsYjNXYmM1S0x5YnVHYjIwTXhyNUQtTUpxVDFqNmhXNnZVZnItLXZGNEds?oc=5"
    },
    {
-    "title": "🔥🔥 В Brawl Stars ВСЕМ РАЗДАДУТ БЕСПЛАТНЫЙ Brawl Pass Plus — геймерам со всего мира нужно будет набрать 2 миллиона... 2026",
-    "text": "",
-    "source": "ВКонтакте",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ERE15clQxUkh2TFh4YWhhbm4zSkZnYWs0RUJPYXR5TzlCZzl0M3hwYUlQQzhhOUppMGl0eW4zcHdtRjFKaVRVVXZLZUU?oc=5"
-   },
-   {
     "title": "Каждый игрок в Brawl Stars сможет получить бесплатный Brawl Pass Plus, если сообщество достигнет поставленной цели",
     "text": "",
     "source": "EGW.News",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVG1YU3ZGWFp3blZic2FvM2lYS1hSU1U4ODU0UE50dV83cC02WDRKU0szaHdhSHpuMlh6X1lVYkRRNF90WnBWcmpwYm9LQnA2bTR6YjRDSFBIbERzX1otbl85V05Tc0haNzhTSTRsRU5oRjBGMDFuY1VIWFJWXzVVRGZSYndXYmNmNXBPQUhnRzRUdVdJaTM5czVpVlR2dHNV?oc=5"
+   },
+   {
+    "title": "В Brawl Stars стартовал ивент: бесплатный Brawl Pass Plus за 2 млн побед",
+    "text": "",
+    "source": "Techora.ru",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU0V3QTFXaDMwRDFjZEtfWW8tNzg4cTlSOTU1ZU5qYWFQR21ZOEQtbWdFbTZ2ZU1fa3VEMnVnMFZBSFNUVENrejFpUXZPVmFWSnRObS1CY19iR2plQ2hXTlR4U08xQ0tuZFlHb1lGSWduTUk5aV9JZ0g5TFYyS3M2Tw?oc=5"
    }
   ]
  }
