@@ -1,221 +1,164 @@
 {
- "updatedAt": "2026-12-27T14:04:24+02:00",
- "edition": "Лента обновлена",
- "urgent": null,
- "sections": {
-  "estonia": [
-   {
-    "title": "Тянак: нет смысла ставить перед собой цели, которых невозможно достичь",
-    "text": "Отдохнув год от участия в чемпионате мира по ралли, Отть Тянак возвращается, однако пока не хочет ставить перед собой конкретных целей на следующий сезон.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234380/tjanak-net-smysla-stavit-pered-soboj-celi-kotoryh-nevozmozhno-dostich"
-   },
-   {
-    "title": "Натуральный новогодний макияж с ярким акцентом: советы от визажиста",
-    "text": "До Нового года остаются считанные дни, а значит, пора продумывать не только меню и наряд, но и макияж. Наступающий 2027 год пройдет под знаком Красной Огненной Козы. О том, как сделать макияж выразительным, не перегружая его…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610226139/naturalnyj-novogodnij-makijazh-s-jarkim-akcentom-sovety-ot-vizazhista"
-   },
-   {
-    "title": "В июле в Таллинне выступит Tiësto",
-    "text": "16 июля 2027 года на Певческом поле в Таллинне выступит обладатель премии \"Грэмми\", нидерландский диджей и музыкальный продюсер Tiësto.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234356/v-ijule-v-tallinne-vystupit-ti-sto"
-   },
-   {
-    "title": "Иво Линна: прошедший год оставил теплое и приятное чувство",
-    "text": "Музыкант Иво Линна рассказал в передаче Hommik Anuga, что, хотя 2026 год подарил ему и радостные моменты, он потерял многих друзей детства, школьных товарищей и старых знакомых.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234341/ivo-linna-proshedshij-god-ostavil-teploe-i-prijatnoe-chuvstvo"
-   },
-   {
-    "title": "Вопрос о выражении недоверия гендиректору вызвал разногласия в совете театра \"Эстония\"",
-    "text": "В понедельник, 28 декабря, соберется совет Национальной оперы \"Эстония\", чтобы проголосовать по вопросу о выражении недоверия генеральному директору Оттю Маатену. Между членами совета существуют серьезные разногласия, поэтому…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234317/vopros-o-vyrazhenii-nedoverija-gendirektoru-vyzval-raznoglasija-v-sovete-teatra-jestonija"
-   },
-   {
-    "title": "\"Индекс оливье\": в Эстонии подешевели ингредиенты популярных салатов",
-    "text": "Стоимость приготовления двух традиционных новогодних салатов в Эстонии за год снизилась: \"Оливье\" подешевел на 7,8%, а \"Селедка под шубой\" – на 3,6%. Цены на продукты для праздничного стола изучали в передаче \"Горизонт\".",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610230720/indeks-olive-v-jestonii-podesheveli-ingredienty-populjarnyh-salatov"
-   },
-   {
-    "title": "С 2027 года зарубежные представительства Эстонии перестанут оказывать некоторые услуги",
-    "text": "С нового года вступают в силу изменения в законодательстве, которые затронут и работу зарубежных представительств Эстонии. В частности, они больше не будут предоставлять услуги по переводу документов, выдавать водительские права…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234281/s-2027-goda-zarubezhnye-predstavitelstva-jestonii-perestanut-okazyvat-nekotorye-uslugi"
-   },
-   {
-    "title": "В воскресенье возможны осадки, +1...+6",
-    "text": "Синоптики сообщают, что в воскресенье возможны дожди. Ближе к вечеру на материке может пойти мокрый снег.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234149/v-voskresene-vozmozhny-osadki-1-6"
-   }
-  ],
-  "world": [
-   {
-    "title": "Война в Украине: четверо погибших в Харьковской области, удар по жилому дому в Кременчуге и двойная атака на Кривой Рог",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "США передислоцировали ближе к Кубе 22 самолета-заправщика",
-    "text": "Вооруженные силы США передислоцировали во Флориду, неподалеку от Кубы, не менее 22 самолетов-заправщиков. Об этом в субботу, 26 декабря, сообщило агентство AFP со ссылкой на сервис отслеживания полетов в реальном времени ADS-B…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234371/ssha-peredislocirovali-blizhe-k-kube-22-samoleta-zapravwika"
-   },
-   {
-    "title": "Собаки-спасатели порадовали жителей Тарту во второй день Рождества",
-    "text": "Во второй день Рождества жителей Тарту порадовали четвероногие участники группы \"Märjad käpad\" (\"Мокрые лапы\") – объединения собак-спасателей из Южной Эстонии. Во время традиционной рождественской прогулки все желающие могли…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234350/sobaki-spasateli-poradovali-zhitelej-tartu-vo-vtoroj-den-rozhdestva"
-   },
-   {
-    "title": "В результате израильского авиаудара погиб командир «Хезболлы». Он был вторым человеком в группировке",
-    "text": "Армия обороны Израиля сообщила в соцсетях, что целью удара стал начальник штаба группировки Билал Абу Исса. Этот удар стал самой значительной израильской акцией против «Хезболлы» с тех пор, как Гади Айзенкот сменил Биньямина…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cr744e5dze75o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Глава МИД Финляндии об инциденте с ракетой: если это проверка, мы прошли ее отлично",
-    "text": "Министр иностранных дел Финляндии Элина Валтонен не хочет гадать, кроются ли за инцидентом, в ходе которого крылатая ракета залетела в воздушное пространство страны 23 декабря, намеренные действия со стороны России.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234344/glava-mid-finljandii-ob-incidente-s-raketoj-esli-jeto-proverka-my-proshli-ee-otlichno"
-   },
-   {
-    "title": "Над оборонным заводом в Сербии, где две недели назад произошли взрывы, сбили беспилотник",
-    "text": "Военнослужащие Вооруженных сил Сербии сбили беспилотник в районе завода \"Прва искра\" в Бариче.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234326/nad-oboronnym-zavodom-v-serbii-gde-dve-nedeli-nazad-proizoshli-vzryvy-sbili-bespilotnik"
-   },
-   {
-    "title": "В Тель-Авиве протестующие подожгли автомобиль полиции, задержаны около 100 человек",
-    "text": "В Тель-Авиве вечером 26 декабря десятки тысяч человек вышли на акцию протеста против нового правительства.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234308/v-tel-avive-protestujuwie-podozhgli-avtomobil-policii-zaderzhany-okolo-100-chelovek"
-   },
-   {
-    "title": "Глава МИД Эстонии на фоне окончания рождественского перемирия призвал усилить давление на РФ",
-    "text": "Министр иностранных дел Эстонии Маргус Цахкна прокомментировал новые российские удары по Украине, нанесенные сразу после окончания рождественского перемирия.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234299/glava-mid-jestonii-na-fone-okonchanija-rozhdestvenskogo-peremirija-prizval-usilit-davlenie-na-rf"
-   }
-  ],
-  "tech": [
-   {
-    "title": "Кто не успел, тот опоздал — Amazon отстала от Starlink почти в 25 раз из-за нехватки ракет",
-    "text": "Amazon произвела уже более 1000 спутников для своей сети Leo, конкурирующей со Starlink, но вывести на орбиту сумела менее половины из них — компании банально не хватает ракет. В результате отставание Amazon Leo от спутниковой…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153153/kto-ne-uspel-tot-opozdal-amazon-otstala-ot-starlink-pochti-v-25-raz-izza-nehvatki-raket"
-   },
-   {
-    "title": "«Хакинтош» возвращается: macOS 27 перенесли на Raspberry Pi 5 и даже заставили работать Metal",
-    "text": "Пока Apple окончательно хоронит классические «Хакинтоши», отказавшись от поддержки в своей ОС процессоров Intel, энтузиасты придумали, как перенести macOS на другую аппаратную платформу. Сразу два проекта с открытым исходным…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153152/hakintosh-giv-macos-27-zapustili-naraspberry-pi-5-i-dage-zastavili-rabotat-metal"
-   },
-   {
-    "title": "Китайский робот оседлал огромный шар и не упал — AgiBot показала новые возможности андроидов X2",
-    "text": "Китайский производитель роботов AgiBot показал ролик с демонстрацией человекоподобного робота X2, балансирующего на большом шаре: он не только удерживает равновесие, но и катается на нем, а затем плавно с него спрыгивает и…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153151/kitajskij-robot-osedlal-ogromnyj-shar-i-ne-upal-agibot-pokazala-novye-vozmozhnosti-androidov-x2"
-   },
-   {
-    "title": "Спустя 34 года в Сеть утекли исходники Windows 3.1 — энтузиасты уже смогли собрать и запустить систему",
-    "text": "В открытом доступе оказался исходный код Windows 3.1 — одной из самых знаковых операционных систем Microsoft, вышедшей в апреле 1992 года. Хотя первоначально считалось, что утечка затрагивает лишь специальную версию Windows для…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153150/spustya-34-goda-v-set-utekli-ishodniki-windows-31-entuziasti-uge-smogli-sobrat-i-zapustit-sistemu"
-   },
-   {
-    "title": "Новая статья: Petit Planet — весь мир как на ладони. Рецензия",
-    "text": "После релиза трёх успешных гача-игр с анимешными мальчиками и девочками miHoYo решила попробовать себя в чём-то совершенно новом. Petit Planet — прямой конкурент Animal Crossing, и кажется, что с первого раза китайцы смогли…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153078/petit-planet-review"
-   },
-   {
-    "title": "Продажи Steam Deck рухнули в четыре раза в 2026 году — расплата за дефицит и взвинченные цены",
-    "text": "В 2026 году продажи портативных консолей Steam Deck от Valve сократились примерно в четыре раза по сравнению с предыдущим годом. К такому выводу пришёл игровой портал Boiling Steam, проведший собственное исследование на основе…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153148/prodagi-steam-deck-ruhnuli-v-chetire-raza-v-2026-godu-rasplata-za-defitsit-i-vzvinchennie-tseni"
-   },
-   {
-    "title": "В эвакуационном шутере Escape from Tarkov стартовал второй сезон: фракция Untar, новые модификаторы и кое-что ещё",
-    "text": "Разработчики из Battlestate Games опубликовали трейлер второго сезона Escape from Tarkov, который стартовал 26 декабря. Он получил название Untar Control и посвящён контингенту Untar в Норвинской области. У всех игроков появится…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153147/v-evakuatsionnom-shutere-escape-from-tarkov-startoval-vtoroy-sezon-fraktsiya-untar-novie-modifikatori-i-koechto-eshchyo"
-   },
-   {
-    "title": "Новая статья: Gamesblender 808: итоги 2026",
-    "text": "Привет, друзья! 2026-й выдался настолько безумным, что впору включать DLSS даже для воспоминаний. Нейросети, дефицит железа, массовые увольнения, закрытие студий и, конечно, GTA 6. Вспоминаем, чем игровая индустрия жила, удивляла…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153145/gamesblender-808-itogi-2026"
-   }
-  ],
-  "tartu": [
-   {
-    "title": "Tartu Ülikooli korvpallimeeskond sai Eesti-Läti liigas suure kaotuse",
-    "text": "",
-    "source": "Postimees Sport",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZnhaTC0zMURXZzZyVXhTdzliWmNlMzdjaVZxa1BDM1c3MkFMZkJRd3BEUkw5bmJzMVB5S3RRR2k0T1lEc2lvcXVaMy1XN2M2eHZuVnZ6SkE5ZWFRRk1iaF85SWVYZWZtNURDZ3c3VDhUM3pISDdnYXc1RnZ6bzdQNFpTM2djVDBvZzFxclRjYXMtWU5RanhfclpPQVlPdXJyNmZQU0x3?oc=5"
-   },
-   {
-    "title": "32 punktiga Tartu alistanud Zelli jätkab ühisliigas kaotuseta",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1QyU2pDM1duQWdBTzZCMERsWTBLbS1zbFhhaG1ySTJzVW4zaTFuYkdrZWxWeXZqRnk2amR2X29ZMHBTazZ0Qnl4V1NnY2JEd0MyMjV2S2p6Q3h6bHpETDFzM2haSGlZcV84Z0t5MEZTSk4wX0lac2htMWtkVTcwa0VVTjEwQTBhTG1YczZsaHhvZVBhR2hrXw?oc=5"
-   },
-   {
-    "title": "Tartu Ülikool Maks & Moorits jäi Riias tabeliliidrile kindlalt alla",
-    "text": "",
-    "source": "Delfi Sport",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOTdDVjlmZnVzZEQ0eXVXQS04YV9XVV9UMTZFUENsWVMxRk9uVk5KUGFkb2NHWHhxRzFfUWtfRWN6UmVTSl9vdW1OZm9rTUZFaF9mdUF6aFFRVTJ6bnc2dG5JSkY5c0Y5VnZtOW40bUgzMjZtbmRYYUswZ2U4RlA4NnNlaWNycS0xR2szbkx4YUIyeWszTVV2NUE2TGxYcmVsMnlRNGhFcw?oc=5"
-   },
-   {
-    "title": "Doktoritöö: kohapärimus aitab kodukandis loodust hoidvalt toimetada",
-    "text": "Tänapäeval võib igal inimesel olla oma isiklik pühapaik ja kohapärimus koosneda mitme asustuspõlvkonna tähenduslikest meenutustest. Teadmine paigaga seotud lugudest võib anda kohalikule infot, kuidas kodupaigas kestlikult…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610232544/doktoritoo-kohaparimus-aitab-kodukandis-loodust-hoidvalt-toimetada"
-   },
-   {
-    "title": "Erik Abner: teadlane peab oskama ka oma parimas tulemuses kahelda",
-    "text": "Lapsena õppis Erik Abner pähe dinosauruste nimesid ja korjas Alliklepa kandis rannast kivistisi. Praegu otsib Tartu Ülikooli genoomika instituudi teadlane inimese geenidest vastuseid sellele, miks üks inimene haigestub ja teine…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610226010/erik-abner-teadlane-peab-oskama-ka-oma-parimas-tulemuses-kahelda"
-   }
-  ],
-  "brawl": [
-   {
-    "title": "Brawl Stars раздаст бесплатный Brawl Pass Plus. Что для этого нужно?",
-    "text": "",
-    "source": "Sport.ua",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVG55c3ItMXQ2dDNyOFowQ3NNeG9VVmRVelBOQVVQLWlIZGJBSVUxNlI0eGhiZmNZWXpzV2pOenZ5N0JidGhLWnNJamdQdUZFTE9iVWItX2ZYTWlDQWJ5Tk90OW43LWxZT3pvMnJnaWN2cVFFbEZndnpfZ1Z2Z0w5aDBCSWxwLUFTRlNObHVzYkIyUWVsdDdZcjlMcURoTHPSAaQBQVVfeXFMTjdlSzRRSTlWX3hXckt3cEE5SDVhdVpiWEE1M2JGUlpWTVptYkp3RXBMSkNQQ29PNUlaTXpyT3F1YVBFUkZXeE5Xd0dHWFczWURBTHJraHNBUVBWNTRNaHIyZUJUa1pEdzZmNDNsTUF5eENuQXJia3kxcnR4QUNYbVNJazAwY0R0dk1EbnBEWERtQ1hnSnBhejNGV1FhWWFqXzgtZzM?oc=5"
-   },
-   {
-    "title": "Игроки Brawl Stars могут бесплатно получить Brawl Pass Plus в рамках праздничного события",
-    "text": "",
-    "source": "Tribuna.com",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR0s1a1BCdDdMUlZBQll6QVF2b0tMS3k5YUpQeXpjN0FIU3B2RzU2c2p6U3ZxeE1HYnBWUVZQV1NTa1BYaVBraVhGb3hCSV81UnE2aHVkT2IwalBkZFhTeE9QTlNTYTJka3VnZ19LUG5VREF4NWJBRHZjMVlwcmlSVTBjaGkxZ0lTYV9qU1dCTHctdERGTTdqRFVfSlp3QWF6enZGa0VvaG7SAa4BQVVfeXFMTjRhVW5helFMVzlsZW9jS1Z5Rkg1bmNwa3NiM2JSQUZ2MjNDbDBsNXRTbm1WMXlreS1iaFhweXI2X19ITHBCd01LYTlvX1pYTHF6WEFtOFVLZnVNQjNadTdYOTZ6R0M0ekx3SS0tOXBXblMwb1V2dDdRM2JOb0xNOWhLQlFET0EzeU5MbXNkaGpGZG9EVU9JQWphWUV5V19WcUg0SW0tNE5pVzBlay1R?oc=5"
-   },
-   {
-    "title": "Игроки Brawl Stars могут бесплатно получить Brawl Pass Plus",
-    "text": "",
-    "source": "GameBox.biz",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUFJWjRLNVpuSU13OEJuQm53UlA1dTdka21qMjRQSUszOHhpYjNTa2xjdXVtNUM0NzdGb2JXM051bjZsSDl5MERfMTBjVUlXRThoc1FIVGNYZW16Qy0yTG9mMkYwMnZ1bXhTd25qbnJGaGJ0eDZfVm1vMndxUzRiOXNlaVhKNWJwQ3F1TnFUSzQ2OWRjd3Z3?oc=5"
-   },
-   {
-    "title": "Brawl Stars раздаст Brawl Pass Plus за 16 млн побед: условия",
-    "text": "",
-    "source": "https://digirpt.com/",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVnVIcWNvYkdVWkQxTTVxeXJmdTNOdUp3MjdqUXlDTlVGajZyTXp1Skx3YnVhZUFmcXhaeUhrbENYcnVtY1EyT2x0OGYzZjFnaXIydWNlazBBTk4zdkN6dkg2ZmFoS29TeVlfaGRtb2RxTGxVcUZfaEJmZGJkZ0RFblIta2tveGtJcHhGM1gwdmkydw?oc=5"
-   },
-   {
-    "title": "16 миллионов побед за сутки: Supercell назвала условие раздачи Brawl Pass Plus",
-    "text": "",
-    "source": "CyberMeta",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdTE3cjZSZ2xxZzR1NEwzMUtZUWp3N21PMldqSFlMWFZ5OUJJQW9ZNlh0ZDhPNFpsci1fdW5GUEptUlBZV3FGeGpjOXpQV202VVgzWjNlM0JwTG5xaDR1c0oycHdGanVRNTlGdktRLWl2TjdXSy1OMkM1X01pc0E0SUNsYjNXYmM1S0x5YnVHYjIwTXhyNUQtTUpxVDFqNmhXNnZVZnItLXZGNEds?oc=5"
-   }
-  ]
- }
+  "updatedAt": "2026-12-27T19:55:27+02:00",
+  "edition": "Вечерняя сводка",
+  "urgent": null,
+  "sections": {
+    "estonia": [
+      {
+        "title": "Пожар в пятиэтажке в Мустамяэ: пострадали девять человек",
+        "text": "Горела квартира на 4-м этаже дома на улице Вильде; четверых жильцов увезли в больницу на обследование, травму руки получил спасатель. Пожар потушили к 18:00, жильцы вернулись домой, причину выясняют.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610234452/pozhar-v-mnogokvartirnom-dome-v-mustamjaje-postradali-vosem-zhilcov-i-odin-spasatel",
+        "hot": true
+      },
+      {
+        "title": "С 2027 года посольства Эстонии сократят список услуг",
+        "text": "Представительства за рубежом перестанут переводить документы, выдавать водительские права и принимать часть нотариальных заявлений, а некоторые госпошлины вырастут. Консульская помощь гражданам сохранится.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610234281/s-2027-goda-zarubezhnye-predstavitelstva-jestonii-perestanut-okazyvat-nekotorye-uslugi"
+      },
+      {
+        "title": "Полиция за три дня Рождества выезжала более 1100 раз",
+        "text": "Чаще всего звали из-за домашнего насилия (145 случаев) и пьяных беспорядков, 118 человек отправили в вытрезвитель. В аварии в Рапламаа погиб мужчина.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610234455/policija-domashnee-nasilie-i-pjanye-voditeli-omrachili-rozhdestvo"
+      },
+      {
+        "title": "Река Мустйыги на юге Эстонии вышла из берегов",
+        "text": "Из-за тёплой погоды уровень воды почти рекордный для декабря за 30 лет, затоплены поля и местами дороги. Домам ничего не угрожает, подъём воды почти остановился.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610234500/v-juzhnoj-jestonii-reka-mustjygi-vyshla-iz-beregov-i-zatopila-polja"
+      },
+      {
+        "title": "Совет оперы «Эстония» в понедельник решит судьбу гендиректора",
+        "text": "28 декабря совет театра обсудит выражение недоверия руководителю. Мнения в совете разделились, исход предсказать трудно.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610234317/vopros-o-vyrazhenii-nedoverija-gendirektoru-vyzval-raznoglasija-v-sovete-teatra-jestonija"
+      },
+      {
+        "title": "Продукты для оливье подешевели почти на 8%",
+        "text": "По «индексу оливье» набор для салата стал дешевле на 7,8%, для селёдки под шубой на 3,6%. Торговцы видят признаки оживления экономики.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610230720/indeks-olive-v-jestonii-podesheveli-ingredienty-populjarnyh-salatov"
+      }
+    ],
+    "world": [
+      {
+        "title": "Россия убила не менее 12 человек в Украине после перемирия",
+        "text": "Удары дронами и авиабомбами пришлись на шесть областей, в Одессе пострадал склад Красного Креста. Украина в ответ поразила завод компонентов для «Искандеров» в Брянской области.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+        "hot": true
+      },
+      {
+        "title": "В обломках ракеты над Финляндией нашли электронику",
+        "text": "Следователи изучают компоненты сбитой крылатой ракеты Х-101. Президент Стубб не видит признаков намеренной атаки, аналитики ISW считают иначе.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610234404/sledovateli-obnaruzhili-jelektronnye-komponenty-v-oblomkah-sbitoj-v-finljandii-rakety"
+      },
+      {
+        "title": "Сербия выбирает президента, первые оценки после 22:00",
+        "text": "Участки закрываются в 21:00 по Таллинну, фаворит профессор Радомир Сайчич от студенческого движения. Если никто не наберёт большинства, второй тур пройдёт 10 января.",
+        "source": "CRTA",
+        "url": "https://crta.plus/updates/serbia-presidential-election-2026-results/"
+      },
+      {
+        "title": "В Ормузском проливе горят танкеры",
+        "text": "Иран заявил, что два танкера в запретной зоне подорвались на минах; ещё одно судно поражено снарядом у берегов Саудовской Аравии. Удары по судоходству продолжаются.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+      },
+      {
+        "title": "Израиль бомбит долину Бекаа после удара по «Хезболле»",
+        "text": "Удары последовали за ликвидацией начальника штаба группировки под Бейрутом. В аэропорту Бейрута сохраняется хаос.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+      },
+      {
+        "title": "Российский дрон залетел в Польшу, над Балтикой перехватили разведчика",
+        "text": "Польша сообщила о нарушении воздушного пространства, а истребители НАТО сопроводили российский самолёт-разведчик над Балтийским морем.",
+        "source": "Postimees",
+        "url": "https://rus.postimees.ee/8607765/dron-rf-narushil-vozdushnoe-prostranstvo-polshi-a-istrebiteli-perehvatili-samolet-razvedchik-nad-baltiyskim-morem"
+      }
+    ],
+    "tech": [
+      {
+        "title": "SK Hynix раньше срока запустила массовый выпуск памяти HBM4E",
+        "text": "Речь о 8-слойных чипах на 32 ГБ для ИИ-ускорителей. Компания опережает Samsung в гонке за заказы на память для ИИ.",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"
+      },
+      {
+        "title": "Хакеры с ИИ атаковали платёжные компании Китая",
+        "text": "В канун Рождества взломаны расчётные счета более 50 платёжных фирм, одна потеряла несколько миллионов юаней. Банки по всему миру жалуются на перегрузку из-за ИИ-атак.",
+        "source": "Bloomberg / Caixin",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin"
+      },
+      {
+        "title": "Хакеры КНДР использовали американские чат-боты для кражи крипты",
+        "text": "По документам, ИИ помогал им подделывать лица и документы в схеме, которая, по данным ФБР, принесла более 400 млн долларов.",
+        "source": "WSJ",
+        "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+      },
+      {
+        "title": "Meta платит СМИ более 100 млн долларов в год за новости для ИИ",
+        "text": "Это следует из судебных документов. Деньги идут за использование материалов в ИИ-продуктах, обучение оплачивается отдельно.",
+        "source": "Business Insider",
+        "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12"
+      },
+      {
+        "title": "В сеть утекли исходники Windows 3.1",
+        "text": "Спустя 34 года после выхода системы энтузиасты уже собрали и запустили её из утёкшего кода.",
+        "source": "3DNews",
+        "url": "https://3dnews.ru/1153150/spustya-34-goda-v-set-utekli-ishodniki-windows-31-entuziasti-uge-smogli-sobrat-i-zapustit-sistemu"
+      }
+    ],
+    "tartu": [
+      {
+        "title": "Учёные ТУ выяснили, как кишечная палочка защищается от меди",
+        "text": "Медь включает у бактерий многоуровневую аварийную защиту. Это важно для понимания устойчивости микробов.",
+        "source": "Novaator",
+        "url": "https://novaator.err.ee/1610228836/vask-lulitab-bakterites-toole-mitmekihilise-hadakaitse"
+      },
+      {
+        "title": "Генетик ТУ нашёл вариант гена, связанный с риском боррелиоза",
+        "text": "Эрик Абнер из Института геномики работает с данными Биобанка. Такой вариант гена есть примерно у каждого второго жителя Эстонии.",
+        "source": "Novaator",
+        "url": "https://novaator.err.ee/1610226010/erik-abner-teadlane-peab-oskama-ka-oma-parimas-tulemuses-kahelda"
+      },
+      {
+        "title": "Биоинформатик ТУ Каур Аласоо о науке в маленькой стране",
+        "text": "Доцент считает, что учёный должен постоянно искать, как опровергнуть свои убеждения, а сила малой науки в умных нишах.",
+        "source": "Novaator",
+        "url": "https://novaator.err.ee/1610232592/kaur-alasoo-teadlane-peab-oma-veendumustes-pidevalt-kahtlema"
+      },
+      {
+        "title": "Диссертация в ТУ: местные предания помогают беречь природу",
+        "text": "Мари-Анн Реммель показала, что знание историй о месте подсказывает, как бережно вести хозяйство.",
+        "source": "Novaator",
+        "url": "https://novaator.err.ee/1610232544/doktoritoo-kohaparimus-aitab-kodukandis-loodust-hoidvalt-toimetada"
+      }
+    ],
+    "brawl": [
+      {
+        "title": "Бесплатный Brawl Pass Plus открыт: забери до 7 января",
+        "text": "Сообщество выполнило все 8 целей. Нажми #BPASSEMBLE слева в лобби и затем «Забрать награду», срок до 7 января примерно 08:00 по Таллинну.",
+        "source": "Timesaver",
+        "url": "https://timesaver.gg/blog/brawl-stars-free-brawl-pass",
+        "hot": true
+      },
+      {
+        "title": "Brawlidays идут до 7 января",
+        "text": "Можно бесплатно забрать Рэя или Руби за ежедневные задания. В игре праздничный режим CounterLight и лестница Jingle Brawl.",
+        "source": "esports.gg",
+        "url": "https://esports.gg/guides/mobile/brawl-stars-brawlidays-2026-skins-events/"
+      },
+      {
+        "title": "Новый сезон чемпионата BSC стартует 16–17 января",
+        "text": "Первые квалификации сезона 2027 пройдут в середине января, путь к турниру Supercell описала в блоге.",
+        "source": "Supercell",
+        "url": "https://supercell.com/brawlstars/en/blog/esports/your-path-to-bsc-2027/"
+      }
+    ]
+  }
 }
