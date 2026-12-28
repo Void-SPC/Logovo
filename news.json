@@ -1,58 +1,9 @@
 {
- "updatedAt": "2026-12-28T00:08:51+02:00",
+ "updatedAt": "2026-12-28T04:22:25+02:00",
  "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
-  "estonia": [
-   {
-    "title": "В понедельник во многих местах осадки, +1...+5",
-    "text": "В понедельник, 28 декабря, во многих местах дожди и мокрый снег.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234551/v-ponedelnik-vo-mnogih-mestah-osadki-1-5"
-   },
-   {
-    "title": "При создании тропы здоровья в Пюсси незаконно вырубили лес: начато расследование",
-    "text": "В Пюсси продолжается расследование обстоятельств незаконной вырубки леса при строительстве тропы здоровья. Одному человеку предъявлено подозрение в составлении поддельного документа. Следствие выясняет, что произошло с…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234545/pri-sozdanii-tropy-zdorovja-v-pjussi-nezakonno-vyrubili-les-nachato-rassledovanie"
-   },
-   {
-    "title": "Нарва подводит итоги года: закрытая граница, сокращения и политический кризис",
-    "text": "Для Нарвы этот год стал испытанием на прочность. Политические дрязги, закрытие границы с Россией, высокие цены на отопление, сокращения в Eesti Energia - всё это отразилось на жизни северо-восточного региона. И за каждой такой…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610232874/narva-podvodit-itogi-goda-zakrytaja-granica-sokrawenija-i-politicheskij-krizis"
-   },
-   {
-    "title": "Эстония под давлением: гибридные атаки, оборонные расходы и экономические вызовы",
-    "text": "Для Эстонии 2026 год стал проверкой обороны. Угрозы приходили с самых разных направлений - дроны в небе, напряженность на восточной границе, нападения на предприятия оборонной промышленности. А в тылу - мошенники, которые всё…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610232853/jestonija-pod-davleniem-gibridnye-ataki-oboronnye-rashody-i-jekonomicheskie-vyzovy"
-   },
-   {
-    "title": "Эстоно-латвийская баскетбольная лига: \"Бигбанк/Калев\" проводил Форреста победой",
-    "text": "В воскресенье, 27 декабря, в матче Эстоно-латвийской баскетбольной лиги таллиннский \"Бигбанк/Калев\" на выезде обыграл \"Пярну\" со счетом 84:68 (24:19, 24:14, 22:27, 14:8).",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234521/jestono-latvijskaja-basketbolnaja-liga-bigbank-kalev-provodil-forresta-pobedoj"
-   },
-   {
-    "title": "\"АК\": рождественские праздники прошли для полиции и спасателей спокойнее, чем в прошлом году",
-    "text": "Во время рождественских праздников в Эстонии погибли два человека. Один в автомобильной аварии, другой при пожаре в жилом доме. По сравнению с прошлым годом праздники для спасателей и полиции прошли в обычном режиме, а в Центр…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234506/ak-rozhdestvenskie-prazdniki-proshli-dlja-policii-i-spasatelej-spokojnee-chem-v-proshlom-godu"
-   },
-   {
-    "title": "\"Актуальная камера\" 27.12.2026 (20:00)",
-    "text": "",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234524/aktualnaja-kamera-27-12-2026-20-00"
-   },
-   {
-    "title": "Жители Эстонии смогут заранее определить пределы медицинского вмешательства в конце жизни",
-    "text": "С января 2027 года жители Эстонии, после консультации с врачом, смогут указать в электронной системе здравоохранения, в каком объеме им может оказываться медицинская помощь в случае, если они сами уже не смогут выразить свою…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234497/zhiteli-jestonii-smogut-zaranee-opredelit-predely-medicinskogo-vmeshatelstva-v-konce-zhizni"
-   }
-  ],
+  "estonia": [],
   "world": [
    {
     "title": "Война в Украине: погибшие в Киеве, Кременчуге и Николаеве; Зеленский заявил о первом ударе украинской баллистики по России",
@@ -61,8 +12,8 @@
     "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "В Сербии закончилось голосование на выборах президента. Фаворитом считается кандидат «Студенческого списка» Саичич",
-    "text": "Сербские избиратели закончили голосовать на досрочных президентских выборах, состоявшихся в воскресенье после отставки президента Александра Вучича. Избирательные участки закрылись в 20:00 по местному времени (19:00 по Гринвичу)…",
+    "title": "На выборах президента Сербии победил кандидат «Студенческого списка» Радомир Саичич",
+    "text": "На досрочных выборах президента Сербии с огромным перевесом победил кандидат от блока «Студенческий список», академик Радомир Саичич.",
     "source": "BBC",
     "url": "https://www.bbc.com/russian/articles/c6wyy13d91w2o?at_medium=RSS&at_campaign=rss"
    },
@@ -71,18 +22,6 @@
     "text": "По данным газеты Washington Post, власти Бразилии экстрадировали в Россию россиянина Сергея Черкасова, которого они считают агентом-«нелегалом» российской разведки. Его обменяли на шестерых граждан Бразилии, в том числе…",
     "source": "BBC",
     "url": "https://www.bbc.com/russian/articles/cdjny03v97wo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Мир в эпоху Трампа: войны, выборы и борьба за влияние",
-    "text": "На международной арене границы дозволенного в этом году нарушали снова и снова. Страсти кипели, ставки росли, а исход многих противостояний до сих пор не ясен. Итоги года подвел корреспондент \"Актуальной камеры\".",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610230894/mir-v-jepohu-trampa-vojny-vybory-i-borba-za-vlijanie"
-   },
-   {
-    "title": "Россия обменяла осужденную за наркотики бразильскую футболистку на разведчика Сергея Черкасова",
-    "text": "Бразильскую футболистку Летисию Вильяр Паиш, задержанную на границе Эстонии и РФ в июле 2025 года и отбывавшую в России срок по делу о хранении наркотиков, обменяли на российского разведчика Сергея Черкасова, находившегося в…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610234536/rossija-obmenjala-osuzhdennuju-za-narkotiki-brazilskuju-futbolistku-na-razvedchika-sergeja-cherkasova"
    },
    {
     "title": "Зеленский заявил, что ВСУ впервые ударили по России украинской баллистикой. Что об этом известно",
@@ -101,14 +40,38 @@
     "text": "Сохранить уникальные кулинарные традиции, которые на протяжении долгого времени определяли особенности корейской кухни, становится все труднее.",
     "source": "BBC",
     "url": "https://www.bbc.com/russian/articles/cmkggxx5j44xo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Умерла заслуженный тренер по фигурному катанию Татьяна Тарасова",
+    "text": "Татьяна Тарасова — один из самых титулованных тренеров в истории мирового фигурного катания. Ее ученики в общей сложности завоевали восемь золотых олимпийских медалей и 41 золотую награду на чемпионатах мира и Европы.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cw8dd946lm9qo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "От находки древнейшей в мире наскальной живописи до полета «Артемиды-2»: научные достижения и открытия 2026 года",
+    "text": "2026 год подарил нам массу открытий — от крошечных элементарных частиц до новых видов животных. Мы перечисляем семь самых значительных научных достижений этого года.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/ck1ll4mqygrvo?at_medium=RSS&at_campaign=rss"
    }
   ],
   "tech": [
    {
+    "title": "Sony разрешила себе обучать ИИ на персональных данных игроков PlayStation — отказаться нельзя",
+    "text": "Sony обновила политику конфиденциальности, согласно которой она теперь может использовать персональные данные игроков для обучения моделей искусственного интеллекта. При этом возможности отказаться от участия в обучении ИИ у…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153165/sony-razreshila-sebe-obuchat-ii-na-personalnih-dannih-igrokov-playstation-otkazatsya-nelzya"
+   },
+   {
     "title": "«Теперь нападение на Тайвань неизбежно» — Трампа испугал закон о чипах, который он обещал подписать",
-    "text": "Ещё несколько дней назад президент США Дональд Трамп (Donald Trump) обещал подписать законопроект, ужесточающий ограничения на поставки передовых чипов в Китай. Теперь же он призвал законодателей к экстренной встрече…",
+    "text": "Президент США Дональд Трамп (Donald Trump) передумал подписывать законопроект об ужесточении ограничений на поставки передовых чипов в Китай, хотя ещё 24 декабря обещал это сделать. По мнению американского президента, инициатива…",
     "source": "3DNews",
     "url": "https://3dnews.ru/1153166/teper-napadenie-na-tayvan-neizbegno-trampa-ispugal-zakon-o-chipah-kotoriy-on-obeshchal-podpisat"
+   },
+   {
+    "title": "Новая статья: Топ-10 смартфонов до 35 тысяч рублей (2026 год)",
+    "text": "Поступательное движение прогресса в смартфонах в 2026-м действительно замедлилось – если не остановилось вовсе. Нет, технологии обновляются, появляются совершенно новые решения, но глубина кризиса памяти оказалась такова, что…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153144/top10-smartfonov-do-35-tisyach-rubley-2026"
    },
    {
     "title": "Новая статья: Обзор и тест системы жидкостного охлаждения Ocypus Sigma L36 EX BK ARGB: когда экран не главное достоинство",
@@ -139,18 +102,6 @@
     "text": "Компания Asus без лишнего шума отредактировала свой пресс-релиз от 14 декабря, посвящённый предстоящей презентации ROG на выставке CES 2027. Из него исчезло упоминание «видеокарт следующего поколения». Источник изображений: Asus",
     "source": "3DNews",
     "url": "https://3dnews.ru/1153162/asus-vzyala-svoi-slova-obratno-videokarti-sleduyushchego-pokoleniya-ischezli-iz-anonsa-ces-2027"
-   },
-   {
-    "title": "От 5K до 1100 Гц — Samsung анонсировала новое поколение QD-OLED-панелей для игровых мониторов",
-    "text": "Samsung Display сообщила о планах представить на выставке CES 2027, которая пройдёт в начале января 2027 года в Лас-Вегасе, линейку игровых QD-OLED-панелей, включая 27-дюймовый дисплей на базе своей первой OLED-панели с частотой…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153161/ot-5k-do-1100-gts-samsung-anonsirovala-novoe-pokolenie-qdoledpaneley-dlya-igrovih-monitorov"
-   },
-   {
-    "title": "В России заработал технологический сбор с производителей и импортеров электроники",
-    "text": "Сегодня, 27 декабря, в России начали взимать технологический сбор с производителей и импортёров электроники. На первом этапе новый неналоговый платёж распространяется на смартфоны, ноутбуки и другие телефонные аппараты. За каждый…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153160/v-rossii-zarabotal-tehnologicheskiy-sbor-s-proizvoditeley-i-importerov-elektroniki"
    }
   ],
   "tartu": [
@@ -173,16 +124,16 @@
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1QyU2pDM1duQWdBTzZCMERsWTBLbS1zbFhhaG1ySTJzVW4zaTFuYkdrZWxWeXZqRnk2amR2X29ZMHBTazZ0Qnl4V1NnY2JEd0MyMjV2S2p6Q3h6bHpETDFzM2haSGlZcV84Z0t5MEZTSk4wX0lac2htMWtkVTcwa0VVTjEwQTBhTG1YczZsaHhvZVBhR2hrXw?oc=5"
    },
    {
-    "title": "Doktoritöö: kohapärimus aitab kodukandis loodust hoidvalt toimetada",
-    "text": "Tänapäeval võib igal inimesel olla oma isiklik pühapaik ja kohapärimus koosneda mitme asustuspõlvkonna tähenduslikest meenutustest. Teadmine paigaga seotud lugudest võib anda kohalikule infot, kuidas kodupaigas kestlikult…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610232544/doktoritoo-kohaparimus-aitab-kodukandis-loodust-hoidvalt-toimetada"
+    "title": "Tartu Ülikool kummutab Startup Dayl süvatehnoloogia ettevõtlusega seotud müüte",
+    "text": "",
+    "source": "Tartu",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVkhqcGVBR1ZOZDJDNWZwbTQxdTkzU0FXLXZ6UTdrVVdiZEdWUlVPTU5TZDJPVnVwRUhycnRkM29kUnRjdTNTTm1SaS1VS3YxUnZxWnd1YVZ6YkRWTmo5azk3RnpzVzFkWUZDMHVJYmdBdzRsTXpESW9SMk9KZDVLTEpOWnozbmEtQ3dqY0hpeGtNVTdiOXJMUW1DTDBna3ZxVTFqY1Vn?oc=5"
    },
    {
-    "title": "Erik Abner: teadlane peab oskama ka oma parimas tulemuses kahelda",
-    "text": "Lapsena õppis Erik Abner pähe dinosauruste nimesid ja korjas Alliklepa kandis rannast kivistisi. Praegu otsib Tartu Ülikooli genoomika instituudi teadlane inimese geenidest vastuseid sellele, miks üks inimene haigestub ja teine…",
-    "source": "Novaator",
-    "url": "https://novaator.err.ee/1610226010/erik-abner-teadlane-peab-oskama-ka-oma-parimas-tulemuses-kahelda"
+    "title": "Toeta „Jõulutunneli“ annetusliinide kaudu raskustes üliõpilaste õpinguid",
+    "text": "",
+    "source": "Tartu Ülikool",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZE5UaFNFNnBaMERnbUYxbGZ5Zk5CUEZpU05TSnQtZWZCVjBzQXVNTVVTd0xfdUpxaXlCeHk1NDJKTDA5ZUR1R0ZudGwzMmlnQnpVbnJtVFZybm1wYlp4RDl4dVJxeE1qeUVfYTRZNl9QUmt6NWJoTm14OTA0eWJxUHFsYXNqNC1PcWNILUR0MnlPa2hYTERkWQ?oc=5"
    }
   ],
   "brawl": [
