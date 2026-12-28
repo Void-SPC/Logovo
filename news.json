@@ -1,172 +1,37 @@
 {
- "updatedAt": "2026-12-28T04:22:25+02:00",
- "edition": "Лента обновлена",
- "urgent": null,
- "sections": {
-  "estonia": [],
-  "world": [
-   {
-    "title": "Война в Украине: погибшие в Киеве, Кременчуге и Николаеве; Зеленский заявил о первом ударе украинской баллистики по России",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "На выборах президента Сербии победил кандидат «Студенческого списка» Радомир Саичич",
-    "text": "На досрочных выборах президента Сербии с огромным перевесом победил кандидат от блока «Студенческий список», академик Радомир Саичич.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/c6wyy13d91w2o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "СМИ сообщают, что в обмен на бразильскую футболистку в Россию экстрадирован шпион-нелегал Сергей Черкасов. Он пытался устроиться в МУС",
-    "text": "По данным газеты Washington Post, власти Бразилии экстрадировали в Россию россиянина Сергея Черкасова, которого они считают агентом-«нелегалом» российской разведки. Его обменяли на шестерых граждан Бразилии, в том числе…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cdjny03v97wo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Зеленский заявил, что ВСУ впервые ударили по России украинской баллистикой. Что об этом известно",
-    "text": "В воскресенье президент Украины Владимир Зеленский заявил, что ВСУ впервые ударили по территории России при помощи баллистического оружия, произведенного в Украине. По его словам, был поражен завод в Брянской области, на котором…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cwkggr47nd3vo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "В результате израильского авиаудара погиб командир «Хезболлы». Он был вторым человеком в группировке",
-    "text": "Армия обороны Израиля сообщила в соцсетях, что целью удара стал начальник штаба группировки Билал Абу Исса. Этот удар стал самой значительной израильской акцией против «Хезболлы» с тех пор, как Гади Айзенкот сменил Биньямина…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cr744e5dze75o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Корейская кухня невероятно популярна по всему миру — но в самой Корее переживает не лучшие времена",
-    "text": "Сохранить уникальные кулинарные традиции, которые на протяжении долгого времени определяли особенности корейской кухни, становится все труднее.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cmkggxx5j44xo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Умерла заслуженный тренер по фигурному катанию Татьяна Тарасова",
-    "text": "Татьяна Тарасова — один из самых титулованных тренеров в истории мирового фигурного катания. Ее ученики в общей сложности завоевали восемь золотых олимпийских медалей и 41 золотую награду на чемпионатах мира и Европы.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cw8dd946lm9qo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "От находки древнейшей в мире наскальной живописи до полета «Артемиды-2»: научные достижения и открытия 2026 года",
-    "text": "2026 год подарил нам массу открытий — от крошечных элементарных частиц до новых видов животных. Мы перечисляем семь самых значительных научных достижений этого года.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/ck1ll4mqygrvo?at_medium=RSS&at_campaign=rss"
-   }
-  ],
-  "tech": [
-   {
-    "title": "Sony разрешила себе обучать ИИ на персональных данных игроков PlayStation — отказаться нельзя",
-    "text": "Sony обновила политику конфиденциальности, согласно которой она теперь может использовать персональные данные игроков для обучения моделей искусственного интеллекта. При этом возможности отказаться от участия в обучении ИИ у…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153165/sony-razreshila-sebe-obuchat-ii-na-personalnih-dannih-igrokov-playstation-otkazatsya-nelzya"
-   },
-   {
-    "title": "«Теперь нападение на Тайвань неизбежно» — Трампа испугал закон о чипах, который он обещал подписать",
-    "text": "Президент США Дональд Трамп (Donald Trump) передумал подписывать законопроект об ужесточении ограничений на поставки передовых чипов в Китай, хотя ещё 24 декабря обещал это сделать. По мнению американского президента, инициатива…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153166/teper-napadenie-na-tayvan-neizbegno-trampa-ispugal-zakon-o-chipah-kotoriy-on-obeshchal-podpisat"
-   },
-   {
-    "title": "Новая статья: Топ-10 смартфонов до 35 тысяч рублей (2026 год)",
-    "text": "Поступательное движение прогресса в смартфонах в 2026-м действительно замедлилось – если не остановилось вовсе. Нет, технологии обновляются, появляются совершенно новые решения, но глубина кризиса памяти оказалась такова, что…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153144/top10-smartfonov-do-35-tisyach-rubley-2026"
-   },
-   {
-    "title": "Новая статья: Обзор и тест системы жидкостного охлаждения Ocypus Sigma L36 EX BK ARGB: когда экран не главное достоинство",
-    "text": "Что для вас важнее в системе жидкостного охлаждения процессора – эффективность или экран? С одной стороны, ответ очевиден: для чего ещё приобретать себе СЖО, если не для максимально эффективного охлаждения? Но, с другой стороны…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1152889/obzor-ocypus-sigma-l36-ex-bk-argb"
-   },
-   {
-    "title": "SoftBank приостановила подготовку SB Energy к IPO — под вопросом ИИ ЦОД для OpenAI за полтриллиона долларов",
-    "text": "Японская SoftBank приостановила подготовку к выводу на публичные торги своего подразделения SB Energy, занимающегося дата-центрами. Это способно осложнить финансирование проекта строительства ИИ-инфраструктуры в Огайо на $500…",
-    "source": "3DNews",
-    "url": "https://servernews.ru/1153157"
-   },
-   {
-    "title": "«Сила нас освободила!»: культовая Star Wars: Knights of the Old Republic получила русскую озвучку спустя 16 лет после анонса",
-    "text": "Для повторно представленного в начале декабря ремейка Star Wars: Knights of the Old Republic пока не заявлена даже текстовая локализация, зато оригинальная версия получила полную русскую озвучку от студий Mechanics VoiceOver и…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153164/sila-nas-osvobodila-kultovaya-star-wars-knights-of-the-old-republic-poluchila-russkuyu-ozvuchku-spustya-16-let-posle-anonsa"
-   },
-   {
-    "title": "Меньше поэтов, больше инженеров — Китай жертвует гуманитариями ради победы в гонке ИИ",
-    "text": "Китайские университеты сокращают подготовку гуманитариев и расширяют набор студентов на специальности, связанные с искусственным интеллектом, робототехникой и другими передовыми технологиями. Пекин рассчитывает таким образом…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153163/menshe-poetov-bolshe-ingenerov-kitay-gertvuet-gumanitariyami-radi-pobedi-v-gonke-ii"
-   },
-   {
-    "title": "Asus взяла свои слова обратно — «видеокарты следующего поколения» исчезли из анонса CES 2027",
-    "text": "Компания Asus без лишнего шума отредактировала свой пресс-релиз от 14 декабря, посвящённый предстоящей презентации ROG на выставке CES 2027. Из него исчезло упоминание «видеокарт следующего поколения». Источник изображений: Asus",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153162/asus-vzyala-svoi-slova-obratno-videokarti-sleduyushchego-pokoleniya-ischezli-iz-anonsa-ces-2027"
-   }
-  ],
-  "tartu": [
-   {
-    "title": "Riia Juunioritele pea 100 punkti visanud Tartu Ülikool Maks & Moorits lõpetas kalendriaasta võiduga",
-    "text": "",
-    "source": "Delfi Sport",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV0E2cmNhMFpxYXEzdDFzdmRRc1VUWDZLS29zdGU4d1NWV2Q0RlRhZnQ5Z3Z5M2FYMzNTX1pORU1VeF83NWFlVUN2dnRrc29aVWdjMTZpbzlDLUd1dkZZY1hma0xsWXc4WHBRaDRKZWlodHB5alM3bERHYnJNclNxQVMyNVhITnJLaUNLbWlEcHZFWmdwNnFXV3RLbkx5VTNMaWNIVlJrSXVvcElocG42V2FkTy1UclQ3RGQ1aWl2dG1jWmkyQ05JMTdmV3FvUEx2ZEE?oc=5"
-   },
-   {
-    "title": "Tartu Ülikooli korvpallimeeskond sai Eesti-Läti liigas suure kaotuse",
-    "text": "",
-    "source": "Postimees Sport",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZnhaTC0zMURXZzZyVXhTdzliWmNlMzdjaVZxa1BDM1c3MkFMZkJRd3BEUkw5bmJzMVB5S3RRR2k0T1lEc2lvcXVaMy1XN2M2eHZuVnZ6SkE5ZWFRRk1iaF85SWVYZWZtNURDZ3c3VDhUM3pISDdnYXc1RnZ6bzdQNFpTM2djVDBvZzFxclRjYXMtWU5RanhfclpPQVlPdXJyNmZQU0x3?oc=5"
-   },
-   {
-    "title": "32 punktiga Tartu alistanud Zelli jätkab ühisliigas kaotuseta",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1QyU2pDM1duQWdBTzZCMERsWTBLbS1zbFhhaG1ySTJzVW4zaTFuYkdrZWxWeXZqRnk2amR2X29ZMHBTazZ0Qnl4V1NnY2JEd0MyMjV2S2p6Q3h6bHpETDFzM2haSGlZcV84Z0t5MEZTSk4wX0lac2htMWtkVTcwa0VVTjEwQTBhTG1YczZsaHhvZVBhR2hrXw?oc=5"
-   },
-   {
-    "title": "Tartu Ülikool kummutab Startup Dayl süvatehnoloogia ettevõtlusega seotud müüte",
-    "text": "",
-    "source": "Tartu",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVkhqcGVBR1ZOZDJDNWZwbTQxdTkzU0FXLXZ6UTdrVVdiZEdWUlVPTU5TZDJPVnVwRUhycnRkM29kUnRjdTNTTm1SaS1VS3YxUnZxWnd1YVZ6YkRWTmo5azk3RnpzVzFkWUZDMHVJYmdBdzRsTXpESW9SMk9KZDVLTEpOWnozbmEtQ3dqY0hpeGtNVTdiOXJMUW1DTDBna3ZxVTFqY1Vn?oc=5"
-   },
-   {
-    "title": "Toeta „Jõulutunneli“ annetusliinide kaudu raskustes üliõpilaste õpinguid",
-    "text": "",
-    "source": "Tartu Ülikool",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZE5UaFNFNnBaMERnbUYxbGZ5Zk5CUEZpU05TSnQtZWZCVjBzQXVNTVVTd0xfdUpxaXlCeHk1NDJKTDA5ZUR1R0ZudGwzMmlnQnpVbnJtVFZybm1wYlp4RDl4dVJxeE1qeUVfYTRZNl9QUmt6NWJoTm14OTA0eWJxUHFsYXNqNC1PcWNILUR0MnlPa2hYTERkWQ?oc=5"
-   }
-  ],
-  "brawl": [
-   {
-    "title": "Brawl Stars раздаст бесплатный Brawl Pass Plus. Что для этого нужно?",
-    "text": "",
-    "source": "Sport.ua",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVG55c3ItMXQ2dDNyOFowQ3NNeG9VVmRVelBOQVVQLWlIZGJBSVUxNlI0eGhiZmNZWXpzV2pOenZ5N0JidGhLWnNJamdQdUZFTE9iVWItX2ZYTWlDQWJ5Tk90OW43LWxZT3pvMnJnaWN2cVFFbEZndnpfZ1Z2Z0w5aDBCSWxwLUFTRlNObHVzYkIyUWVsdDdZcjlMcURoTHPSAaQBQVVfeXFMTjdlSzRRSTlWX3hXckt3cEE5SDVhdVpiWEE1M2JGUlpWTVptYkp3RXBMSkNQQ29PNUlaTXpyT3F1YVBFUkZXeE5Xd0dHWFczWURBTHJraHNBUVBWNTRNaHIyZUJUa1pEdzZmNDNsTUF5eENuQXJia3kxcnR4QUNYbVNJazAwY0R0dk1EbnBEWERtQ1hnSnBhejNGV1FhWWFqXzgtZzM?oc=5"
-   },
-   {
-    "title": "Игроки Brawl Stars могут бесплатно получить Brawl Pass Plus в рамках праздничного события",
-    "text": "",
-    "source": "Tribuna.com",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR0s1a1BCdDdMUlZBQll6QVF2b0tMS3k5YUpQeXpjN0FIU3B2RzU2c2p6U3ZxeE1HYnBWUVZQV1NTa1BYaVBraVhGb3hCSV81UnE2aHVkT2IwalBkZFhTeE9QTlNTYTJka3VnZ19LUG5VREF4NWJBRHZjMVlwcmlSVTBjaGkxZ0lTYV9qU1dCTHctdERGTTdqRFVfSlp3QWF6enZGa0VvaG7SAa4BQVVfeXFMTjRhVW5helFMVzlsZW9jS1Z5Rkg1bmNwa3NiM2JSQUZ2MjNDbDBsNXRTbm1WMXlreS1iaFhweXI2X19ITHBCd01LYTlvX1pYTHF6WEFtOFVLZnVNQjNadTdYOTZ6R0M0ekx3SS0tOXBXblMwb1V2dDdRM2JOb0xNOWhLQlFET0EzeU5MbXNkaGpGZG9EVU9JQWphWUV5V19WcUg0SW0tNE5pVzBlay1R?oc=5"
-   },
-   {
-    "title": "Донат в Brawl Stars из России 2027: гемы или Brawl Pass?",
-    "text": "",
-    "source": "Хабр",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MTnRzY19aZ3VyelhYRlhsa0Rpd1dNRTNhNk9JWFZsM3hPdFZkWUhCMjJoUE16djlVN216ZjdkMTN6SnNMYWVoZlh3bG82d9IBWEFVX3lxTE55MTc2OGQyTHZGTEh4WWdXVjN4UE9iUy0zRUZUdi1iZkZfN3N5X3dyZ0tpU3paWGNBN2JMblZIVF9UNmJGYzNKZ1ZqVWhaWm1Qbkk5cENmZDM?oc=5"
-   },
-   {
-    "title": "Игроки Brawl Stars могут бесплатно получить Brawl Pass Plus",
-    "text": "",
-    "source": "GameBox.biz",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUFJWjRLNVpuSU13OEJuQm53UlA1dTdka21qMjRQSUszOHhpYjNTa2xjdXVtNUM0NzdGb2JXM051bjZsSDl5MERfMTBjVUlXRThoc1FIVGNYZW16Qy0yTG9mMkYwMnZ1bXhTd25qbnJGaGJ0eDZfVm1vMndxUzRiOXNlaVhKNWJwQ3F1TnFUSzQ2OWRjd3Z3?oc=5"
-   },
-   {
-    "title": "Brawl Stars раздаст Brawl Pass Plus за 16 млн побед: условия",
-    "text": "",
-    "source": "https://digirpt.com/",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVnVIcWNvYkdVWkQxTTVxeXJmdTNOdUp3MjdqUXlDTlVGajZyTXp1Skx3YnVhZUFmcXhaeUhrbENYcnVtY1EyT2x0OGYzZjFnaXIydWNlazBBTk4zdkN6dkg2ZmFoS29TeVlfaGRtb2RxTGxVcUZfaEJmZGJkZ0RFblIta2tveGtJcHhGM1gwdmkydw?oc=5"
-   }
-  ]
- }
+  "updatedAt": "2026-12-28T08:05:11+02:00",
+  "edition": "Утренняя сводка",
+  "urgent": null,
+  "sections": {
+    "estonia": [
+      {"title": "Понедельник: дождь и мокрый снег, до +5, порывистый ветер", "text": "Днём во многих местах осадки, температура +1...+5. Ветер южный 5–12 м/с, к вечеру на островах порывы до 18 м/с.", "source": "ERR", "url": "https://rus.err.ee/1610234551/v-ponedelnik-vo-mnogih-mestah-osadki-1-5", "hot": true},
+      {"title": "Биржевое электричество за неделю подешевело на 42%", "text": "С 21 по 27 декабря средняя цена Nord Pool в Эстонии составила 9,2 цента за кВтч против примерно 16 центов неделей ранее.", "source": "ERR", "url": "https://rus.err.ee/1610234653/na-minuvshej-nedele-srednjaja-cena-jelektrichestva-na-birzhe-snizilas-do-9-2-centa-za-kvtch", "hot": true},
+      {"title": "С января можно заранее ограничить лечение в конце жизни", "text": "Через портал здоровья взрослый человек сможет указать, какой помощи он не хочет, если сам не сможет выразить волю. При первом заполнении нужна консультация врача в течение 90 дней.", "source": "ERR", "url": "https://rus.err.ee/1610234497/zhiteli-jestonii-smogut-zaranee-opredelit-predely-medicinskogo-vmeshatelstva-v-konce-zhizni"},
+      {"title": "Посольства Эстонии с 1 января сокращают услуги", "text": "Зарубежные представительства перестанут выдавать водительские права, заверять переводы и совершать нотариальные действия. Часть очных услуг подорожает, цены e-услуг не меняются.", "source": "ERR News", "url": "https://news.err.ee/1610234300/estonian-embassies-to-stop-translation-services-and-issuing-driver-s-licenses"},
+      {"title": "С 2027 года срочная служба для всех продлится 12 месяцев", "text": "Призыв будет два раза в год, в феврале и августе. В подготовку добавят работу с дронами и опыт войны в Украине.", "source": "ERR", "url": "https://rus.err.ee/1610234020/reforma-sil-oborony-kak-izmenitsja-podgotovka-prizyvnikov-s-2027-goda"}
+    ],
+    "world": [
+      {"title": "Президентом Сербии избран кандидат студенческого движения", "text": "По данным наблюдателей Crta, химик Радомир Саичич набрал около 84% и, вероятно, победил в первом туре. Явка рекордно низкая, 33%: партия Вучича бойкотировала выборы.", "source": "ERR", "url": "https://rus.err.ee/1610234654/na-prezidentskih-vyborah-v-serbii-pobezhdaet-kandidat-studencheskogo-dvizhenija"},
+      {"title": "Зеленский: Украина впервые ударила по России своими ракетами", "text": "По его словам, поражён завод в Брянской области. Ночью Россия запустила по Украине 229 дронов, в Киеве погиб человек.", "source": "ERR", "url": "https://rus.err.ee/1610234290/1768-j-den-vojny-ukrainskie-ballisticheskie-rakety-porazili-zavod-v-brjanskoj-oblasti-rf"},
+      {"title": "Российский беспилотник упал на территории Польши", "text": "Дрон нарушил воздушное пространство вечером 26 декабря и упал примерно в 12 км от Грубешова. Предположительно, его сбило с курса украинское РЭБ.", "source": "ERR", "url": "https://rus.err.ee/1610234275/polsha-zajavila-o-vtorzhenii-v-ee-vozdushnoe-prostranstvo-rossijskogo-bespilotnika"},
+      {"title": "В обломках сбитой в Финляндии ракеты Х-101 нашли электронику", "text": "Следователи надеются по этим компонентам установить маршрут и цель российской крылатой ракеты.", "source": "ERR", "url": "https://rus.err.ee/1610234404/sledovateli-obnaruzhili-jelektronnye-komponenty-v-oblomkah-sbitoj-v-finljandii-rakety"},
+      {"title": "США стягивают силы ближе к Кубе", "text": "Во Флориду переброшено не менее 22 самолётов-заправщиков, у побережья Кубы замечен военный корабль. Эксперты видят в этом давление на кубинские власти.", "source": "ERR", "url": "https://rus.err.ee/1610234371/ssha-peredislocirovali-blizhe-k-kube-22-samoleta-zapravwika"},
+      {"title": "Латвия отложила крупные сокращения бюджета", "text": "Расходы на следующий год урежут всего на 132 млн евро, остальное перенесут на последующие годы.", "source": "ERR", "url": "https://rus.err.ee/1610234645/v-latvii-otlozhili-obewannye-krupnye-urezanija-bjudzhetnyh-rashodov"}
+    ],
+    "tech": [
+      {"title": "Трамп не подпишет закон об экспорте чипов, но и вето не обещает", "text": "Закон об ограничении поставок чипов в Китай прошёл единогласно и вступит в силу в конце года, если не будет вето. Белый дом предупреждает о риске конфликта с Китаем.", "source": "Axios", "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"},
+      {"title": "Google запретила Gemini помогать во взломе шифрования", "text": "В новых моделях Gemini Carbon и Neon появились защиты от криптоанализа широко используемых алгоритмов. Оборонная безопасность и обучение остаются разрешены.", "source": "Google DeepMind", "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"},
+      {"title": "Больницы Orlando Health атаковали с помощью ИИ-инструмента", "text": "Сеть клиник подтвердила, что атака через хакерский фреймворк ARTEX вынудила отключить IT-системы. Восстановление может занять недели.", "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"},
+      {"title": "В Китае хакеры с ИИ атаковали счета 50 платёжных компаний", "text": "По данным Caixin, в канун Рождества взломщики с ИИ-инструментами атаковали расчётные счета более 50 платёжных организаций.", "source": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin"},
+      {"title": "SK Hynix раньше срока запустила выпуск памяти HBM4E", "text": "Началось массовое производство 32-гигабайтной версии для ИИ-ускорителей, это ход в конкуренции с Samsung.", "source": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"}
+    ],
+    "tartu": [
+      {"title": "Диссертация: местные предания помогают беречь природу", "text": "Мари-Анн Реммел показала, что знание преданий о священных местах помогает бережно вести хозяйство, но во многих местах эта традиция уже утрачивается.", "source": "Novaator ERR", "url": "https://novaator.err.ee/1610232544/doktoritoo-kohaparimus-aitab-kodukandis-loodust-hoidvalt-toimetada"},
+      {"title": "Импорт экотехнологий повышает производительность фирм на 17%", "text": "Работа в Тартуском университете показала, что эстонские компании, закупающие экологичные технологии, за пять лет становятся заметно продуктивнее.", "source": "Novaator ERR", "url": "https://novaator.err.ee/1610228566/keskkonnatehnoloogiate-import-suurendab-ettevotete-tootlikkust"}
+    ],
+    "brawl": [
+      {"title": "Следующий Brawl Talk ожидают около 2 января", "text": "Supercell дату пока не объявила. Фанатские сайты ждут показ 58-го и 59-го сезонов, а старт 58-го сезона около 7 января.", "source": "Timesaver.gg", "url": "https://timesaver.gg/blog/brawl-stars-next-brawl-talk"},
+      {"title": "Brawlidays продолжаются, рейтинговый сброс ждут 21 января", "text": "Праздничный 57-й сезон ещё идёт, рядом событие выхода Рей и Руби. Турнир BSC Invitational запланирован на 16–17 января.", "source": "BrawlGuide", "url": "https://www.brawlguide.com/guides/upcoming-events/"}
+    ]
+  }
 }
