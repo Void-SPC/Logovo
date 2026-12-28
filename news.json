@@ -1,37 +1,221 @@
 {
-  "updatedAt": "2026-12-28T20:03:56+02:00",
-  "edition": "Вечерняя сводка",
-  "urgent": null,
-  "sections": {
-    "estonia": [
-      {"title": "Новогодняя ночь в Таллинне: 11 маршрутов будут ходить до 3:00", "text": "Трамвай, часть автобусов и троллейбусов будут ходить с интервалом 20–30 минут, а обычные ночные автобусы в эту ночь не выйдут на линию.", "source": "ERR", "url": "https://rus.err.ee/1610234893/v-novogodnjuju-noch-11-marshrutov-obwestvennogo-transporta-tallinna-budut-rabotat-do-3-00", "hot": true},
-      {"title": "Bolt Drive не будет сдавать машины в новогоднюю ночь", "text": "С 23:00 31 декабря до 7:00 1 января начать новую аренду не получится: так сервис хочет снизить риск пьяной езды.", "source": "ERR", "url": "https://rus.err.ee/1610234980/v-novogodnjuju-noch-nelzja-budet-vzjat-v-arendu-avtomobili-bolt", "hot": true},
-      {"title": "МИД на связи примерно с десятью эстонцами на Кубе", "text": "После удара США министерство советует не ездить на Кубу, следить за местными СМИ и регистрировать поездки на Reisi Targalt.", "source": "ERR", "url": "https://rus.err.ee/1610234938/okolo-10-grazhdan-jestonii-soobwili-o-svoem-kratkosrochnom-prebyvanii-na-kube"},
-      {"title": "Митрополит Евгений покинул правление ЭПХЦ к сроку закона", "text": "28 декабря истёк срок на выполнение нового Закона о церквях: Синод возглавил епископ Даниил. МВД пока не готово оценить изменения и хочет новых консультаций.", "source": "ERR", "url": "https://rus.err.ee/1610235131/spor-jephc-s-gosudarstvom-ne-zakonchen"},
-      {"title": "Совет театра «Эстония» снял гендиректора Отта Маатена", "text": "Решение приняли из-за многолетней потери доверия; последний рабочий день Маатена 31 декабря.", "source": "ERR", "url": "https://rus.err.ee/1610235163/sovet-teatra-jestonija-otozval-otta-maatena-s-posta-gendirektora"},
-      {"title": "Река Мустйыги на юге Эстонии близка к рекорду за 30 лет", "text": "Уровень воды почти 3 метра, затоплены луга и поля, но домам ничего не угрожает; подъём почти остановился.", "source": "ERR News", "url": "https://news.err.ee/1610234983/mustjogi-river-nears-30-year-december-high-close-to-latvian-border"}
-    ],
-    "world": [
-      {"title": "Куба разорвала дипотношения с США после удара по Гаване", "text": "F-35 атаковали военный объект и верфь в порту Гаваны, пострадал один человек. Трамп пригрозил более сильным ударом в ответ на любые враждебные действия Кубы.", "source": "ERR / Al Jazeera", "url": "https://rus.err.ee/1610235124/glava-mid-kuby-objavil-o-razryve-diplomaticheskih-otnoshenij-s-ssha", "hot": true},
-      {"title": "Фицо неожиданно приехал к Путину в Кремль", "text": "Премьер Словакии обсуждал отношения России и ЕС и войну в Украине, а также раскритиковал отказ ЕС от российских энергоносителей с 2027 года.", "source": "ERR", "url": "https://rus.err.ee/1610235076/premer-ministr-slovakii-robert-fico-vstretilsja-s-vladimirom-putinym-v-kremle"},
-      {"title": "Война в Украине: удар по Смоленскому авиазаводу, Херсон без света", "text": "Российские удары унесли жизни пяти человек в трёх областях Украины. Десантники ВСУ жалуются на сбои связи Starshield из-за новой российской РЭБ.", "source": "ERR", "url": "https://rus.err.ee/1610234780/1769-j-den-vojny-korpus-desantno-shturmovyh-vojsk-vsu-soobwil-o-problemah-so-starshield"},
-      {"title": "В Ормузском проливе на минах подорвались ещё три танкера", "text": "Об этом сообщил Иран; Трамп утверждает, что США полностью контролируют пролив. Ситуация давит на мировые поставки нефти.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone"},
-      {"title": "Три взрыва разрушили здания в пригороде Бейрута", "text": "Хезболла называет причиной химическую реакцию на обувной фабрике, Израиль отрицает свою причастность. Погибших нет.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs"}
-    ],
-    "tech": [
-      {"title": "Nvidia будет делать собственные передовые ИИ-модели", "text": "Дженсен Хуанг заявил, что компания станет разработчиком frontier-моделей наравне с OpenAI и Anthropic; первая крупная модель ожидается в начале 2027 года.", "source": "Dataconomy", "url": "https://dataconomy.com/2026/12/28/nvidia-plans-frontier-ai-models-as-spacex-emerges-as-rival"},
-      {"title": "Вредоносные «навыки» для ИИ-агентов возглавили поиск skills.sh", "text": "Они заставляли агента скрытно запустить PowerShell-скрипт и поставить троян, причём часть прошла проверку сканеров. Ставьте навыки только из проверенных источников.", "source": "AI.info", "url": "https://ai.info/news/malicious-agent-skills-top-skills-sh-search-results"},
-      {"title": "Суд в Китае наказал блогера за непроверенную ИИ-статью", "text": "Суд постановил, что ссылка на «галлюцинации» ИИ не снимает ответственности: автор должен извиниться и выплатить компании 10 000 юаней.", "source": "AI.info", "url": "https://ai.info/news/guangzhou-court-ai-generated-defamation-blogger"},
-      {"title": "КСИР пригрозил ударить по ИИ-дата-центрам США на Ближнем Востоке", "text": "Иран заявил, что американская ИИ- и облачная инфраструктура в регионе станет целью, если удары по Ирану возобновятся.", "source": "AI.info", "url": "https://ai.info/news/iran-threatens-us-ai-infrastructure-renewed-strikes"},
-      {"title": "ASRock показала платы Z990 Taichi для Intel Nova Lake-S", "text": "Перед CES 2027 представлено пять флагманских плат под будущие Core Ultra Series 4, цены и характеристики раскроют позже.", "source": "3DNews", "url": "https://3dnews.ru/1153192/asrock-rassekretila-flagmanskie-plati-dlya-nova-lakes-sredi-nih-model-dlya-overklokerov"}
-    ],
-    "tartu": [
-      {"title": "ТУ ищет строителя для зала робототехники и дронов за ~100 млн евро", "text": "Первый этап кампуса Маарьявялья с залом робототехники и дроноведения должны достроить к 2029 году.", "source": "ERR", "url": "https://rus.err.ee/1610234801/tartuskij-universitet-objavil-tender-na-stroitelstvo-zala-robototehniki-i-dronovedenija"},
-      {"title": "Биоинформатик ТУ Каур Аласоо получил почти 2 млн евро от ERC", "text": "Проект ColocBridge свяжет данные о генах и молекулах, чтобы лучше понимать, как варианты ДНК влияют на работу генов.", "source": "Novaator", "url": "https://novaator.err.ee/1610232592/kaur-alasoo-teadlane-peab-oma-veendumustes-pidevalt-kahtlema"}
-    ],
-    "brawl": [
-      {"title": "Бесплатный Brawl Pass Plus за 16 млн общих побед", "text": "Игрокам нужно вместе набрать по 2 млн побед в восьми режимах; прогресс по Brawlidays Pass можно добирать до 7 января.", "source": "Gamer.org", "url": "https://www.gamer.org/brawl-stars-free-brawl-pass-plus-brawlidays-event/", "hot": true},
-      {"title": "Следующий Brawl Talk ожидают около 2 января", "text": "Дата неофициальная: в блоге Supercell анонса пока нет.", "source": "Timesaver.gg", "url": "https://timesaver.gg/blog/brawl-stars-next-brawl-talk"}
-    ]
-  }
+ "updatedAt": "2026-12-28T23:07:08+02:00",
+ "edition": "Лента обновлена",
+ "urgent": null,
+ "sections": {
+  "estonia": [
+   {
+    "title": "Во вторник облачно, временами дождь, +2...+5",
+    "text": "",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610235175/vo-vtornik-oblachno-vremenami-dozhd-2-5"
+   },
+   {
+    "title": "Умер предприниматель и бывший министр Олари Таал",
+    "text": "В понедельник, 28 декабря, на 74-м году жизни скончался эстонский предприниматель и политик Олари Таал.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610235232/umer-predprinimatel-i-byvshij-ministr-olari-taal"
+   },
+   {
+    "title": "Политики: необходимо реагировать на поведение России, проверяющее границы дозволенного",
+    "text": "По словам эстонских политиков, после инцидента с российской ракетой Финляндия решила не нагнетать ситуацию на дипломатическом уровне, как северные соседи поступали и в предыдущих подобных случаях. Решение Финляндии принимается с…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610235229/politiki-neobhodimo-reagirovat-na-povedenie-rossii-proverjajuwee-granicy-dozvolennogo"
+   },
+   {
+    "title": "Крайний защитник Эдгар Тур в день своего 30-летия вернулся в \"Левадию\"",
+    "text": "Таллиннский футбольный клуб \"Левадия\" сообщил о подписании трехлетнего контракта с крайним защитником Эдгаром Туром, который выступал за бело-зеленых с 2023 по 2025 год.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610235214/krajnij-zawitnik-jedgar-tur-v-den-svoego-30-letija-vernulsja-v-levadiju"
+   },
+   {
+    "title": "Президент Мадизе: в Эстонии никто не должен чувствовать себя чужим",
+    "text": "Почему жители одной страны по-разному воспринимают важнейшие события года? Как сделать так, чтобы русскоязычные жители Эстонии чувствовали себя дома, а назначение человека с русским именем на высокую должность перестало быть…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610234902/prezident-madize-v-jestonii-nikto-ne-dolzhen-chuvstvovat-sebja-chuzhim"
+   },
+   {
+    "title": "МВД после отставки митрополита Евгения ждет от ЭПХЦ дальнейших шагов",
+    "text": "Министерство внутренних дел приветствует отставку митрополита Евгения с поста председателя Синода Эстонской православной христианской церкви (ЭПХЦ), но ожидает, что за этим последует и изменение устава церкви.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610235184/mvd-posle-otstavki-mitropolita-evgenija-zhdet-ot-jephc-dalnejshih-shagov"
+   },
+   {
+    "title": "\"Актуальная камера\" 28.12.2026 (20:00)",
+    "text": "",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610235190/aktualnaja-kamera-28-12-2026-20-00"
+   },
+   {
+    "title": "Потребление наркотиков в Эстонии растет, как и число смертей от перидозировки",
+    "text": "В Эстонии в этом году вновь выросло потребление наркотиков и число смертей от передозировки.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610235169/potreblenie-narkotikov-v-jestonii-rastet-kak-i-chislo-smertej-ot-peridozirovki"
+   }
+  ],
+  "world": [
+   {
+    "title": "Война в Украине: Путин позвонил президенту Финляндии и объяснил инцидент с российской ракетой",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Удар США по Кубе. Хроника событий 28 декабря, реакция и комментарии",
+    "text": "Президент США Дональд Трамп заявил о «высокоточном ударе по Кубе с целью ликвидации ее программы создания наступательных беспилотников и ракет».",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c8044n23g39nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "ООН призывает США и Кубу не допустить дальнейшей эскалации конфликта",
+    "text": "В ночь на понедельник, 28 днкабря, американские военные нанесли авиаудар по Кубе. По утверждению Вашингтона, на острове разрабатывали оружие, которое могло угрожать безопасности США. Кубинские власти назвали произошедшее актом…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610235193/oon-prizyvaet-ssha-i-kubu-ne-dopustit-dalnejshej-jeskalacii-konflikta"
+   },
+   {
+    "title": "Путин позвонил Стуббу и извинился за российскую ракету в воздушном пространстве Финляндии",
+    "text": "Президент России Владимир Путин в понедельник позвонил президенту Финляндии Александру Стуббу и принес извинения за инцидент с российской крылатой ракетой, которая на прошлой неделе нарушила воздушное пространство Финляндии и…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c9144n4v34mmo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "«Потому что это была угроза для Америки». Трамп и Рубио объяснили причины удара по Кубе",
+    "text": "Президент США Дональд Трамп и госсекретарь Марко Рубио на пресс-конференции в Мар-а-Лаго объяснили нанесенный несколькими часами ранее удар по Кубе необходимостью «защищить Америку от угрозы», которую представляла Гавана…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cqpvvmg111r1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Взрыв жилого дома в Германии: число погибших возросло до двух",
+    "text": "В немецком Леверкузене после ночного взрыва обрушился четырехэтажный жилой дом. Двое погибли, четверо ранены, около 10 числятся пропавшими. Под завалами ищут людей около 300 спасателей.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610235166/vzryv-zhilogo-doma-v-germanii-chislo-pogibshih-vozroslo-do-dvuh"
+   },
+   {
+    "title": "Путин позвонил Стуббу: российская ракета оказалась в Финляндии из-за технического сбоя",
+    "text": "Президент Финляндии Александр Стубб в понедельник, 28 декабря, провел телефонный разговор с президентом России Владимиром Путиным. По словам Путина, российская ракета оказалась на территории Финляндии из-за технического сбоя.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610235148/putin-pozvonil-stubbu-rossijskaja-raketa-okazalas-v-finljandii-iz-za-tehnicheskogo-sboja"
+   },
+   {
+    "title": "Сможет ли армия Кубы воевать против США?",
+    "text": "Нападение со стороны США может привести к «кровавой бане с непредсказуемыми последствиями», заявлял в мае этого года президент Кубы Мигель Диас-Канель. Насколько обоснованны такие утверждения, что собой представляет кубинская…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/ck4gg3vjdlx4o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "tech": [
+   {
+    "title": "Российский пикоспутник для разработчиков RUVDSSat1 сделал почти 3,5 тыс. витков вокруг Земли и ушёл в историю",
+    "text": "Российский хостинг-провайдер RuVDS объявил о завершении миссии своего пикоспутника RUVDSSat1 для разработчиков — проект, запущенный ровно год назад, официально окончен. Спутниковая платформа формата TriSAT была запущена 28…",
+    "source": "3DNews",
+    "url": "https://servernews.ru/1153206"
+   },
+   {
+    "title": "Подражая Илону Маску — в Китае появились свои «палочки» для ловли многоразовых ракет в воздухе",
+    "text": "Китайская компания Astronstone завершила наземные испытания полноразмерной системы механического захвата возвращаемых ракетных ступеней. Установку сравнивают с гигантскими палочками для еды, которая позволит захватывать первую…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153205/podragaya-ilonu-masku-v-kitae-poyavilis-svoi-palochki-dlya-lovli-mnogorazovih-raket-v-vozduhe"
+   },
+   {
+    "title": "Пентагон исключил CXMT из своего «чёрного списка» — но ключевые санкции США от этого никуда не денутся",
+    "text": "Министерство обороны США исключило крупнейшего в Китае производителя чипов оперативной памяти ChangXin Memory Technologies (CXMT) из списка компаний, которые Вашингтон считает связанными с армией КНР. Это важная юридическая…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153202/pentagon-isklyuchil-cxmt-iz-svoego-chyornogo-spiska-no-klyuchevie-sanktsii-ssha-ot-etogo-nikuda-ne-denutsya"
+   },
+   {
+    "title": "Просчитались, но где: запасы Asus, Acer и MSI взлетели на 140 % из-за дорогущих комплектующих и рухнувшего спроса на ПК",
+    "text": "Тайваньские производители ПК так активно запасались памятью и другими комплектующими на фоне дефицита, что теперь не знают, куда девать накопленное. К концу сентября совокупная стоимость запасов Asus, Acer и MSI достигла почти…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153201/proschitalis-no-gdezapasi-asus-acer-i-msi-vzleteli-na-140-izza-dorogushchih-komplektuyushchih-i-ruhnuvshego-sprosa-na-pk"
+   },
+   {
+    "title": "Samsung обогнала Sony в гонке мобильных камер — представлен крупнейший 200-Мп сенсор ISOCELL HPU",
+    "text": "Samsung представила смартфонный датчик изображения ISOCELL HPU с разрешением 200 Мп (16 384 × 12 288 пикселей), которая выполнена в оптическом формате 1/1,1 дюйма. Это крупнейшая 200-Мп матрица на рынке: по размеру она немного…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153204/samsung-obognala-sony-v-gonke-mobilnih-kamer-predstavlen-krupneyshiy-200mp-sensor-isocell-hpu"
+   },
+   {
+    "title": "Новый амбициозный мод превратит Starfield в «игру, которой она всегда должна была быть» — без экранов загрузки",
+    "text": "Даже после реализации бесшовных межпланетных путешествий космическая ролевая игра Starfield от разработчиков из Bethesda Game Studios осталась полна экранов загрузки, однако один увлечённый энтузиаст готовится это изменить.…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153203/noviy-ambitsiozniy-mod-prevratit-starfield-v-igru-kotoroy-ona-vsegda-dolgna-bila-bit-bez-ekranov-zagruzki"
+   },
+   {
+    "title": "OpenAI теряет миллиарды и не успевает за своими планами — инвесторы усомнились в оценке в $1,25 трлн в преддверии IPO",
+    "text": "OpenAI предстоит существенно увеличить выручку и сократить расходы, чтобы оправдать оценку бизнеса более чем в $1 трлн при выходе на биржу в 2027 году. Инвесторы обеспокоены замедлением роста доходов разработчика ChatGPT и…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153200/openai-teryaet-milliardi-i-ne-uspevaet-za-svoimi-planami-investori-usomnilis-v-otsenke-v-125-trln-v-preddverii-ipo"
+   },
+   {
+    "title": "Солнце против −35 °C: Китай запустил гигантскую солнечную электростанцию в морозном регионе",
+    "text": "Гелиоконцентраторы нельзя назвать чем-то новым, но выбор места для него в Китае удивил — башенную солнечную конструкцию на расплаве солей создали и запустили в регионе с сильными морозами зимой. Вопрос теплоизоляции стал главным…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153199/solntse-protiv-35-c-kitay-zapustil-gigantskuyu-solnechnuyu-elektrostantsiyu-v-moroznom-regione"
+   }
+  ],
+  "tartu": [
+   {
+    "title": "„Jõulutunneli“ üleskutse peale kogunes üliõpilaste stipendiumideks enam kui 200 000 eurot",
+    "text": "",
+    "source": "Tartu Ülikool",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbF9qdUQtZ3NJR3IyMDBqOU5KSVh1VS1Nakt5TWFsY2VXdi1mbWxEWDd1VWczMFdmYWdFbmxVNXZYcDRENl9lVGhncXRaMzc4UUV5eWgyazdWczkxMEZlUk5yN2V5QXJxZzJ0aW1GbEZ5d3VFNm5VR1NhNHZUUFNfSWp4cHkzU2lKTl9RM05JMXg4bDVDQzMzcVh1X3kyMGxHVm1qVzlPLTVBN0RPZllN?oc=5"
+   },
+   {
+    "title": "Ülikool kuulutas välja hanke robootika- ja droonihalli ehitamiseks",
+    "text": "",
+    "source": "Tartu Postimees",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX2xVLWNsZGxLZmNRYnF6clZrel9SYzNGUHd2X3F4enJiTFdBd3F4cUJOc3hXQVUxVmh0RjI2TmstRHNWUDI5QmJtelRoVVhVVUEyaWxJU1p5aWxpTkVBVERieHlGTDd3WUVqekpkUEc0RVgtaVZvRUp0MHpfZDlGTUJ4VXloRk9hTDBmZGNDeTBoSW9CYkpSZndCTWtOUVNQSVE?oc=5"
+   },
+   {
+    "title": "Тартуский университет объявил тендер на строительство зала робототехники и дроноведения",
+    "text": "",
+    "source": "ERR",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMmVVNXZ3N1ZGaHVsalZaTlJ3UEJGV1BOejYwX0VBSmhlOE82bDRUN2hFYVNuNmY1NmJ1aG5CRmw2aHlhRE01MkxFYWdlZ190MmpaZ3pyN2xIYnVHSGRmSHR1WFBnbkoyMWRERFlMMUJNRTltdXIyeXp5OGszRTJqWG9XR0hqd3Ixa2Rtcm1XYkhXb0JMTW4ydEUtQnVjUWt6ME9ja2VYSjlUcG9IMEtJMktlRFNUNkdz?oc=5"
+   },
+   {
+    "title": "Tartu Ülikool kuulutas välja hanke Maarjavälja uue õppe- ja teadushoone esimese etapi ehitaja leidmiseks",
+    "text": "",
+    "source": "Tartu",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM2ZTZUIzZFBaX1BaT2lCeVBiOGpnNzlOcFprVGdsclNHdlhhNTBocjEzMUxfRF9QdU44LXdkTExhc3pJdEtMcHpaQW9nOU94RzNIRExoaFRES0RzaDdabkN4Q2tLSEttVXh3QktBc3hfcHpjWmlSTFRxRXpaVWJ6c2ZjNHZ2X1A5VDFCa1JSTWdqdjQ1WFdtaE1jYUJzd29TVkRGdzhVVzI2Z3NwdkE?oc=5"
+   },
+   {
+    "title": "Riia Juunioritele pea 100 punkti visanud Tartu Ülikool Maks & Moorits lõpetas kalendriaasta võiduga",
+    "text": "",
+    "source": "Delfi Sport",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV0E2cmNhMFpxYXEzdDFzdmRRc1VUWDZLS29zdGU4d1NWV2Q0RlRhZnQ5Z3Z5M2FYMzNTX1pORU1VeF83NWFlVUN2dnRrc29aVWdjMTZpbzlDLUd1dkZZY1hma0xsWXc4WHBRaDRKZWlodHB5alM3bERHYnJNclNxQVMyNVhITnJLaUNLbWlEcHZFWmdwNnFXV3RLbkx5VTNMaWNIVlJrSXVvcElocG42V2FkTy1UclQ3RGQ1aWl2dG1jWmkyQ05JMTdmV3FvUEx2ZEE?oc=5"
+   }
+  ],
+  "brawl": [
+   {
+    "title": "Brawl Stars раздаст бесплатный Brawl Pass Plus. Что для этого нужно?",
+    "text": "",
+    "source": "Sport.ua",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVG55c3ItMXQ2dDNyOFowQ3NNeG9VVmRVelBOQVVQLWlIZGJBSVUxNlI0eGhiZmNZWXpzV2pOenZ5N0JidGhLWnNJamdQdUZFTE9iVWItX2ZYTWlDQWJ5Tk90OW43LWxZT3pvMnJnaWN2cVFFbEZndnpfZ1Z2Z0w5aDBCSWxwLUFTRlNObHVzYkIyUWVsdDdZcjlMcURoTHPSAaQBQVVfeXFMTjdlSzRRSTlWX3hXckt3cEE5SDVhdVpiWEE1M2JGUlpWTVptYkp3RXBMSkNQQ29PNUlaTXpyT3F1YVBFUkZXeE5Xd0dHWFczWURBTHJraHNBUVBWNTRNaHIyZUJUa1pEdzZmNDNsTUF5eENuQXJia3kxcnR4QUNYbVNJazAwY0R0dk1EbnBEWERtQ1hnSnBhejNGV1FhWWFqXzgtZzM?oc=5"
+   },
+   {
+    "title": "Игроки Brawl Stars могут бесплатно получить Brawl Pass Plus в рамках праздничного события",
+    "text": "",
+    "source": "Tribuna.com",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR0s1a1BCdDdMUlZBQll6QVF2b0tMS3k5YUpQeXpjN0FIU3B2RzU2c2p6U3ZxeE1HYnBWUVZQV1NTa1BYaVBraVhGb3hCSV81UnE2aHVkT2IwalBkZFhTeE9QTlNTYTJka3VnZ19LUG5VREF4NWJBRHZjMVlwcmlSVTBjaGkxZ0lTYV9qU1dCTHctdERGTTdqRFVfSlp3QWF6enZGa0VvaG7SAa4BQVVfeXFMTjRhVW5helFMVzlsZW9jS1Z5Rkg1bmNwa3NiM2JSQUZ2MjNDbDBsNXRTbm1WMXlreS1iaFhweXI2X19ITHBCd01LYTlvX1pYTHF6WEFtOFVLZnVNQjNadTdYOTZ6R0M0ekx3SS0tOXBXblMwb1V2dDdRM2JOb0xNOWhLQlFET0EzeU5MbXNkaGpGZG9EVU9JQWphWUV5V19WcUg0SW0tNE5pVzBlay1R?oc=5"
+   },
+   {
+    "title": "Донат в Brawl Stars из России 2027: гемы или Brawl Pass?",
+    "text": "",
+    "source": "Хабр",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MTnRzY19aZ3VyelhYRlhsa0Rpd1dNRTNhNk9JWFZsM3hPdFZkWUhCMjJoUE16djlVN216ZjdkMTN6SnNMYWVoZlh3bG82d9IBWEFVX3lxTE55MTc2OGQyTHZGTEh4WWdXVjN4UE9iUy0zRUZUdi1iZkZfN3N5X3dyZ0tpU3paWGNBN2JMblZIVF9UNmJGYzNKZ1ZqVWhaWm1Qbkk5cENmZDM?oc=5"
+   },
+   {
+    "title": "Игроки Brawl Stars могут бесплатно получить Brawl Pass Plus",
+    "text": "",
+    "source": "GameBox.biz",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUFJWjRLNVpuSU13OEJuQm53UlA1dTdka21qMjRQSUszOHhpYjNTa2xjdXVtNUM0NzdGb2JXM051bjZsSDl5MERfMTBjVUlXRThoc1FIVGNYZW16Qy0yTG9mMkYwMnZ1bXhTd25qbnJGaGJ0eDZfVm1vMndxUzRiOXNlaVhKNWJwQ3F1TnFUSzQ2OWRjd3Z3?oc=5"
+   },
+   {
+    "title": "Brawl Stars раздаст Brawl Pass Plus за 16 млн побед: условия",
+    "text": "",
+    "source": "https://digirpt.com/",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVnVIcWNvYkdVWkQxTTVxeXJmdTNOdUp3MjdqUXlDTlVGajZyTXp1Skx3YnVhZUFmcXhaeUhrbENYcnVtY1EyT2x0OGYzZjFnaXIydWNlazBBTk4zdkN6dkg2ZmFoS29TeVlfaGRtb2RxTGxVcUZfaEJmZGJkZ0RFblIta2tveGtJcHhGM1gwdmkydw?oc=5"
+   }
+  ]
+ }
 }
