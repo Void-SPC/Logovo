@@ -1,37 +1,221 @@
 {
-  "updatedAt": "2026-12-28T08:05:11+02:00",
-  "edition": "Утренняя сводка",
-  "urgent": null,
-  "sections": {
-    "estonia": [
-      {"title": "Понедельник: дождь и мокрый снег, до +5, порывистый ветер", "text": "Днём во многих местах осадки, температура +1...+5. Ветер южный 5–12 м/с, к вечеру на островах порывы до 18 м/с.", "source": "ERR", "url": "https://rus.err.ee/1610234551/v-ponedelnik-vo-mnogih-mestah-osadki-1-5", "hot": true},
-      {"title": "Биржевое электричество за неделю подешевело на 42%", "text": "С 21 по 27 декабря средняя цена Nord Pool в Эстонии составила 9,2 цента за кВтч против примерно 16 центов неделей ранее.", "source": "ERR", "url": "https://rus.err.ee/1610234653/na-minuvshej-nedele-srednjaja-cena-jelektrichestva-na-birzhe-snizilas-do-9-2-centa-za-kvtch", "hot": true},
-      {"title": "С января можно заранее ограничить лечение в конце жизни", "text": "Через портал здоровья взрослый человек сможет указать, какой помощи он не хочет, если сам не сможет выразить волю. При первом заполнении нужна консультация врача в течение 90 дней.", "source": "ERR", "url": "https://rus.err.ee/1610234497/zhiteli-jestonii-smogut-zaranee-opredelit-predely-medicinskogo-vmeshatelstva-v-konce-zhizni"},
-      {"title": "Посольства Эстонии с 1 января сокращают услуги", "text": "Зарубежные представительства перестанут выдавать водительские права, заверять переводы и совершать нотариальные действия. Часть очных услуг подорожает, цены e-услуг не меняются.", "source": "ERR News", "url": "https://news.err.ee/1610234300/estonian-embassies-to-stop-translation-services-and-issuing-driver-s-licenses"},
-      {"title": "С 2027 года срочная служба для всех продлится 12 месяцев", "text": "Призыв будет два раза в год, в феврале и августе. В подготовку добавят работу с дронами и опыт войны в Украине.", "source": "ERR", "url": "https://rus.err.ee/1610234020/reforma-sil-oborony-kak-izmenitsja-podgotovka-prizyvnikov-s-2027-goda"}
-    ],
-    "world": [
-      {"title": "Президентом Сербии избран кандидат студенческого движения", "text": "По данным наблюдателей Crta, химик Радомир Саичич набрал около 84% и, вероятно, победил в первом туре. Явка рекордно низкая, 33%: партия Вучича бойкотировала выборы.", "source": "ERR", "url": "https://rus.err.ee/1610234654/na-prezidentskih-vyborah-v-serbii-pobezhdaet-kandidat-studencheskogo-dvizhenija"},
-      {"title": "Зеленский: Украина впервые ударила по России своими ракетами", "text": "По его словам, поражён завод в Брянской области. Ночью Россия запустила по Украине 229 дронов, в Киеве погиб человек.", "source": "ERR", "url": "https://rus.err.ee/1610234290/1768-j-den-vojny-ukrainskie-ballisticheskie-rakety-porazili-zavod-v-brjanskoj-oblasti-rf"},
-      {"title": "Российский беспилотник упал на территории Польши", "text": "Дрон нарушил воздушное пространство вечером 26 декабря и упал примерно в 12 км от Грубешова. Предположительно, его сбило с курса украинское РЭБ.", "source": "ERR", "url": "https://rus.err.ee/1610234275/polsha-zajavila-o-vtorzhenii-v-ee-vozdushnoe-prostranstvo-rossijskogo-bespilotnika"},
-      {"title": "В обломках сбитой в Финляндии ракеты Х-101 нашли электронику", "text": "Следователи надеются по этим компонентам установить маршрут и цель российской крылатой ракеты.", "source": "ERR", "url": "https://rus.err.ee/1610234404/sledovateli-obnaruzhili-jelektronnye-komponenty-v-oblomkah-sbitoj-v-finljandii-rakety"},
-      {"title": "США стягивают силы ближе к Кубе", "text": "Во Флориду переброшено не менее 22 самолётов-заправщиков, у побережья Кубы замечен военный корабль. Эксперты видят в этом давление на кубинские власти.", "source": "ERR", "url": "https://rus.err.ee/1610234371/ssha-peredislocirovali-blizhe-k-kube-22-samoleta-zapravwika"},
-      {"title": "Латвия отложила крупные сокращения бюджета", "text": "Расходы на следующий год урежут всего на 132 млн евро, остальное перенесут на последующие годы.", "source": "ERR", "url": "https://rus.err.ee/1610234645/v-latvii-otlozhili-obewannye-krupnye-urezanija-bjudzhetnyh-rashodov"}
-    ],
-    "tech": [
-      {"title": "Трамп не подпишет закон об экспорте чипов, но и вето не обещает", "text": "Закон об ограничении поставок чипов в Китай прошёл единогласно и вступит в силу в конце года, если не будет вето. Белый дом предупреждает о риске конфликта с Китаем.", "source": "Axios", "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"},
-      {"title": "Google запретила Gemini помогать во взломе шифрования", "text": "В новых моделях Gemini Carbon и Neon появились защиты от криптоанализа широко используемых алгоритмов. Оборонная безопасность и обучение остаются разрешены.", "source": "Google DeepMind", "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"},
-      {"title": "Больницы Orlando Health атаковали с помощью ИИ-инструмента", "text": "Сеть клиник подтвердила, что атака через хакерский фреймворк ARTEX вынудила отключить IT-системы. Восстановление может занять недели.", "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"},
-      {"title": "В Китае хакеры с ИИ атаковали счета 50 платёжных компаний", "text": "По данным Caixin, в канун Рождества взломщики с ИИ-инструментами атаковали расчётные счета более 50 платёжных организаций.", "source": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin"},
-      {"title": "SK Hynix раньше срока запустила выпуск памяти HBM4E", "text": "Началось массовое производство 32-гигабайтной версии для ИИ-ускорителей, это ход в конкуренции с Samsung.", "source": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"}
-    ],
-    "tartu": [
-      {"title": "Диссертация: местные предания помогают беречь природу", "text": "Мари-Анн Реммел показала, что знание преданий о священных местах помогает бережно вести хозяйство, но во многих местах эта традиция уже утрачивается.", "source": "Novaator ERR", "url": "https://novaator.err.ee/1610232544/doktoritoo-kohaparimus-aitab-kodukandis-loodust-hoidvalt-toimetada"},
-      {"title": "Импорт экотехнологий повышает производительность фирм на 17%", "text": "Работа в Тартуском университете показала, что эстонские компании, закупающие экологичные технологии, за пять лет становятся заметно продуктивнее.", "source": "Novaator ERR", "url": "https://novaator.err.ee/1610228566/keskkonnatehnoloogiate-import-suurendab-ettevotete-tootlikkust"}
-    ],
-    "brawl": [
-      {"title": "Следующий Brawl Talk ожидают около 2 января", "text": "Supercell дату пока не объявила. Фанатские сайты ждут показ 58-го и 59-го сезонов, а старт 58-го сезона около 7 января.", "source": "Timesaver.gg", "url": "https://timesaver.gg/blog/brawl-stars-next-brawl-talk"},
-      {"title": "Brawlidays продолжаются, рейтинговый сброс ждут 21 января", "text": "Праздничный 57-й сезон ещё идёт, рядом событие выхода Рей и Руби. Турнир BSC Invitational запланирован на 16–17 января.", "source": "BrawlGuide", "url": "https://www.brawlguide.com/guides/upcoming-events/"}
-    ]
-  }
+ "updatedAt": "2026-12-28T12:20:40+02:00",
+ "edition": "Лента обновлена",
+ "urgent": null,
+ "sections": {
+  "estonia": [
+   {
+    "title": "Социолог: не стоит отказываться от социальных кампаний, даже если их эффект неясен",
+    "text": "Государство тратит миллионы евро на то, чтобы изменить привычки и поведение людей, однако оценить реальное влияние информационных кампаний непросто. Социолог Трийн Вихалемм считает, что отказываться от социальных кампаний все же…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610234872/sociolog-ne-stoit-otkazyvatsja-ot-socialnyh-kampanij-dazhe-esli-ih-jeffekt-nejasen"
+   },
+   {
+    "title": "Елена Малыгина завершает 2026 год в роли 304-й ракетки мира",
+    "text": "Первая ракетка Эстонии Елена Малыгина завершила 2026 год на 304-м месте в рейтинге Женской теннисной ассоциации (WTA).",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610234851/elena-malygina-zavershaet-2026-god-v-roli-304-j-raketki-mira"
+   },
+   {
+    "title": "Департамент транспорта позволит завершить снятие автомобилей с учета по тарифу 2026 года",
+    "text": "Владельцам пропавших или уничтоженных машин, на которые наложены ограничения судебных исполнителей, дали шанс сэкономить на снятии с учета. Если подать заявление и оплатить пошлину по тарифу 2026 года - 15 евро - до конца…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610234824/departament-transporta-pozvolit-zavershit-snjatie-avtomobilej-s-ucheta-po-tarifu-2026-goda"
+   },
+   {
+    "title": "Amserv прогнозирует дальнейшую консолидацию на автомобильном рынке",
+    "text": "По оценке финансового директора Amserv Тыну Ванаюура, в 2027 года на автомобильном рынке продолжится консолидация, начавшаяся в 2026 году.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610234804/amserv-prognoziruet-dalnejshuju-konsolidaciju-na-avtomobilnom-rynke"
+   },
+   {
+    "title": "Тартуский университет объявил тендер на строительство зала робототехники и дроноведения",
+    "text": "Тартуский университет объявил тендер на поиск подрядчика для строительства первого этапа нового учебного и научного городка Маарьявялья.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610234801/tartuskij-universitet-objavil-tender-na-stroitelstvo-zala-robototehniki-i-dronovedenija"
+   },
+   {
+    "title": "Жители Йыхви продолжат ездить на автобусах Кохтла-Ярве по льготным тарифам",
+    "text": "В 2027 году жители волости Йыхви смогут и дальше пользоваться льготами на городских автобусных маршрутах Кохтла-Ярве. Волостная управа подтвердила, что продолжит компенсировать городу расходы на льготный проезд, даже если…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610234797/zhiteli-jyhvi-prodolzhat-ezdit-na-avtobusah-kohtla-jarve-po-lgotnym-tarifam"
+   },
+   {
+    "title": "Потребительское доверие в Финляндии в декабре улучшилось, но осталось низким",
+    "text": "В декабре 2026 года индекс потребительского доверия в Финляндии поднялся до -8,4 пункта против -11,2 в ноябре и -9,7 в октябре. Однако показатель по-прежнему заметно ниже долгосрочного среднего значения с 1995 года (-2,9) и…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610234689/potrebitelskoe-doverie-v-finljandii-v-dekabre-uluchshilos-no-ostalos-nizkim"
+   },
+   {
+    "title": "В Нарве ребенок выбросил в туалет ртуть из разбившегося градусника",
+    "text": "Днем 23 декабря Центр тревоги информировали о том, что в квартире на Таллиннском шоссе в Нарве разбился ртутный градусник.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610234750/v-narve-rebenok-vybrosil-v-tualet-rtut-iz-razbivshegosja-gradusnika"
+   }
+  ],
+  "world": [
+   {
+    "title": "Война в Украине: украинские дроны ночью атаковали цели в Ростове, Невинномысске, Смоленске; в Запорожье погибли три человека",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Удар США по Кубе. Развитие событий, реакция, комментарии",
+    "text": "Президент США Дональд Трамп заявил о «высокоточном ударе по Кубе с целью ликвидации ее программы создания наступательных беспилотников и ракет».",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c8044n23g39nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Михкельсон об авиаударе по Кубе: что может помешать России или Китаю сделать нечто подобное?",
+    "text": "Нападение США на Кубу может побудить авторитарные государства, такие как Россия и Китай, отодвинуть границы дозволенного, считает председатель комиссии Рийгикогу по иностранным делам Марко Михкельсон (Партия реформ).",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610234837/mihkelson-ob-aviaudare-po-kube-chto-mozhet-pomeshat-rossii-ili-kitaju-sdelat-nechto-podobnoe"
+   },
+   {
+    "title": "1769-й день войны: ВСУ ударили по Смоленскому авиационному заводу",
+    "text": "В ночь на 28 декабря Вооруженные силы Украины нанесли удар по очередному предприятию российского военпрома. По информации издания Astra, был атакован и загорелся Смоленский авиационный завод.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610234780/1769-j-den-vojny-vsu-udarili-po-smolenskomu-aviacionnomu-zavodu"
+   },
+   {
+    "title": "WSJ: европейская оборонная промышленность быстро растет, но не справляется со спросом",
+    "text": "По оценке газеты The Wall Street Journal, европейские страны наращивают производство оружия, и оборонная промышленность в Европе сейчас растет быстрее, чем в США, однако она по-прежнему не в состоянии удовлетворить спрос.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610234771/wsj-evropejskaja-oboronnaja-promyshlennost-bystro-rastet-no-ne-spravljaetsja-so-sprosom"
+   },
+   {
+    "title": "Трамп: США нанесли удар по Кубе",
+    "text": "Вооруженные силы США в ночь с воскресенья на понедельник нанесли авиаудар по Кубе.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610234758/tramp-ssha-nanesli-udar-po-kube"
+   },
+   {
+    "title": "Зачем США ударили по Кубе: что известно со слов Трампа и Хегсета",
+    "text": "Президент США Дональд Трамп заявил, что американские военные нанесли удар по Кубе. По его словам, уничтожен военный объект, а также судостроительная верфь в порту Гаваны.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cq2eeg2dj9vmo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Херем: Россия продолжает отодвигать границы дозволенного, чтобы сеять неразбериху",
+    "text": "Министр обороны Эстонии Мартин Херем назвал ожидаемым поведение России, которая играет на нервах стран НАТО и постоянно отодвигает границы дозволенного. По словам Херема, не имеет значения, был ли инцидент с ракетой, произошедший…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610234705/herem-rossija-prodolzhaet-otodvigat-granicy-dozvolennogo-chtoby-sejat-nerazberihu"
+   }
+  ],
+  "tech": [
+   {
+    "title": "Моддер запустил Doom: The Dark Ages на легендарной GTX 1080 Ti — 60 кадров/с без апскейлеров и генератора кадров",
+    "text": "Прошлогодний шутер Doom: The Dark Ages от американской студии id Software не запускается на компьютерах с видеокартой без аппаратной поддержки трассировки лучей, однако увлечённый фанат смог обойти это ограничение. Источник…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153184/modder-zapustil-doom-the-dark-ages-na-legendarnoy-gtx-1080-ti-60-kadrovs-bez-apskeylerov-i-generatora-kadrov"
+   },
+   {
+    "title": "Сингапур предъявил уголовные обвинения Megaspeed — компании из скандала вокруг Дженсена Хуанга",
+    "text": "Прокуратура Сингапура предъявила в понедельник уголовные обвинения компании Megaspeed, которую ранее возглавляла любовница гендиректора Nvidia Дженсена Хуанга (Jensen Huang). Компанию обвиняют в участии в сговоре с целью продажи…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153183/singapur-predyavil-ugolovnie-obvineniya-megaspeed-kompanii-iz-skandala-vokrug-dgensena-huanga"
+   },
+   {
+    "title": "Почти дюймовый сенсор для будущих флагманов: Samsung представила самый большой 200-Мп датчик ISOCELL HPU",
+    "text": "Компания Samsung представила свой самый крупный на сегодняшний день сенсор для камер — ISOCELL HPU. Этот датчик оптического формата почти 1 дюйм призван составить конкуренцию аналогичным решениям от Sony и в будущем может…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153179/pochti-dyuymoviy-sensor-dlya-budushchih-flagmanov-samsung-predstavila-samiy-bolshoy-200mp-datchik-isocell-hpu"
+   },
+   {
+    "title": "В Claude Desktop нашли встроенный шпионский модуль — Anthropic тайно сканировала компьютеры пользователей",
+    "text": "Компания Anthropic деактивировала зашифрованный модуль проверки устройств в настольном приложении Claude Desktop. Решение приняли после того, как энтузиасты прибегли к реверс-инжинирингу клиента и обнаружили скрытый механизм…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153177/v-claude-desktop-nashli-vstroenniy-shpionskiy-modul-anthropic-tayno-skanirovala-kompyuteri-polzovateley"
+   },
+   {
+    "title": "Новая торговая марка Take-Two дала фанатам надежду на официальные ролевые серверы в GTA VI Online",
+    "text": "Нашумевший криминальный боевик с открытым миром GTA VI пока представляет собой лишь однопользовательскую игру, но у разработчиков из Rockstar Games (принадлежит Take-Two Interactive) большие планы и на мультиплеер. Источник…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153174/novaya-torgovaya-marka-taketwo-dala-fanatam-nadegdu-na-ofitsialnie-rolevie-serveri-v-gta-vi-online"
+   },
+   {
+    "title": "2026 год как прорывный в мире складных смартфонов",
+    "text": "Складные (они же гибкие) смартфоны впервые появились на рынке в 2019 году – и тогда казалось, что они могут быстро кануть в Лету вместе с трубками с выдвижными камерами или быстро отгоревшим трендом на изогнутые…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1152890/foldable-technologies-in-2026"
+   },
+   {
+    "title": "Samsung готовится свергнуть SK hynix с трона HBM — а Nvidia перестаёт быть главным покупателем такой памяти",
+    "text": "Samsung Electronics может впервые за несколько лет обойти SK hynix на рынке памяти HBM, а Nvidia тем временем перестаёт быть главным потребителем этой памяти. Аналитики Omdia ожидают, что доля Nvidia в мировых закупках HBM…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153175/samsung-gotovitsya-svergnut-sk-hynix-s-trona-hbm-a-nvidia-perestayot-bit-glavnim-pokupatelem-takoy-pamyati"
+   },
+   {
+    "title": "Осенний блокбастер: инсайдеры уточнили, когда ждать амбициозный боевик Intergalactic: The Heretic Prophet от авторов Uncharted и The Last…",
+    "text": "Пока амбициозный научно-фантастический боевик Intergalactic: The Heretic Prophet от студии Naughty Dog (серии Uncharted, The Last of Us) лишь готовится к новому показу, инсайдеры продолжают уточнять сроки выхода игры. Источник…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153173/osenniy-blokbaster-insayderi-utochnili-kogda-gdat-ambitsiozniy-boevik-intergalactic-the-heretic-prophet-ot-avtorov-uncharted-i-the-last-of-us"
+   }
+  ],
+  "tartu": [
+   {
+    "title": "Ülikool kuulutas välja hanke robootika- ja droonihalli ehitamiseks",
+    "text": "",
+    "source": "Tartu Postimees",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX2xVLWNsZGxLZmNRYnF6clZrel9SYzNGUHd2X3F4enJiTFdBd3F4cUJOc3hXQVUxVmh0RjI2TmstRHNWUDI5QmJtelRoVVhVVUEyaWxJU1p5aWxpTkVBVERieHlGTDd3WUVqekpkUEc0RVgtaVZvRUp0MHpfZDlGTUJ4VXloRk9hTDBmZGNDeTBoSW9CYkpSZndCTWtOUVNQSVE?oc=5"
+   },
+   {
+    "title": "Тартуский университет объявил тендер на строительство зала робототехники и дроноведения",
+    "text": "",
+    "source": "ERR",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMmVVNXZ3N1ZGaHVsalZaTlJ3UEJGV1BOejYwX0VBSmhlOE82bDRUN2hFYVNuNmY1NmJ1aG5CRmw2aHlhRE01MkxFYWdlZ190MmpaZ3pyN2xIYnVHSGRmSHR1WFBnbkoyMWRERFlMMUJNRTltdXIyeXp5OGszRTJqWG9XR0hqd3Ixa2Rtcm1XYkhXb0JMTW4ydEUtQnVjUWt6ME9ja2VYSjlUcG9IMEtJMktlRFNUNkdz?oc=5"
+   },
+   {
+    "title": "Tartu Ülikool kuulutas välja hanke Maarjavälja uue õppe- ja teadushoone esimese etapi ehitaja leidmiseks",
+    "text": "",
+    "source": "https://www.med24.ee/",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV2NLVHVvV2poNDhBVVBvTGFOM2NtSFk1QTRsWkYtWDl6dDFjSkYwVG5NeDZhdExfOWFIV24taW9ra3hfc2VqTVdpMWMzaW5zbXZvREQyZ0kweFB3RHJ5ZUJEYzAyZ0JaZVd4QU05cW5ZdEhRLTVOWUswbHNHSzVXc0ozNVUyemxpWUJGdk9hN2Z5UVllLTI5M2swZHlseEQ0UEhIdEtwSVk1SERnZVBoaEFfYzNGNUhNQlhCa3ZzWWFNR3JHR3FRZ2N5ZzFuc0I1alNwbzB4M0FmcXM?oc=5"
+   },
+   {
+    "title": "Tartu Ülikooli korvpallimeeskond sai Eesti-Läti liigas suure kaotuse",
+    "text": "",
+    "source": "Postimees Sport",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZnhaTC0zMURXZzZyVXhTdzliWmNlMzdjaVZxa1BDM1c3MkFMZkJRd3BEUkw5bmJzMVB5S3RRR2k0T1lEc2lvcXVaMy1XN2M2eHZuVnZ6SkE5ZWFRRk1iaF85SWVYZWZtNURDZ3c3VDhUM3pISDdnYXc1RnZ6bzdQNFpTM2djVDBvZzFxclRjYXMtWU5RanhfclpPQVlPdXJyNmZQU0x3?oc=5"
+   },
+   {
+    "title": "32 punktiga Tartu alistanud Zelli jätkab ühisliigas kaotuseta",
+    "text": "",
+    "source": "sport | ERR",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1QyU2pDM1duQWdBTzZCMERsWTBLbS1zbFhhaG1ySTJzVW4zaTFuYkdrZWxWeXZqRnk2amR2X29ZMHBTazZ0Qnl4V1NnY2JEd0MyMjV2S2p6Q3h6bHpETDFzM2haSGlZcV84Z0t5MEZTSk4wX0lac2htMWtkVTcwa0VVTjEwQTBhTG1YczZsaHhvZVBhR2hrXw?oc=5"
+   }
+  ],
+  "brawl": [
+   {
+    "title": "Brawl Stars раздаст бесплатный Brawl Pass Plus. Что для этого нужно?",
+    "text": "",
+    "source": "Sport.ua",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVG55c3ItMXQ2dDNyOFowQ3NNeG9VVmRVelBOQVVQLWlIZGJBSVUxNlI0eGhiZmNZWXpzV2pOenZ5N0JidGhLWnNJamdQdUZFTE9iVWItX2ZYTWlDQWJ5Tk90OW43LWxZT3pvMnJnaWN2cVFFbEZndnpfZ1Z2Z0w5aDBCSWxwLUFTRlNObHVzYkIyUWVsdDdZcjlMcURoTHPSAaQBQVVfeXFMTjdlSzRRSTlWX3hXckt3cEE5SDVhdVpiWEE1M2JGUlpWTVptYkp3RXBMSkNQQ29PNUlaTXpyT3F1YVBFUkZXeE5Xd0dHWFczWURBTHJraHNBUVBWNTRNaHIyZUJUa1pEdzZmNDNsTUF5eENuQXJia3kxcnR4QUNYbVNJazAwY0R0dk1EbnBEWERtQ1hnSnBhejNGV1FhWWFqXzgtZzM?oc=5"
+   },
+   {
+    "title": "Игроки Brawl Stars могут бесплатно получить Brawl Pass Plus в рамках праздничного события",
+    "text": "",
+    "source": "Tribuna.com",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR0s1a1BCdDdMUlZBQll6QVF2b0tMS3k5YUpQeXpjN0FIU3B2RzU2c2p6U3ZxeE1HYnBWUVZQV1NTa1BYaVBraVhGb3hCSV81UnE2aHVkT2IwalBkZFhTeE9QTlNTYTJka3VnZ19LUG5VREF4NWJBRHZjMVlwcmlSVTBjaGkxZ0lTYV9qU1dCTHctdERGTTdqRFVfSlp3QWF6enZGa0VvaG7SAa4BQVVfeXFMTjRhVW5helFMVzlsZW9jS1Z5Rkg1bmNwa3NiM2JSQUZ2MjNDbDBsNXRTbm1WMXlreS1iaFhweXI2X19ITHBCd01LYTlvX1pYTHF6WEFtOFVLZnVNQjNadTdYOTZ6R0M0ekx3SS0tOXBXblMwb1V2dDdRM2JOb0xNOWhLQlFET0EzeU5MbXNkaGpGZG9EVU9JQWphWUV5V19WcUg0SW0tNE5pVzBlay1R?oc=5"
+   },
+   {
+    "title": "Донат в Brawl Stars из России 2027: гемы или Brawl Pass?",
+    "text": "",
+    "source": "Хабр",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MTnRzY19aZ3VyelhYRlhsa0Rpd1dNRTNhNk9JWFZsM3hPdFZkWUhCMjJoUE16djlVN216ZjdkMTN6SnNMYWVoZlh3bG82d9IBWEFVX3lxTE55MTc2OGQyTHZGTEh4WWdXVjN4UE9iUy0zRUZUdi1iZkZfN3N5X3dyZ0tpU3paWGNBN2JMblZIVF9UNmJGYzNKZ1ZqVWhaWm1Qbkk5cENmZDM?oc=5"
+   },
+   {
+    "title": "Игроки Brawl Stars могут бесплатно получить Brawl Pass Plus",
+    "text": "",
+    "source": "GameBox.biz",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUFJWjRLNVpuSU13OEJuQm53UlA1dTdka21qMjRQSUszOHhpYjNTa2xjdXVtNUM0NzdGb2JXM051bjZsSDl5MERfMTBjVUlXRThoc1FIVGNYZW16Qy0yTG9mMkYwMnZ1bXhTd25qbnJGaGJ0eDZfVm1vMndxUzRiOXNlaVhKNWJwQ3F1TnFUSzQ2OWRjd3Z3?oc=5"
+   },
+   {
+    "title": "Brawl Stars раздаст Brawl Pass Plus за 16 млн побед: условия",
+    "text": "",
+    "source": "https://digirpt.com/",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVnVIcWNvYkdVWkQxTTVxeXJmdTNOdUp3MjdqUXlDTlVGajZyTXp1Skx3YnVhZUFmcXhaeUhrbENYcnVtY1EyT2x0OGYzZjFnaXIydWNlazBBTk4zdkN6dkg2ZmFoS29TeVlfaGRtb2RxTGxVcUZfaEJmZGJkZ0RFblIta2tveGtJcHhGM1gwdmkydw?oc=5"
+   }
+  ]
+ }
 }
