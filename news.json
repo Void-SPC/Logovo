@@ -1,221 +1,160 @@
 {
- "updatedAt": "2026-12-30T18:57:26+02:00",
- "edition": "Лента обновлена",
- "urgent": null,
- "sections": {
-  "estonia": [
-   {
-    "title": "Эстония и Латвия будут вместе финансировать два трансграничных автобусных маршрута",
-    "text": "Министр по делам регионов и сельского хозяйства Эстонии Хендрик Йоханнес Террас и министр транспорта Латвии Кришс Липшанс договорились, что в 2027 году Эстония и Латвия будут совместно финансировать автобусные маршруты Валга –…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237101/jestonija-i-latvija-budut-vmeste-finansirovat-dva-transgranichnyh-avtobusnyh-marshruta"
-   },
-   {
-    "title": "Эстонские горнолыжные центры переживают непростые времена",
-    "text": "Из-за отсутствия снега и при условии плюсовых температур горнолыжные центры Эстонии оказались в тяжелом финансовом положении. При этом фанаты находят возможность покататься на лыжах или сноуборде даже во время оттепели.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237062/jestonskie-gornolyzhnye-centry-perezhivajut-neprostye-vremena"
-   },
-   {
-    "title": "Нелегально пребывавший в Эстонии гражданин Грузии попался силовикам из-за непристегнутого ремня",
-    "text": "В Таллиннском порту Ванасадам 29 декабря остановили машину, водитель которой не был пристегнут ремнем безопасности.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237086/nelegalno-prebyvavshij-v-jestonii-grazhdanin-gruzii-popalsja-silovikam-iz-za-nepristegnutogo-remnja"
-   },
-   {
-    "title": "С территории пярнуского музея похитили кабель",
-    "text": "Полиция возбудила уголовное дело по статье \"кража\" в связи с инцидентом в Пярну.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237092/s-territorii-pjarnuskogo-muzeja-pohitili-kabel"
-   },
-   {
-    "title": "ERR отказывается от показа новогоднего концерта Венского филармонического оркестра",
-    "text": "В знак солидарности с Украиной и соседними странами Балтии Эстонское общественное телерадиовещание (ERR) отказывается от трансляции новогоднего концерта Венского филармонического оркестра 1 января.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237134/err-otkazyvaetsja-ot-pokaza-novogodnego-koncerta-venskogo-filarmonicheskogo-orkestra"
-   },
-   {
-    "title": "Полиция просит откликнуться жертв задержанного в Таллинне курьера мошенников",
-    "text": "В Таллинне 29 декабря был задержан 51-летний гражданин Украины, подозреваемый в участии в мошеннической схеме в качестве курьера.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237104/policija-prosit-otkliknutsja-zhertv-zaderzhannogo-v-tallinne-kurera-moshennikov"
-   },
-   {
-    "title": "Суд отменил планировку запланированного в Пярнумаа оборонно-промышленного парка",
-    "text": "Таллиннский административный суд удовлетворил жалобу природоохранных организаций Päraküla selts MTÜ, MTÜ Eesti Metsa Abiks и MTÜ Roheline Pärnumaa, а также местных жителей и отменил распоряжение правительства от 22 августа 2025…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237083/sud-otmenil-planirovku-zaplanirovannogo-v-pjarnumaa-oboronno-promyshlennogo-parka"
-   },
-   {
-    "title": "Полиция ищет в Пярну возможную жертву мошенников",
-    "text": "Полиция разыскивает жителя Пярну, который в период с 29 ноября по 10 декабря мог передать наличные деньги курьеру, работавшему на мошенников.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237026/policija-iwet-v-pjarnu-vozmozhnuju-zhertvu-moshennikov"
-   }
-  ],
-  "world": [
-   {
-    "title": "Война в Украине: Россия и Украина договорились о дополнительном обмене 500 военнопленных в январе; 10 человек погибли при ударе по Курской…",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Удар США по Кубе. Хроника событий 28 декабря, реакция и комментарии",
-    "text": "Президент США Дональд Трамп заявил о «высокоточном ударе по Кубе с целью ликвидации ее программы создания наступательных беспилотников и ракет».",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c8044n23g39nt?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Совет LRT освободил от должности гендиректора",
-    "text": "Совет LRT в среду, 30 декабря, принял решение уволить генерального директора учреждения Монику Гарбачяускайте-Будрене, выразив ей недоверие. Вместе с ней свой пост покинет заместитель гендиректора Гитис Оганаускас.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237179/sovet-lrt-osvobodil-ot-dolzhnosti-gendirektora"
-   },
-   {
-    "title": "«Доим как коров»: руководство Gucci оказалось в центре скандала из-за слов о богатых клиентах",
-    "text": "Акции компании, владеющей брендом Gucci, упали после того, как ее глава назвал клиентов, тратящих большие суммы денег, «сумасшедшими» и заявил, что их можно «доить как коров».",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cm5yy63n64d7o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "\"Мы доим их, как коров\": акции Gucci упали после резонансного высказывания о богатых клиентах",
-    "text": "Итальянский модный бренд Gucci и его материнская компания Kering подверглись резкой критике после утечки видеозаписей, на которых руководители компаний пренебрежительно отзывались о своих состоятельных клиентах и высмеивали их.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237164/my-doim-ih-kak-korov-akcii-gucci-upali-posle-rezonansnogo-vyskazyvanija-o-bogatyh-klientah"
-   },
-   {
-    "title": "СМИ: Трамп получал разведданные от Израиля об угрозе со стороны иранских дронов на Кубе",
-    "text": "Президент США Дональд Трамп в прошлом году получил от израильской разведки информацию о том, что Иран передал Кубе беспилотники, которые страна могла бы использовать для атак на Соединенные Штаты.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237137/smi-tramp-poluchal-razveddannye-ot-izrailja-ob-ugroze-so-storony-iranskih-dronov-na-kube"
-   },
-   {
-    "title": "С 2027 года в самолетах разрешат провозить не более двух внешних зарядных аккумуляторов",
-    "text": "С 1 января 2027 года вступают в силу новые правила Международной ассоциации воздушного транспорта (IATA), которые предусматривают более строгие ограничения на провоз внешних зарядных устройств (пауэрбанков) в самолетах. Эти…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237119/s-2027-goda-v-samoletah-razreshat-provozit-ne-bolee-dvuh-vneshnih-zarjadnyh-akkumuljatorov"
-   },
-   {
-    "title": "Новый этап крупнейшего обмена военнопленными: в Украину и Россию вернулись по 350 человек",
-    "text": "На белорусском КПП «Новая Гута» прошел очередной обмен военнопленными, о котором Россия и Украина при посредничестве США договорились в ноябре в Абу-Даби. Обмен прошел по формуле «350 на 350».",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cqrkknk47r84o?at_medium=RSS&at_campaign=rss"
-   }
-  ],
-  "tech": [
-   {
-    "title": "Прощай, шум вентиляторов: Frore представила самый мощный твердотельный кулер AirJet",
-    "text": "В преддверии выставки CES 2027 компания Frore Systems анонсировала AirJet Mini G3 — самый мощный в линейке твердотельный кулер для сверхтонких и бесшумных ноутбуков с поддержкой ИИ. По описанию производителя, AirJet Mini G3…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153280/proshchay-shum-ventilyatorov-frore-predstavila-samiy-moshchniy-tverdotelniy-kuler-airjet"
-   },
-   {
-    "title": "«Корсары», «Трудно быть богом» и опять Postal 3: в Steam без предупреждения сняли с продажи все игры «Акеллы»",
-    "text": "Хотя российское издательство «Акелла» закрылось ещё в 2012 году, выпущенные им игры продолжали продаваться в сервисе цифровой дистрибуции Steam даже 14 лет спустя. По крайней мере, до недавнего времени. Источник изображения…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153283/korsari-trudno-bit-bogom-i-opyat-postal-3-v-steam-bez-predupregdeniya-snyali-s-prodagi-vse-igri-akelli"
-   },
-   {
-    "title": "Сети 5G заработали более чем в 90 российских городах",
-    "text": "Каждый день мобильной связью 5G пользуются более 2,5 млн россиян более чем в 90 городах страны. Об этом пишет «Коммерсантъ» со ссылкой на приведённые Минцифры данные по итогам 2026 года. Источник изображения: Hassan OUAJBIR /…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153278/seti-5g-zarabotali-bolee-chem-v-90-rossiyskih-gorodah"
-   },
-   {
-    "title": "Asus посоветовала выбросить 239 старых моделей ноутбуков — они под угрозой взлома, а патча не будет",
-    "text": "Asus опубликовала бюллетень безопасности, касающийся 239 устаревших моделей ноутбуков, в которых обнаружена уязвимость драйвера тачпада Asus Smart Gesture. 28 декабря на странице поддержки производитель порекомендовал прекратить…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153281/asus-posovetovala-vibrosit-239-starih-modeley-noutbukov-oni-pod-ugrozoy-vzloma-a-patcha-ne-budet"
-   },
-   {
-    "title": "HPE: пузыря ИИ не будет, но «бесконечные» деньги не помешают",
-    "text": "По словам главы HPE Антонио Нери (Antonio Neri), опасения по поводу возможности формирования пузыря на рынке ИИ вряд ли имеют под собой почву, сообщает The Register. Вопрос лишь в том, будут ли доступны «бесконечные» деньги?…",
-    "source": "3DNews",
-    "url": "https://servernews.ru/1153268"
-   },
-   {
-    "title": "Killzone 3 спустя 15 лет после релиза вышла на ПК в улучшенном виде, но Sony тут ни при чём",
-    "text": "Sony перестала выпускать на ПК игровые блокбастеры собственного производства, однако благодаря усилиям энтузиастов компьютерные пользователи дождались одного из главных эксклюзивов времён PS3. Источник изображения: PlayStation",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153279/killzone-3-spustya-15-let-posle-reliza-vishla-na-pk-v-uluchshennom-vide-no-sony-tut-ni-pri-chyom"
-   },
-   {
-    "title": "Обещанный больше года назад домашний робот 1X Neo добрался до первых покупателей — пока только своих",
-    "text": "Производитель роботов 1X официально начал поставлять своих домашних помощников, но на данном этапе они предназначаются только для друзей и членов семьи сотрудников. Чтобы исключить вопросы относительно конфиденциальности…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153274/obeshchanniy-bolshe-goda-nazad-domashniy-robot-1x-neo-dobralsya-do-pervih-pokupateley-poka-tolko-svoih"
-   },
-   {
-    "title": "Даже старые Android-смартфоны получат защиту от квантовых угроз — Google готовит масштабное обновление",
-    "text": "В январе 2027 года Google развернёт механизмы постквантового шифрования для сетевых приложений посредством системных обновлений Google Play, сообщили в компании. Нововведение затронет устройства под управлением Android 12 и более…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153272/dage-starie-androidsmartfoni-poluchat-zashchitu-ot-kvantovih-ugroz-google-gotovit-masshtabnoe-obnovlenie"
-   }
-  ],
-  "tartu": [
-   {
-    "title": "Kerr Kriisa: Tartu Ülikool ei ole lepingut garanteerinud",
-    "text": "",
-    "source": "https://www.paevauudised.ee/",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0xkRnRPMk96UmZJOUtEekVmbmZxTWxINDI2QmJDOXN5TlRibThlekx4VzdlSGJGeHZUOGh3dC05bWZiSFRJcFpfMjhCSXZROVBObzBtem5hMmZoUTRzVkFDN1ZDVFZfWEI5REhTSE1CbEdhRl8ydF9LcTBkOUtsMU1yelpaTlFQSnhHaV92VGVzUkMyb1NiWWJHQUR0bXM?oc=5"
-   },
-   {
-    "title": "Ülikooli korvpallimeeskonna meistritiitel valiti Tartu linna aasta parimaks teoks",
-    "text": "",
-    "source": "Tartu Ülikool",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDd6X1JFWm9xZHhUVjROT2g0emoyTmRfajd5WGdxT2E3RHBGWXczamFqcHlhN1BrRWIyMzdDQjlUMDBlUU1FWXRlLVk4Rmh2WWdqemlrNDRyaFdId3BxVTBjaXA4WGQ3WFRQOHJGMHVYTDBMMm9nU2JfS3Y3ZXZXVFhmT1lqOHZ1YW1keXNsaXkyTDA2YnVwM1drV0ZsMzNiMkNnMjg2aw?oc=5"
-   },
-   {
-    "title": "Tartu aasta teoks valiti Tartu Ülikool Maks & Moorits korvpallimeeskonna Eesti meistri tiitel",
-    "text": "",
-    "source": "Tartu",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2NMTTZobU9WS2M3ZXZSSU9BMjNhTHJKb0sxV2ZDQm9feDBoQWVreXR4YTZGN2c3T1ROWXc3T0NLNFpIRDdSeGF6eWE2MC1DSDdWdTQ0bDJPM05NaGRjck1STks1X1FzQ202eWZGZGFoTkpDd1g4QjhEdE5zSW9FaVpLQ3pFUFAzbDN3blFSUnZJQ0I1Vk4tRmMwX3Rzbl84R251NWxwejhoT1c1cktBWlo1cVE5bE0?oc=5"
-   },
-   {
-    "title": "AASTA TEGU 2026 ⟩ Rahvas valis Tartu aasta teoks korvpallimeeskonna meistritiitli",
-    "text": "",
-    "source": "Tartu Postimees",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUI4bHltY2syWFh3UlUwX19TQW5YZFFvSTE1VEJsNUZzczF0bWNIUVh5STUta2tlbXU0Znk3ZDBFc25yOEhrclNGSEFxLXhRS1RWVTFwczdoeVRpcUdiMWJocEFXYmdLMk83WEdhX2JTWEVxZ1RINlp4ZmVaYUFwZ1pOdXVLSkxHcll6QVp1eFI1cUJ2eHF3aXdEYXhBMlFpMExrTTU5SnJYYjdrSmcyWFNBVUI?oc=5"
-   },
-   {
-    "title": "Talts: Tartu Ülikool pole Kriisale lepingut garanteerinud",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVVF0aEN3R25rdmY4a19DNDBGZkQwSGFCS1lTRGtEWXBvOGJ5U0lzRGNkRS1IVW9wVTdBZ0JMVXJ2cnFlNktPaDlKR3FFbzZ0dGEzTHhyWmoyX3VjMndTS3RzU0lNbjhKMlkycllwTUZMTnU4NEZXUXpmbmtkbFQ4V3VFUTVZUDJYaFkxTV9UbkVPUQ?oc=5"
-   }
-  ],
-  "brawl": [
-   {
-    "title": "Во что поиграть на телефоне в 2027 году — 11 лучших игр",
-    "text": "",
-    "source": "Esports.ru",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZGxpbUMyVzFTaGNVSGlEZndhWkxoby1aTldyMFhQZVlzVTMxQjN2dUVWUTBYTjRBVWRJNWgwR1YzcGNjLTdWbEIyb0p1YnM1Wk8yYjkwb2JhdW90RHQ2ZlR3ZDlUQkIyYWxQMGgzV0VCcnpkb1QwaFc0ZC11LWF4RkhR?oc=5"
-   },
-   {
-    "title": "Brawl Stars раздаст бесплатный Brawl Pass Plus. Что для этого нужно?",
-    "text": "",
-    "source": "Sport.ua",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVG55c3ItMXQ2dDNyOFowQ3NNeG9VVmRVelBOQVVQLWlIZGJBSVUxNlI0eGhiZmNZWXpzV2pOenZ5N0JidGhLWnNJamdQdUZFTE9iVWItX2ZYTWlDQWJ5Tk90OW43LWxZT3pvMnJnaWN2cVFFbEZndnpfZ1Z2Z0w5aDBCSWxwLUFTRlNObHVzYkIyUWVsdDdZcjlMcURoTHPSAaQBQVVfeXFMTjdlSzRRSTlWX3hXckt3cEE5SDVhdVpiWEE1M2JGUlpWTVptYkp3RXBMSkNQQ29PNUlaTXpyT3F1YVBFUkZXeE5Xd0dHWFczWURBTHJraHNBUVBWNTRNaHIyZUJUa1pEdzZmNDNsTUF5eENuQXJia3kxcnR4QUNYbVNJazAwY0R0dk1EbnBEWERtQ1hnSnBhejNGV1FhWWFqXzgtZzM?oc=5"
-   },
-   {
-    "title": "Игроки Brawl Stars могут бесплатно получить Brawl Pass Plus в рамках праздничного события",
-    "text": "",
-    "source": "Tribuna.com",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR0s1a1BCdDdMUlZBQll6QVF2b0tMS3k5YUpQeXpjN0FIU3B2RzU2c2p6U3ZxeE1HYnBWUVZQV1NTa1BYaVBraVhGb3hCSV81UnE2aHVkT2IwalBkZFhTeE9QTlNTYTJka3VnZ19LUG5VREF4NWJBRHZjMVlwcmlSVTBjaGkxZ0lTYV9qU1dCTHctdERGTTdqRFVfSlp3QWF6enZGa0VvaG7SAa4BQVVfeXFMTjRhVW5helFMVzlsZW9jS1Z5Rkg1bmNwa3NiM2JSQUZ2MjNDbDBsNXRTbm1WMXlreS1iaFhweXI2X19ITHBCd01LYTlvX1pYTHF6WEFtOFVLZnVNQjNadTdYOTZ6R0M0ekx3SS0tOXBXblMwb1V2dDdRM2JOb0xNOWhLQlFET0EzeU5MbXNkaGpGZG9EVU9JQWphWUV5V19WcUg0SW0tNE5pVzBlay1R?oc=5"
-   },
-   {
-    "title": "Донат в Brawl Stars из России 2027: гемы или Brawl Pass?",
-    "text": "",
-    "source": "Хабр",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MTnRzY19aZ3VyelhYRlhsa0Rpd1dNRTNhNk9JWFZsM3hPdFZkWUhCMjJoUE16djlVN216ZjdkMTN6SnNMYWVoZlh3bG82d9IBWEFVX3lxTE55MTc2OGQyTHZGTEh4WWdXVjN4UE9iUy0zRUZUdi1iZkZfN3N5X3dyZ0tpU3paWGNBN2JMblZIVF9UNmJGYzNKZ1ZqVWhaWm1Qbkk5cENmZDM?oc=5"
-   },
-   {
-    "title": "Игроки Brawl Stars могут бесплатно получить Brawl Pass Plus",
-    "text": "",
-    "source": "GameBox.biz",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUFJWjRLNVpuSU13OEJuQm53UlA1dTdka21qMjRQSUszOHhpYjNTa2xjdXVtNUM0NzdGb2JXM051bjZsSDl5MERfMTBjVUlXRThoc1FIVGNYZW16Qy0yTG9mMkYwMnZ1bXhTd25qbnJGaGJ0eDZfVm1vMndxUzRiOXNlaVhKNWJwQ3F1TnFUSzQ2OWRjd3Z3?oc=5"
-   }
-  ]
- }
+  "updatedAt": "2026-12-30T19:58:00+02:00",
+  "edition": "Вечерняя сводка",
+  "urgent": null,
+  "sections": {
+    "estonia": [
+      {
+        "title": "Электричество в 2026 году стало самым дорогим за четыре года",
+        "text": "Средняя цена на бирже составила 91,5 евро за мегаватт-час против 80,4 евро годом ранее. Пик пришёлся на ноябрь, в Латвии и Литве было ещё дороже.",
+        "source": "ERR News",
+        "url": "https://news.err.ee/1610237077/estonia-s-electricity-prices-hit-four-year-high-in-2026",
+        "hot": true
+      },
+      {
+        "title": "В январе начнут перестраивать Рахумяэ теэ в Таллинне",
+        "text": "Работы продлятся до осени: улица станет односторонней, Туйсу закроют, автобусы 23 и 61 пойдут в объезд по Ретке теэ.",
+        "source": "ERR News",
+        "url": "https://news.err.ee/1610236915/tallinn-s-rahumae-tee-roadworks-to-kick-off-in-january",
+        "hot": true
+      },
+      {
+        "title": "Полиция ищет жертв курьера мошенников, задержанного в Таллинне",
+        "text": "Звонившие представлялись Elektrilevi, Центробанком и полицией, а курьер забирал наличные на дому. Пострадавших просят писать на kelmused@politsei.ee или звонить 53310010.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610237104/policija-prosit-otkliknutsja-zhertv-zaderzhannogo-v-tallinne-kurera-moshennikov"
+      },
+      {
+        "title": "Суд отменил планировку оборонного промпарка в Пярнумаа",
+        "text": "Шум от испытательных взрывов у ряда домов оценили неверно. Правительство может принять план заново, решение можно обжаловать в течение 30 дней.",
+        "source": "ERR News",
+        "url": "https://news.err.ee/1610237095/court-annuls-parnu-county-defense-park-plan-over-noise-assessment-error"
+      },
+      {
+        "title": "ERR не покажет новогодний концерт Венского филармонического",
+        "text": "Решение принято из солидарности с Украиной и соседями по Балтии: дирижёром концерта стал Туган Сохиев, который не осудил войну России однозначно.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610237134/err-otkazyvaetsja-ot-pokaza-novogodnego-koncerta-venskogo-filarmonicheskogo-orkestra"
+      },
+      {
+        "title": "Эстония и Латвия вместе оплатят два автобусных маршрута",
+        "text": "Речь о линиях Валга–Валка и Пярну–Икла–Айнажи–Салацгрива. С 2027 года первое полугодие финансирует Эстония, второе Латвия.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610237101/jestonija-i-latvija-dogovorilis-vmeste-finansirovat-dva-transgranichnyh-avtobusnyh-marshruta"
+      }
+    ],
+    "world": [
+      {
+        "title": "Перед новогодним перемирием Россия массированно ударила по Украине",
+        "text": "Без света остались 10 областей, Харьков полностью обесточен, в Кривом Роге под землёй оказались заблокированы 223 горняка. Перемирие действует с вечера 30 декабря до 1 января.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610236813/1771-j-den-vojny-rf-i-ssha-obsudili-vozmozhnost-prodolzhit-mirnye-peregovory-po-ukraine",
+        "hot": true
+      },
+      {
+        "title": "Путин и Трамп созвонились: новый раунд переговоров в январе",
+        "text": "По словам Кремля, очередная встреча при посредничестве США может пройти в Абу-Даби. Лидеры обсудили и ситуацию вокруг Кубы.",
+        "source": "Yahoo News",
+        "url": "https://uk.news.yahoo.com/us-working-round-russia-ukraine-171042504.html"
+      },
+      {
+        "title": "Россия и Украина обменялись пленными и договорились о новом обмене",
+        "text": "30 декабря стороны передали друг другу по 350 человек, ещё столько же ждут 31 декабря. Следующие 500 на 500 планируют обменять около 7 января.",
+        "source": "A News",
+        "url": "https://www.anews.com.tr/world/2026/12/30/ukraine-russia-agree-to-swap-500-more-people-in-early-january"
+      },
+      {
+        "title": "Удар США по Кубе: Гавана разрывает отношения с Вашингтоном",
+        "text": "F-35 атаковали объект на военной верфи под Гаваной, Трамп говорит о дронах-угрозах и не исключает продолжения. Генсек ООН назвал удар нарушением международного права.",
+        "source": "PBS",
+        "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba"
+      },
+      {
+        "title": "Reuters: Трамп опирался на израильскую разведку о дронах на Кубе",
+        "text": "Израиль утверждал, что Иран передал Кубе беспилотники для возможных ударов по США. Американская разведка этого не подтвердила.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610237137/smi-tramp-poluchal-razveddannye-ot-izrailja-ob-ugroze-so-storony-iranskih-dronov-na-kube"
+      },
+      {
+        "title": "В Литве уволили гендиректора общественного вещателя LRT",
+        "text": "Совет LRT проголосовал восемью голосами из двенадцати. Моника Гарбачяускайте-Будрене собирается оспорить решение в суде.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610237179/sovet-lrt-osvobodil-ot-dolzhnosti-gendirektora"
+      }
+    ],
+    "tech": [
+      {
+        "title": "С 1 января в самолётах можно везти не больше двух пауэрбанков",
+        "text": "Новое правило IATA действует для всех авиакомпаний: до 100 ватт-часов каждый, только в ручной клади и без зарядки от бортовых розеток.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610237119/s-2027-goda-v-samoletah-razreshat-provozit-ne-bolee-dvuh-vneshnih-zarjadnyh-akkumuljatorov",
+        "hot": true
+      },
+      {
+        "title": "Кража кода Gemini 4: взлом был 24–25 декабря",
+        "text": "Хакер по учётке сотрудника вошёл в облачную тестовую среду и унёс код моделей Hydrogen и Carbon. Данные пользователей, по словам Google, не пострадали.",
+        "source": "CBS News",
+        "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
+      },
+      {
+        "title": "Главы пяти ИИ-компаний дадут показания Конгрессу 9 февраля",
+        "text": "Амодеи, Пичаи, Цукерберг, Альтман и Маск ответят комитету Палаты представителей на вопросы о безопасности ИИ и возможном регулировании.",
+        "source": "AI Affairs",
+        "url": "https://www.aiaffairs.com/government/five-tech-ceos-house-ai-safety-hearing/"
+      },
+      {
+        "title": "Oracle займёт до 16 млрд долларов на чипы OpenAI",
+        "text": "Деньги пойдут на серверные чипы Jalapeño, которые OpenAI разработала вместе с Broadcom. Broadcom, по данным The Information, берёт на себя большую часть финансирования.",
+        "source": "AI Affairs",
+        "url": "https://www.aiaffairs.com/markets/oracle-openai-jalapeno-chips-16-billion-loan/"
+      },
+      {
+        "title": "Китай ужесточает защиту банковских переводов после атак с ИИ",
+        "text": "МВД КНР предложило компаниям семь мер, включая ручное подтверждение платежей и лимиты. Атаки затронули счета более 50 платёжных сервисов.",
+        "source": "AI Affairs",
+        "url": "https://www.aiaffairs.com/government/china-ministry-cybersecurity-ai-payment-attacks/"
+      }
+    ],
+    "tartu": [
+      {
+        "title": "Садовые сони прижились на острове Суур-Пакри",
+        "text": "Из 20 выпущенных зверьков учёные нашли 18, некоторые даже дали потомство. Проект ведут Тартуский университет и Таллиннский зоопарк.",
+        "source": "ERR News",
+        "url": "https://news.err.ee/1610235025/garden-dormice-on-suur-pakri-sleep-cuddled-together-in-groups-of-three-or-four-during-the-day"
+      },
+      {
+        "title": "Правительство утвердило новый совет Тартуского университета",
+        "text": "Совет из 11 человек начнёт работу 1 января 2027 года на пять лет, восемь членов в нём новые.",
+        "source": "Tartu Ülikool",
+        "url": "https://ut.ee/en/news/government-approved-new-composition-university-tartu-council"
+      },
+      {
+        "title": "«Jõulutunnel» собрал более 209 тысяч евро для студентов",
+        "text": "Деньги благотворительной передачи ERR пойдут на стипендии студентам Тартуского университета, оказавшимся в трудной ситуации.",
+        "source": "ERR News",
+        "url": "https://news.err.ee/1610235073/etv-s-joulutunnel-charity-broadcast-raises-over-209-000-for-university-students"
+      }
+    ],
+    "brawl": [
+      {
+        "title": "Бесплатный Brawl Pass Plus: забрать до 7 января",
+        "text": "Награда доступна всем игрокам и активируется только в текущем сезоне. Те, кто уже купил пропуск, получают апгрейд или ресурсы.",
+        "source": "Supercell Media",
+        "url": "https://supercell.media/bs/novosti/free-brawl-pass-plus-bs26/",
+        "hot": true
+      },
+      {
+        "title": "Второй мифик бесплатно: Руби или Рэй за 14 ящиков",
+        "text": "В событии Brawlidays можно открыть бойца, которого не выбрали в адвент-календаре. Сроки окончания Supercell не называла, лучше не тянуть.",
+        "source": "Yellow",
+        "url": "https://yellow.ua/brawl-stars-brawlidays/"
+      },
+      {
+        "title": "Опрос в игровой почте даёт бесплатный приз Старр",
+        "text": "Части игроков пришло приглашение ответить на пару вопросов о любимых играх. Проверь почту в игре.",
+        "source": "Supercell Media",
+        "url": "https://supercell.media/bs/novosti/new-survey-starr-drop-bs26/"
+      }
+    ]
+  }
 }
