@@ -1,221 +1,39 @@
 {
- "updatedAt": "2026-12-30T03:35:13+02:00",
- "edition": "Лента обновлена",
- "urgent": null,
- "sections": {
-  "estonia": [
-   {
-    "title": "В среду облачно с прояснениями, местами дожди, -1...+5",
-    "text": "",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610236510/v-sredu-oblachno-s-projasnenijami-mestami-dozhdi-1-5"
-   },
-   {
-    "title": "В Силламяэ завершили реконструкцию дамбы на реке Сытке",
-    "text": "В Силламяэ завершили реконструкцию дамбы на реке Сытке, которую еще десять лет назад признали аварийной.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610236507/v-sillamjaje-zavershili-rekonstrukciju-damby-na-reke-sytke"
-   },
-   {
-    "title": "Главного тренера йыхвиского \"Феникса\" на полгода отстранили от игр за оскорбление судей",
-    "text": "Главный тренер йыхвиского футбольного и футзального клуба \"Феникс\" Владимир Ага получил полугодовый запрет на занятие тренерской деятельностью за неоднократные оскорбления судей.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610236522/glavnogo-trenera-jyhviskogo-feniksa-na-polgoda-otstranili-ot-igr-za-oskorblenie-sudej"
-   },
-   {
-    "title": "Правительство хочет перераспределить средства на лечение между разными направлениями медицины",
-    "text": "Правительство на последнем в этом году заседании одобрило новый перечень медицинских услуг, финансируемых Кассой здоровья. С нового года для пациентов появятся некоторые дополнительные возможности, но в то же время урезаются…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610236477/pravitelstvo-hochet-pereraspredelit-sredstva-na-lechenie-mezhdu-raznymi-napravlenijami-mediciny"
-   },
-   {
-    "title": "\"Актуальная камера\" 29.12.2026 (20:00)",
-    "text": "",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610236513/aktualnaja-kamera-29-12-2026-20-00"
-   },
-   {
-    "title": "На морском побережье Ида-Вирумаа все чаще находят обломки беспилотников",
-    "text": "На морском побережье Ида-Вирумаа всё чаще находят обломки беспилотников. По словам спасателей, в последние недели такие находки стали практически ежедневными.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610236504/na-morskom-poberezhe-ida-virumaa-vse-chawe-nahodjat-oblomki-bespilotnikov"
-   },
-   {
-    "title": "В Латвии прогнозируют замедление роста экономики в 2027 году",
-    "text": "По оценке Министерства финансов Латвии, темп роста экономики страны в 2027 году составит менее 2%, замедлившись по сравнению с уходящим годом.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610236480/v-latvii-prognozirujut-zamedlenie-rosta-jekonomiki-v-2027-godu"
-   },
-   {
-    "title": "Радар сделок: в уходящем году на эстонском рынке был совершен ряд знаковых приобретений",
-    "text": "Уходящий год характеризуют знаковые продажи и покупки крупных предприятий. По сравнению с предыдущими годами улучшился в целом и инвестиционный климат в стране.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610236478/radar-sdelok-v-uhodjawem-godu-na-jestonskom-rynke-byl-sovershen-rjad-znakovyh-priobretenij"
-   }
-  ],
-  "world": [
-   {
-    "title": "Война в Украине: Трамп объявил о последнем в 2026 году обмене военнопленными; четверо погибших при ударах по Запорожью",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Удар США по Кубе. Хроника событий 28 декабря, реакция и комментарии",
-    "text": "Президент США Дональд Трамп заявил о «высокоточном ударе по Кубе с целью ликвидации ее программы создания наступательных беспилотников и ракет».",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c8044n23g39nt?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "КНДР за год похитила $7 млрд в криптовалюте у зарубежных компаний, утверждают в Сеуле",
-    "text": "Большая часть средств была похищена в результате взлома криптовалютной биржи Binance, причастность к которому Пхеньян отвергает.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cwx22xdlye8do?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Трамп связал запрет на экспорт чипов с угрозой нападения Китая на Тайвань",
-    "text": "Президент США Дональд Трамп предупредил Конгресс, что новые ограничения на поставки микрочипов в Китай сделают нападение КНР на Тайвань неизбежным.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610236498/tramp-svjazal-zapret-na-jeksport-chipov-s-ugrozoj-napadenija-kitaja-na-tajvan"
-   },
-   {
-    "title": "Туск обвинил Москву в попытке расколоть альянс",
-    "text": "Премьер-министр Польши Дональд Туск заявил, что Москва пытается внести раскол в НАТО, по-разному реагируя на инциденты в странах альянса.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610236501/tusk-obvinil-moskvu-v-popytke-raskolot-aljans"
-   },
-   {
-    "title": "Большинство стран мира осудило авиаудары США по Кубе",
-    "text": "Большинство стран мира в той или иной форме осудило американские авиаудары по Кубе, нанесенные в ночь на понедельник, 28 декабря. Однако президент США Дональд Трамп не исключает возможности новых военных акций.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610236489/bolshinstvo-stran-mira-osudilo-aviaudary-ssha-po-kube"
-   },
-   {
-    "title": "Трамп пообещал продолжить работу над достижением долгосрочного мира между РФ и Украиной",
-    "text": "Президент США Дональд Трамп заявил, что самый масштабный с начала полномасштабной войны обмен военнопленными между Россией и Украиной, которые по его завершении передадут друг другу в общей сложности по 1702 человека, стал…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610236486/tramp-poobewal-prodolzhit-rabotu-nad-dostizheniem-dolgosrochnogo-mira-mezhdu-rf-i-ukrainoj"
-   },
-   {
-    "title": "В результате стрельбы в сикхском храме в Калифорнии один человек погиб, пятеро ранены",
-    "text": "В результате стрельбы в сикхском храме на севере Калифорнии в воскресенье один мужчина погиб, еще пять человек получили ранения.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/ckjww29n4146o?at_medium=RSS&at_campaign=rss"
-   }
-  ],
-  "tech": [
-   {
-    "title": "ИИ приблизился к доказательству «единой теории математики», над которой учёные бьются уже 60 лет",
-    "text": "Анонимный пользователь GitHub опубликовал подготовленное с помощью искусственного интеллекта предполагаемое доказательство значительной части программы Ленглендса — обширной системы математических гипотез, которую часто называют…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153257/ii-priblizilsya-k-dokazatelstvu-edinoy-teorii-matematiki-nad-kotoroy-uchyonie-byutsya-uge-60-let"
-   },
-   {
-    "title": "Новая статья: ИИтоги декабря 2026 г.: с наступающей вас сингулярностью!",
-    "text": "Кодеры, забудьте про долгосрочное планирование, про утомительное прототипирование, про бессонные ночи дедлайнов и нечаянный деплой сырого кода в продакшен! Или нет?",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153189/iitogi-dekabrya-2026"
-   },
-   {
-    "title": "Китайская Moore Threads бросила вызов флагманским стойкам Nvidia — 256 ускорителей MTT S6000 в одном кластере",
-    "text": "Вишенкой на торте к сегодняшним анонсам новых продуктов китайской компании Moore Threads на ежегодной конференции разработчиков MUSA в Пекине стал ускоритель для обучения ИИ — MTT S6000 и стоечные решения на его основе.…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153252/kitayskaya-moore-threads-brosila-vizov-flagmanskim-stoykam-nvidia-256-uskoriteley-mtt-s6000-v-odnom-klastere"
-   },
-   {
-    "title": "SpaceX построит Starlink для Луны — компания запросила разрешение на запуск 605 спутников",
-    "text": "SpaceX планирует создать спутниковую систему Lunarlink — лунную версию Starlink, которая обеспечит связь для астронавтов, луноходов и космических аппаратов — как на самой Луне, так и в окололунном пространстве. В начале недели…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153251/spacex-postroit-starlink-dlya-luni-kompaniya-zaprosila-razreshenie-na-zapusk-605-sputnikov"
-   },
-   {
-    "title": "Microsoft представила спецверсию геймпада Xbox к Лунному Новому году",
-    "text": "Подразделение Xbox анонсировало беспроводной контроллер Xbox Wireless Controller — Lunar New Year Special Edition, приуроченный к празднованию Лунного Нового года. Источник изображений: Xbox",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153250/microsoft-predstavila-spetsversiyu-geympada-xbox-k-lunnomu-novomu-godu"
-   },
-   {
-    "title": "TSMC планирует повысить цены на передовые техпроцессы на 5–10 % в начале 2027 года",
-    "text": "Тайваньский контрактный производитель чипов TSMC намерен поднять стоимость кремниевых пластин с передовыми техпроцессами на 5–10 % начиная с первого квартала 2027 года. По информации Commercial Times, компания идёт на этот шаг…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153248/tsmc-planiruet-povisit-tseni-na-peredovie-tehprotsessi-na-510-v-nachale-2027-goda"
-   },
-   {
-    "title": "Ubisoft пригласила фанатов на новое тестирование ремейка «Героев Меча и Магии III» и раскрыла системные требования для игры с апскейлерами",
-    "text": "Издатель Ubisoft с разработчиками из Ubisoft Chengdu и Shanghai пригласил игроков вновь опробовать Heroes of Might & Magic III Remake — ремейк легендарной пошаговой стратегии «Герои Меча и Магии III» образца 1999 года. Источник…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153247/ubisoft-priglasila-fanatov-na-novoe-testirovanie-remeyka-geroev-mecha-i-magii-iii-i-raskrila-sistemnie-trebovaniya-dlya-igri-s-apskeylerami"
-   },
-   {
-    "title": "Nvidia теряет хватку на рынке ИИ — Google готовится сравняться с ней по выпуску чипов уже в 2027-м",
-    "text": "Позиции Nvidia на рынке ИИ-ускорителей ослабевают на фоне скандала вокруг генерального директора компании Дженсена Хуанга (Jensen Huang) и растущей конкуренции. Крупные заказчики производителя все активнее рассматривают…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153246/nvidia-teryaet-hvatku-na-rinke-ii-google-gotovitsya-sravnyatsya-s-ney-po-vipusku-chipov-uge-v-2027m"
-   }
-  ],
-  "tartu": [
-   {
-    "title": "Tartu aasta teoks valiti Tartu Ülikool Maks & Moorits korvpallimeeskonna Eesti meistri tiitel",
-    "text": "",
-    "source": "Lõunaeestlane",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcWlLS0dRUE1lTkp3RHA1MllmX29acVN1RllhNm12ZnhESzFQN3lzU2lfaS05VVMyWE1pSlFuMUh4dGVUVWo1QjFIcmN2ZHNSbTFjU1ZEcDRoMFNWN05PVnZLM0E1TmlhUmdtbnZLY0Vkd3E2Q2NPUmxBVVFrb2JaRVNpU1VPZ2plam9mN1NtX1kyYUlqTjNVdHU2c09iTnFzNUNPOElVeTVLa2h4MjhsSUpIZU1ac0tC?oc=5"
-   },
-   {
-    "title": "Kerr Kriisa: Tartu Ülikool ei ole lepingut garanteerinud",
-    "text": "",
-    "source": "https://www.paevauudised.ee/",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0xkRnRPMk96UmZJOUtEekVmbmZxTWxINDI2QmJDOXN5TlRibThlekx4VzdlSGJGeHZUOGh3dC05bWZiSFRJcFpfMjhCSXZROVBObzBtem5hMmZoUTRzVkFDN1ZDVFZfWEI5REhTSE1CbEdhRl8ydF9LcTBkOUtsMU1yelpaTlFQSnhHaV92VGVzUkMyb1NiWWJHQUR0bXM?oc=5"
-   },
-   {
-    "title": "Ülikooli korvpallimeeskonna meistritiitel valiti Tartu linna aasta parimaks teoks",
-    "text": "",
-    "source": "Tartu Ülikool",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDd6X1JFWm9xZHhUVjROT2g0emoyTmRfajd5WGdxT2E3RHBGWXczamFqcHlhN1BrRWIyMzdDQjlUMDBlUU1FWXRlLVk4Rmh2WWdqemlrNDRyaFdId3BxVTBjaXA4WGQ3WFRQOHJGMHVYTDBMMm9nU2JfS3Y3ZXZXVFhmT1lqOHZ1YW1keXNsaXkyTDA2YnVwM1drV0ZsMzNiMkNnMjg2aw?oc=5"
-   },
-   {
-    "title": "AASTA TEGU 2026 ⟩ Rahvas valis Tartu aasta teoks korvpallimeeskonna meistritiitli",
-    "text": "",
-    "source": "Tartu Postimees",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUI4bHltY2syWFh3UlUwX19TQW5YZFFvSTE1VEJsNUZzczF0bWNIUVh5STUta2tlbXU0Znk3ZDBFc25yOEhrclNGSEFxLXhRS1RWVTFwczdoeVRpcUdiMWJocEFXYmdLMk83WEdhX2JTWEVxZ1RINlp4ZmVaYUFwZ1pOdXVLSkxHcll6QVp1eFI1cUJ2eHF3aXdEYXhBMlFpMExrTTU5SnJYYjdrSmcyWFNBVUI?oc=5"
-   },
-   {
-    "title": "Talts: Tartu Ülikool pole Kriisale lepingut garanteerinud",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVVF0aEN3R25rdmY4a19DNDBGZkQwSGFCS1lTRGtEWXBvOGJ5U0lzRGNkRS1IVW9wVTdBZ0JMVXJ2cnFlNktPaDlKR3FFbzZ0dGEzTHhyWmoyX3VjMndTS3RzU0lNbjhKMlkycllwTUZMTnU4NEZXUXpmbmtkbFQ4V3VFUTVZUDJYaFkxTV9UbkVPUQ?oc=5"
-   }
-  ],
-  "brawl": [
-   {
-    "title": "Во что поиграть на телефоне в 2027 году — 11 лучших игр",
-    "text": "",
-    "source": "Esports.ru",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZGxpbUMyVzFTaGNVSGlEZndhWkxoby1aTldyMFhQZVlzVTMxQjN2dUVWUTBYTjRBVWRJNWgwR1YzcGNjLTdWbEIyb0p1YnM1Wk8yYjkwb2JhdW90RHQ2ZlR3ZDlUQkIyYWxQMGgzV0VCcnpkb1QwaFc0ZC11LWF4RkhR?oc=5"
-   },
-   {
-    "title": "Brawl Stars раздаст бесплатный Brawl Pass Plus. Что для этого нужно?",
-    "text": "",
-    "source": "Sport.ua",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVG55c3ItMXQ2dDNyOFowQ3NNeG9VVmRVelBOQVVQLWlIZGJBSVUxNlI0eGhiZmNZWXpzV2pOenZ5N0JidGhLWnNJamdQdUZFTE9iVWItX2ZYTWlDQWJ5Tk90OW43LWxZT3pvMnJnaWN2cVFFbEZndnpfZ1Z2Z0w5aDBCSWxwLUFTRlNObHVzYkIyUWVsdDdZcjlMcURoTHPSAaQBQVVfeXFMTjdlSzRRSTlWX3hXckt3cEE5SDVhdVpiWEE1M2JGUlpWTVptYkp3RXBMSkNQQ29PNUlaTXpyT3F1YVBFUkZXeE5Xd0dHWFczWURBTHJraHNBUVBWNTRNaHIyZUJUa1pEdzZmNDNsTUF5eENuQXJia3kxcnR4QUNYbVNJazAwY0R0dk1EbnBEWERtQ1hnSnBhejNGV1FhWWFqXzgtZzM?oc=5"
-   },
-   {
-    "title": "Игроки Brawl Stars могут бесплатно получить Brawl Pass Plus в рамках праздничного события",
-    "text": "",
-    "source": "Tribuna.com",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR0s1a1BCdDdMUlZBQll6QVF2b0tMS3k5YUpQeXpjN0FIU3B2RzU2c2p6U3ZxeE1HYnBWUVZQV1NTa1BYaVBraVhGb3hCSV81UnE2aHVkT2IwalBkZFhTeE9QTlNTYTJka3VnZ19LUG5VREF4NWJBRHZjMVlwcmlSVTBjaGkxZ0lTYV9qU1dCTHctdERGTTdqRFVfSlp3QWF6enZGa0VvaG7SAa4BQVVfeXFMTjRhVW5helFMVzlsZW9jS1Z5Rkg1bmNwa3NiM2JSQUZ2MjNDbDBsNXRTbm1WMXlreS1iaFhweXI2X19ITHBCd01LYTlvX1pYTHF6WEFtOFVLZnVNQjNadTdYOTZ6R0M0ekx3SS0tOXBXblMwb1V2dDdRM2JOb0xNOWhLQlFET0EzeU5MbXNkaGpGZG9EVU9JQWphWUV5V19WcUg0SW0tNE5pVzBlay1R?oc=5"
-   },
-   {
-    "title": "Донат в Brawl Stars из России 2027: гемы или Brawl Pass?",
-    "text": "",
-    "source": "Хабр",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MTnRzY19aZ3VyelhYRlhsa0Rpd1dNRTNhNk9JWFZsM3hPdFZkWUhCMjJoUE16djlVN216ZjdkMTN6SnNMYWVoZlh3bG82d9IBWEFVX3lxTE55MTc2OGQyTHZGTEh4WWdXVjN4UE9iUy0zRUZUdi1iZkZfN3N5X3dyZ0tpU3paWGNBN2JMblZIVF9UNmJGYzNKZ1ZqVWhaWm1Qbkk5cENmZDM?oc=5"
-   },
-   {
-    "title": "Игроки Brawl Stars могут бесплатно получить Brawl Pass Plus",
-    "text": "",
-    "source": "GameBox.biz",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUFJWjRLNVpuSU13OEJuQm53UlA1dTdka21qMjRQSUszOHhpYjNTa2xjdXVtNUM0NzdGb2JXM051bjZsSDl5MERfMTBjVUlXRThoc1FIVGNYZW16Qy0yTG9mMkYwMnZ1bXhTd25qbnJGaGJ0eDZfVm1vMndxUzRiOXNlaVhKNWJwQ3F1TnFUSzQ2OWRjd3Z3?oc=5"
-   }
-  ]
- }
+  "updatedAt": "2026-12-30T08:05:00+02:00",
+  "edition": "Утренняя сводка",
+  "urgent": null,
+  "sections": {
+    "estonia": [
+      {"title": "В новогоднюю ночь транспорт Таллинна будет ходить до 3:00", "text": "Основные автобусные, трамвайные и троллейбусные линии продлят работу до трёх часов ночи 1 января. Улицы вокруг площади Свободы перекроют из-за новогоднего концерта.", "source": "ERR News", "url": "https://news.err.ee/1610236222/tallinn-extends-public-transport-services-to-3am-for-new-year-s-eve-2027", "hot": true},
+      {"title": "Обломки беспилотников на побережье Ида-Вирумаа находят почти каждый день", "text": "По словам спасателей, в последние недели такие находки стали практически ежедневными.", "source": "ERR", "url": "https://rus.err.ee/1610236504/na-morskom-poberezhe-ida-virumaa-vse-chawe-nahodjat-oblomki-bespilotnikov"},
+      {"title": "Безработица в Эстонии на минимуме за шесть лет", "text": "Регистрируемая безработица снизилась до уровня шестилетней давности, но число коллективных сокращений при этом выросло.", "source": "ERR News", "url": "https://news.err.ee/1610235584/estonian-unemployment-hits-6-year-low-even-as-layoffs-rise"},
+      {"title": "Правительство утвердило новые цены Кассы здоровья", "text": "Предельные цены на радиологию снижены на 10%, на операции по удалению катаракты на 20%. С нового года у пациентов появятся новые услуги, но часть расходов урежут.", "source": "ERR", "url": "https://rus.err.ee/1610236477/pravitelstvo-hochet-pereraspredelit-sredstva-na-lechenie-mezhdu-raznymi-napravlenijami-mediciny"},
+      {"title": "Эстония думает о лицензиях на продажу алкоголя", "text": "Исследование по заказу правительства нашло пробелы в надзоре и слишком широкую доступность алкоголя. Торговцы выступают против.", "source": "ERR News", "url": "https://news.err.ee/1610235109/estonia-considers-licensing-system-for-alcohol-sales"},
+      {"title": "Смотровая башня на болоте Виру закрыта на ремонт", "text": "Аудит выявил повреждения конструкции из-за проседания грунта, башню в национальном парке Лахемаа реконструируют.", "source": "ERR News", "url": "https://news.err.ee/1610236279/viru-bog-observation-tower-temporarily-closes-for-repairs"}
+    ],
+    "world": [
+      {"title": "Генсек ООН: удар США по Кубе нарушил международное право", "text": "Трамп в ответ предположил, что оружие на Кубу могло поступать из Ирана. Критика на заседании ООН заметно отдалила США от европейских союзников.", "source": "BBC", "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"},
+      {"title": "Ночью Россия ударила по Киеву и области", "text": "В Запорожской области за сутки погибли пять человек. Обстрелы продолжаются на фоне подготовки крупнейшего обмена пленными.", "source": "BBC", "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt"},
+      {"title": "ISW: Путин сделал завуалированную ядерную угрозу Финляндии", "text": "Американские аналитики обратили внимание на слова Путина на встрече с госСМИ после инцидента с российской ракетой над Финляндией.", "source": "ERR", "url": "https://rus.err.ee/1610236252/isw-putin-vystupil-so-skrytoj-jadernoj-ugrozoj-v-adres-finljandii"},
+      {"title": "Туск: Москва пытается расколоть НАТО", "text": "По словам премьера Польши, Россия намеренно по-разному реагирует на инциденты в разных странах альянса.", "source": "ERR", "url": "https://rus.err.ee/1610236501/tusk-obvinil-moskvu-v-popytke-raskolot-aljans"},
+      {"title": "Штормы на северо-востоке США: четверо погибших", "text": "Люди остаются без света, дороги затоплены, а западное побережье готовится к новой волне непогоды.", "source": "BBC", "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"},
+      {"title": "ООН бьёт тревогу из-за боёв в Судане у границы с Эфиопией", "text": "Гуманитарный руководитель ООН сообщает о жертвах и тысячах беженцев и опасается, что конфликт выйдет за границы страны.", "source": "BBC", "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro"}
+    ],
+    "tech": [
+      {"title": "У Google украли код моделей Gemini 4, расследует ФБР", "text": "Хакер похитил код двух версий Gemini 4. Эксперты называют это первой публично известной кражей кода у ведущей ИИ-компании.", "source": "Reuters / FT", "url": "https://www.techmeme.com/261229/p15#a261229p15", "hot": true},
+      {"title": "Sony обучает ИИ на данных игроков PlayStation", "text": "По новой политике конфиденциальности данные аккаунтов можно использовать для обучения ИИ, причём изменение действует с 29 сентября, а сообщили о нём только сейчас.", "source": "The Verge", "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"},
+      {"title": "ИИ помог доказать часть программы Ленглендса", "text": "Анонимный автор выложил доказательство, сделанное с помощью ИИ. Проверка математиков пока не нашла ошибок.", "source": "Scientific American", "url": "https://www.techmeme.com/261229/p16#a261229p16"},
+      {"title": "В Linux закрыли дыру, жившую 26 лет", "text": "Ошибка в glibc позволяла любому локальному пользователю получить права root через кодировку UTF-7. Стоит установить обновления системы.", "source": "Techmeme", "url": "https://www.techmeme.com/261229/p19#a261229p19"},
+      {"title": "Moore Threads показала видеокарту S180 с 96 ГБ памяти", "text": "Китайская компания обещает уровень RTX 5080 в играх и локальном ИИ. Цену и сроки продаж не назвали.", "source": "Tom's Hardware", "url": "https://www.techmeme.com/261229/p21#a261229p21"}
+    ],
+    "tartu": [
+      {"title": "Садовые сони прижились на острове Суур-Пакри", "text": "Из 20 выпущенных зверьков учёные нашли 18, некоторые даже дали потомство. Проект ведут Тартуский университет и Таллиннский зоопарк.", "source": "ERR News", "url": "https://news.err.ee/1610235025/garden-dormice-on-suur-pakri-sleep-cuddled-together-in-groups-of-three-or-four-during-the-day"},
+      {"title": "Правительство утвердило новый совет Тартуского университета", "text": "Совет из 11 человек начнёт работу 1 января 2027 года на пять лет, восемь членов в нём новые.", "source": "ut.ee", "url": "https://ut.ee/en/news/government-approved-new-composition-university-tartu-council"},
+      {"title": "«Jõulutunnel» собрал более 209 тысяч евро для студентов", "text": "Деньги благотворительной передачи ERR пойдут на стипендии студентам Тартуского университета, оказавшимся в трудной ситуации.", "source": "ERR News", "url": "https://news.err.ee/1610235073/etv-s-joulutunnel-charity-broadcast-raises-over-209-000-for-university-students"}
+    ],
+    "brawl": [
+      {"title": "Brawl Pass Plus для всех: награды можно забрать до 7 января", "text": "Supercell запустила общее испытание: по 2 млн побед в восьми режимах. Владельцы пропуска получат замену: апгрейд или гемы, монеты и очки силы.", "source": "Supercell", "url": "https://supercell.com/brawlstars/ko/blog/community/%EB%AA%A8%EB%91%90%EB%A5%BC-%EC%9C%84%ED%95%B4-%EB%B8%8C%EB%A1%A4-%ED%8C%A8%EC%8A%A4-%ED%94%8C%EB%9F%AC%EC%8A%A4%EA%B0%80-%EB%AC%B4%EB%A3%8C%EC%9E%85%EB%8B%88%EB%8B%A4/", "hot": true},
+      {"title": "Brawlidays заканчивается 7 января: успей открыть второго бойца", "text": "В событии бесплатно открывается мифический боец, которого не выбрали в адвент-календаре, за 14 ящиков. Затем ожидается 58-й сезон.", "source": "Epinpay", "url": "https://www.epinpay.com/en/blog/brawl-stars-brawlidays-2026-advent-calendar"}
+    ]
+  }
 }
