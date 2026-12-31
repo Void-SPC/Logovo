@@ -1,156 +1,220 @@
 {
- "updatedAt": "2026-12-31T19:58:00+02:00",
- "edition": "Вечерняя сводка",
+ "updatedAt": "2026-12-31T22:12:02+02:00",
+ "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
   "estonia": [
    {
-    "title": "В новогоднюю ночь транспорт Таллинна ходит до 3:00",
-    "text": "Основные маршруты будут работать дольше обычного. У площади Вабадузе из-за концерта действуют ограничения движения и парковки.",
+    "title": "В новогоднюю ночь будет дождливо, днем 1 января – облачно",
+    "text": "В новогоднюю ночь будет облачно и дождливо. Ветер южный и юго-восточный, 4–10, на побережье порывами до 15 м/с.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610238019/v-novogodnjuju-noch-obwestvennyj-transport-v-tallinne-budet-rabotat-dolshe-obychnogo",
-    "hot": true
+    "url": "https://rus.err.ee/1610238082/v-novogodnjuju-noch-budet-dozhdlivo-dnem-1-janvarja-oblachno"
    },
    {
-    "title": "Кибератака на Holm Bank: утекли данные клиентов",
-    "text": "Злоумышленники получили часть данных клиентов, были и несанкционированные операции по кредитным картам. Клиентам стоит проверить выписки.",
-    "source": "ERR News",
-    "url": "https://news.err.ee/1610237677/criminals-access-holm-bank-customer-data-in-cyberattack",
-    "hot": true
-   },
-   {
-    "title": "Шестимесячный Euribor поднялся до 3,185%",
-    "text": "От этой ставки зависит большинство жилищных кредитов в Эстонии, так что платежи по ним продолжают расти.",
+    "title": "Итоги года: масштабные сокращения в отраслях экономики",
+    "text": "Этот год запомнился масштабными сокращениями в самых разных отраслях экономики Эстонии. О них объявляли IT-компании, энергетические предприятия и представители промышленности. Под конец года перемены затронули и сотрудников…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610237950/shestimesjachnyj-euribor-vyros-do-3-185"
+    "url": "https://rus.err.ee/1610237963/itogi-goda-masshtabnye-sokrawenija-v-otrasljah-jekonomiki"
    },
    {
-    "title": "Электричество в декабре подорожало почти на 80% за год",
-    "text": "По сравнению с ноябрём цена на бирже снизилась почти на 20%, но 2026 год в целом стал самым дорогим за четыре года.",
+    "title": "По оценке энергетиков, новогодняя ночь должна пройти спокойно",
+    "text": "В праздничные дни обычно говорят о работе спасателей, медиков и полицейских, но в это время работают и представители других профессий. Одни следят за порядком, другие помогают людям встретить праздник.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610237845/v-dekabre-birzhevoe-jelektrichestvo-v-jestonii-v-godovom-sravnenii-bylo-dorozhe-pochti-na-80"
+    "url": "https://rus.err.ee/1610238073/po-ocenke-jenergetikov-novogodnjaja-noch-dolzhna-projti-spokojno"
    },
    {
-    "title": "Рождаемость в Эстонии упала до минимума за сто лет",
-    "text": "По данным Департамента статистики, детей в 2026 году родилось меньше, чем когда-либо за век, спад идёт почти по всей стране.",
-    "source": "ERR News",
-    "url": "https://news.err.ee/1610237659/estonia-s-2026-births-fall-to-lowest-in-a-century"
-   },
-   {
-    "title": "Полиция с марта откажется от мобильных камер скорости",
-    "text": "Восемь сотрудников, которые устанавливали камеры, будут сокращены. Часть депутатов считает решение ошибкой.",
+    "title": "Касса по безработице начала консультировать работников концерна Eesti Energia",
+    "text": "В Ида-Вирумаа в связи с предстоящими сокращениями в Eesti Energia Касса по безработице провела первые информационные встречи с работниками концерна.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610238016/policija-sokratit-vosem-sotrudnikov-v-svjazi-s-otkazom-ot-mobilnyh-kamer-kontrolja-skorosti"
+    "url": "https://rus.err.ee/1610238070/kassa-po-bezrabotice-nachala-konsultirovat-rabotnikov-koncerna-eesti-energia"
+   },
+   {
+    "title": "\"Актуальная камера\" 31.12.2026 (20:00)",
+    "text": "",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238091/aktualnaja-kamera-31-12-2026-20-00"
+   },
+   {
+    "title": "В отделениях неотложной помощи ожидают наплыва пациентов с травмами",
+    "text": "Пока жители Эстонии готовятся встречать Новый год, полиция и медики готовятся к напряженному дежурству. В отделениях неотложной помощи ожидают наплыва пациентов с травмами, связанными с употреблением алкоголя и использованием…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238064/v-otdelenijah-neotlozhnoj-pomowi-ozhidajut-naplyva-pacientov-s-travmami"
+   },
+   {
+    "title": "В Отепя представили скимо",
+    "text": "В Отепя впервые в Эстонии продемонстрировали ски-альпинизм, дебютировавший на зимних Олимпийских играх в Милане и Кортина-д'Ампеццо. Эта дисциплина сочетает в себе подъем в гору на лыжах или пешком с лыжами и спуск с горы на…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238020/v-otepja-predstavili-skimo"
+   },
+   {
+    "title": "Политический год в Эстонии: правительство меньшинства, громкие отставки и борьба за голоса",
+    "text": "Уходящий 2026 год в эстонской политике прошел под знаком хрупкого равновесия. Правящая коалиция потеряла парламентское большинство, в кабинете министров один громкий уход сменялся другим, а оппозиция продолжала наращивать…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610237966/politicheskij-god-v-jestonii-pravitelstvo-menshinstva-gromkie-otstavki-i-borba-za-golosa"
    }
   ],
   "world": [
    {
-    "title": "Россия и Украина начали 48-часовое новогоднее перемирие",
-    "text": "Второй из трёх праздничных периодов прекращения огня при посредничестве США продлится до 2 января. Накануне в Харькове от удара дрона погиб ребёнок.",
+    "title": "Война в Украине: Россия и Украина обменялись пленными; в Курской области более 20 человек погибли после удара",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c6kgg2k8y0e3t?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "В результате схода лавины в предгорье Гималаев погибли десятки человек",
+    "text": "По меньшей мере 65 человек погибли в результате схода снежной лавины в Кашмире, в предгорье Гималаев.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610237683/1772-j-den-vojny-v-harkove-v-rezultate-udara-drona-pogib-rebenok"
+    "url": "https://rus.err.ee/1610238067/v-rezultate-shoda-laviny-v-predgore-gimalaev-pogibli-desjatki-chelovek"
    },
    {
-    "title": "Завершён крупнейший обмен пленными: по 1702 с каждой стороны",
-    "text": "Финальный этап прошёл на белорусско-украинской границе. Обмен согласовали в ноябре на переговорах в Абу-Даби.",
+    "title": "Мир встречает 2027 год: фото",
+    "text": "Фотографии празднования Нового года из разных уголков планеты.",
     "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cmn88v1732q2o"
+    "url": "https://www.bbc.com/russian/articles/crd99lepv42eo?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "США советуют своим гражданам покинуть Кубу",
-    "text": "После американских ударов по верфи в Гаване посольство рекомендовало выехать. Президент Кубы заявил, что страна не уступит.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cqdrrgnp60k8o"
-   },
-   {
-    "title": "СМИ: Трамп рассматривает новые удары по Ирану",
-    "text": "По данным прессы, администрация обсуждает удары до того, как демократы получат контроль над Конгрессом. Иран заявляет о готовности ответить.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/ck5yygd28rr4o"
-   },
-   {
-    "title": "В Турции автобус с туристами упал в ущелье, 23 погибших",
-    "text": "Авария произошла утром в провинции Эрзурум, ранены 26 человек. Начато расследование.",
+    "title": "Стубб: телефонный звонок Путину был сделан по просьбе Украины",
+    "text": "Президент Финляндии Александр Стубб заявил, что Хельсинки не станет участвовать в каких-либо переговорах о будущей архитектуре европейской безопасности, пока война России в Украине не закончится. Он также подчеркнул, что…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610237794/v-turcii-sorvalsja-v-propast-avtobus-s-turistami-pogibli-23-cheloveka"
+    "url": "https://rus.err.ee/1610238088/stubb-telefonnyj-zvonok-putinu-byl-sdelan-po-prosbe-ukrainy"
    },
    {
-    "title": "Зеленский снял Залужного с поста посла в Великобритании",
-    "text": "Указом президента Залужный также освобождён от обязанностей представителя Украины в Международной морской организации.",
+    "title": "С нового года в Риге начнет действовать новая ставка туристического налога",
+    "text": "С 2027 года в Риге повысят туристический налог: вместо одного евро за ночь нужно будет платить 1,78 евро.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238055/s-novogo-goda-v-rige-nachnet-dejstvovat-novaja-stavka-turisticheskogo-naloga"
+   },
+   {
+    "title": "Зеленский освободил Залужного от должности посла Украины в Великобритании",
+    "text": "Президент Владимир Зеленский освободил Валерия Залужного от должности посла Украины в Великобритании и отстранил его от исполнения обязанностей постоянного представителя при Международной морской организации (ІМО).",
     "source": "ERR",
     "url": "https://rus.err.ee/1610238079/zelenskij-osvobodil-zaluzhnogo-ot-dolzhnosti-posla-ukrainy-v-velikobritanii"
+   },
+   {
+    "title": "Итоги года: при Дональде Трампе усилилось противостояние ЕС и США",
+    "text": "На международной арене 2026 год ознаменовался чередой масштабных конфликтов, кризисов и потрясений. Не прекратились и столкновения между союзниками. Противостояние США и ЕС, обострившиеся с приходом к власти Дональда Трампа, в…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610237972/itogi-goda-pri-donalde-trampe-usililos-protivostojanie-es-i-ssha"
+   },
+   {
+    "title": "ФОТОНОВОСТЬ: Австралия одной из первых встретила 2027 год грандиозным фейерверком",
+    "text": "2027 год уже наступил в Новой Зеландии, на Фиджи и Тувалу, а также в Австралии, где в Сиднее по традиции устроили грандиозный фейерверк.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238040/fotonovost-avstralija-odnoj-iz-pervyh-vstretila-2027-god-grandioznym-fejerverkom"
    }
   ],
   "tech": [
    {
-    "title": "Хакеры украли у Google код двух моделей Gemini",
-    "text": "Атака произошла на Рождество, расследованием занялось ФБР. Это одна из самых серьёзных утечек в индустрии ИИ.",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    "title": "ИИ OpenAI придумал новую математику — учёные признали, что не до конца понимают открытия нейросети",
+    "text": "ИИ-агенты OpenAI разработали математический метод, который удалось применить к нескольким фундаментальным задачам, десятилетиями остававшимся нерешенными. Это заставило академическое сообщество пересмотреть представления о…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153322/ii-openai-pridumal-novuyu-matematiku-uchyonie-priznali-chto-ne-do-kontsa-ponimayut-otkritiya-neyroseti"
    },
    {
-    "title": "Франция: утечка данных в агентстве паспортов и ID",
-    "text": "МВД сообщило о вероятной компрометации личных данных и приостановило онлайн-сервисы агентства.",
-    "source": "Bloomberg via Techmeme",
-    "url": "https://www.techmeme.com/261231/p11#a261231p11"
+    "title": "Бум ИИ вытесняет китайские смартфоны с европейского рынка — а санкции США осложняют работу фабрик",
+    "text": "Китайские производители электроники столкнулись сразу с двумя проблемами. Бум искусственного интеллекта привел к подорожанию микросхем памяти и ослабил позиции китайских смартфонов в Европе, а новые американские экспортные…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153319/bum-ii-vitesnyaet-kitayskie-smartfoni-s-evropeyskogo-rinka-a-sanktsii-ssha-oslognyayut-rabotu-fabrik"
    },
    {
-    "title": "37signals: публичный ключ открыл доступ к 76 тыс. аккаунтов",
-    "text": "Внутренний ключ больше года был в открытом доступе, затронуты Basecamp, HEY и другие продукты компании.",
-    "source": "9to5Mac via Techmeme",
-    "url": "https://www.techmeme.com/261231/p8#a261231p8"
+    "title": "В США на 15 лет запретили автомобили с китайским и российским бортовым ПО и ИИ-системами",
+    "text": "В США приняли закон, запрещающий поставки и продажу автомобилей с определенными программными и аппаратными компонентами китайского и российского происхождения. Ограничения затронут бортовые операционные системы, телематику…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153317/v-ssha-na-15-let-zapretili-avtomobili-s-kitayskim-i-rossiyskim-bortovim-po-i-iisistemami-pod-ugrozoy-dage-evropeyskie-mashini"
    },
    {
-    "title": "Китайские смартфоны теряют рынок Европы",
-    "text": "Их доля в 2026 году упала до 19% с 25% годом ранее. Дешёвым моделям мешает рост цен на память.",
-    "source": "FT via Techmeme",
-    "url": "https://www.techmeme.com/261231/p2#a261231p2"
+    "title": "«Это худший год в истории раздач»: последний подарок от Epic Games Store в 2026 году удручил игроков",
+    "text": "В цифровом магазине Epic Games Store стартовала раздача уже шестнадцатой по счёту таинственной игры. Это последний подарок образца 2026 года и развернувшейся на площадке масштабной праздничной распродажи. Источник изображений…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153318/eto-hudshiy-god-v-istorii-razdach-posledniy-podarok-ot-epic-games-store-v-2026-godu-udruchil-igrokov"
    },
    {
-    "title": "Snapchat введёт лимит 90 минут в день для подростков",
-    "text": "Ограничение, ночные запреты и контроль над лентой рекомендаций входят в мировое соглашение с американскими штатами.",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+    "title": "Открытый аналог Nvidia DLSS получил апскейлер и реконструкцию лучей — разработчики обещают ускорение до 30 %",
+    "text": "Компания Apex Compute выпустила обновление 0.2.0 для своего открытого пакета рендеринга Apex Neural Rendering (ANR). Если в ноябре пользователям была доступна только бета-версия генератора кадров (ANR Frame Generation), а модели…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153316/otkritiy-analog-nvidia-dlss-poluchil-apskeyler-i-rekonstruktsiyu-luchey-razrabotchiki-obeshchayut-uskorenie-do-30-"
    },
    {
-    "title": "2027-й обещает стать годом ИИ-гаджетов",
-    "text": "OpenAI, Apple и другие компании готовят новые устройства с ИИ, которые могут частично заменить смартфон.",
-    "source": "Techmeme",
-    "url": "https://www.techmeme.com/261231/p6#a261231p6"
+    "title": "«Beeline Казахстан» подключил к спутниковому интернету Starlink Mobile смартфоны iPhone",
+    "text": "«Beeline Казахстан» объявил о расширении возможностей сервиса спутниковой мобильной связи, который был запущен совместно со Starlink Mobile в сентябре 2026 года. Теперь подключиться к спутнику Starlink по технологии Direct to…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153314/beeline-kazahstan-podklyuchil-k-sputnikovoy-mobilnoy-svyazi-starlink-mobile-smartfoni-iphone"
+   },
+   {
+    "title": "Queen’s Domain 2 ждать не стоит — разработчик одного из главных инди-хитов 2026 года рассказал, какой будет следующая игра студии",
+    "text": "Фанаты разработанного ирландской студией Freshly Baked Games ретрофэнтезийного ролевого боевика от первого лица Queen’s Domain в духе King's Field уже надеются на продолжение, однако прямого сиквела, похоже, ждать не стоит.…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153315/queens-domain-2-gdat-ne-stoit-razrabotchik-odnogo-iz-glavnih-indihitov-2026-goda-rasskazal-kakoy-budet-sleduyushchaya-igra-studii"
+   },
+   {
+    "title": "Hisense выпустила первый в мире игровой монитор на RGB Mini LED — UX 32 оценили в $1500",
+    "text": "Компания Hisense представила в Китае игровой монитор UX 32. В этом 32-дюймовом дисплее используется технология подсветки RGB Mini LED, ранее применявшаяся во флагманских телевизорах бренда. Устройство поддерживает два режима…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153313/hisense-vipustila-perviy-v-mire-igrovoy-monitor-na-rgb-mini-led-ux-32-otsenili-v-1500"
    }
   ],
   "tartu": [
    {
-    "title": "11 научных команд вошли в программу ускорения deep tech",
-    "text": "Из 63 претендентов отобраны проекты от безмагнитного мотора для дронов до медустройства для собак.",
-    "source": "Tartu Ülikool",
-    "url": "https://ut.ee/et/uudis/magnetivabast-droonimootorist-koerte-terviseseadmeni-suvatehnoloogia-kiirendiprogrammis"
+    "title": "Kerr Kriisa: Tartu Ülikool ei ole lepingut garanteerinud",
+    "text": "",
+    "source": "https://www.paevauudised.ee/",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0xkRnRPMk96UmZJOUtEekVmbmZxTWxINDI2QmJDOXN5TlRibThlekx4VzdlSGJGeHZUOGh3dC05bWZiSFRJcFpfMjhCSXZROVBObzBtem5hMmZoUTRzVkFDN1ZDVFZfWEI5REhTSE1CbEdhRl8ydF9LcTBkOUtsMU1yelpaTlFQSnhHaV92VGVzUkMyb1NiWWJHQUR0bXM?oc=5"
    },
    {
-    "title": "«Прогноз погоды инфополя» поможет заметить манипуляции",
-    "text": "Учёные университета предлагают инструмент, чтобы перед выборами распознавать приёмы влияния в медиа.",
+    "title": "Ülikooli korvpallimeeskonna meistritiitel valiti Tartu linna aasta parimaks teoks",
+    "text": "",
     "source": "Tartu Ülikool",
-    "url": "https://ut.ee/et/uudis/inforuumi-ilmateade-aitab-margata-valimiste-eel-meedias-levivaid-mojutusvotteid"
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDd6X1JFWm9xZHhUVjROT2g0emoyTmRfajd5WGdxT2E3RHBGWXczamFqcHlhN1BrRWIyMzdDQjlUMDBlUU1FWXRlLVk4Rmh2WWdqemlrNDRyaFdId3BxVTBjaXA4WGQ3WFRQOHJGMHVYTDBMMm9nU2JfS3Y3ZXZXVFhmT1lqOHZ1YW1keXNsaXkyTDA2YnVwM1drV0ZsMzNiMkNnMjg2aw?oc=5"
    },
    {
-    "title": "Начат тендер на новый учебно-научный корпус в Маарьявялья",
-    "text": "Первый этап включает зал для робототехники и дронов, парковку на 300 мест и коммуникации.",
-    "source": "Tartu Ülikool",
-    "url": "https://ut.ee/et/uudis/tartu-ulikool-kuulutas-valja-hanke-maarjavalja-uue-oppe-ja-teadushoone-esimese-etapi-ehitaja"
+    "title": "Tartu aasta teoks valiti Tartu Ülikool Maks & Moorits korvpallimeeskonna Eesti meistri tiitel",
+    "text": "",
+    "source": "Tartu",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2NMTTZobU9WS2M3ZXZSSU9BMjNhTHJKb0sxV2ZDQm9feDBoQWVreXR4YTZGN2c3T1ROWXc3T0NLNFpIRDdSeGF6eWE2MC1DSDdWdTQ0bDJPM05NaGRjck1STks1X1FzQ202eWZGZGFoTkpDd1g4QjhEdE5zSW9FaVpLQ3pFUFAzbDN3blFSUnZJQ0I1Vk4tRmMwX3Rzbl84R251NWxwejhoT1c1cktBWlo1cVE5bE0?oc=5"
+   },
+   {
+    "title": "AASTA TEGU 2026 ⟩ Rahvas valis Tartu aasta teoks korvpallimeeskonna meistritiitli",
+    "text": "",
+    "source": "Tartu Postimees",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUI4bHltY2syWFh3UlUwX19TQW5YZFFvSTE1VEJsNUZzczF0bWNIUVh5STUta2tlbXU0Znk3ZDBFc25yOEhrclNGSEFxLXhRS1RWVTFwczdoeVRpcUdiMWJocEFXYmdLMk83WEdhX2JTWEVxZ1RINlp4ZmVaYUFwZ1pOdXVLSkxHcll6QVp1eFI1cUJ2eHF3aXdEYXhBMlFpMExrTTU5SnJYYjdrSmcyWFNBVUI?oc=5"
+   },
+   {
+    "title": "Talts: Tartu Ülikool pole Kriisale lepingut garanteerinud",
+    "text": "",
+    "source": "sport | ERR",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVVF0aEN3R25rdmY4a19DNDBGZkQwSGFCS1lTRGtEWXBvOGJ5U0lzRGNkRS1IVW9wVTdBZ0JMVXJ2cnFlNktPaDlKR3FFbzZ0dGEzTHhyWmoyX3VjMndTS3RzU0lNbjhKMlkycllwTUZMTnU4NEZXUXpmbmtkbFQ4V3VFUTVZUDJYaFkxTV9UbkVPUQ?oc=5"
    }
   ],
   "brawl": [
    {
-    "title": "Сезон 58 стартует 7 января",
-    "text": "До этого идёт праздничный сезон Brawlidays. Бесплатный Brawl Pass Plus нужно успеть забрать до утра 7 января.",
-    "source": "timesaver.gg",
-    "url": "https://timesaver.gg/blog/brawl-stars-next-brawl-talk"
+    "title": "В Brawl Stars официально анонсировали коллаборацию с IShowSpeed",
+    "text": "",
+    "source": "GameBox.biz",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWWdDbXc1UGNDOGlnYlFKR2RlMHRiYURNekdUODJkQURXWF9ITEZiYTRRVU94MFpjQTBQN3dEZHJUcmlPNGQ1Znc5ZnIzSDVwZlNra0swaGllNTNkQ3VSWFJFVDN2eEtCbFhuMXRYWDktZk5YYm5tR25CZXRtNS1zaC1Oeml0OUtDQWpKQWdZTDF2MWNFdUdBblcxaUs?oc=5"
    },
    {
-    "title": "Следующий Brawl Talk ждут в начале января",
-    "text": "Supercell пока не назвала дату, обычно её объявляют за день. Последний Brawl Talk представил Thunder Frogs и дуэт Rey и Ruby.",
-    "source": "BrawlBetter",
-    "url": "https://www.brawlbetter.com/updates/brawl-talk"
+    "title": "Brawl Stars раздаст бесплатный Brawl Pass Plus. Что для этого нужно?",
+    "text": "",
+    "source": "Sport.ua",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVG55c3ItMXQ2dDNyOFowQ3NNeG9VVmRVelBOQVVQLWlIZGJBSVUxNlI0eGhiZmNZWXpzV2pOenZ5N0JidGhLWnNJamdQdUZFTE9iVWItX2ZYTWlDQWJ5Tk90OW43LWxZT3pvMnJnaWN2cVFFbEZndnpfZ1Z2Z0w5aDBCSWxwLUFTRlNObHVzYkIyUWVsdDdZcjlMcURoTHPSAaQBQVVfeXFMTjdlSzRRSTlWX3hXckt3cEE5SDVhdVpiWEE1M2JGUlpWTVptYkp3RXBMSkNQQ29PNUlaTXpyT3F1YVBFUkZXeE5Xd0dHWFczWURBTHJraHNBUVBWNTRNaHIyZUJUa1pEdzZmNDNsTUF5eENuQXJia3kxcnR4QUNYbVNJazAwY0R0dk1EbnBEWERtQ1hnSnBhejNGV1FhWWFqXzgtZzM?oc=5"
+   },
+   {
+    "title": "Игроки Brawl Stars могут бесплатно получить Brawl Pass Plus в рамках праздничного события",
+    "text": "",
+    "source": "Tribuna.com",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR0s1a1BCdDdMUlZBQll6QVF2b0tMS3k5YUpQeXpjN0FIU3B2RzU2c2p6U3ZxeE1HYnBWUVZQV1NTa1BYaVBraVhGb3hCSV81UnE2aHVkT2IwalBkZFhTeE9QTlNTYTJka3VnZ19LUG5VREF4NWJBRHZjMVlwcmlSVTBjaGkxZ0lTYV9qU1dCTHctdERGTTdqRFVfSlp3QWF6enZGa0VvaG7SAa4BQVVfeXFMTjRhVW5helFMVzlsZW9jS1Z5Rkg1bmNwa3NiM2JSQUZ2MjNDbDBsNXRTbm1WMXlreS1iaFhweXI2X19ITHBCd01LYTlvX1pYTHF6WEFtOFVLZnVNQjNadTdYOTZ6R0M0ekx3SS0tOXBXblMwb1V2dDdRM2JOb0xNOWhLQlFET0EzeU5MbXNkaGpGZG9EVU9JQWphWUV5V19WcUg0SW0tNE5pVzBlay1R?oc=5"
+   },
+   {
+    "title": "Донат в Brawl Stars из России 2027: гемы или Brawl Pass?",
+    "text": "",
+    "source": "Хабр",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MTnRzY19aZ3VyelhYRlhsa0Rpd1dNRTNhNk9JWFZsM3hPdFZkWUhCMjJoUE16djlVN216ZjdkMTN6SnNMYWVoZlh3bG82d9IBWEFVX3lxTE55MTc2OGQyTHZGTEh4WWdXVjN4UE9iUy0zRUZUdi1iZkZfN3N5X3dyZ0tpU3paWGNBN2JMblZIVF9UNmJGYzNKZ1ZqVWhaWm1Qbkk5cENmZDM?oc=5"
+   },
+   {
+    "title": "Игроки Brawl Stars могут бесплатно получить Brawl Pass Plus",
+    "text": "",
+    "source": "GameBox.biz",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUFJWjRLNVpuSU13OEJuQm53UlA1dTdka21qMjRQSUszOHhpYjNTa2xjdXVtNUM0NzdGb2JXM051bjZsSDl5MERfMTBjVUlXRThoc1FIVGNYZW16Qy0yTG9mMkYwMnZ1bXhTd25qbnJGaGJ0eDZfVm1vMndxUzRiOXNlaVhKNWJwQ3F1TnFUSzQ2OWRjd3Z3?oc=5"
    }
   ]
  }
