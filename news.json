@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T00:45:17+02:00",
+ "updatedAt": "2026-12-31T05:40:11+02:00",
  "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
@@ -55,10 +55,16 @@
   ],
   "world": [
    {
-    "title": "Война в Украине: началось новогоднее перемирие между Россией и Украиной, страны также договорились о дополнительном обмене 500…",
+    "title": "Война в Украине: началось новогоднее перемирие; в четверг пройдет обмен пленными по формуле «350 на 350»",
     "text": "Последние новости, комментарии и видео о войне России против Украины.",
     "source": "BBC",
     "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Научная связь питания и настроения: может ли еда сделать нас счастливее?",
+    "text": "Между нашим разумом и кишечником существует глубокая связь, но может ли правильное питание улучшить ваше психическое здоровье?",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c6evvddzgyn1o?at_medium=RSS&at_campaign=rss"
    },
    {
     "title": "СМИ: Россия блокирует участие Европы в переговорах об Украине",
@@ -95,20 +101,26 @@
     "text": "Встреча погрануполномоченных Финляндии и России была организована в рамках обычной практики, сообщил начальник отдела планирования Пограничной охраны подполковник Самули Муртонен.",
     "source": "ERR",
     "url": "https://rus.err.ee/1610237224/pogranupolnomochennye-finljandii-i-rossii-proveli-vstrechu-na-fone-incidenta-s-raketoj"
-   },
-   {
-    "title": "У Google украли код передовых моделей искусственного интеллекта",
-    "text": "Компания Google сообщила во вторник, что в результате кибератаки на Рождество хакеры похитили копии программного кода двух ее передовых моделей искусственного интеллекта (ИИ).",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cwj00z4eml24o?at_medium=RSS&at_campaign=rss"
    }
   ],
   "tech": [
+   {
+    "title": "Google что-то недоговаривает — хакер мог украсть не только код Gemini, но и «мозги» нейросетей",
+    "text": "Масштабы рождественского взлома Google могут оказаться гораздо серьёзнее, чем первоначально предполагалось. Эксперты по информационной безопасности допускают, что вместе с программным кодом флагманских ИИ-моделей Gemini…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153298/google-chtoto-nedogovarivaet-haker-mog-ukrast-ne-tolko-kod-gemini-no-i-mozgi-neyrosetey"
+   },
    {
     "title": "Сезон охоты на ИИ открыт — Anthropic пришлось отбиваться от хакерской атаки, похожей на взлом Google Gemini",
     "text": "Компания Anthropic столкнулась с попытками взлома своих систем примерно в то же время, когда злоумышленник похитил программный код двух моделей искусственного интеллекта Google. Однако разработчику Claude удалось отразить атаки…",
     "source": "3DNews",
     "url": "https://3dnews.ru/1153296/sezon-ohoti-na-ii-otkrit-anthropic-prishlos-otbivatsya-ot-hakerskoy-ataki-pohogey-na-vzlom-google-gemini"
+   },
+   {
+    "title": "Новая статья: Обзор игрового QD-OLED 4К-монитора Acer Predator X32 X5bmiiphuzx: оригинальный подход",
+    "text": "Как обновить 32-дюймовый игровой 4К OLED-монитор, если спустя два с лишним года производители матриц по-прежнему предлагают всё те же 240 Гц в нативном режиме? В Acer решили, что для начала неплохо бы сменить самого поставщика…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153242/obzor-acer-predator-x32-x5bmiiphuzx"
    },
    {
     "title": "Новая статья: Калейдоскоп вайб-кодинга — 2026",
@@ -139,18 +151,6 @@
     "text": "Специалисты по кибербезопасности с помощью искусственного интеллекта обнаружили уязвимость, которая существовала в стандартной библиотеке GNU C (glibc) на протяжении 26 лет. Она позволяет локальным пользователям получить права…",
     "source": "3DNews",
     "url": "https://3dnews.ru/1153290/ii-obnarugil-26letnyuyu-uyazvimost-linux-ona-daet-prava-administratora-bez-parolya"
-   },
-   {
-    "title": "Anthropic поймала компанию Маска на тайном обучении Grok с помощью дистилляции Claude",
-    "text": "Инженеры SpaceX Илона Маска (Elon Musk) более года тайно собирали ответы моделей искусственного интеллекта Anthropic для совершенствования чат-бота Grok. После того как разработчик Claude обнаружил масштабы этой деятельности…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153288/anthropic-poymala-kompaniyu-maska-na-taynom-obuchenii-grok-s-pomoshchyu-distillyatsii-claude"
-   },
-   {
-    "title": "«Чуть инфаркт не хватил»: первая подборка PS Plus в 2027 году не впечатлила подписчиков",
-    "text": "В 2026 году ежемесячные подборки игр для базового тарифа сервиса PlayStation Plus по большей части разочаровывали подписчиков. Первый шанс на искупление сервис Sony Interactive Entertainment получит уже в следующем месяце.…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153291/chut-infarkt-ne-hvatil-pervaya-podborka-ps-plus-v-2027-godu-ne-vpechatlila-podpischikov"
    }
   ],
   "tartu": [
@@ -159,12 +159,6 @@
     "text": "",
     "source": "https://www.paevauudised.ee/",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0xkRnRPMk96UmZJOUtEekVmbmZxTWxINDI2QmJDOXN5TlRibThlekx4VzdlSGJGeHZUOGh3dC05bWZiSFRJcFpfMjhCSXZROVBObzBtem5hMmZoUTRzVkFDN1ZDVFZfWEI5REhTSE1CbEdhRl8ydF9LcTBkOUtsMU1yelpaTlFQSnhHaV92VGVzUkMyb1NiWWJHQUR0bXM?oc=5"
-   },
-   {
-    "title": "Ülikooli korvpallimeeskonna meistritiitel valiti Tartu linna aasta parimaks teoks",
-    "text": "",
-    "source": "Tartu Ülikool",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDd6X1JFWm9xZHhUVjROT2g0emoyTmRfajd5WGdxT2E3RHBGWXczamFqcHlhN1BrRWIyMzdDQjlUMDBlUU1FWXRlLVk4Rmh2WWdqemlrNDRyaFdId3BxVTBjaXA4WGQ3WFRQOHJGMHVYTDBMMm9nU2JfS3Y3ZXZXVFhmT1lqOHZ1YW1keXNsaXkyTDA2YnVwM1drV0ZsMzNiMkNnMjg2aw?oc=5"
    },
    {
     "title": "Tartu aasta teoks valiti Tartu Ülikool Maks & Moorits korvpallimeeskonna Eesti meistri tiitel",
@@ -183,6 +177,12 @@
     "text": "",
     "source": "sport | ERR",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVVF0aEN3R25rdmY4a19DNDBGZkQwSGFCS1lTRGtEWXBvOGJ5U0lzRGNkRS1IVW9wVTdBZ0JMVXJ2cnFlNktPaDlKR3FFbzZ0dGEzTHhyWmoyX3VjMndTS3RzU0lNbjhKMlkycllwTUZMTnU4NEZXUXpmbmtkbFQ4V3VFUTVZUDJYaFkxTV9UbkVPUQ?oc=5"
+   },
+   {
+    "title": "Valitsus otsustas kinnitada Tartu Ülikooli nõukogu uue koosseisu",
+    "text": "",
+    "source": "Tartu Ülikool",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdVpwbTdVS2c4T3Z2cGU0SmpjQ0xmZXJ5WVh4c09wLXBhM3YwUENkWGNjMmVVa0dleHFySzBnSEVKcFZRalV1NXB5eThwVklSb0hxNjR3UXFvNmhTWXEtSjBWV1NtM2drTjRTZld4cGJjSlRRNGhUZ1JlV1pNOWhNT0ZfSWVGYzJtMFVwSnpiZjA?oc=5"
    }
   ],
   "brawl": [
