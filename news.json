@@ -1,190 +1,157 @@
 {
- "updatedAt": "2026-12-31T14:11:59+02:00",
- "edition": "Лента обновлена",
+ "updatedAt": "2026-12-31T19:58:00+02:00",
+ "edition": "Вечерняя сводка",
  "urgent": null,
  "sections": {
   "estonia": [
    {
-    "title": "Шестимесячный Euribor вырос до 3,185%",
-    "text": "Шестимесячная европейская межбанковская ставка предложения (Euribor), к которой привязано большинство жилищных кредитов в Эстонии, 30 декабря выросла да 3,185%.",
+    "title": "В новогоднюю ночь транспорт Таллинна ходит до 3:00",
+    "text": "Основные маршруты будут работать дольше обычного. У площади Вабадузе из-за концерта действуют ограничения движения и парковки.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238019/v-novogodnjuju-noch-obwestvennyj-transport-v-tallinne-budet-rabotat-dolshe-obychnogo",
+    "hot": true
+   },
+   {
+    "title": "Кибератака на Holm Bank: утекли данные клиентов",
+    "text": "Злоумышленники получили часть данных клиентов, были и несанкционированные операции по кредитным картам. Клиентам стоит проверить выписки.",
+    "source": "ERR News",
+    "url": "https://news.err.ee/1610237677/criminals-access-holm-bank-customer-data-in-cyberattack",
+    "hot": true
+   },
+   {
+    "title": "Шестимесячный Euribor поднялся до 3,185%",
+    "text": "От этой ставки зависит большинство жилищных кредитов в Эстонии, так что платежи по ним продолжают расти.",
     "source": "ERR",
     "url": "https://rus.err.ee/1610237950/shestimesjachnyj-euribor-vyros-do-3-185"
    },
    {
-    "title": "Социолог: обороне Эстонии необходим более ориентированный на человека взгляд в будущее",
-    "text": "Говоря о будущем обороны Эстонии, основное внимание уделяют беспилотникам, снарядам и другим технологическим возможностям, однако стоит гораздо больше осознавать, что будущее создают люди, поведение которых значительно менее…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237905/sociolog-oborone-jestonii-neobhodim-bolee-orientirovannyj-na-cheloveka-vzgljad-v-buduwee"
-   },
-   {
-    "title": "Доля электромобилей в продажах новых автомобилей в Германии превысила 25%",
-    "text": "В Германии в 2026 году было продано более 800 000 новых автомобилей исключительно с электрическим двигателем, а их доля в продажах новых автомобилей превысила 25%.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237938/dolja-jelektromobilej-v-prodazhah-novyh-avtomobilej-v-germanii-prevysila-25"
-   },
-   {
-    "title": "Иван Стойкович вернулся в \"Пайде\" на должность руководителя игровой методики",
-    "text": "Сербский специалист Иван Стойкович вернулся в тренерский штаб футбольного клуба \"Пайде\". Он займет должность руководителя методической работы основной команды, которую возглавляет Тармо Кинк.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237932/ivan-stojkovich-vernulsja-v-pajde-na-dolzhnost-rukovoditelja-igrovoj-metodiki"
-   },
-   {
-    "title": "В декабре биржевое электричество в Эстонии в годовом сравнении было дороже почти на 80%",
-    "text": "В декабре средняя цена на электроэнергию в эстонской ценовой зоне биржи Nord Pool снизилась почти на 20% по сравнению с предшествовавшим месяцем. Однако в годовом сравнении рост составил почти 80%.",
+    "title": "Электричество в декабре подорожало почти на 80% за год",
+    "text": "По сравнению с ноябрём цена на бирже снизилась почти на 20%, но 2026 год в целом стал самым дорогим за четыре года.",
     "source": "ERR",
     "url": "https://rus.err.ee/1610237845/v-dekabre-birzhevoe-jelektrichestvo-v-jestonii-v-godovom-sravnenii-bylo-dorozhe-pochti-na-80"
    },
    {
-    "title": "Смотровая вышка на Вируском болоте закрыта для посетителей",
-    "text": "Центр управления государственными лесами (RMK) закрыл смотровую вышку на учебной тропе Вируского болота, поскольку в ходе строительного аудита были выявлены повреждения, вызванные проседанием вышки. В целях обеспечения…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237902/smotrovaja-vyshka-na-viruskom-bolote-zakryta-dlja-posetitelej"
+    "title": "Рождаемость в Эстонии упала до минимума за сто лет",
+    "text": "По данным Департамента статистики, детей в 2026 году родилось меньше, чем когда-либо за век, спад идёт почти по всей стране.",
+    "source": "ERR News",
+    "url": "https://news.err.ee/1610237659/estonia-s-2026-births-fall-to-lowest-in-a-century"
    },
    {
-    "title": "Кюлли Таро: ожидание сокращений может быть хуже самих сокращений",
-    "text": "Если предвыборные обещания планируется финансировать за счет сокращений, то тратятся деньги, которые еще не были сэкономлены. Не стоит верить громким обещаниям о том, что придет новое правительство и сократит государственные…",
+    "title": "Полиция с марта откажется от мобильных камер скорости",
+    "text": "Восемь сотрудников, которые устанавливали камеры, будут сокращены. Часть депутатов считает решение ошибкой.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610237618/kjulli-taro-ozhidanie-sokrawenij-mozhet-byt-huzhe-samih-sokrawenij"
-   },
-   {
-    "title": "В Тарту пожар сделал непригодной для проживания квартиру семьи с двумя детьми, погибла кошка",
-    "text": "31 декабря в 2:50 в Центр тревоги сообщили о пожаре в квартире на четвертом этаже многоквартирного дома, расположенного на улице Мыйзавахе в Тарту. По словам звонившего, чувствовался запах гари, а лестничная клетка заполнилась…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237869/v-tartu-pozhar-sdelal-neprigodnoj-dlja-prozhivanija-kvartiru-semi-s-dvumja-detmi-pogibla-koshka"
+    "url": "https://rus.err.ee/1610238016/policija-sokratit-vosem-sotrudnikov-v-svjazi-s-otkazom-ot-mobilnyh-kamer-kontrolja-skorosti"
    }
   ],
   "world": [
    {
-    "title": "Война в Украине: Россия и Украина обменялись пленными по формуле «350 на 350»",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c6kgg2k8y0e3t?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Куба заявляет, что «не склонится» перед США. Вашингтон рекомендует своим гражданам покинуть остров",
-    "text": "«Мы не готовы к тому, чтобы нас называли трусами, и тем более — сдаваться и преклоняться перед империей», — заявил президент Кубы Мигель Диас-Канель. Посольство США на Кубе рекомендовало своим гражданам рассмотреть возможность…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cqdrrgnp60k8o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "СМИ: в ЦРУ пришли к выводу, что обнаруженные на Кубе дроны не угрожали США",
-    "text": "ЦРУ пришло к выводу, что беспилотники кубинского производства не способны достичь территории США.",
+    "title": "Россия и Украина начали 48-часовое новогоднее перемирие",
+    "text": "Второй из трёх праздничных периодов прекращения огня при посредничестве США продлится до 2 января. Накануне в Харькове от удара дрона погиб ребёнок.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610237944/smi-v-cru-prishli-k-vyvodu-chto-obnaruzhennye-na-kube-drony-ne-ugrozhali-ssha"
+    "url": "https://rus.err.ee/1610237683/1772-j-den-vojny-v-harkove-v-rezultate-udara-drona-pogib-rebenok"
    },
    {
-    "title": "FT: строительство морских ветропарков в Европе сталкивается с большими проблемами",
-    "text": "Строительство крупных морских ветряных электростанций в Европе столкнулось с серьезными трудностями из-за высоких процентных ставок по банковским кредитам и роста цен на строительные материалы.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237878/ft-stroitelstvo-morskih-vetroparkov-v-evrope-stalkivaetsja-s-bolshimi-problemami"
-   },
-   {
-    "title": "Трамп обдумывает новые удары по Ирану, сообщают СМИ. Иран заявляет, что готов к бою",
-    "text": "Администрация Дональда Трампа, как сообщается, всерьез рассматривает возможность возобновления крупномасштабных военных ударов до того, как демократы получат контроль над Конгрессом на следующей неделе.",
+    "title": "Завершён крупнейший обмен пленными: по 1702 с каждой стороны",
+    "text": "Финальный этап прошёл на белорусско-украинской границе. Обмен согласовали в ноябре на переговорах в Абу-Даби.",
     "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/ck5yygd28rr4o?at_medium=RSS&at_campaign=rss"
+    "url": "https://www.bbc.com/russian/articles/cmn88v1732q2o"
    },
    {
-    "title": "По 1702 человека с каждой стороны. Россия и Украина завершили самый масштабный обмен пленными с начала войны",
-    "text": "На белорусско-украинской границе прошел очередной обмен пленными между Россией и Украиной по формуле «350 на 350». На этом завершился второй этап двухдневного обмена пленными, а вместе с ним и масштабный обмен, о котором стороны…",
+    "title": "США советуют своим гражданам покинуть Кубу",
+    "text": "После американских ударов по верфи в Гаване посольство рекомендовало выехать. Президент Кубы заявил, что страна не уступит.",
     "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cmn88v1732q2o?at_medium=RSS&at_campaign=rss"
+    "url": "https://www.bbc.com/russian/articles/cqdrrgnp60k8o"
    },
    {
-    "title": "В Литве почти вдвое повысили налог на напитки с сахаром и подсластителями",
-    "text": "Сейм Литвы почти вдвое увеличил акцизы на подслащенные напитки. Планируется, что это принесет в бюджет дополнительно около 16 млн евро, а общие поступления составят примерно 50 млн евро. Кроме того, ожидается, что повышение…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237887/v-litve-pochti-vdvoe-povysili-nalog-na-napitki-s-saharom-i-podslastiteljami"
+    "title": "СМИ: Трамп рассматривает новые удары по Ирану",
+    "text": "По данным прессы, администрация обсуждает удары до того, как демократы получат контроль над Конгрессом. Иран заявляет о готовности ответить.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/ck5yygd28rr4o"
    },
    {
-    "title": "Более облачные ночи в тропиках усиливают замкнутый круг изменения климата",
-    "text": "Когда температура поверхности Земли повышается, некоторые тропические кучево-дождевые облака начинают формироваться не днем, а ночью – как над сушей, так и над океаном. В результате возникает замкнутый круг: в безоблачные дни…",
+    "title": "В Турции автобус с туристами упал в ущелье, 23 погибших",
+    "text": "Авария произошла утром в провинции Эрзурум, ранены 26 человек. Начато расследование.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610237866/bolee-oblachnye-nochi-v-tropikah-usilivajut-zamknutyj-krug-izmenenija-klimata"
+    "url": "https://rus.err.ee/1610237794/v-turcii-sorvalsja-v-propast-avtobus-s-turistami-pogibli-23-cheloveka"
+   },
+   {
+    "title": "Зеленский снял Залужного с поста посла в Великобритании",
+    "text": "Указом президента Залужный также освобождён от обязанностей представителя Украины в Международной морской организации.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238079/zelenskij-osvobodil-zaluzhnogo-ot-dolzhnosti-posla-ukrainy-v-velikobritanii"
    }
   ],
   "tech": [
    {
-    "title": "2027-й станет годом ИИ-гаджетов — OpenAI, Apple, M**a и стартапы готовят заменители смартфонов",
-    "text": "В 2027 году мировой рынок ждёт масштабный приток новых устройств с искусственным интеллектом, призванных вывести виртуальных помощников за пределы смартфонов и сделать частью повседневной жизни, пишет Financial Times. Первые…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153311/2027y-stanet-godom-iigadgetov-openai-apple-meta-i-startapi-gotovyat-zameniteli-smartfonov"
+    "title": "Хакеры украли у Google код двух моделей Gemini",
+    "text": "Атака произошла на Рождество, расследованием занялось ФБР. Это одна из самых серьёзных утечек в индустрии ИИ.",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
    },
    {
-    "title": "Как книги на полке — японский метод компоновки памяти HBM обманул физиков и удивил экономистов",
-    "text": "Сегодня скорость работы ИИ упирается в объём и пропускную способность памяти HBM, которая сама сидит, чуть ли не на голове у процессора. Такие скученность и компоновка усложняют охлаждение и производство, с чем решили поспорить…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153310/kak-knigi-na-polke-yaponskiy-metod-komponovki-pamyati-hbm-obmanul-fizikov-i-udivil-ekonomistov"
+    "title": "Франция: утечка данных в агентстве паспортов и ID",
+    "text": "МВД сообщило о вероятной компрометации личных данных и приостановило онлайн-сервисы агентства.",
+    "source": "Bloomberg via Techmeme",
+    "url": "https://www.techmeme.com/261231/p11#a261231p11"
    },
    {
-    "title": "Моддер показала, как классическая GTA выглядела бы в 3D — с машинами из GTA III, системой повреждений и физикой груди",
-    "text": "Пока весь мир говорит о GTA VI, моддер Инда Солаграсия Ари Тиранда (Indah Solagracia Arie Tiranda) показала, как классический криминальный боевик Grand Theft Auto от DMA Design (будущая Rockstar Games) выглядел бы в 3D. Источник…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153307/modder-pokazala-kak-klassicheskaya-gta-viglyadela-bi-v-3d-s-mashinami-iz-gta-iii-sistemoy-povregdeniy-i-fizikoy-grudi"
+    "title": "37signals: публичный ключ открыл доступ к 76 тыс. аккаунтов",
+    "text": "Внутренний ключ больше года был в открытом доступе, затронуты Basecamp, HEY и другие продукты компании.",
+    "source": "9to5Mac via Techmeme",
+    "url": "https://www.techmeme.com/261231/p8#a261231p8"
    },
    {
-    "title": "Интернету пора менять защиту — АНБ США назвало алгоритмы шифрования, которые ИИ научился взламывать",
-    "text": "АНБ США обнародовало список алгоритмов шифрования, которые, по его оценке, стали уязвимыми в свете новых открытий, сделанных с помощью ИИ. Ведомство настоятельно рекомендовало организациям как можно скорее отказаться от этих…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153306/internetu-pora-menyat-zashchitu-anb-ssha-nazvalo-algoritmi-shifrovaniya-kotorie-ii-nauchilsya-vzlamivat"
+    "title": "Китайские смартфоны теряют рынок Европы",
+    "text": "Их доля в 2026 году упала до 19% с 25% годом ранее. Дешёвым моделям мешает рост цен на память.",
+    "source": "FT via Techmeme",
+    "url": "https://www.techmeme.com/261231/p2#a261231p2"
    },
    {
-    "title": "Миллиарды убийств и миллионы поглаженных котиков: Ubisoft раскрыла статистику игроков Assassin’s Creed Black Flag Resynced за 2026 год",
-    "text": "Французский издатель и разработчик Ubisoft решил напомнить, чем уходящий год запомнился для сообщества нашумевшего пиратского боевика с открытым миром Assassin’s Creed Black Flag Resynced. Источник изображения: Steam (bjlst11)",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153304/milliardi-ubiystv-i-millioni-poglagennih-kotikov-ubisoft-raskrila-statistiku-igrokov-assassins-creed-black-flag-resynced-za-2026-god"
+    "title": "Snapchat введёт лимит 90 минут в день для подростков",
+    "text": "Ограничение, ночные запреты и контроль над лентой рекомендаций входят в мировое соглашение с американскими штатами.",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
    },
    {
-    "title": "Память для смартфонов пошла вразнос: оперативная подорожает на 21 %, а флеш-память подешевеет",
-    "text": "В первом квартале 2027 года цены на разные типы микросхем памяти для смартфонов будут двигаться в противоположных направлениях. По прогнозу аналитической компании SigmaIntell, контрактные цены на мобильную оперативную память…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153297/pamyat-dlya-smartfonov-poshla-vraznos-operativnaya-podorogaet-na-21-a-fleshpamyat-podesheveet"
-   },
-   {
-    "title": "У GeForce GTX 1650 тоже научились разблокировать ядра CUDA — у всех по-разному, но всегда с ускорением",
-    "text": "Энтузиастам удалось превратить бюджетную видеокарту GeForce GTX 1650 в ускоритель с 2304 ядрами CUDA — столько же имеет GeForce RTX 2070. С помощью бесплатной утилиты nv-uefi-unlocker удалось активировать отключённые…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153302/u-geforce-gtx-1650-toge-nauchilis-razblokirovat-yadra-cuda-u-vseh-poraznomu-no-vsegda-s-uskoreniem"
-   },
-   {
-    "title": "GeForce RTX 20 и GTX 16 без ведома Nvidia получили Resizable BAR — прирост FPS до 17 %",
-    "text": "Владельцы видеокарт Nvidia поколения Turing получили возможность повысить производительность в играх за счёт технологии Resizable BAR, официальную поддержку которой Nvidia реализовала лишь начиная с GeForce RTX 30. Активировать…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153301/geforce-rtx-20-i-gtx-16-bez-vedoma-nvidia-poluchili-resizable-bar-prirost-fps-do-17-"
+    "title": "2027-й обещает стать годом ИИ-гаджетов",
+    "text": "OpenAI, Apple и другие компании готовят новые устройства с ИИ, которые могут частично заменить смартфон.",
+    "source": "Techmeme",
+    "url": "https://www.techmeme.com/261231/p6#a261231p6"
    }
   ],
   "tartu": [
    {
-    "title": "Kerr Kriisa: Tartu Ülikool ei ole lepingut garanteerinud",
-    "text": "",
-    "source": "https://www.paevauudised.ee/",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0xkRnRPMk96UmZJOUtEekVmbmZxTWxINDI2QmJDOXN5TlRibThlekx4VzdlSGJGeHZUOGh3dC05bWZiSFRJcFpfMjhCSXZROVBObzBtem5hMmZoUTRzVkFDN1ZDVFZfWEI5REhTSE1CbEdhRl8ydF9LcTBkOUtsMU1yelpaTlFQSnhHaV92VGVzUkMyb1NiWWJHQUR0bXM?oc=5"
-   },
-   {
-    "title": "Tartu aasta teoks valiti Tartu Ülikool Maks & Moorits korvpallimeeskonna Eesti meistri tiitel",
-    "text": "",
-    "source": "Tartu",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2NMTTZobU9WS2M3ZXZSSU9BMjNhTHJKb0sxV2ZDQm9feDBoQWVreXR4YTZGN2c3T1ROWXc3T0NLNFpIRDdSeGF6eWE2MC1DSDdWdTQ0bDJPM05NaGRjck1STks1X1FzQ202eWZGZGFoTkpDd1g4QjhEdE5zSW9FaVpLQ3pFUFAzbDN3blFSUnZJQ0I1Vk4tRmMwX3Rzbl84R251NWxwejhoT1c1cktBWlo1cVE5bE0?oc=5"
-   },
-   {
-    "title": "AASTA TEGU 2026 ⟩ Rahvas valis Tartu aasta teoks korvpallimeeskonna meistritiitli",
-    "text": "",
-    "source": "Tartu Postimees",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUI4bHltY2syWFh3UlUwX19TQW5YZFFvSTE1VEJsNUZzczF0bWNIUVh5STUta2tlbXU0Znk3ZDBFc25yOEhrclNGSEFxLXhRS1RWVTFwczdoeVRpcUdiMWJocEFXYmdLMk83WEdhX2JTWEVxZ1RINlp4ZmVaYUFwZ1pOdXVLSkxHcll6QVp1eFI1cUJ2eHF3aXdEYXhBMlFpMExrTTU5SnJYYjdrSmcyWFNBVUI?oc=5"
-   },
-   {
-    "title": "Talts: Tartu Ülikool pole Kriisale lepingut garanteerinud",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVVF0aEN3R25rdmY4a19DNDBGZkQwSGFCS1lTRGtEWXBvOGJ5U0lzRGNkRS1IVW9wVTdBZ0JMVXJ2cnFlNktPaDlKR3FFbzZ0dGEzTHhyWmoyX3VjMndTS3RzU0lNbjhKMlkycllwTUZMTnU4NEZXUXpmbmtkbFQ4V3VFUTVZUDJYaFkxTV9UbkVPUQ?oc=5"
-   },
-   {
-    "title": "Valitsus otsustas kinnitada Tartu Ülikooli nõukogu uue koosseisu",
-    "text": "",
+    "title": "11 научных команд вошли в программу ускорения deep tech",
+    "text": "Из 63 претендентов отобраны проекты от безмагнитного мотора для дронов до медустройства для собак.",
     "source": "Tartu Ülikool",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdVpwbTdVS2c4T3Z2cGU0SmpjQ0xmZXJ5WVh4c09wLXBhM3YwUENkWGNjMmVVa0dleHFySzBnSEVKcFZRalV1NXB5eThwVklSb0hxNjR3UXFvNmhTWXEtSjBWV1NtM2drTjRTZld4cGJjSlRRNGhUZ1JlV1pNOWhNT0ZfSWVGYzJtMFVwSnpiZjA?oc=5"
+    "url": "https://ut.ee/et/uudis/magnetivabast-droonimootorist-koerte-terviseseadmeni-suvatehnoloogia-kiirendiprogrammis"
+   },
+   {
+    "title": "«Прогноз погоды инфополя» поможет заметить манипуляции",
+    "text": "Учёные университета предлагают инструмент, чтобы перед выборами распознавать приёмы влияния в медиа.",
+    "source": "Tartu Ülikool",
+    "url": "https://ut.ee/et/uudis/inforuumi-ilmateade-aitab-margata-valimiste-eel-meedias-levivaid-mojutusvotteid"
+   },
+   {
+    "title": "Начат тендер на новый учебно-научный корпус в Маарьявялья",
+    "text": "Первый этап включает зал для робототехники и дронов, парковку на 300 мест и коммуникации.",
+    "source": "Tartu Ülikool",
+    "url": "https://ut.ee/et/uudis/tartu-ulikool-kuulutas-valja-hanke-maarjavalja-uue-oppe-ja-teadushoone-esimese-etapi-ehitaja"
    }
   ],
-  "brawl": []
+  "brawl": [
+   {
+    "title": "Сезон 58 стартует 7 января",
+    "text": "До этого идёт праздничный сезон Brawlidays. Бесплатный Brawl Pass Plus нужно успеть забрать до утра 7 января.",
+    "source": "timesaver.gg",
+    "url": "https://timesaver.gg/blog/brawl-stars-next-brawl-talk"
+   },
+   {
+    "title": "Следующий Brawl Talk ждут в начале января",
+    "text": "Supercell пока не назвала дату, обычно её объявляют за день. Последний Brawl Talk представил Thunder Frogs и дуэт Rey и Ruby.",
+    "source": "BrawlBetter",
+    "url": "https://www.brawlbetter.com/updates/brawl-talk"
+   }
+  ]
  }
 }
