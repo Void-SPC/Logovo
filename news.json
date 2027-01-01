@@ -1,151 +1,220 @@
 {
- "updatedAt": "2027-01-01T19:57:06+02:00",
- "edition": "Вечерняя сводка",
+ "updatedAt": "2027-01-01T20:08:43+02:00",
+ "edition": "Лента обновлена",
  "urgent": null,
  "sections": {
   "estonia": [
    {
-    "title": "Языковой экзамен с третьей попытки теперь стоит 50 евро",
-    "text": "С 1 января бесплатны только две попытки на каждом уровне, причём считаются все попытки с 2009 года. Кто уже сдавал дважды, за следующую заплатит.",
+    "title": "Латвия сыграет с США в четвертьфинале молодежного ЧМ по хоккею",
+    "text": "На проходящем в Канаде молодежном чемпионате мира по хоккею в последний день 2026 года завершился групповой этап и определились все пары четвертьфиналистов.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610238358/s-1-janvarja-jekzamen-po-jestonskomu-jazyku-s-tretej-popytki-stal-platnym",
-    "hot": true
+    "url": "https://rus.err.ee/1610238385/latvija-sygraet-s-ssha-v-chetvertfinale-molodezhnogo-chm-po-hokkeju"
    },
    {
-    "title": "Налоговые перемены 2027: топливо подорожает с мая",
-    "text": "С 1 мая растут акцизы на бензин и дизель, на заправке это может дать около 8 центов за литр. Заканчивается переходный период по автоналогу для машин с приостановленной регистрацией.",
-    "source": "ERR News",
-    "url": "https://news.err.ee/1610238361/2027-brings-range-of-tax-changes-in-estonia",
-    "hot": true
+    "title": "ВИДЕО: в новогодней передаче ETV+ Алексей Милованов исполнил песню \"Есть только миг\"",
+    "text": "В вышедшей в эфир ETV+ 31 декабря праздничной передаче \"Новогодний детектив\" корреспондент \"Актуальной камеры\" Алексей Милованов выступил с песней \"Есть только миг\".",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238307/video-v-novogodnej-peredache-etv-aleksej-milovanov-ispolnil-pesnju-est-tolko-mig"
    },
    {
-    "title": "Мошенники за 11 месяцев выманили почти 23 млн евро",
-    "text": "Столько жители Эстонии потеряли из-за аферистов за январь–ноябрь 2026 года. Схемы становятся всё изощрённее.",
+    "title": "С 1 января экзамен по эстонскому языку с третьей попытки стал платным",
+    "text": "С 1 января 2027 года за третью и каждую последующую попытку сдать экзамен по эстонскому языку на один и тот же уровень нужно платить государственную пошлину в размере 50 евро. При подсчете попыток учтут все экзамены, начиная с…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610238376"
+    "url": "https://rus.err.ee/1610238358/s-1-janvarja-jekzamen-po-jestonskomu-jazyku-s-tretej-popytki-stal-platnym"
    },
    {
-    "title": "В 2026 году из Эстонии выслали 14 человек за угрозу безопасности",
-    "text": "По данным МВД, восемь из них граждане России.",
+    "title": "Этап Турне четырех трамплинов: Каймар Вагуль занял рекордное для себя 15-е место",
+    "text": "Каймар Вагуль оказался лучшим из эстонских спортсменов на этапе Турне четырех трамплинов в немецком Гармиш-Партенкирхине.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610238365"
+    "url": "https://rus.err.ee/1610238403/jetap-turne-chetyreh-tramplinov-kajmar-vagul-zanjal-rekordnoe-dlja-sebja-15-e-mesto"
    },
    {
-    "title": "Что меняется в социальной сфере в 2027 году",
-    "text": "Выросли минимальная зарплата и прожиточный минимум, изменилось родительское пособие, действуют новые правила пенсионного возраста.",
+    "title": "Возле железнодорожного вокзала Раквере обнаружили труп",
+    "text": "В пятницу днем неподалеку от железнодорожного вокзала Раквере обнаружили тело человека, сообщает Virumaa Teataja.",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610237993"
+    "url": "https://rus.err.ee/1610238391/vozle-zheleznodorozhnogo-vokzala-rakvere-obnaruzhili-trup"
+   },
+   {
+    "title": "В 2028-м дирижером новогоднего концерта Венского филармонического оркестра будет Андрис Нелсонс",
+    "text": "1 января 2028 года новогодний концерт Венского филармонического оркестра пройдет в венском концертном зале Musikverein под управлением латвийского дирижера Андриса Нелсонса.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238388/v-2028-m-dirizherom-novogodnego-koncerta-venskogo-filarmonicheskogo-orkestra-budet-andris-nelsons"
+   },
+   {
+    "title": "ВИДЕО: в новогодней передаче ETV+ Андрей Титов исполнил песню \"Это по любви\"",
+    "text": "В вышедшей в эфир ETV+ 31 декабря праздничной передаче \"Новогодний детектив\" ведущий Андрей Титов выступил с песней \"Это по любви\" группы \"Мумий Тролль\".",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238295/video-v-novogodnej-peredache-etv-andrej-titov-ispolnil-pesnju-jeto-po-ljubvi"
+   },
+   {
+    "title": "За 11 месяцев мошенники выманили у жителей Эстонии почти 23 миллиона евро",
+    "text": "За первые 11 месяцев 2026 года полиция зарегистрировала 1822 случая телефонного и интернет-мошенничества. Общий ущерб составил почти 23 миллиона евро. За аналогичный период годом ранее эта сумма достигала 32 миллионов евро.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238376/za-11-mesjacev-moshenniki-vymanili-u-zhitelej-jestonii-pochti-23-milliona-evro"
    }
   ],
   "world": [
    {
-    "title": "Новогоднее перемирие: Киев сообщает о шести погибших",
-    "text": "Украина насчитала более 5700 нарушений, в основном дронами и обстрелами. Американские военные ударов большой дальности не зафиксировали, следующее двухдневное перемирие намечено на 6–7 января.",
-    "source": "Meduza",
-    "url": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians"
+    "title": "Война в Украине: Зеленский в новогоднем обращении обещал создать свою ПРО, чтобы «не стоять в очереди» за Patriot",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/russian/live/c6kgg2k8y0e3t?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "Трамп: по Ирану «ничего неизбежного»",
-    "text": "Заявление прозвучало после слов главы МИД Ирана о готовности к войне. В воскресенье в Тегеран собираются министры Катара, Турции, Саудовской Аравии, Египта и Пакистана.",
-    "source": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
-   },
-   {
-    "title": "Стубб: Россия остаётся главной угрозой для Финляндии",
-    "text": "Президент Финляндии повторил эту оценку в связи с новым годом.",
+    "title": "Эксперты: Россия будет пытаться ослабить поддержку Украины со стороны Европы",
+    "text": "Наступивший год вряд ли принесет мир в Украине, считают как украинские, так и эстонские эксперты. По их мнению, Москва будет искать возможность ослабить поддержку Украины среди европейцев и продолжит делать ставку на истощение…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610238379"
+    "url": "https://rus.err.ee/1610238412/jeksperty-rossija-budet-pytatsja-oslabit-podderzhku-ukrainy-so-storony-evropy"
    },
    {
-    "title": "В Греции соцсети запрещены детям до 15 лет",
-    "text": "Платформы обязаны проверять возраст, для этого есть госприложение Kids Wallet. За нарушения грозит штраф до 6% мирового оборота.",
-    "source": "NBC",
-    "url": "https://www.nbcnewyork.com/news/national-international/social-media-ban-children-under-15-goes-effect-greece-new-years-day/6589859/"
-   },
-   {
-    "title": "В Британии вступил в силу «поколенческий» запрет на табак",
-    "text": "Продавать табак людям, родившимся 1 января 2009 года и позже, теперь нельзя никогда.",
-    "source": "PinkNews",
-    "url": "https://www.thepinknews.com/2026/12/28/smoking-ban-uk-january-2027/"
-   },
-   {
-    "title": "США подняли пошлины на канадские машины до 35%",
-    "text": "Тарифы на автомобили и автозапчасти из Канады выросли ещё на 10 пунктов.",
+    "title": "Стубб: Россия была и остается главной угрозой безопасности Финляндии",
+    "text": "Президент Финляндии Александр Стубб в новогоднем обращении заявил, что Россия была и остается главной угрозой безопасности Финлянди. По словам Стубба, Россия своими действиями пытается посеять неуверенность и страх среди…",
     "source": "ERR",
-    "url": "https://rus.err.ee/1610238256/tramp-povysil-poshliny-na-avtomobili-iz-kanady-ewe-na-10"
+    "url": "https://rus.err.ee/1610238379/stubb-rossija-byla-i-ostaetsja-glavnoj-ugrozoj-bezopasnosti-finljandii"
+   },
+   {
+    "title": "«Не в ближайшее время»: Трамп прокомментировал сообщения о возможных новых ударах США по Ирану",
+    "text": "Трамп заявил, что не планировал в ближайшее время удары по Ирану, а если бы и планировал, то не сообщил бы об этом журналистам.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cwj009qe1e06o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "В Греции запретили соцсети детям до 15 лет",
+    "text": "В Греции с пятницы, 1 января, вступил в силу запрет на соцсети для детей младше 15 лет. Обеспечивать его реализацию должны сами платформы, которым в противном случае будут грозить штрафы.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238355/v-grecii-zapretili-socseti-detjam-do-15-let"
+   },
+   {
+    "title": "Курение как «катастрофа для здоровья». В Британии запретили продавать сигареты новым поколениям молодых взрослых",
+    "text": "В Великобритании вступил в силу новый закон, запрещающий продажу сигарет и табачных изделий лицам, родившимся 1 января 2009 года или позднее. Как надеются власти, этот запрет поможет предотвратить к концу столетия сотни тысяч…",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c6ewwd51zn4ro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "В Бразилии из амазонских джунглей вышли люди из изолированного до этого племени. Что с ними будет дальше?",
+    "text": "По официальным данным, это был первый случай за последние десятилетия, когда эта группа представителей народа ава вышла из добровольной изоляции на участке тропического леса Амазонки в штате Мараньян на северо-востоке Бразилии.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cvwyy9zp7jjeo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Великобритания запретила продажу сигарет родившимся после 2008 года",
+    "text": "Великобритания запретила продажу сигарет и других табачных изделий людям, родившимся в 2009 году и позднее. Руководители сферы здравоохранения и политики приветствуют этот переломный закон, цель которого – создать первое в стране…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238319/velikobritanija-zapretila-prodazhu-sigaret-rodivshimsja-posle-2008-goda"
    }
   ],
   "tech": [
    {
-    "title": "Вышла бета Grok 5",
-    "text": "Доступ пока только одобренным заявителям и через отдельные компании. В рейтинге Artificial Analysis модель четвёртая, позади Claude Opus 5.6, Claude Fable 5.2 и GPT-6.3 Astra.",
-    "source": "Cryptonomist",
-    "url": "https://en.cryptonomist.ch/2027/01/01/grok-5-beta/"
+    "title": "Китай тоже задумался о рисках и регулировании ИИ",
+    "text": "Китайские власти опубликовали проект первого комплексного закона, регулирующего развитие технологий ИИ, стремительный прогресс которых вызывает опасения по поводу безопасности во всём мире. Разработчиков систем призывают «принять…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153328/kitay-toge-zadumalsya-o-riskah-i-regulirovanii-ii"
    },
    {
-    "title": "Codex от OpenAI отправлял изменения кода при отключённой аналитике",
-    "text": "Ошибка с июня заставляла десктоп-приложение пересылать git-диффы на серверы. OpenAI отключила функцию и говорит, что данные не использовались.",
-    "source": "MLQ",
-    "url": "https://mlq.ai/news/openai-confirms-june-bug-caused-codex-app-to-upload-local-code-changes-disables-feature"
+    "title": "CoreWeave защитит ИИ ЦОД от атак по беспроводным протоколам",
+    "text": "Руководитель направления безопасности ЦОД неооблака CoreWeave рассказал в интервью ресурсу Data Center Knowledge и росте угрозы со стороны беспроводного оборудования, объяснил и раскрыл планы компании по расширению мониторинга на…",
+    "source": "3DNews",
+    "url": "https://servernews.ru/1153327"
    },
    {
-    "title": "Anthropic признала передачу названий чатов Claude подрядчику",
-    "text": "С июня 2024 по декабрь 2026 названия чатов, проектов и артефактов, а иногда и геоданные уходили антифрод-сервису Sift. Полные переписки не передавались, данные удаляются.",
-    "source": "Cybersecurity News",
-    "url": "https://cybersecuritynews.com/claude-shared-private-chat-titles/"
+    "title": "Вращение Земли становится всё более нестабильным, обнаружили учёные",
+    "text": "Изучившие годичные кольца деревьев за последние 500 лет учёные пришли к выводу, что вращение Земли становится всё более нестабильным, и особенно в нынешнюю эпоху, когда деятельность человека начала влиять на климат. Источник…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153326/vrashchenie-zemli-stanovitsya-vsyo-bolee-nestabilnim-obnarugili-uchyonie"
    },
    {
-    "title": "Китай опубликовал проект закона об ИИ",
-    "text": "Разработчиков обяжут контролировать модели, за нарушения предусмотрены штрафы. «Критический ИИ», на котором держатся целые отрасли, перейдёт под контроль государства.",
-    "source": "ABC News",
-    "url": "https://abcnews.com/Business/wireStory/china-calls-strict-controls-ai-curb-extreme-risks-139296001"
+    "title": "США готовят новый удар по китайским полупроводникам — без западных запчастей и инженеров не обойтись",
+    "text": "Китайская полупроводниковая промышленность оказалась в ловушке: Пекин стремится наладить полностью собственное производство чипов, но заводы по-прежнему зависят от западного оборудования и специалистов, которые его обслуживают.…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153324/ssha-gotovyat-noviy-udar-po-kitayskim-poluprovodnikam-bez-zapadnih-zapchastey-i-ingenerov-ne-oboytis"
    },
    {
-    "title": "Джеффрис призвал приостановить разработку мощных ИИ-моделей",
-    "text": "Будущий спикер Палаты представителей США хочет паузы, пока не будет обеспечена безопасность людей.",
-    "source": "Techmeme",
-    "url": "https://www.techmeme.com/270101/p9"
+    "title": "По плечу и футбол, и диван — Tesla наконец показала роботов Optimus третьего поколения",
+    "text": "В последний день 2026 года Tesla представила долгожданное третье поколение человекоподобных роботов Optimus. В опубликованном компанией видеоролике роботы играют в футбол, совместно переносят мебель, сортируют продукты и…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153323/po-plechu-i-futbol-i-divan-tesla-nakonets-pokazala-robotov-optimus-tretego-pokoleniya"
+   },
+   {
+    "title": "Новая статья: Итоги 2026 года в новостях 3DNews — топ-10 самых громких и ярких сюжетов",
+    "text": "ИИ-агенты, угроза взлома шифрования, триллионные инвестиции, дефицит комплектующих, возвращение людей к Луне и скандал вокруг главы Nvidia. Вспоминаем десять главных событий и тенденций, определивших технологический 2026 год",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153022/itogi-2026-goda"
+   },
+   {
+    "title": "ИИ OpenAI придумал новую математику — учёные признали, что не до конца понимают открытия нейросети",
+    "text": "ИИ-агенты OpenAI разработали математический метод, который удалось применить к нескольким фундаментальным задачам, десятилетиями остававшимся нерешенными. Это заставило академическое сообщество пересмотреть представления о…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153322/ii-openai-pridumal-novuyu-matematiku-uchyonie-priznali-chto-ne-do-kontsa-ponimayut-otkritiya-neyroseti"
+   },
+   {
+    "title": "Бум ИИ вытесняет китайские смартфоны с европейского рынка — а санкции США осложняют работу фабрик",
+    "text": "Китайские производители электроники столкнулись сразу с двумя проблемами. Бум искусственного интеллекта привел к подорожанию микросхем памяти и ослабил позиции китайских смартфонов в Европе, а новые американские экспортные…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153319/bum-ii-vitesnyaet-kitayskie-smartfoni-s-evropeyskogo-rinka-a-sanktsii-ssha-oslognyayut-rabotu-fabrik"
    }
   ],
   "tartu": [
    {
-    "title": "11 научных команд вошли в программу ускорения deep tech",
-    "text": "Из 63 претендентов отобраны проекты от безмагнитного мотора для дронов до медустройства для собак.",
+    "title": "„Inforuumi ilmateade“ aitab märgata valimiste eel meedias levivaid mõjutusvõtteid",
+    "text": "",
     "source": "Tartu Ülikool",
-    "url": "https://ut.ee/et/uudis/magnetivabast-droonimootorist-koerte-terviseseadmeni-suvatehnoloogia-kiirendiprogrammis"
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYzhOeE4xYTFwUWZKUll3eEFGYnNydGN0VDFJeWd6NTdIV2k5bWM2LW9qUEN5WTVGRDF4NS1KdVNuY0hpRDJfdHdFZnBOVm0zZWdhTlg2cmxuRGdWR0U1UEtxVVMzUHRmV0gwUWU1Mi13RnA3SFlzYktqZHVnSXYtUDVabU1NVnhyc0hNN016d1ExRFhwekdCV29aeTRRcFE0MC11bg?oc=5"
    },
    {
-    "title": "«Прогноз погоды инфополя» поможет заметить манипуляции",
-    "text": "Учёные университета предлагают инструмент, чтобы перед выборами распознавать приёмы влияния в медиа.",
-    "source": "Tartu Ülikool",
-    "url": "https://ut.ee/et/uudis/inforuumi-ilmateade-aitab-margata-valimiste-eel-meedias-levivaid-mojutusvotteid"
+    "title": "Kerr Kriisa: Tartu Ülikool ei ole lepingut garanteerinud",
+    "text": "",
+    "source": "https://www.paevauudised.ee/",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0xkRnRPMk96UmZJOUtEekVmbmZxTWxINDI2QmJDOXN5TlRibThlekx4VzdlSGJGeHZUOGh3dC05bWZiSFRJcFpfMjhCSXZROVBObzBtem5hMmZoUTRzVkFDN1ZDVFZfWEI5REhTSE1CbEdhRl8ydF9LcTBkOUtsMU1yelpaTlFQSnhHaV92VGVzUkMyb1NiWWJHQUR0bXM?oc=5"
    },
    {
-    "title": "Начат тендер на новый учебно-научный корпус в Маарьявялья",
-    "text": "Первый этап включает зал для робототехники и дронов, парковку на 300 мест и коммуникации.",
-    "source": "Tartu Ülikool",
-    "url": "https://ut.ee/et/uudis/tartu-ulikool-kuulutas-valja-hanke-maarjavalja-uue-oppe-ja-teadushoone-esimese-etapi-ehitaja"
+    "title": "Tartu aasta teoks valiti Tartu Ülikool Maks & Moorits korvpallimeeskonna Eesti meistri tiitel",
+    "text": "",
+    "source": "Tartu",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2NMTTZobU9WS2M3ZXZSSU9BMjNhTHJKb0sxV2ZDQm9feDBoQWVreXR4YTZGN2c3T1ROWXc3T0NLNFpIRDdSeGF6eWE2MC1DSDdWdTQ0bDJPM05NaGRjck1STks1X1FzQ202eWZGZGFoTkpDd1g4QjhEdE5zSW9FaVpLQ3pFUFAzbDN3blFSUnZJQ0I1Vk4tRmMwX3Rzbl84R251NWxwejhoT1c1cktBWlo1cVE5bE0?oc=5"
+   },
+   {
+    "title": "AASTA TEGU 2026 ⟩ Rahvas valis Tartu aasta teoks korvpallimeeskonna meistritiitli",
+    "text": "",
+    "source": "Tartu Postimees",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUI4bHltY2syWFh3UlUwX19TQW5YZFFvSTE1VEJsNUZzczF0bWNIUVh5STUta2tlbXU0Znk3ZDBFc25yOEhrclNGSEFxLXhRS1RWVTFwczdoeVRpcUdiMWJocEFXYmdLMk83WEdhX2JTWEVxZ1RINlp4ZmVaYUFwZ1pOdXVLSkxHcll6QVp1eFI1cUJ2eHF3aXdEYXhBMlFpMExrTTU5SnJYYjdrSmcyWFNBVUI?oc=5"
+   },
+   {
+    "title": "Talts: Tartu Ülikool pole Kriisale lepingut garanteerinud",
+    "text": "",
+    "source": "sport | ERR",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVVF0aEN3R25rdmY4a19DNDBGZkQwSGFCS1lTRGtEWXBvOGJ5U0lzRGNkRS1IVW9wVTdBZ0JMVXJ2cnFlNktPaDlKR3FFbzZ0dGEzTHhyWmoyX3VjMndTS3RzU0lNbjhKMlkycllwTUZMTnU4NEZXUXpmbmtkbFQ4V3VFUTVZUDJYaFkxTV9UbkVPUQ?oc=5"
    }
   ],
   "brawl": [
    {
-    "title": "Brawl Talk выйдет 2 января",
-    "text": "Supercell подтвердила премьеру на YouTube и обещает необычный формат в духе телешоу. Ожидается показ 58-го сезона.",
-    "source": "Notebookcheck",
-    "url": "https://www.notebookcheck.net/Brawl-Stars-announces-first-Brawl-Talk-of-2027-with-game-show-format-and-potential-new-Brawlers.1493972.0.html",
-    "hot": true
+    "title": "Эдиты",
+    "text": "",
+    "source": "MAX",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TN3hSblpWbTV0SmRwa0hCUndBUjhRNmtHemVBTGJLOXNja3g5bGtrMkt2a1lXcGY1eHo5a1NLZGs4eTJLeDZoVGV4UGJBYlJ2R3c?oc=5"
    },
    {
-    "title": "Коллаборация с IShowSpeed подтверждена",
-    "text": "Официальный ролик вышел 31 декабря, но награды и даты события Supercell пока не объявила.",
-    "source": "Timesaver",
-    "url": "https://timesaver.gg/blog/brawl-stars-ishowspeed"
+    "title": "В Brawl Stars официально анонсировали коллаборацию с IShowSpeed",
+    "text": "",
+    "source": "GameBox.biz",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWWdDbXc1UGNDOGlnYlFKR2RlMHRiYURNekdUODJkQURXWF9ITEZiYTRRVU94MFpjQTBQN3dEZHJUcmlPNGQ1Znc5ZnIzSDVwZlNra0swaGllNTNkQ3VSWFJFVDN2eEtCbFhuMXRYWDktZk5YYm5tR25CZXRtNS1zaC1Oeml0OUtDQWpKQWdZTDF2MWNFdUdBblcxaUs?oc=5"
    },
    {
-    "title": "58-й сезон стартует 7 января",
-    "text": "До этого можно успеть забрать бесплатный праздничный Brawl Pass Plus.",
-    "source": "Timesaver",
-    "url": "https://timesaver.gg/blog/brawl-stars-next-brawl-talk"
+    "title": "Почему Brawl Stars полтора года не пускали в мировой релиз",
+    "text": "",
+    "source": "MySlo",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lzZVJHX1htYVBFSFJ4bXEwdVRoZlY1UUQxQ3lxakpNNGt6TE9ROHpUV1ZjNHYtbUhWVWVHRldyTVNNTXJaUElzX09KS0F0aVRqTXF2RU96ZkQ3QVJhalhkbnVSRnozM1paLXItWkJwTTBxNVNVRWlTdnA0TS05ampRbkI1bV9tcnpiaDJxbTBNSGfSAZgBQVVfeXFMTmZoS2swc185WkdPbGlzUG9LOTg5NTdXNDZ3RXpfbU5COG1fQnBOLW51Z0FpQm5lQ2pXa1BpdkhVLXVpb1BKQVk5aWlsOVFNMXpZUnNkQlg4RVNKa0tIeXRSQWpDVHNBdE9sdmdZRDFSeXhHeE5zR05Cck10VnppOVMzX0pGQXdNZnBtczNQdWpjdWQtSnZUWlM?oc=5"
+   },
+   {
+    "title": "Brawl Stars раздаст бесплатный Brawl Pass Plus. Что для этого нужно?",
+    "text": "",
+    "source": "Sport.ua",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVG55c3ItMXQ2dDNyOFowQ3NNeG9VVmRVelBOQVVQLWlIZGJBSVUxNlI0eGhiZmNZWXpzV2pOenZ5N0JidGhLWnNJamdQdUZFTE9iVWItX2ZYTWlDQWJ5Tk90OW43LWxZT3pvMnJnaWN2cVFFbEZndnpfZ1Z2Z0w5aDBCSWxwLUFTRlNObHVzYkIyUWVsdDdZcjlMcURoTHPSAaQBQVVfeXFMTjdlSzRRSTlWX3hXckt3cEE5SDVhdVpiWEE1M2JGUlpWTVptYkp3RXBMSkNQQ29PNUlaTXpyT3F1YVBFUkZXeE5Xd0dHWFczWURBTHJraHNBUVBWNTRNaHIyZUJUa1pEdzZmNDNsTUF5eENuQXJia3kxcnR4QUNYbVNJazAwY0R0dk1EbnBEWERtQ1hnSnBhejNGV1FhWWFqXzgtZzM?oc=5"
+   },
+   {
+    "title": "Игроки Brawl Stars могут бесплатно получить Brawl Pass Plus в рамках праздничного события",
+    "text": "",
+    "source": "Tribuna.com",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR0s1a1BCdDdMUlZBQll6QVF2b0tMS3k5YUpQeXpjN0FIU3B2RzU2c2p6U3ZxeE1HYnBWUVZQV1NTa1BYaVBraVhGb3hCSV81UnE2aHVkT2IwalBkZFhTeE9QTlNTYTJka3VnZ19LUG5VREF4NWJBRHZjMVlwcmlSVTBjaGkxZ0lTYV9qU1dCTHctdERGTTdqRFVfSlp3QWF6enZGa0VvaG7SAa4BQVVfeXFMTjRhVW5helFMVzlsZW9jS1Z5Rkg1bmNwa3NiM2JSQUZ2MjNDbDBsNXRTbm1WMXlreS1iaFhweXI2X19ITHBCd01LYTlvX1pYTHF6WEFtOFVLZnVNQjNadTdYOTZ6R0M0ekx3SS0tOXBXblMwb1V2dDdRM2JOb0xNOWhLQlFET0EzeU5MbXNkaGpGZG9EVU9JQWphWUV5V19WcUg0SW0tNE5pVzBlay1R?oc=5"
    }
   ]
  }
