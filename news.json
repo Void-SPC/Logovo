@@ -1,164 +1,221 @@
 {
-  "updatedAt": "2027-01-02T08:10:00+02:00",
-  "edition": "Утренняя сводка",
-  "urgent": {
-    "title": "США и Израиль возобновили удары по Ирану",
-    "text": "В ночь на 2 января США и Израиль нанесли серию ракетных и авиаударов по Ирану, в том числе по ядерному объекту Фордо; Тегеран обещает «сокрушительный» ответ. Сирены звучали по всему Израилю, о взрывах и ракетной угрозе сообщают из Иордании и Дубая. Возможны рост цен на нефть и топливо и сбои авиасообщения с Ближним Востоком.",
+ "updatedAt": "2027-01-02T08:12:11+02:00",
+ "edition": "Лента обновлена",
+ "urgent": null,
+ "sections": {
+  "estonia": [
+   {
+    "title": "Заболеваемость гриппом в Эстонии за неделю выросла, коронавирусом - снизилась",
+    "text": "В Эстонии продолжает распространяться грипп: за неделю с 21 по 27 декабря зарегистрировали 1302 новых случая заболевания - на 12% больше, чем неделей ранее. В то же время число случаев Covid-19 сократилось на 9%.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610237842/zabolevaemost-grippom-v-jestonii-za-nedelju-vyrosla-koronavirusom-snizilas"
+   },
+   {
+    "title": "В субботу облачно с прояснениями, 0...+4",
+    "text": "В субботу, 2 января, после полудня возможен мокрый снег.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238424/v-subbotu-oblachno-s-projasnenijami-0-4"
+   },
+   {
+    "title": "ВИДЕО: Таллинн, Тарту и Нарва встретили Новый год",
+    "text": "Эстония с размахом встретила Новый год.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238409/video-tallinn-tartu-i-narva-vstretili-novyj-god"
+   },
+   {
+    "title": "\"Юта\" обыграла \"Колорадо\" в \"Зимней классике\" НХЛ",
+    "text": "В Национальной хоккейной лиге в ночь на 1 января в рамках регулярного чемпионата прошел очередной матч на открытом стадионе из серии \"Зимняя классика\", в котором был установлен рекорд лиги.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238415/juta-obygrala-kolorado-v-zimnej-klassike-nhl"
+   },
+   {
+    "title": "\"Актуальная камера\" 01.01.2027 (20:00)",
+    "text": "",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238418/aktualnaja-kamera-01-01-2027-20-00"
+   },
+   {
+    "title": "Лаури Хуссар: новый год будет насыщен политическими событиями",
+    "text": "Новый год принесет нам насыщенное политическими событиями время – предстоят выборы в Рийгикогу. К избирательным урнам стоит идти с критическим мышлением и гражданской ответственностью, чтобы отдать свой голос за содержательные…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610237821/lauri-hussar-novyj-god-budet-nasywen-politicheskimi-sobytijami"
+   },
+   {
+    "title": "Латвия сыграет с США в четвертьфинале молодежного ЧМ по хоккею",
+    "text": "На проходящем в Канаде молодежном чемпионате мира по хоккею в последний день 2026 года завершился групповой этап и определились все пары четвертьфиналистов.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238385/latvija-sygraet-s-ssha-v-chetvertfinale-molodezhnogo-chm-po-hokkeju"
+   },
+   {
+    "title": "ВИДЕО: в новогодней передаче ETV+ Алексей Милованов исполнил песню \"Есть только миг\"",
+    "text": "В вышедшей в эфир ETV+ 31 декабря праздничной передаче \"Новогодний детектив\" корреспондент \"Актуальной камеры\" Алексей Милованов выступил с песней \"Есть только миг\".",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238307/video-v-novogodnej-peredache-etv-aleksej-milovanov-ispolnil-pesnju-est-tolko-mig"
+   }
+  ],
+  "world": [
+   {
+    "title": "Война в Украине: новогоднее перемирие завершилось",
+    "text": "Последние новости, комментарии и видео о войне России против Украины.",
     "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cqzeelry8gn6o"
-  },
-  "sections": {
-    "estonia": [
-      {
-        "title": "Налоговые перемены 2027: НДС, топливо, пенсии, авто",
-        "text": "С нового года в Эстонии меняются взносы во вторую пенсионную ступень, НДС, акцизы на топливо и налоги на машины. Стоит проверить, что коснётся именно вас.",
-        "source": "ERR News",
-        "url": "https://news.err.ee/1610238361/2027-brings-range-of-tax-changes-in-estonia",
-        "hot": true
-      },
-      {
-        "title": "Holm Bank взломали: утекли данные клиентов",
-        "text": "После кибератаки на эстонский Holm Bank часть данных клиентов попала к преступникам, были и несанкционированные операции по картам. Клиентам стоит проверить выписки.",
-        "source": "ERR News",
-        "url": "https://news.err.ee/1610237677/criminals-access-holm-bank-customer-data-in-cyberattack",
-        "hot": true
-      },
-      {
-        "title": "Суббота: облачно, 0...+4, днём мокрый снег",
-        "text": "2 января ожидается переменная облачность, после полудня местами мокрый снег. На дорогах возможна слякоть.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610238424/v-subbotu-oblachno-s-projasnenijami-0-4"
-      },
-      {
-        "title": "Новогодняя ночь: более 600 вызовов полиции, один погибший",
-        "text": "С утра 31 декабря до утра 1 января полиция по всей Эстонии отреагировала на более чем 600 вызовов. Пик пришёлся на часы после полуночи.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610238328/novogodnjaja-noch-v-jestonii-bolee-600-vyzovov-policii-i-odin-pogibshij"
-      },
-      {
-        "title": "Рождаемость в Эстонии упала до минимума за век",
-        "text": "По данным Департамента статистики, в 2026 году родилось меньше детей, чем когда-либо за последние сто лет. Спад идёт почти во всех уездах.",
-        "source": "ERR News",
-        "url": "https://news.err.ee/1610237659/estonia-s-2026-births-fall-to-lowest-in-a-century"
-      },
-      {
-        "title": "В домах по уходу нашли проблемы с гигиеной и приватностью",
-        "text": "Департамент социального страхования и советники канцлера права выявили, что в части домов по уходу подопечным не всегда обеспечены чистота и личное пространство.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610238343/v-domah-po-uhodu-vyjavleny-nedostatki-v-obespechenii-gigieny-i-privatnosti"
-      }
-    ],
-    "world": [
-      {
-        "title": "США и Израиль снова бомбят Иран",
-        "text": "Удары нанесены по военным объектам и ядерному объекту Фордо, впервые в Иране применена бомба GBU-43. Израиль предупреждает, что операция может затянуться.",
-        "source": "BBC",
-        "url": "https://www.bbc.com/russian/articles/cqzeelry8gn6o",
-        "hot": true
-      },
-      {
-        "title": "Новогоднее перемирие в Украине закончилось",
-        "text": "Киев сообщил о тысячах нарушений режима тишины со стороны России, погибли шесть человек, 15 пострадали. Боевые действия возобновляются.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610238244/1773-j-den-vojny-rf-narushila-novogodnee-peremirie-pogibli-shest-chelovek-15-postradali"
-      },
-      {
-        "title": "Куба: дроны на атакованной США верфи были оборонительными",
-        "text": "Гавана заявила, что на разбомблённом объекте хранились до 30 воздушных и 50 морских беспилотников, но не для нападения. США считают кубинскую программу угрозой.",
-        "source": "BBC",
-        "url": "https://www.bbc.com/russian/articles/cmlyyq8e18v8o"
-      },
-      {
-        "title": "Литва возглавила Совет ЕС на полгода",
-        "text": "С 1 января Литва сменила Ирландию на посту председателя Совета Евросоюза. Приоритеты: оборона Европы и продвижение Украины к членству в ЕС.",
-        "source": "ERR",
-        "url": "https://rus.err.ee/1610238298/litva-vozglavila-sovet-es"
-      },
-      {
-        "title": "В Газе при ударах Израиля погибли 20 человек",
-        "text": "Атаки идут почти ежедневно с тех пор, как новый премьер Израиля Гади Айзенкот пообещал покончить с властью ХАМАС.",
-        "source": "BBC",
-        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"
-      },
-      {
-        "title": "Шторм в Калифорнии: наводнения, эвакуации, угроза торнадо",
-        "text": "Из-за ливней впервые в истории перенесли Парад роз и матч Rose Bowl, десятки тысяч домов остались без света.",
-        "source": "BBC",
-        "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
-      }
-    ],
-    "tech": [
-      {
-        "title": "Индия выдала лицензии на спутниковую связь Starlink",
-        "text": "Лицензии получили SpaceX Starlink, Reliance Jio и Eutelsat OneWeb, теперь они ждут распределения частот. Это открывает огромный рынок спутникового интернета.",
-        "source": "Livemint",
-        "url": "https://www.techmeme.com/270102/p1"
-      },
-      {
-        "title": "Утечка в Plaud: хакер получил записи разговоров",
-        "text": "Производитель ИИ-диктофонов сообщил, что посторонний получил доступ к части записей, расшифровок и ИИ-конспектов клиентов. Взлом обнаружен 15 декабря.",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
-      },
-      {
-        "title": "Google подняла цены на Pixel 11 до 350 долларов",
-        "text": "Дороже стали все модели линейки, сильнее всего Pixel 11 Pro. Повышение случилось меньше чем через пять месяцев после старта продаж.",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
-      },
-      {
-        "title": "CES 2027 стартует на следующей неделе",
-        "text": "Крупнейшая выставка электроники пройдёт в Лас-Вегасе: ждут новые ноутбуки, телевизоры, ИИ-гаджеты и автомобильные технологии.",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect"
-      },
-      {
-        "title": "Стартапы США привлекли рекордные 618,5 млрд долларов",
-        "text": "По данным PitchBook, это почти вдвое больше, чем в 2025 году, и около 80% денег ушло в ИИ-компании.",
-        "source": "GeekWire",
-        "url": "https://www.techmeme.com/270101/p14"
-      },
-      {
-        "title": "Умер Стюарт Бранд, один из пионеров интернет-культуры",
-        "text": "Создателю Whole Earth Catalog и сооснователю онлайн-сообщества WELL было 88 лет. Он одним из первых продвигал идею персональных компьютеров.",
-        "source": "The New York Times",
-        "url": "https://www.techmeme.com/270101/p18"
-      }
-    ],
-    "tartu": [
-      {
-        "title": "11 научных стартапов прошли в deep tech акселератор",
-        "text": "Во второй поток программы отобрали 11 из 63 команд: от безмагнитного мотора для дронов и UV-фильтра из микроводорослей до мониторинга воды на пляжах.",
-        "source": "Tartu Ülikool",
-        "url": "https://ut.ee/et/uudis/magnetivabast-droonimootorist-koerte-terviseseadmeni-suvatehnoloogia-kiirendiprogrammis"
-      },
-      {
-        "title": "«Прогноз погоды инфополя» поможет заметить манипуляции",
-        "text": "Исследователи университета запустили инструмент, который перед выборами в Рийгикогу показывает приёмы влияния в медиа и соцсетях.",
-        "source": "Tartu Ülikool",
-        "url": "https://ut.ee/et/uudis/inforuumi-ilmateade-aitab-margata-valimiste-eel-meedias-levivaid-mojutusvotteid"
-      }
-    ],
-    "brawl": [
-      {
-        "title": "Первый Brawl Talk 2027 года сегодня в 18:00",
-        "text": "Премьера на YouTube в 18:00 по Таллинну, формат игрового шоу. На превью видно двух новых бойцов, а в балансе ждут 93 изменения для 36 бойцов.",
-        "source": "Timesaver",
-        "url": "https://timesaver.gg/blog/brawl-stars-next-brawl-talk",
-        "hot": true
-      },
-      {
-        "title": "IShowSpeed появился в Brawl Stars, намёк на 4 января",
-        "text": "Supercell выпустила ролик со стримером, а он сам указал дату 4 января. Скин и награды пока официально не объявлены.",
-        "source": "Timesaver",
-        "url": "https://timesaver.gg/blog/brawl-stars-ishowspeed"
-      },
-      {
-        "title": "Обновление ждут 5 января, 58-й сезон стартует 7-го",
-        "text": "Старт нового сезона в четверг 7 января подтверждён, само обновление ожидается во вторник.",
-        "source": "Timesaver",
-        "url": "https://timesaver.gg/blog/brawl-stars-next-brawl-talk"
-      }
-    ]
-  }
+    "url": "https://www.bbc.co.uk/russian/live/c6kgg2k8y0e3t?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "США и Израиль возобновили совместные авиаудары по Ирану",
+    "text": "США и Израиль в ночь на субботу начали новую совместную военную операцию против Ирана. Тегеран ответил запуском ракет в направлении Израиля. Удары возобновили масштабные боевые действия после нескольких месяцев перерыва в…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238559/ssha-i-izrail-vozobnovili-sovmestnye-aviaudary-po-iranu"
+   },
+   {
+    "title": "США и Израиль возобновили бомбардировки Ирана. Главное",
+    "text": "США и Израиль заявили о нанесении серии ударов по Ирану. Они обвиняют Тегеран, в частности, в разработке оружия массового поражения. Иранские государственные СМИ сообщают о взрывах в нескольких городах.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cqzeelry8gn6o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Анализ: Трамп возобновляет войну с Ираном и готовится к противостоянию с Конгрессом",
+    "text": "Президент США. начал масштабные военные операции на Кубе и в Иране всего за несколько дней до перехода контроля над Конгрессом к демократам, пишет Энтони Зуркер.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/c6geegx41yywo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "«Не в ближайшее время»: Трамп прокомментировал сообщения о возможных новых ударах США по Ирану",
+    "text": "Трамп заявил, что не планировал в ближайшее время удары по Ирану, а если бы и планировал, то не сообщил бы об этом журналистам.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cwj009qe1e06o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Куба заявила, что беспилотники на атакованном США объекте имели оборонительное назначение",
+    "text": "Американская разведка утверждает, что Куба в будущем может предпринять действия, которые подвергнут «граждан, интересы и имущество США риску».",
+    "source": "BBC",
+    "url": "https://www.bbc.com/russian/articles/cmlyyq8e18v8o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "От Бранденбургских ворот до Копакабаны: как мир встретил Новый год",
+    "text": "По всему миру Новый год встречали массовыми гуляньями в знаковых местах и праздничными фейерверками.",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238406/ot-brandenburgskih-vorot-do-kopakabany-kak-mir-vstretil-novyj-god"
+   },
+   {
+    "title": "Эксперты: Россия будет пытаться ослабить поддержку Украины со стороны Европы",
+    "text": "Наступивший год вряд ли принесет мир в Украине, считают как украинские, так и эстонские эксперты. По их мнению, Москва будет искать возможность ослабить поддержку Украины среди европейцев и продолжит делать ставку на истощение…",
+    "source": "ERR",
+    "url": "https://rus.err.ee/1610238412/jeksperty-rossija-budet-pytatsja-oslabit-podderzhku-ukrainy-so-storony-evropy"
+   }
+  ],
+  "tech": [
+   {
+    "title": "Новая статья: Лучшие игры 2026 года: выбор читателей и редакции",
+    "text": "Пусть никто не говорит, что в 2026-ом вышло мало достойных игр! Вообще-то их оказалось столько, что мнения о том, какую назвать лучшей, в нашей редакции разделились, как никогда прежде. Плюс еще GTA VI своей сумасшедшей…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153033/luchshie-igri-2026"
+   },
+   {
+    "title": "Asus отменила рекомендацию выбросить 239 моделей ноутбуков — тачпад удалось спасти",
+    "text": "Asus пересмотрела рекомендации владельцам 239 моделей устаревших ноутбуков, в драйвере тачпада которых обнаружили уязвимость. Компания больше не призывает пользователей прекращать эксплуатацию этих устройств, хотя возобновлять…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153334/asus-otmenila-rekomendatsiyu-vibrosit-239-modeley-noutbukov-tachpad-udalos-spasti"
+   },
+   {
+    "title": "Google встретила Новый год резким повышением цен на смартфоны Pixel 11",
+    "text": "Google повысила цены на смартфоны семейства Pixel 11 менее чем через пять месяцев после их выхода на рынок. Наибольший рост стоимости пришелся на модификации с максимальным объемом встроенной памяти, за которые покупателям теперь…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153333/google-vstretila-noviy-god-rezkim-povisheniem-tsen-na-smartfoni-pixel-11"
+   },
+   {
+    "title": "Claude делился секретами пользователей с посторонними — Anthropic призналась, что передавала данные подрядчику",
+    "text": "Anthropic случайно раскрывала стороннему поставщику данные пользователей Claude, включая названия чатов и в некоторых случаях местоположение. После обнаружения проблемы компания пообещала пересмотреть правила сбора информации…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153329/claude-delilsya-sekretami-polzovateley-s-postoronnimi-anthropic-peredavala-dannie-podryadchiku"
+   },
+   {
+    "title": "Apple сняла с поддержки все 15-дюймовые MacBook Pro с панелью Touch Bar",
+    "text": "Apple обновила список устаревших и снятых с поддержки продуктов, переведя 15-дюймовый MacBook Pro 2019 года во вторую категорию. Таким образом, с поддержки теперь сняты все 15-дюймовые MacBook Pro с панелью Touch Bar. Источник…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153331/apple-snyala-s-poddergki-vse-15dyuymovie-macbook-pro-s-panelyu-touch-bar"
+   },
+   {
+    "title": "Китай тоже задумался о рисках и регулировании ИИ",
+    "text": "Китайские власти опубликовали проект первого комплексного закона, регулирующего развитие технологий ИИ, стремительный прогресс которых вызывает опасения по поводу безопасности во всём мире. Разработчиков систем призывают «принять…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153328/kitay-toge-zadumalsya-o-riskah-i-regulirovanii-ii"
+   },
+   {
+    "title": "CoreWeave защитит ИИ ЦОД от атак по беспроводным протоколам",
+    "text": "Руководитель направления безопасности ЦОД неооблака CoreWeave рассказал в интервью ресурсу Data Center Knowledge и росте угрозы со стороны беспроводного оборудования, объяснил и раскрыл планы компании по расширению мониторинга на…",
+    "source": "3DNews",
+    "url": "https://servernews.ru/1153327"
+   },
+   {
+    "title": "Вращение Земли становится всё более нестабильным, обнаружили учёные",
+    "text": "Изучившие годичные кольца деревьев за последние 500 лет учёные пришли к выводу, что вращение Земли становится всё более нестабильным, и особенно в нынешнюю эпоху, когда деятельность человека начала влиять на климат. Источник…",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/1153326/vrashchenie-zemli-stanovitsya-vsyo-bolee-nestabilnim-obnarugili-uchyonie"
+   }
+  ],
+  "tartu": [
+   {
+    "title": "Kerr Kriisa: Tartu Ülikool ei ole lepingut garanteerinud",
+    "text": "",
+    "source": "https://www.paevauudised.ee/",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0xkRnRPMk96UmZJOUtEekVmbmZxTWxINDI2QmJDOXN5TlRibThlekx4VzdlSGJGeHZUOGh3dC05bWZiSFRJcFpfMjhCSXZROVBObzBtem5hMmZoUTRzVkFDN1ZDVFZfWEI5REhTSE1CbEdhRl8ydF9LcTBkOUtsMU1yelpaTlFQSnhHaV92VGVzUkMyb1NiWWJHQUR0bXM?oc=5"
+   },
+   {
+    "title": "Tartu aasta teoks valiti Tartu Ülikool Maks & Moorits korvpallimeeskonna Eesti meistri tiitel",
+    "text": "",
+    "source": "Tartu",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2NMTTZobU9WS2M3ZXZSSU9BMjNhTHJKb0sxV2ZDQm9feDBoQWVreXR4YTZGN2c3T1ROWXc3T0NLNFpIRDdSeGF6eWE2MC1DSDdWdTQ0bDJPM05NaGRjck1STks1X1FzQ202eWZGZGFoTkpDd1g4QjhEdE5zSW9FaVpLQ3pFUFAzbDN3blFSUnZJQ0I1Vk4tRmMwX3Rzbl84R251NWxwejhoT1c1cktBWlo1cVE5bE0?oc=5"
+   },
+   {
+    "title": "AASTA TEGU 2026 ⟩ Rahvas valis Tartu aasta teoks korvpallimeeskonna meistritiitli",
+    "text": "",
+    "source": "Tartu Postimees",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUI4bHltY2syWFh3UlUwX19TQW5YZFFvSTE1VEJsNUZzczF0bWNIUVh5STUta2tlbXU0Znk3ZDBFc25yOEhrclNGSEFxLXhRS1RWVTFwczdoeVRpcUdiMWJocEFXYmdLMk83WEdhX2JTWEVxZ1RINlp4ZmVaYUFwZ1pOdXVLSkxHcll6QVp1eFI1cUJ2eHF3aXdEYXhBMlFpMExrTTU5SnJYYjdrSmcyWFNBVUI?oc=5"
+   },
+   {
+    "title": "Talts: Tartu Ülikool pole Kriisale lepingut garanteerinud",
+    "text": "",
+    "source": "sport | ERR",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVVF0aEN3R25rdmY4a19DNDBGZkQwSGFCS1lTRGtEWXBvOGJ5U0lzRGNkRS1IVW9wVTdBZ0JMVXJ2cnFlNktPaDlKR3FFbzZ0dGEzTHhyWmoyX3VjMndTS3RzU0lNbjhKMlkycllwTUZMTnU4NEZXUXpmbmtkbFQ4V3VFUTVZUDJYaFkxTV9UbkVPUQ?oc=5"
+   },
+   {
+    "title": "„Jõulutunneli“ üleskutse peale kogunes üliõpilaste stipendiumideks enam kui 200 000 eurot",
+    "text": "",
+    "source": "Tartu Ülikool",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbF9qdUQtZ3NJR3IyMDBqOU5KSVh1VS1Nakt5TWFsY2VXdi1mbWxEWDd1VWczMFdmYWdFbmxVNXZYcDRENl9lVGhncXRaMzc4UUV5eWgyazdWczkxMEZlUk5yN2V5QXJxZzJ0aW1GbEZ5d3VFNm5VR1NhNHZUUFNfSWp4cHkzU2lKTl9RM05JMXg4bDVDQzMzcVh1X3kyMGxHVm1qVzlPLTVBN0RPZllN?oc=5"
+   }
+  ],
+  "brawl": [
+   {
+    "title": "Brawl Stars анонсирует первый Brawl Talk 2027 года в формате игрового шоу с возможным анонсом новых бойцов",
+    "text": "",
+    "source": "Notebookcheck-ru.com",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNlFjZ0tiekM0dy1vMFYteGVLVmlHZWRHLW1xTG0xM1l5NmNFUXV6NnByUHFxaVBpcW1sX0JwTVRJeE5sZUl5dHFkSmdHdXpZRURGT2UteTRULWNXcVBNRzd4cTRQTUFDMXlycF9aOWp3UXppY0VVV1ZyRklhdWtDcjA2OWJEdDR0NmJoRXVnU014cEc4QVlTcHg0bDlSb3BFVHF6SVdhcU1lTXlxMkhTVFV3SFRVNEF1WV9naFdJNnpOemgzTDRZNlo1SnhOb2JWM2VHUVhxUkxNWXV6SGFxWHJSd0loejVXWmt1N1VB?oc=5"
+   },
+   {
+    "title": "Эдиты",
+    "text": "",
+    "source": "MAX",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TN3hSblpWbTV0SmRwa0hCUndBUjhRNmtHemVBTGJLOXNja3g5bGtrMkt2a1lXcGY1eHo5a1NLZGs4eTJLeDZoVGV4UGJBYlJ2R3c?oc=5"
+   },
+   {
+    "title": "В Brawl Stars официально анонсировали коллаборацию с IShowSpeed",
+    "text": "",
+    "source": "GameBox.biz",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWWdDbXc1UGNDOGlnYlFKR2RlMHRiYURNekdUODJkQURXWF9ITEZiYTRRVU94MFpjQTBQN3dEZHJUcmlPNGQ1Znc5ZnIzSDVwZlNra0swaGllNTNkQ3VSWFJFVDN2eEtCbFhuMXRYWDktZk5YYm5tR25CZXRtNS1zaC1Oeml0OUtDQWpKQWdZTDF2MWNFdUdBblcxaUs?oc=5"
+   },
+   {
+    "title": "Почему Brawl Stars полтора года не пускали в мировой релиз",
+    "text": "",
+    "source": "MySlo",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lzZVJHX1htYVBFSFJ4bXEwdVRoZlY1UUQxQ3lxakpNNGt6TE9ROHpUV1ZjNHYtbUhWVWVHRldyTVNNTXJaUElzX09KS0F0aVRqTXF2RU96ZkQ3QVJhalhkbnVSRnozM1paLXItWkJwTTBxNVNVRWlTdnA0TS05ampRbkI1bV9tcnpiaDJxbTBNSGfSAZgBQVVfeXFMTmZoS2swc185WkdPbGlzUG9LOTg5NTdXNDZ3RXpfbU5COG1fQnBOLW51Z0FpQm5lQ2pXa1BpdkhVLXVpb1BKQVk5aWlsOVFNMXpZUnNkQlg4RVNKa0tIeXRSQWpDVHNBdE9sdmdZRDFSeXhHeE5zR05Cck10VnppOVMzX0pGQXdNZnBtczNQdWpjdWQtSnZUWlM?oc=5"
+   },
+   {
+    "title": "Brawl Stars раздаст бесплатный Brawl Pass Plus. Что для этого нужно?",
+    "text": "",
+    "source": "Sport.ua",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVG55c3ItMXQ2dDNyOFowQ3NNeG9VVmRVelBOQVVQLWlIZGJBSVUxNlI0eGhiZmNZWXpzV2pOenZ5N0JidGhLWnNJamdQdUZFTE9iVWItX2ZYTWlDQWJ5Tk90OW43LWxZT3pvMnJnaWN2cVFFbEZndnpfZ1Z2Z0w5aDBCSWxwLUFTRlNObHVzYkIyUWVsdDdZcjlMcURoTHPSAaQBQVVfeXFMTjdlSzRRSTlWX3hXckt3cEE5SDVhdVpiWEE1M2JGUlpWTVptYkp3RXBMSkNQQ29PNUlaTXpyT3F1YVBFUkZXeE5Xd0dHWFczWURBTHJraHNBUVBWNTRNaHIyZUJUa1pEdzZmNDNsTUF5eENuQXJia3kxcnR4QUNYbVNJazAwY0R0dk1EbnBEWERtQ1hnSnBhejNGV1FhWWFqXzgtZzM?oc=5"
+   }
+  ]
+ }
 }
