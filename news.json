@@ -1,190 +1,151 @@
 {
- "updatedAt": "2027-01-02T16:01:39+02:00",
- "edition": "Лента обновлена",
- "urgent": null,
- "sections": {
-  "estonia": [
-   {
-    "title": "Правительство заготовило пакет мер по смягчению шока от цен на электричество",
-    "text": "В ожидании дальнейшего подорожания энергоносителей правительство заблаговременно подготовило пакет мер, направленных на смягчение ценового шока в случае резкого роста стоимости энергии этой зимой. Предусмотренная как для бытовых…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610237975/pravitelstvo-zagotovilo-paket-mer-po-smjagcheniju-shoka-ot-cen-na-jelektrichestvo"
-   },
-   {
-    "title": "Мэр Таллинна объяснил, почему отказался отвечать на вопрос Юрченко о газоне стадиона",
-    "text": "Мэр Таллинна Пеэтер Раудсепп (Isamaa) объяснил отказ отвечать на вопрос депутата горсобрания Юлианны Юрченко (Социал-демократическая партия) о замене газона на стадионе спортивного комплекса Паэ в Ласнамяэ тем, что тема не…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610238721/mjer-tallinna-objasnil-pochemu-otkazalsja-otvechat-na-vopros-jurchenko-o-gazone-stadiona"
-   },
-   {
-    "title": "Антрополог: о воспитанности человека говорит его отношение к людям, которые от него зависят",
-    "text": "В новом выпуске передачи \"Своя правда\", который выйдет в эфир ETV+ в понедельник, 4 января, речь пойдет о хороших манерах и современных представлениях об этикете. Исторически знание правил хорошего тона было одним из признаков…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610238706/antropolog-o-vospitannosti-cheloveka-govorit-ego-otnoshenie-k-ljudjam-kotorye-ot-nego-zavisjat"
-   },
-   {
-    "title": "В Эстонии в воскресенье отметят 107-ю годовщину перемирия в Освободительной войне",
-    "text": "В воскресенье, 3 января, исполнится 107 лет со дня вступления в силу перемирия, завершившего военные действия в Освободительной войне Эстонии.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610238700/v-jestonii-v-voskresene-otmetjat-107-ju-godovwinu-peremirija-v-osvoboditelnoj-vojne"
-   },
-   {
-    "title": "Самые красивые голы сборных Эстонии по футболу в 2026 году забили Кристал и Таммик",
-    "text": "В субботу, 2 января, футбольные журналисты Эстонии подвели итоги выступлений мужской и женской национальных сборных в 2026 году, определив авторов самых красивых голов.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610238553/samye-krasivye-goly-sbornyh-jestonii-po-futbolu-v-2026-godu-zabili-kristal-i-tammik"
-   },
-   {
-    "title": "Эксперт: цены на дизельное топливо в Эстонии могут вырасти почти на 20 центов за литр",
-    "text": "Возобновление военных действий на Ближнем Востоке приведет к росту мировых цен на топливо, который в ближайшие недели отразится и на эстонских автозаправках. Особенно сильно подорожать могут дизельное топливо и авиационный…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610238691/jekspert-ceny-na-dizelnoe-toplivo-v-jestonii-mogut-vyrasti-pochti-na-20-centov-za-litr"
-   },
-   {
-    "title": "Убийство мужчины в Ласнамяэ: подозреваемую женщину взяли под стражу",
-    "text": "Суд по ходатайству прокуратуры взял под стражу на два месяца женщину, подозреваемую в убийстве пожилого мужчины в столичном районе Ласнамяэ. Тело мужчины с признаками насильственной смерти обнаружили в квартире 31 декабря.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610238685/ubijstvo-muzhchiny-v-lasnamjaje-podozrevaemuju-zhenwinu-vzjali-pod-strazhu"
-   },
-   {
-    "title": "Шестимесячный Euribor за год вырос с 2,107% до 3,183%",
-    "text": "Шестимесячная ставка Euribor, к которой привязано большинство жилищных кредитов в Эстонии, к концу 2026 года достигла 3,183%.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610238562/shestimesjachnyj-euribor-za-god-vyros-s-2-107-do-3-183"
-   }
-  ],
-  "world": [
-   {
-    "title": "Война в Украине: 13 человек пострадали в результате удара по многоэтажке в Сумах",
-    "text": "Последние новости, комментарии и видео о войне России против Украины.",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/russian/live/c6kgg2k8y0e3t?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "США и Израиль возобновили бомбардировки Ирана. Главное",
-    "text": "США и Израиль заявили о нанесении серии ударов по Ирану. Они обвиняют Тегеран, в частности, в разработке оружия массового поражения. Иранские государственные СМИ сообщают о взрывах в нескольких городах.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cqzeelry8gn6o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Каю: США могут использовать удары по Ирану для подготовки новых переговоров",
-    "text": "Военная операция США и Израиля против Ирана может быть направлена не только на уничтожение военной инфраструктуры и устранение представителей иранского руководства, но и на создание более выгодных условий для будущих переговоров…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610238712/kaju-ssha-mogut-ispolzovat-udary-po-iranu-dlja-podgotovki-novyh-peregovorov"
-   },
-   {
-    "title": "Операция против верховного лидера Исламской республики: какое влияние она может оказать на Иран",
-    "text": "Одной из целей субботних ударов Израиля по Ирану был верховный лидер Исламской республики Моджтаба Хаменеи. В феврале прошлого года в ходе американо-израильской операции был убит верховный лидер страны аятолла Али Хаменеи, однако…",
-    "source": "BBC",
-    "url": "https://www.bbc.com/russian/articles/cklyygpj0ej7o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "title": "Демократы в Конгрессе США намерены добиваться прекращения войны с Ираном",
-    "text": "Лидеры Демократической партии США заявили, что после начала работы нового состава Конгресса будут добиваться прекращения военной операции против Ирана. Демократы, получившие большинство в обеих палатах по итогам ноябрьских…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610238682/demokraty-v-kongresse-ssha-namereny-dobivatsja-prekrawenija-vojny-s-iranom"
-   },
-   {
-    "title": "Цахкна призвал находящихся на Ближнем Востоке граждан ЭР следовать указаниям местных властей",
-    "text": "Министр иностранных дел Эстонии Маргус Цахкна (Eesti 200) заявил, что ведомство внимательно следит за обострением ситуации на Ближнем Востоке после военной операции США и Израиля против Ирана. По его словам, безопасность…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610238625/cahkna-prizval-nahodjawihsja-na-blizhnem-vostoke-grazhdan-jer-sledovat-ukazanijam-mestnyh-vlastej"
-   },
-   {
-    "title": "1774-й день войны: Украина заявила о почти 9800 нарушениях новогоднего перемирия со стороны РФ",
-    "text": "Российские войска почти 9800 раз нарушили временное перемирие, объявленное на период новогодних праздников, утверждает Генеральный штаб Вооруженных сил Украины. При этом масштабных воздушных атак на украинские города в течение…",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610238577/1774-j-den-vojny-ukraina-zajavila-o-pochti-9800-narushenijah-novogodnego-peremirija-so-storony-rf"
-   },
-   {
-    "title": "Шторм \"Эрик\" оставил без электричества 550 тысяч домохозяйств во Франции",
-    "text": "Из-за шторма \"Эрик\", обрушившегося на Францию, пострадали три человека, а около 550 тысяч домохозяйств остались без электричества. Стихия также нарушила работу транспорта и привела к закрытию Эйфелевой башни.",
-    "source": "ERR",
-    "url": "https://rus.err.ee/1610238574/shtorm-jerik-ostavil-bez-jelektrichestva-550-tysjach-domohozjajstv-vo-francii"
-   }
-  ],
-  "tech": [
-   {
-    "title": "AM4 рано на пенсию: AMD продлит поддержку сокета-долгожителя и представит новые бюджетные чипы",
-    "text": "AMD намерена продлить и без того долгую поддержку процессорного разъёма AM4, а также представить новые продукты начального уровня в 2027 году. О планах компании на предстоящий год рассказал Ёсиаки Сато (Yoshiaki Sato)…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153342/am4-rano-na-pensiyu-amd-prodlit-poddergku-soketadolgogitelya-i-predstavit-novie-byudgetnie-chipi"
-   },
-   {
-    "title": "Роботы-гуманоиды стоят на пороге своего «ChatGPT-момента» — Китай ждёт прорыва уже в 2027 году",
-    "text": "В последние годы представители китайской отрасли робототехники задавались вопросом, когда здесь наступит качественный прорыв, каким было появление ChatGPT в сегменте ИИ. Речь идёт об этапе, когда базовая технология достигает…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153340/robotigumanoidi-stoyat-na-poroge-svoego-chatgptmomenta-kitay-gdyot-proriva-uge-v-2027-godu"
-   },
-   {
-    "title": "США ещё больше усложнили Китаю доступ к передовым ИИ-чипам — закон вступил в силу без подписи Трампа",
-    "text": "Президент США Дональд Трамп (Donald Trump) не стал до крайнего срока 1 января ни подписывать, ни накладывать вето на принятый Конгрессом США законопроект, ужесточающий ограничения на доступ Китая к передовым американским…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153339/vashington-perekril-kitayu-eshchyo-odin-put-k-peredovim-chipam-zakon-vstupil-v-silu-bez-podpisi-trampa"
-   },
-   {
-    "title": "В Гонконге запустили 150-километровую сеть с квантовым шифрованием на на обычном оптоволокне",
-    "text": "Учёные Гонконгского политехнического университета при поддержке телеком-операторов China Mobile Hong Kong и Hong Kong Broadband Network разработали зашифрованную сеть квантовой связи протяжённостью 150 км — она предполагает…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153338/v-gonkonge-zapustili-150kilometrovuyu-set-s-kvantovim-shifrovaniem-na-na-obichnom-optovolokne"
-   },
-   {
-    "title": "Шрифт оказался троянским конём: хакеры научились красть данные банковских карт прямо при оплате",
-    "text": "Исследователи в области кибербезопасности обнаружили вредоносный код JavaScript, который маскируется под файл шрифта и крадёт данные принадлежащих посетителям банковских карт на скомпрометированных веб-страницах. Атака…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153337/shrift-okazalsya-troyanskim-konyom-hakeri-nauchilis-krast-dannie-bankovskih-kart-pryamo-pri-oplate"
-   },
-   {
-    "title": "Физики превратили мыльную плёнку в квантовую лабораторию — пузыри помогли изучить загадочные вихри",
-    "text": "Физики из китайского Университета Цинхуа обнаружили, что обычная мыльная пленка способна воспроизводить волновые процессы, характерные для квантовых жидкостей. Открытие может существенно упростить изучение квантовой…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153335/fiziki-prevratili-milnuyu-plyonku-v-kvantovuyu-laboratoriyu-puziri-pomogli-izuchit-zagadochnie-vihri"
-   },
-   {
-    "title": "Новая статья: Лучшие игры 2026 года: выбор читателей и редакции",
-    "text": "Пусть никто не говорит, что в 2026-ом вышло мало достойных игр! Вообще-то их оказалось столько, что мнения о том, какую назвать лучшей, в нашей редакции разделились, как никогда прежде. Плюс еще GTA VI своей сумасшедшей…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153033/luchshie-igri-2026"
-   },
-   {
-    "title": "Asus отменила рекомендацию выбросить 239 моделей ноутбуков — тачпад удалось спасти",
-    "text": "Asus пересмотрела рекомендации владельцам 239 моделей устаревших ноутбуков, в драйвере тачпада которых обнаружили уязвимость. Компания больше не призывает пользователей прекращать эксплуатацию этих устройств, хотя возобновлять…",
-    "source": "3DNews",
-    "url": "https://3dnews.ru/1153334/asus-otmenila-rekomendatsiyu-vibrosit-239-modeley-noutbukov-tachpad-udalos-spasti"
-   }
-  ],
-  "tartu": [
-   {
-    "title": "Kerr Kriisa: Tartu Ülikool ei ole lepingut garanteerinud",
-    "text": "",
-    "source": "https://www.paevauudised.ee/",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0xkRnRPMk96UmZJOUtEekVmbmZxTWxINDI2QmJDOXN5TlRibThlekx4VzdlSGJGeHZUOGh3dC05bWZiSFRJcFpfMjhCSXZROVBObzBtem5hMmZoUTRzVkFDN1ZDVFZfWEI5REhTSE1CbEdhRl8ydF9LcTBkOUtsMU1yelpaTlFQSnhHaV92VGVzUkMyb1NiWWJHQUR0bXM?oc=5"
-   },
-   {
-    "title": "Tartu aasta teoks valiti Tartu Ülikool Maks & Moorits korvpallimeeskonna Eesti meistri tiitel",
-    "text": "",
-    "source": "Tartu",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2NMTTZobU9WS2M3ZXZSSU9BMjNhTHJKb0sxV2ZDQm9feDBoQWVreXR4YTZGN2c3T1ROWXc3T0NLNFpIRDdSeGF6eWE2MC1DSDdWdTQ0bDJPM05NaGRjck1STks1X1FzQ202eWZGZGFoTkpDd1g4QjhEdE5zSW9FaVpLQ3pFUFAzbDN3blFSUnZJQ0I1Vk4tRmMwX3Rzbl84R251NWxwejhoT1c1cktBWlo1cVE5bE0?oc=5"
-   },
-   {
-    "title": "AASTA TEGU 2026 ⟩ Rahvas valis Tartu aasta teoks korvpallimeeskonna meistritiitli",
-    "text": "",
-    "source": "Tartu Postimees",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUI4bHltY2syWFh3UlUwX19TQW5YZFFvSTE1VEJsNUZzczF0bWNIUVh5STUta2tlbXU0Znk3ZDBFc25yOEhrclNGSEFxLXhRS1RWVTFwczdoeVRpcUdiMWJocEFXYmdLMk83WEdhX2JTWEVxZ1RINlp4ZmVaYUFwZ1pOdXVLSkxHcll6QVp1eFI1cUJ2eHF3aXdEYXhBMlFpMExrTTU5SnJYYjdrSmcyWFNBVUI?oc=5"
-   },
-   {
-    "title": "Talts: Tartu Ülikool pole Kriisale lepingut garanteerinud",
-    "text": "",
-    "source": "sport | ERR",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVVF0aEN3R25rdmY4a19DNDBGZkQwSGFCS1lTRGtEWXBvOGJ5U0lzRGNkRS1IVW9wVTdBZ0JMVXJ2cnFlNktPaDlKR3FFbzZ0dGEzTHhyWmoyX3VjMndTS3RzU0lNbjhKMlkycllwTUZMTnU4NEZXUXpmbmtkbFQ4V3VFUTVZUDJYaFkxTV9UbkVPUQ?oc=5"
-   },
-   {
-    "title": "„Jõulutunneli“ üleskutse peale kogunes üliõpilaste stipendiumideks enam kui 200 000 eurot",
-    "text": "",
-    "source": "Tartu Ülikool",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbF9qdUQtZ3NJR3IyMDBqOU5KSVh1VS1Nakt5TWFsY2VXdi1mbWxEWDd1VWczMFdmYWdFbmxVNXZYcDRENl9lVGhncXRaMzc4UUV5eWgyazdWczkxMEZlUk5yN2V5QXJxZzJ0aW1GbEZ5d3VFNm5VR1NhNHZUUFNfSWp4cHkzU2lKTl9RM05JMXg4bDVDQzMzcVh1X3kyMGxHVm1qVzlPLTVBN0RPZllN?oc=5"
-   }
-  ],
-  "brawl": []
- }
+  "updatedAt": "2027-01-02T20:05:00+02:00",
+  "edition": "Вечерняя сводка",
+  "urgent": {
+    "title": "Война с Ираном: Трамп заявил о гибели Хаменеи, Иран бьёт по Заливу",
+    "text": "После новых ударов США и Израиля Трамп объявил, что верховный лидер Ирана Моджтаба Хаменеи убит; Тегеран это отрицает, а Израиль подтвердить не может. Иран атаковал американские базы в ОАЭ, Катаре, Кувейте и Саудовской Аравии, есть погибшие, движение танкеров через Ормузский пролив почти остановилось. МИД Эстонии просит не ездить на Ближний Восток, ожидается рост цен на топливо.",
+    "source": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+  },
+  "sections": {
+    "estonia": [
+      {
+        "title": "МИД призывает не ездить на Ближний Восток",
+        "text": "Тем, кто уже в регионе, советуют оставаться на месте, слушать местные власти и зарегистрироваться на портале Reisi Targalt. Консульская помощь круглосуточно: +372 5301 9999.",
+        "source": "ERR News",
+        "url": "https://news.err.ee/1610238661/foreign-ministry-urges-estonian-citizens-to-avoid-middle-east-amid-iran-strikes",
+        "hot": true
+      },
+      {
+        "title": "Дизель в Эстонии может подорожать почти на 20 центов",
+        "text": "По оценке Алана Вахта из Terminal, из-за войны на Ближнем Востоке сильнее всего вырастут цены на дизель и авиатопливо, и это может случиться в ближайшие недели.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610238691/jekspert-ceny-na-dizelnoe-toplivo-v-jestonii-mogut-vyrasti-pochti-na-20-centov-za-litr",
+        "hot": true
+      },
+      {
+        "title": "Мошенники за 11 месяцев выманили у жителей Эстонии 23 млн евро",
+        "text": "Больше всего денег ушло через телефонные звонки от лже-банков и лже-полиции и фейковые инвестиции. Полиция напоминает: никому не сообщайте PIN-коды Smart-ID и Mobiil-ID.",
+        "source": "ERR News",
+        "url": "https://news.err.ee/1610238592/scammers-stole-nearly-23-million-from-people-in-estonia-in-11-months"
+      },
+      {
+        "title": "Таллиннский аэропорт поставил рекорд: 3,8 млн пассажиров",
+        "text": "Пассажиропоток за 2026 год вырос на 9,2%. В 2027 году начнётся расширение терминала стоимостью около 66,6 млн евро, работы займут 31 месяц.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610238550/novyj-rekord-v-2026-godu-tallinnskij-ajeroport-obsluzhil-3-8-mln-passazhirov"
+      },
+      {
+        "title": "В воскресенье в 10:30 по всей стране зазвучат колокола",
+        "text": "3 января отмечают годовщину перемирия в Освободительной войне: колокола, гудки поездов и судов начнут минуту молчания, на площади Свободы пройдёт церемония.",
+        "source": "ERR News",
+        "url": "https://news.err.ee/1610238607/church-bells-train-whistles-to-mark-estonia-s-war-of-independence-silence"
+      }
+    ],
+    "world": [
+      {
+        "title": "Трамп объявил о гибели Моджтабы Хаменеи, Иран отрицает",
+        "text": "По словам Трампа, верховный лидер Ирана и несколько генералов погибли при ударах США и Израиля. Глава МИД Ирана уверен, что Хаменеи жив, израильские военные подтвердить его смерть не могут.",
+        "source": "Stars and Stripes",
+        "url": "https://www.stripes.com/theaters/middle_east/2027-01-02/trump-says-iran-leader-dead-23928495.html",
+        "hot": true
+      },
+      {
+        "title": "Иран ударил по базам США в странах Персидского залива",
+        "text": "Под ударом оказались ОАЭ, Катар, Кувейт и Саудовская Аравия, в Эр-Рияде от обломков погибли 12 человек. В самом Иране, по местным данным, погиб 161 человек.",
+        "source": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+      },
+      {
+        "title": "Ормузский пролив почти встал, нефть дорожает до 100 долларов",
+        "text": "Иран пригрозил нефтяным терминалам, США приостановили сопровождение судов, Ирак и Катар остановили отгрузки. Brent на внебиржевых торгах подскочил примерно на 10%.",
+        "source": "Fortune",
+        "url": "https://fortune.com/2027/01/02/oil-prices-iran-war-retaliation-tanker-traffic-us-military-guidance-ships-strait-of-hormuz/"
+      },
+      {
+        "title": "Новогоднее перемирие в Украине закончилось",
+        "text": "Киев заявил почти о 9800 нарушениях со стороны России за двое суток, но массированных ударов по городам не было. Следующее перемирие при посредничестве США запланировано на 5–7 января.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610238577/1774-j-den-vojny-ukraina-zajavila-o-pochti-9800-narushenijah-novogodnego-peremirija-so-storony-rf"
+      },
+      {
+        "title": "Шторм «Эрик» оставил без света 550 тысяч домов во Франции",
+        "text": "Трое пострадали, нарушен транспорт, закрывали даже Эйфелеву башню.",
+        "source": "ERR",
+        "url": "https://rus.err.ee/1610238574/shtorm-jerik-ostavil-bez-jelektrichestva-550-tysjach-domohozjajstv-vo-francii"
+      }
+    ],
+    "tech": [
+      {
+        "title": "Будущий спикер Палаты представителей США призвал к паузе в ИИ",
+        "text": "Хаким Джеффрис считает, что разработку самых мощных моделей нужно приостановить, пока не доказана их безопасность. Это сигнал к жёсткому регулированию после перехода Конгресса к демократам.",
+        "source": "Reuters / FT",
+        "url": "https://www.yahoo.com/news/politics/articles/incoming-us-house-speaker-jeffries-183424753.html"
+      },
+      {
+        "title": "Anthropic по ошибке передавала названия чатов Claude сторонней фирме",
+        "text": "С 2024 по декабрь 2026 года названия чатов, а на части телефонов и геоданные уходили антифрод-сервису Sift. Компания извинилась и добивается удаления этих данных.",
+        "source": "The Next Web",
+        "url": "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy"
+      },
+      {
+        "title": "Вышла бета Grok 5",
+        "text": "Новая модель для кода, инженерии и работы со знаниями открыта по заявкам, доступ к API пока только у отобранных корпоративных клиентов.",
+        "source": "TestingCatalog",
+        "url": "https://www.testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users/"
+      },
+      {
+        "title": "Вирджиния ввела режим ЧП из-за кибератак",
+        "text": "После атак на системы соцслужб штата подключили Нацгвардию и выделили до 12 млн долларов. Власти связывают рост атак с хакерами, использующими ИИ.",
+        "source": "Virginia Mercury",
+        "url": "https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/"
+      },
+      {
+        "title": "ЕС хочет усилить авторов в спорах с ИИ-компаниями",
+        "text": "Чиновники Евросоюза ищут, как изменить авторское право, чтобы правообладателям было проще торговаться с ИИ-лабораториями за данные для обучения.",
+        "source": "Techmeme / FT",
+        "url": "https://www.techmeme.com/270102/p2"
+      }
+    ],
+    "tartu": [
+      {
+        "title": "Каур Алазоо получил 2 млн евро от Европейского научного совета",
+        "text": "Биоинформатик Тартуского университета построит сеть, связывающую генетические и молекулярные данные, чтобы лучше понять влияние генов на болезни.",
+        "source": "ERR Novaator",
+        "url": "https://novaator.err.ee/1610232592/kaur-alasoo-teadlane-peab-oma-veendumustes-pidevalt-kahtlema"
+      },
+      {
+        "title": "11 научных стартапов прошли в deep tech акселератор",
+        "text": "Во второй поток отобрали 11 команд из 63: от безмагнитного мотора для дронов до мониторинга воды на пляжах.",
+        "source": "Тартуский университет",
+        "url": "https://ut.ee/et/uudis/magnetivabast-droonimootorist-koerte-terviseseadmeni-suvatehnoloogia-kiirendiprogrammis"
+      },
+      {
+        "title": "«Прогноз погоды инфополя» поможет заметить манипуляции",
+        "text": "Исследователи университета запустили инструмент, который перед выборами в Рийгикогу показывает приёмы влияния в медиа и соцсетях.",
+        "source": "Тартуский университет",
+        "url": "https://ut.ee/et/uudis/inforuumi-ilmateade-aitab-margata-valimiste-eel-meedias-levivaid-mojutusvotteid"
+      }
+    ],
+    "brawl": [
+      {
+        "title": "Brawl Talk в формате игрового шоу вышел сегодня вечером",
+        "text": "Supercell обещала двух новых бойцов и изменения в балансе. Подробного разбора анонсов в открытых источниках пока нет.",
+        "source": "Fragster",
+        "url": "https://www.fragster.com/brawl-stars-brawl-talk-january-2027/"
+      },
+      {
+        "title": "Коллаборация с IShowSpeed подтверждена, ждём 4 января",
+        "text": "Supercell уже выпустила промо со стримером, сам он указал на 4 января. Что именно появится в игре, пока не объявлено.",
+        "source": "Timesaver",
+        "url": "https://timesaver.gg/blog/brawl-stars-ishowspeed"
+      },
+      {
+        "title": "58-й сезон стартует 7 января",
+        "text": "Дата старта сезона подтверждена, само обновление ожидается во вторник, 5 января.",
+        "source": "Timesaver",
+        "url": "https://timesaver.gg/blog/brawl-stars-next-brawl-talk"
+      }
+    ]
+  }
 }
